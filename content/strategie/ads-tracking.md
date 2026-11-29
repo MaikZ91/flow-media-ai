@@ -22,4 +22,5 @@ Regel: Eine Änderung pro Runde, frühestens nach 3 Tagen Daten (Lernphase), und
 
 | Datum | Follower | Ausgaben | Impr. | Hook-Rate | bis Ende | CTR | Seitenaufr. | Leads (Meta) | Beitritte (PostHog) | Notiz |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 29.11.2026 (für 28.11.) | 147 (−1; abends 149) | 33,53 $ (davon Leads-Kampagne 22,54 $) | 964 (Leads-Anzeige 344) | n/a (3-s-Wert fehlt; Ø Wiedergabe 3 s) | 7,2 % (Hälfte 16 %) | 2,62 % | 18 (Leads-Anzeige 5) | 4 (5,64 $/Lead) | 4 Personen über reel_r061 (Recklinghausen, Glinde, Dresden, München); 4 von 5 Seitenbesuchern der Leads-Anzeige | Lernphase (344 Impr.): nichts ändern. Beobachten: Ende 7 % → falls nach 1.000 Impr. so, Reel kürzen/Endkarte früher. CPM 65 $ hoch, typisch für Lernphase. |
 | 28.11.2026 | 148 | – | – | – | – | – | – | – | – | Start Leads-Kampagne 52567944032965 (R061, 30 $/Tag), Datensatz Flow + CAPI aktiv |
