@@ -11,7 +11,7 @@ Tägliche Auswertung durch die geplante Aufgabe „Flow: Werbung, Seite & Follow
 | **CTR (Link)** | Meta | unter 0,8 % nach ≥ 1.500 Impressionen → Anfang/CTA ändern |
 | **Kosten pro Seitenaufruf** | Meta | über 1,00 $ → Zielgruppe/Creative prüfen |
 | **Leads (Meta)** & **Kosten pro Lead** | Meta (Lead-Event Datensatz Flow, CAPI) | Lernphase: Meta braucht Leads; nach 7 Tagen ohne Lead → zurück auf Landingpage-Aufrufe oder neues Creative |
-| **Beitritte (PostHog)** = community_join_click, eindeutige Sitzungen, ohne Meta-Prüf-Rechenzentren | PostHog | Beitritte pro 100 echte Besucher; unter 3 → Seite prüfen |
+| **Beitritte (PostHog)** = community_join_click, eindeutige Sitzungen, ohne Meta-Prüf-Rechenzentren | PostHog | Beitritte pro 100 echte Besucher; unter 3 → Seite prüfen. Frankfurt am Main nicht pauschal ausfiltern (29.11.: echter Beitritt von dort); bei Zweifel Maik fragen |
 | **Seite**: echte Besucher, Anteil `layout=reel`, Klicks je Profil (Gründer:in / Selbstständig / Angestellt) | PostHog | zeigt, wer kommt |
 | **Follower** (Stand + Δ zum Vortag) | Instagram API | Nebeneffekt, kein Ziel |
 | **Frequenz** | Meta | über 2,5 in 7 Tagen → Creative-Ermüdung, neues Reel nachschieben |
@@ -22,5 +22,6 @@ Regel: Eine Änderung pro Runde, frühestens nach 3 Tagen Daten (Lernphase), und
 
 | Datum | Follower | Ausgaben | Impr. | Hook-Rate | bis Ende | CTR | Seitenaufr. | Leads (Meta) | Beitritte (PostHog) | Notiz |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 29.11.2026 (Zwischenstand 12 Uhr) | – | 14,52 $ | 119 | – | 11,5 % (12/104) | 4,20 % | 1 | 1 (14,52 $) | 1 von 4 echten Besuchern (Frankfurt am Main, von Maik als echt bestätigt) | CPM 122 $ (Lernphase), CTR stark. Nichts ändern. Gesamt seit Start: 5 Beitritte. |
 | 29.11.2026 (für 28.11.) | 147 (−1; abends 149) | 33,53 $ (davon Leads-Kampagne 22,54 $) | 964 (Leads-Anzeige 344) | n/a (3-s-Wert fehlt; Ø Wiedergabe 3 s) | 7,2 % (Hälfte 16 %) | 2,62 % | 18 (Leads-Anzeige 5) | 4 (5,64 $/Lead) | 4 Personen über reel_r061 (Recklinghausen, Glinde, Dresden, München); 4 von 5 Seitenbesuchern der Leads-Anzeige | Lernphase (344 Impr.): nichts ändern. Beobachten: Ende 7 % → falls nach 1.000 Impr. so, Reel kürzen/Endkarte früher. CPM 65 $ hoch, typisch für Lernphase. |
 | 28.11.2026 | 148 | – | – | – | – | – | – | – | – | Start Leads-Kampagne 52567944032965 (R061, 30 $/Tag), Datensatz Flow + CAPI aktiv |
