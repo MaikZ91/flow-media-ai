@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Dein Content-Agent · Dario</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a personal 1:1 offer, confident, Flow Media AI brand
+   IDEA the agent's daily loop, like a control room that runs Dario's content
+   PICTURE a large ring of six stations (analyse → plan → build → approve → post → learn) with a blue token travelling, live clock in the centre
+   COLOUR black ground, white ink, Flow blue #2F5BFF as the one accent; white band for the program
+   TYPE Oswald 700 uppercase display + Inter text
+   LAYOUT laptop: title left, ring right, deadline strip under; phone: title, ring, strip stacked */
+:root{color-scheme:dark;--bk:#0A0A0A;--wh:#fff;--bl:#2F5BFF;--g1:#8c8c8c;--g2:#1c1c1c;--line:#2a2a2a}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bk);color:var(--wh);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3,.num{font-family:Oswald,Impact,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.005em}
+h1{font-size:clamp(40px,5.4vw,72px);line-height:1.32}
+h2{font-size:clamp(30px,3.8vw,50px);line-height:1.34;margin-bottom:18px}
+h3{font-size:22px;line-height:1.2}
+.hl{background:var(--bl);color:#fff;padding:.02em .12em 0;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{font-size:clamp(17px,1.5vw,19px);color:#d6d6d6;max-width:56ch}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.logo{font:700 22px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase}.logo b{color:var(--bl)}
+.for{font-size:14px;color:var(--g1)}.for strong{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .tag{display:inline-block;font-weight:600;font-size:14px;color:#fff;border:1.5px solid #fff;border-radius:999px;padding:5px 14px;margin-bottom:22px}
+.hero .lead{margin-top:22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;font:600 16px Inter,sans-serif;text-decoration:none;border-radius:4px;border:1.5px solid #fff;color:#fff;transition:background .2s,color .2s}
+.btn.p{background:var(--bl);border-color:var(--bl)}.btn:hover{background:#fff;color:var(--bk)}.btn:focus-visible{outline:3px solid var(--bl);outline-offset:3px}
+.fig{position:relative;aspect-ratio:1/1;max-height:600px;width:100%}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(28px,4vw,56px)}
+.strip div{padding:18px 18px 18px 0}.strip div+div{padding-left:18px;border-left:1px solid var(--line)}
+.strip .num{font-size:clamp(26px,3vw,38px);line-height:1.1;white-space:nowrap}.strip small{display:block;color:var(--g1);font-size:14px}
+.strip .live .num{color:var(--bl);font-variant-numeric:tabular-nums}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:34px}
+.job{background:var(--bk);padding:26px 24px 28px}.job .t{font:500 15px Oswald,sans-serif;color:var(--bl);letter-spacing:.04em}
+.job h3{margin:8px 0 8px}.job p{color:#c9c9c9;font-size:15.5px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.proof li{list-style:none;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.proof li:first-child{border-top:1px solid var(--line)}.proof .tm{font:700 20px Oswald,sans-serif;color:var(--bl);white-space:nowrap}
+.proof p{color:#c9c9c9;font-size:15.5px}.proof b{color:#fff}
+.white{background:#fff;color:var(--bk)}.white .lead{color:#3a3a3a}
+.weeks{margin-top:36px;display:grid;gap:0}
+.wk{display:grid;grid-template-columns:150px minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:26px 0;border-top:2px solid var(--bk)}
+.wk:last-child{border-bottom:2px solid var(--bk)}
+.wk .w{font:700 52px/1 Oswald,sans-serif}.wk .ph{display:inline-block;margin-top:8px;background:var(--bl);color:#fff;font:600 13px Inter,sans-serif;padding:3px 9px;border-radius:3px}
+.wk h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:8px}.wk ul{padding-left:18px;color:#333}.wk li{margin:3px 0}
+.res{background:#f2f4ff;border-left:4px solid var(--bl);padding:14px 16px;align-self:start}.res strong{display:block;font:700 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--bl);margin-bottom:4px}
+.price{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:stretch}
+.inc li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.inc li span:last-child{color:var(--g1);white-space:nowrap;text-align:right}
+.inc li.sp{background:var(--bl);border-bottom:0;padding:14px 16px;margin-top:12px;border-radius:4px}.inc li.sp span:last-child{color:#fff;font-weight:700}
+.card{background:var(--bl);padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px;border-radius:4px}
+.card .num{font-size:clamp(64px,8vw,104px);line-height:1}.card .sm{font-size:15px;color:#e3e8ff}
+.card .btn{background:#fff;color:var(--bk);border-color:#fff;justify-content:center}.card .btn:hover{background:var(--bk);color:#fff;border-color:var(--bk)}
+.card .btn.o{background:transparent;color:#fff}
+.cd{font:700 28px Oswald,sans-serif;font-variant-numeric:tabular-nums}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.rules p{color:#c9c9c9;font-size:15.5px}.rules h3{font-size:20px;margin-bottom:6px}
+footer{border-top:1px solid var(--line);color:var(--g1);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff}
+@media(max-width:900px){.hero,.two,.price{grid-template-columns:minmax(0,1fr)}.fig{max-height:440px;max-width:520px;margin:0 auto}.jobs{grid-template-columns:repeat(2,minmax(0,1fr))}.wk{grid-template-columns:110px minmax(0,1fr)}.wk .res{grid-column:2}.rules{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){padding-left:0;border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}.jobs{grid-template-columns:minmax(0,1fr)}.wk{grid-template-columns:minmax(0,1fr)}.wk .res{grid-column:1}.wk .w{font-size:40px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+</head>
+<body>
+<nav><div class="logo">Flow Media <b>AI</b></div><div class="for">Persönliches Angebot für <strong>Dario</strong></div></nav>
+
+<section class="band" style="padding-top:clamp(28px,4vw,56px)">
+<div class="in">
+<div class="hero">
+<div>
+<span class="tag">1:1-Programm · 6 Wochen</span>
+<h1>Dario, wir bauen deinen <span class="hl">Content-Agenten.</span></h1>
+<p class="lead">Ein KI-Agent, der deinen Content übernimmt wie ein Creative Director: Er analysiert deine Zahlen, plant Themen, baut Posts und Reels in deinem Look, postet und lernt daraus. Du entscheidest. Wir bauen ihn zusammen, Woche für Woche, bis er bei dir läuft.</p>
+<div class="cta"><a class="btn p" id="wa1" href="https://wa.me/4917645961547">Ich bin dabei →</a><a class="btn" href="#programm">Die 6 Wochen ansehen</a></div>
+</div>
+<div class="fig" id="ring" role="img" aria-label="Der Tagesablauf deines Agenten: Analysieren, Planen, Bauen, Freigeben, Posten, Lernen, dann wieder von vorn"></div>
+</div>
+<div class="strip">
+<div><span class="num">6 Wochen</span><small>1:1, auf dich zugeschnitten</small></div>
+<div><span class="num">899 €</span><small>Gesamtpreis, kein Abo</small></div>
+<div><span class="num">Heute 18 Uhr</span><small>Anmeldeschluss, 29.11.</small></div>
+<div class="live"><span class="num" id="cd1">–</span><small id="cd1s">bis zum Anmeldeschluss</small></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="in">
+<h2>Was dein Agent <span class="hl">jeden Tag</span> macht</h2>
+<p class="lead">Kein Tool, das du bedienen musst, sondern ein System, das für dich arbeitet und nach deinen Regeln entscheidet.</p>
+<div class="jobs">
+<div class="job"><div class="t">01 · Analysieren</div><h3>Liest deine Zahlen</h3><p>Reichweite, wer wegwischt, was gespeichert und geteilt wird, neue Follower. Jeden Morgen ein kurzer Bericht.</p></div>
+<div class="job"><div class="t">02 · Planen</div><h3>Wählt das Thema</h3><p>Aus deinem Themenpool und dem, was gerade funktioniert. Kein leeres Blatt mehr.</p></div>
+<div class="job"><div class="t">03 · Bauen</div><h3>Baut Posts und Reels</h3><p>In deinem Design, mit Hook, Text im Bild, KI-Bildern oder -Clips, wo sie passen.</p></div>
+<div class="job"><div class="t">04 · Schreiben</div><h3>Klingt nach dir</h3><p>Captions in deiner Stimme, nach deinen Regeln. Nichts Erfundenes, KI-Inhalte gekennzeichnet.</p></div>
+<div class="job"><div class="t">05 · Posten</div><h3>Veröffentlicht selbst</h3><p>Zur festen Uhrzeit, direkt auf Instagram. Mit Freigabe durch dich oder ganz automatisch.</p></div>
+<div class="job"><div class="t">06 · Lernen</div><h3>Wird besser</h3><p>Was ankommt, landet in seinen Learnings. Der nächste Post baut darauf auf.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="in two">
+<div>
+<h2>Das läuft bei mir <span class="hl">schon.</span></h2>
+<p class="lead">Genau dieses System betreibe ich selbst für meinen Kanal @flow.media.ai. Du bekommst keine Theorie, sondern den Aufbau, den ich jeden Tag nutze, auf dich und deine Marke zugeschnitten.</p>
+</div>
+<ul class="proof">
+<li><span class="tm">06:47</span><p><b>Morgenbericht.</b> Der Agent wertet Follower, Anzeige und Seitenbesuche aus und sagt, ob etwas zu ändern ist.</p></li>
+<li><span class="tm">15:17</span><p><b>Content-Lauf.</b> Thema wählen, Post oder Reel bauen, Caption schreiben, auf Instagram posten.</p></li>
+<li><span class="tm">Skill</span><p><b>Creative Director.</b> Positionierung, Stil, Hooks, Formate und Regeln in einer Datei, nach der der Agent arbeitet.</p></li>
+<li><span class="tm">Log</span><p><b>Learnings.</b> Jeder Post mit Ergebnis und Erkenntnis, damit der nächste besser wird.</p></li>
+</ul>
+</div>
+</section>
+
+<section class="band white" id="programm">
+<div class="in">
+<h2>Das Programm: <span class="hl">6 Wochen</span> bis zum Autopiloten</h2>
+<p class="lead">Jede Woche ein 1:1 mit mir (60 Min.), dazwischen baust du mit Anleitung weiter. Aufgebaut nach der FLOW-Methode: Fokussieren, Losbauen, Optimieren, Wachsen.</p>
+<div class="weeks">
+<div class="wk"><div><div class="w">W1</div><span class="ph">F · Fokussieren</span></div><div><h3>Deine Marke als Bauplan</h3><ul><li>Positionierung, Zielgruppe und was du verkaufen willst</li><li>Deine Tonalität: wie du klingst und wie nicht</li><li>Content-Säulen: worüber du sprichst und warum</li></ul></div><div class="res"><strong>Ergebnis</strong>Dein Marken-Profil, aus dem der Agent ab jetzt schreibt.</div></div>
+<div class="wk"><div><div class="w">W2</div><span class="ph">F · Fokussieren</span></div><div><h3>Dein Creative Director</h3><ul><li>Formate: Reel, Karussell, Story, Einzelpost</li><li>Hooks, Aufbau und Regeln für gute Posts</li><li>Dein Look: Schrift, Farben, Layout</li><li>Themenpool mit Rotation</li></ul></div><div class="res"><strong>Ergebnis</strong>Dein Creative-Director-Skill und ein Themenpool für die nächsten 30 Tage.</div></div>
+<div class="wk"><div><div class="w">W3</div><span class="ph">L · Losbauen</span></div><div><h3>Die Werkstatt</h3><ul><li>Deine KI-Arbeitsumgebung einrichten (Claude Code)</li><li>Projektordner mit Marke, Skills und Vorlagen</li><li>Instagram anbinden, damit der Agent posten kann</li></ul></div><div class="res"><strong>Ergebnis</strong>Der erste Post, den dein Agent selbst gebaut und veröffentlicht hat.</div></div>
+<div class="wk"><div><div class="w">W4</div><span class="ph">L · Losbauen</span></div><div><h3>Content in deinem Look</h3><ul><li>Vorlagen für Posts und Karussells im eigenen Design</li><li>Reels: Text im Bild, Schnitt, Musik, KI-Clips</li><li>Captions in deiner Stimme</li></ul></div><div class="res"><strong>Ergebnis</strong>Eine volle Woche Content, gebaut vom Agenten, freigegeben von dir.</div></div>
+<div class="wk"><div><div class="w">W5</div><span class="ph">O · Optimieren</span></div><div><h3>Der Analyst</h3><ul><li>Zahlen automatisch abrufen: Reichweite, Wegwisch-Rate, Saves, Follower</li><li>Learnings-Datei, die der Agent selbst pflegt</li><li>Hooks und Themen nach Daten anpassen</li></ul></div><div class="res"><strong>Ergebnis</strong>Dein erster Wochenbericht und die ersten Verbesserungen, die daraus entstehen.</div></div>
+<div class="wk"><div><div class="w">W6</div><span class="ph">W · Wachsen</span></div><div><h3>Autopilot</h3><ul><li>Tägliche Läufe zeitgesteuert einrichten</li><li>Freigabe-Modus oder ganz automatisch, du entscheidest</li><li>Sicherheitsregeln und dein Plan für danach</li></ul></div><div class="res"><strong>Ergebnis</strong>Dein Agent läuft jeden Tag. Du weißt, wie du ihn selbst weiterentwickelst.</div></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="in price">
+<div>
+<h2>Alles <span class="hl">drin.</span></h2>
+<ul class="inc">
+<li><span>1:1-Begleitung, wöchentlich 60 Min.</span><span>6 Termine</span></li>
+<li><span>Technischer Support über WhatsApp</span><span>6 Wochen</span></li>
+<li><span>Flow DNA Skills</span><span>inklusive</span></li>
+<li><span>Community und Flow Success Circle, freitags 18–19 Uhr</span><span>inklusive</span></li>
+<li><span>Dein fertiger Agent mit allen Dateien</span><span>gehört dir</span></li>
+<li class="sp"><span><b>Sonderpunkt:</b> Teilnahme an meiner 7-Tage-Challenge</span><span>kostenlos</span></li>
+</ul>
+<div class="rules">
+<div><h3>Deins bleibt deins</h3><p>Marke, Skills und Agent liegen bei dir. Keine Abhängigkeit von mir.</p></div>
+<div><h3>Ehrlicher Content</h3><p>Der Agent erfindet nichts und kennzeichnet KI-Inhalte.</p></div>
+<div><h3>Du hast das letzte Wort</h3><p>Freigabe vor jedem Post, solange du willst.</p></div>
+</div>
+</div>
+<div class="card">
+<div class="sm">Gesamtpreis · 6 Wochen 1:1</div>
+<div class="num">899 €</div>
+<div class="sm">Einmalpreis, kein Abo. Gemäß § 19 UStG ohne Umsatzsteuer. Kosten für eigene KI-Abos und Tools sind nicht enthalten, die klären wir vorab.</div>
+<div style="border-top:1px solid rgba(255,255,255,.35);padding-top:14px"><div class="sm" id="cd2s">Anmeldeschluss heute, 18:00 Uhr · noch</div><div class="cd" id="cd2">–</div></div>
+<a class="btn" id="wa2" href="https://wa.me/4917645961547">Zusagen per WhatsApp →</a>
+<a class="btn o" id="wa3" href="https://wa.me/4917645961547">Erst kurz telefonieren</a>
+<div class="sm">WhatsApp: +49 176 45961547 · Start und feste Termine stimmen wir nach deiner Zusage ab.</div>
+</div>
+</div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+<span>Maik Zschach · Flow Media AI · Merianstr. 8 · 33615 Bielefeld</span>
+<span>Angebot AN-2026-003 · gültig bis 29.11.2026, 18:00 Uhr</span>
+</footer>
+
+<script>
+{
+const WA="https://wa.me/4917645961547?text=";
+const T={wa1:"Hi Maik, ich bin dabei: 6 Wochen Content-Agent für 899 €.",wa2:"Hi Maik, ich bin dabei: 6 Wochen Content-Agent für 899 €.",wa3:"Hi Maik, bevor ich zusage, würde ich gern kurz mit dir telefonieren. Wann passt es dir heute?"};
+for(const k in T){const a=document.getElementById(k);if(a)a.href=WA+encodeURIComponent(T[k]);}
+
+const END=Date.UTC(2026,10,29,17,0,0);
+const cd1=document.getElementById("cd1"),cd2=document.getElementById("cd2");
+const tick=()=>{const ms=END-Date.now();
+ if(ms<=0){cd1.textContent="vorbei";document.getElementById("cd1s").textContent="Schreib mir trotzdem";cd2.textContent="Abgelaufen";document.getElementById("cd2s").textContent="Anmeldeschluss vorbei · schreib mir trotzdem";return;}
+ const h=Math.floor(ms/3.6e6),m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60,p=n=>String(n).padStart(2,"0");
+ const t=(h>48?Math.floor(h/24)+" Tg. ":"")+p(h>48?h%24:h)+":"+p(m)+":"+p(s);cd1.textContent=t;cd2.textContent=t;};
+tick();setInterval(tick,1000);
+
+const ST=[["06:47","Analysieren","Zahlen von gestern"],["09:00","Planen","Thema des Tages"],["11:00","Bauen","Reel im Dario-Look"],["14:00","Freigeben","Du sagst ja"],["18:00","Posten","Live auf Instagram"],["22:00","Lernen","Learning notiert"]];
+const box=document.getElementById("ring");
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let ph=0,W=0,H=0;
+const draw=()=>{W=box.clientWidth;H=box.clientHeight;if(!W||!H)return;
+ const cx=W/2,cy=H/2,R=Math.min(W,H)/2-Math.max(46,Math.min(W,H)*.13),fs=Math.max(13,Math.min(16,W/34));
+ let s=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="gl"><stop offset="0" stop-color="#2F5BFF" stop-opacity=".35"/><stop offset="1" stop-color="#2F5BFF" stop-opacity="0"/></radialGradient></defs>`;
+ s+=`<circle cx="${cx}" cy="${cy}" r="${R*.92}" fill="url(#gl)"/>`;
+ for(let i=0;i<60;i++){const a=i/60*Math.PI*2,r1=R*.74,r2=R*(i%10?.77:.8);s+=`<line x1="${cx+Math.cos(a)*r1}" y1="${cy+Math.sin(a)*r1}" x2="${cx+Math.cos(a)*r2}" y2="${cy+Math.sin(a)*r2}" stroke="#fff" stroke-opacity="${i%10?.18:.5}" stroke-width="1.2"/>`;}
+ s+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#2a2a2a" stroke-width="10"/><circle id="arc" cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="#2F5BFF" stroke-width="10" stroke-linecap="round" transform="rotate(-90 ${cx} ${cy})" stroke-dasharray="0 ${2*Math.PI*R}"/>`;
+ ST.forEach((d,i)=>{const a=-Math.PI/2+i/6*Math.PI*2,x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R;
+  s+=`<g class="st" data-i="${i}"><circle cx="${x}" cy="${y}" r="${fs*1.15}" fill="#0A0A0A" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y+fs*.36}" text-anchor="middle" fill="#fff" font-family="Oswald,sans-serif" font-weight="700" font-size="${fs}">${i+1}</text></g>`;
+  const lx=cx+Math.cos(a)*(R+fs*2.1),ly=cy+Math.sin(a)*(R+fs*2.1)+fs*.35,an=Math.abs(Math.cos(a))<.2?"middle":Math.cos(a)>0?"start":"end";
+  const lx2=an==="middle"?lx:lx+(Math.cos(a)>0?-fs*.6:fs*.6);
+  s+=`<text x="${lx2}" y="${ly}" text-anchor="${an}" fill="#fff" font-family="Oswald,sans-serif" font-weight="500" font-size="${fs}" letter-spacing=".04em">${d[1].toUpperCase()}</text>`;});
+ s+=`<text id="ct" x="${cx}" y="${cy-fs*.4}" text-anchor="middle" fill="#2F5BFF" font-family="Oswald,sans-serif" font-weight="700" font-size="${Math.min(W,H)*.13}"></text>`;
+ s+=`<text id="cl" x="${cx}" y="${cy+Math.min(W,H)*.075}" text-anchor="middle" fill="#fff" font-family="Oswald,sans-serif" font-weight="700" font-size="${fs*1.5}" letter-spacing=".03em"></text>`;
+ s+=`<text id="cs" x="${cx}" y="${cy+Math.min(W,H)*.075+fs*1.7}" text-anchor="middle" fill="#9a9a9a" font-family="Inter,sans-serif" font-size="${fs}"></text>`;
+ s+=`<circle id="tok" r="${fs*.55}" fill="#2F5BFF" stroke="#fff" stroke-width="2"/></svg>`;
+ box.innerHTML=s;paint();};
+const paint=()=>{const svg=box.firstChild;if(!svg)return;const cx=W/2,cy=H/2,R=Math.min(W,H)/2-Math.max(46,Math.min(W,H)*.13);
+ const i=Math.floor(ph)%6,f=ph%6/6,a=-Math.PI/2+f*Math.PI*2;
+ const tok=svg.querySelector("#tok");tok.setAttribute("cx",cx+Math.cos(a)*R);tok.setAttribute("cy",cy+Math.sin(a)*R);
+ svg.querySelector("#arc").setAttribute("stroke-dasharray",`${f*2*Math.PI*R} ${2*Math.PI*R}`);
+ svg.querySelector("#ct").textContent=ST[i][0];svg.querySelector("#cl").textContent=ST[i][1].toUpperCase();svg.querySelector("#cs").textContent=ST[i][2];
+ svg.querySelectorAll(".st circle").forEach((c,k)=>{c.setAttribute("fill",k<=i?"#2F5BFF":"#0A0A0A");c.setAttribute("stroke",k<=i?"#2F5BFF":"#fff");});};
+const ro=new ResizeObserver(draw);ro.observe(box);
+if(RM){ph=4.5;paint();}else{let last=performance.now();const loop=t=>{ph=(ph+(t-last)/1000/1.6)%6;last=t;paint();requestAnimationFrame(loop);};ph=0.2;requestAnimationFrame(loop);}
+}
+</script>
+
+</body>
+</html>
