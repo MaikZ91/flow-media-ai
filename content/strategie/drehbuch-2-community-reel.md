@@ -2,6 +2,8 @@
 
 Stand 28.11.2026 · Zweck: das oberste Marketing-Ziel (`marketing-ziel-community.md`). Ein beworbenes Reel bringt Gründer und Selbstständige über die Community-Seite in die WhatsApp-Community.
 
+> Seit 29.11.2026 heißt der Stammtisch **Flow Success Circle** (freitags 18–19 Uhr, hybrid). In neuen Reels diesen Namen und diese Uhrzeit verwenden.
+
 ## Die eine Regel
 
 **Nach 5 Sekunden muss klar sein: Es gibt eine Community für Selbstständige, die mit KI weiterkommen wollen, und ich kann da rein.**

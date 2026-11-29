@@ -161,7 +161,7 @@ Das Ziel: **Mehr Freiheit, Kreativität und Unabhängigkeit durch KI.**
 - Persönliches 1:1-Sparring
 - KI-Beratung und Masterclasses
 - Ideenentwicklung und Strategie
-- Das FLOW-Programm (Maik, 17.11.2026): persönliche 1:1-Begleitung über 6 oder 12 Wochen durch F · L · O · W – wöchentlich 60 Min. 1:1, 7 Std. AI Masterclass, Tech-Support per WhatsApp, Flow DNA Skills kostenlos, Community + hybrider Stammtisch; aktuell 2–3 Testkunden zum Testkundenpreis gegen Feedback + Testimonial; eigene Seite `marketing/landing-page/programm/`
+- Das FLOW-Programm (Maik, 17.11.2026): persönliche 1:1-Begleitung über 6 oder 12 Wochen durch F · L · O · W – wöchentlich 60 Min. 1:1, 7 Std. AI Masterclass, Tech-Support per WhatsApp, Flow DNA Skills kostenlos, Community + Flow Success Circle; aktuell 2–3 Testkunden zum Testkundenpreis gegen Feedback + Testimonial; eigene Seite `marketing/landing-page/programm/`
 
 **02 – BUILD** · Aus Ideen konkrete digitale Lösungen erschaffen.
 - Websites und Landingpages
@@ -171,7 +171,8 @@ Das Ziel: **Mehr Freiheit, Kreativität und Unabhängigkeit durch KI.**
 - Content-Systeme
 
 **03 – CONNECT** · Menschen, Ideen und Möglichkeiten zusammenbringen.
-- Community und Austausch (Flow Business Community, digitaler Stammtisch)
+- Community und Austausch (Flow Business Community, Flow Success Circle)
+- **Flow Success Circle** (Maik, 29.11.2026; ersetzt den digitalen Stammtisch): Erfolgszirkel freitags 18–19 Uhr, hybrid (Bielefeld, Münster, online). Jede Woche: Projekt kurz zeigen, Ziel bis nächsten Freitag festlegen, über das letzte Ziel berichten (Accountability).
 - Workshops und gemeinsame Projekte
 - Wissen teilen
 - Gemeinsam wachsen

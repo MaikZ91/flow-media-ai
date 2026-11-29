@@ -19,7 +19,7 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - Markenversprechen: **„We build your ideas.“** · Einstieg: **„Viele Ideen? Mach sie mit KI real.“** · Rolle: „Dein persönlicher KI-Partner.“ · Arbeitsweise: „Gemeinsam Ideen verwirklichen.“ · Nutzen: „Weniger suchen. Mehr erschaffen.“
 - Drei Leistungsbereiche als roter Faden: **Enable** (1:1-Sparring, Masterclasses, Begleitung) · **Build** (Websites, Apps, digitale Produkte, Workflows) · **Connect** (Community, Workshops). Jeder Post zahlt auf mindestens einen davon ein.
 - **Methode (Maik, 06.11.2026): die FLOW-Methode** – **F**okussieren (Idea2Concept) · **L**osbauen (Concept2Prototype) · **O**ptimieren (Prototype2Product) · **W**achsen (Product2Business). Immer genau so benennen, in dieser Reihenfolge. Content-Ideen: Karussell „Die FLOW-Methode“ (4 Folien, F/L/O/W), Reel-Serie je Buchstabe, „Idee der Woche“ zeigt eine Phase live. Aufruf am Ende: „Komm in den Flow.“
-- **Community-Zahl (Maik, 06.11.2026):** Mitgliederzahl erst ab 50 zeigen (aktuell zu klein). Bis dahin zeigen, *wer* drin ist und *was* passiert (Workshops, Stammtisch, Feedback), nie eine Zahl.
+- **Community-Zahl (Maik, 06.11.2026):** Mitgliederzahl erst ab 50 zeigen (aktuell zu klein). Bis dahin zeigen, *wer* drin ist und *was* passiert (Workshops, Flow Success Circle, Feedback), nie eine Zahl.
 - Bio @flow.media.ai: „Viele Ideen? Mach sie mit KI real. / Dein persönlicher KI-Partner / Sparring für Gründer & Selbstständige / Apps • Automatisierung • digitale Produkte / ↓ Jetzt starten“
 - Früherer Kernsatz (bis 06.11.2026): „Ideen umsetzen. Arbeit vereinfachen. Möglichkeiten schaffen.“
 

@@ -26,8 +26,8 @@ window.FLOW_ANGEBOTE = {
       cta: "Erstgespräch buchen", typ: "calendly", wa: "Hi Maik, ich interessiere mich für die 1:1-Begleitung (3 oder 6 Monate). Kannst du mir mehr erzählen?" },
     { id: "projekt", nr: "03", art: "Build", name: "Dein Projekt", kurz: "Du brauchst eine App, ein eigenes Tool, eine Website oder eine Automatisierung? Ich baue es mit KI – und zeige dir, wie du es selbst weiterführst.",
       punkte: ["Apps & Tools", "Websites", "Automatisierung"], cta: "Erstgespräch buchen", typ: "calendly", wa: "Hi Maik, ich habe eine Projektidee: " },
-    { id: "community", nr: "04", art: "Kostenlos", name: "Flow Business Community", kurz: "Austausch, Feedback, erste Schritte mit KI – in Bielefeld, Münster und digital, mit digitalem Stammtisch.",
-      punkte: ["Business & Marketing", "KI & digitale Tools", "Digitaler Stammtisch"], cta: "Community beitreten", typ: "community" }
+    { id: "community", nr: "04", art: "Kostenlos", name: "Flow Business Community", kurz: "Austausch, Feedback, erste Schritte mit KI – in Bielefeld, Münster und digital, mit dem Flow Success Circle (freitags 18–19 Uhr: Ziele setzen, dranbleiben).",
+      punkte: ["Business & Marketing", "KI & digitale Tools", "Flow Success Circle"], cta: "Community beitreten", typ: "community" }
   ],
   support: {
     hinweis: "Kostenloser Tech-Support für Workshop-Teilnehmende bis 31.12.26. Schreib dein Problem kurz – am besten mit Screenshot.",

@@ -47,6 +47,8 @@ DMs schreibt Maik selbst, nichts wird automatisch versendet.
 
 Tägliches Tracking (Follower, Seite, Anzeige, Richtwerte fürs Eingreifen): `ads-tracking.md`.
 
+**Seit 29.11.2026:** Der KI-Stammtisch heißt jetzt **Flow Success Circle** (Erfolgszirkel, freitags 18–19 Uhr, hybrid Bielefeld/Münster/online; Projekte teilen, Ziel für die Woche, Accountability). Achtung: R061-Video und Anzeigentext nennen noch „KI-Stammtisch Fr. 19 Uhr“.
+
 ## Nächste Schritte
 
 Drehbuch mit vier Varianten (5–7 s) und Testplan: `drehbuch-2-community-reel.md`.
