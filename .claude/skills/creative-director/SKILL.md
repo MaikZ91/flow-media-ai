@@ -105,7 +105,8 @@ Regeln:
 - Von 2 Varianten (`count: 2`) nur bei wichtigen Reels Gebrauch machen; Stories und B-Roll mit 1 Variante.
 - Clip ansehen (Frames ziehen), bevor er gepostet wird; Text im Flow-Look darüber (Oswald, blauer Kasten, Zeilenhöhe ≥ 1,3, damit die Kästen nicht überlappen).
 - **Maik nur einmal pro Bild/Szene (Maik, 29.11.2026):** keine Over-the-Shoulder- oder Spiegel-Einstellungen mit Maik; im Prompt „he appears only once in each shot“. Jedes Storyboard-Panel und jede Videoszene vor dem Posten auf Doppelgänger prüfen, sonst neu erzeugen.
-- **Kein Tracking-Look (Maik, 29.11.2026):** ruhige Einstellungen, harte Schnitte; keine dem Gesicht folgenden Zooms oder schwimmenden KI-Kamerafahrten (im Prompt „static or slow locked-off camera“).
+- **Kein dreckiger Look (Maik, 29.11.2026):** Maiks KI-Gesicht sauber und scharf wie im Referenzfoto, keine Flecken auf Haut oder Kleidung. Keine Schmutz-Wörter im Prompt (Tintenflecken, Verschüttetes), dafür „clean skin, sharp face, identical to the reference photo“. Maiks Foto immer zusätzlich direkt als Referenz mitgeben, nicht nur über das Storyboard.
+- **Pflicht-Prüfung jedes generierten Videos (Maik, 29.11.2026):** Video komplett ansehen (Kontaktbogen mit 2–4 Bildern/s, Gesichts-Ausschnitte je Szene), prüfen auf Doppelgänger, saubere Gesichter, Artefakte, Texte. Fehler → Szene neu generieren, herausschneiden oder anpassen. Nie ungeprüft posten.
 
 # Teil C – Virale Reels
 
