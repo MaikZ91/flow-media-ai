@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-28T23:44+00:00",
+ "stand": "2026-11-29T07:36+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -18,7 +18,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 12.9
+   "r": 11.6
   },
   {
    "t": "Wenn KI die KI überwacht: Neue Studie deckt Lücken in gängigen Sicherheitstests auf",
@@ -31,7 +31,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 11.2
   },
   {
    "t": "Terence Tao erwartet \"Big Math\", nennt aktuelle KI-Beweise aber \"Giftmüll\"",
@@ -42,7 +42,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.4
+   "r": 5.1
   },
   {
    "t": "Britisches Parlament fordert von Anthropic ungeschwärzten METR-Sicherheitsbericht",
@@ -55,7 +55,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.3
+   "r": 11.0
   },
   {
    "t": "Sie schnuppert es: So will ein US-Startup einer KI das Riechen beibringen",
@@ -66,7 +66,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.2
+   "r": 4.9
   },
   {
    "t": "Cleveres Timing: Warum Google seinen KI-Agenten für den Mac genau jetzt startet",
@@ -80,7 +80,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 15.9
+   "r": 14.6
   },
   {
    "t": "Robotik-Startup Embo sammelt 110 Millionen Dollar für Roboter-KI mit World Models ein",
@@ -93,7 +93,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 9.8
+   "r": 8.5
   },
   {
    "t": "250.000 Seiten, die niemand ganz versteht: Anthropic-Mitarbeiter will mit Claude die Riemannsche Vermutung bewiesen haben",
@@ -106,7 +106,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 11.7
+   "r": 10.4
   },
   {
    "t": "Humanity's First Exam: Selbst die besten KI-Modelle können bei einfachen Alltagsaufgaben patzen",
@@ -119,7 +119,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 10.3
   },
   {
    "t": "Smart Swim 2 LT: Kann diese smarte Schwimmbrille KI-Coach meinen Freistil retten?",
@@ -130,7 +130,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.3
+   "r": 4.0
   },
   {
    "t": "Developer-Häppchen: Twig sortiert sprachgerecht, Qt Creator steuert KI-Agenten",
@@ -143,7 +143,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 7.9
   },
   {
    "t": "OpenAI verklagt Apple wegen Diebstahls von Geschäftsgeheimnissen und unfairer Wettbewerbspraktiken",
@@ -157,7 +157,7 @@
     "Apple"
    ],
    "n": 1,
-   "r": 13.3
+   "r": 12.0
   },
   {
    "t": "Verbotene Nvidia-Chips landeten trotz US-Exportsperre in chinesischem Rechenzentrum",
@@ -171,7 +171,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 11.1
+   "r": 9.8
   },
   {
    "t": "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“",
@@ -185,7 +185,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 21.0
+   "r": 19.7
   },
   {
    "t": "Signal blockiert Screenshots: Widerstand gegen KI-Überwachung im Betriebssystem",
@@ -200,7 +200,7 @@
     "Apple"
    ],
    "n": 1,
-   "r": 16.9
+   "r": 15.6
   },
   {
    "t": "Drei Studien schärfen den Gegenentwurf von KI-Pionier Yann LeCun zu großen Sprachmodellen",
@@ -211,7 +211,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.7
+   "r": 1.4
   },
   {
    "t": "US-Luftwaffe: Hacker dringen laut Bericht in zentrale Cloud-Plattform Cloud One ein",
@@ -222,7 +222,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 1.3
   },
   {
    "t": "Codename Athena: OpenAI baut Datenmanagement-Plattform für genauere Business-Agenten",
@@ -237,7 +237,7 @@
     "Jobs & Arbeit"
    ],
    "n": 3,
-   "r": 34.6
+   "r": 33.2
   },
   {
    "t": "Europas IT-Ausgaben: Server werden teurer, mehr Geld fließt in KI-Agenten",
@@ -250,7 +250,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 6.5
+   "r": 5.2
   },
   {
    "t": "AI-Supply-Chain: Günstige Inferenzangebote greifen Secrets ab",
@@ -261,7 +261,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.4
+   "r": 1.1
   },
   {
    "t": "KI-Update kompakt: Anthropic Siren, AMPEL, Mathe-Beweise, Skizzenbuch",
@@ -274,7 +274,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 8.4
+   "r": 7.1
   },
   {
    "t": "Verbraucherzentrale mahnt OpenAI und Anthropic ab",
@@ -288,7 +288,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 24.1
+   "r": 22.8
   },
   {
    "t": "Post zum Freitag: GTA 6 – Wie KI die Spielregeln der Gaming-Branche verändert",
@@ -299,7 +299,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.5
+   "r": 0.2
   },
   {
    "t": "Bundesregierung will KI-Anbieter zur Kasse bitten",
@@ -310,7 +310,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.3
+   "r": 0.0
   },
   {
    "t": "Freitag: SAPs massiver Stellenabbau wegen KI, FBI-Falle für Ransomware-Betrüger",
@@ -324,7 +324,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 8.9
+   "r": 8.0
   },
   {
    "t": "Nvidia stoppt offenbar Lieferungen von KI-Servern an einige Länder Südostasiens",
@@ -337,7 +337,7 @@
     "Nvidia & Chips"
    ],
    "n": 1,
-   "r": 4.8
+   "r": 4.0
   },
   {
    "t": "SAP: KI zuerst, 10.000 Mitarbeiter weniger",
@@ -521,7 +521,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.8
+   "r": 4.4
   },
   {
    "id": "fVqmbi5cNGU",
@@ -533,7 +533,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.8
+   "r": 6.4
   },
   {
    "id": "u6UYsl-KEoc",
@@ -545,7 +545,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 7.5
+   "r": 6.2
   },
   {
    "id": "a-IkqL0b17w",
