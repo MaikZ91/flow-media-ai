@@ -42,6 +42,7 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - **Logo & Profilbild (Maik, 19.10.2026):** Dateien in `marketing/brand/` (Regeln im README dort). Nur `profilbild_ki.png` bleibt **sehr klein** (Profilbild, kleiner Kreis, Abspann-Signatur), weil es Maik aus der Nähe nicht ähnlich genug sieht. Der Schriftzug „Flow Media AI“ wird noch entwickelt; bis dahin Wortmarke wie auf der Landingpage. Wellen-Zeichen = Entwurf (Ähnlichkeit zum Tailwind-CSS-Logo vor finaler Nutzung klären).
 - **Nicht** der schwarze Kupfer-Flyer-Look von THE TRIBE und nicht der Dating-Look – die Marken bleiben getrennt.
 - Eigenes Material zuerst: Selfie-Videos, Bildschirmaufnahmen, Fotos von Maik beim Bauen. Stock-Clips nur als Nebenmotiv und nie unverändert.
+- **Maiks Selfie-Videos immer im Vollbild 9:16 (Maik, 29.11.2026),** nie als Kasten/Bild-im-Bild. Vorher Drehung (displaymatrix/rotation) und Seitenverhältnis prüfen, nie verzerren (`force_original_aspect_ratio` + `crop`). Ist die Datei zu klein, nach dem Original fragen.
 - Musik nur mit freier Lizenz (z. B. Mixkit); Quelle notieren.
 
 ## 5. CTA
@@ -103,6 +104,8 @@ Regeln:
 - Pro Lauf höchstens ~40 Credits ohne Rückfrage; Guthaben mit `mcp__Higgsfield__balance` prüfen und unter 100 Credits Maik Bescheid geben.
 - Von 2 Varianten (`count: 2`) nur bei wichtigen Reels Gebrauch machen; Stories und B-Roll mit 1 Variante.
 - Clip ansehen (Frames ziehen), bevor er gepostet wird; Text im Flow-Look darüber (Oswald, blauer Kasten, Zeilenhöhe ≥ 1,3, damit die Kästen nicht überlappen).
+- **Maik nur einmal pro Bild/Szene (Maik, 29.11.2026):** keine Over-the-Shoulder- oder Spiegel-Einstellungen mit Maik; im Prompt „he appears only once in each shot“. Jedes Storyboard-Panel und jede Videoszene vor dem Posten auf Doppelgänger prüfen, sonst neu erzeugen.
+- **Kein Tracking-Look (Maik, 29.11.2026):** ruhige Einstellungen, harte Schnitte; keine dem Gesicht folgenden Zooms oder schwimmenden KI-Kamerafahrten (im Prompt „static or slow locked-off camera“).
 
 # Teil C – Virale Reels
 
