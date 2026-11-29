@@ -61,6 +61,8 @@ nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-
 .card .num{font-size:clamp(64px,8vw,104px);line-height:1}.card .sm{font-size:15px;color:#e3e8ff}
 .card .btn{background:#fff;color:var(--bk);border-color:#fff;justify-content:center}.card .btn:hover{background:var(--bk);color:#fff;border-color:var(--bk)}
 .card .btn.o{background:transparent;color:#fff}
+.ex{align-self:flex-start;background:#fff;color:var(--bl);font:700 14px Inter,sans-serif;padding:5px 12px;border-radius:999px}
+.reg{font:600 17px Inter,sans-serif}.reg s{opacity:.8}
 .cd{font:700 28px Oswald,sans-serif;font-variant-numeric:tabular-nums}
 .rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
 .rules p{color:#c9c9c9;font-size:15.5px}.rules h3{font-size:20px;margin-bottom:6px}
@@ -79,7 +81,7 @@ footer a{color:#fff}
 <div class="in">
 <div class="hero">
 <div>
-<span class="tag">1:1-Programm · 6 Wochen</span>
+<span class="tag">Exklusives Testkundenangebot · 1:1 · 6 Wochen</span>
 <h1>Dario, wir bauen deinen <span class="hl">Content-Agenten.</span></h1>
 <p class="lead">Ein KI-Agent, der deinen Content übernimmt wie ein Creative Director: Er analysiert deine Zahlen, plant Themen, baut Posts und Reels in deinem Look, postet und lernt daraus. Du entscheidest. Wir bauen ihn zusammen, Woche für Woche, bis er bei dir läuft.</p>
 <div class="cta"><a class="btn p" id="wa1" href="https://wa.me/4917645961547">Ich bin dabei →</a><a class="btn" href="#programm">Die 6 Wochen ansehen</a></div>
@@ -88,7 +90,7 @@ footer a{color:#fff}
 </div>
 <div class="strip">
 <div><span class="num">6 Wochen</span><small>1:1, auf dich zugeschnitten</small></div>
-<div><span class="num">899 €</span><small>Gesamtpreis, kein Abo</small></div>
+<div><span class="num">899 €</span><small>Testkundenpreis, regulär <s>1.798 €</s></small></div>
 <div><span class="num">Heute 18 Uhr</span><small>Anmeldeschluss, 29.11.</small></div>
 <div class="live"><span class="num" id="cd1">–</span><small id="cd1s">bis zum Anmeldeschluss</small></div>
 </div>
@@ -159,8 +161,10 @@ footer a{color:#fff}
 </div>
 </div>
 <div class="card">
+<div class="ex">Exklusives Testkundenangebot</div>
 <div class="sm">Gesamtpreis · 6 Wochen 1:1</div>
 <div class="num">899 €</div>
+<div class="reg">Regulär <s>1.798 €</s> · du zahlst die Hälfte</div>
 <div class="sm">Einmalpreis, kein Abo. Gemäß § 19 UStG ohne Umsatzsteuer. Kosten für eigene KI-Abos und Tools sind nicht enthalten, die klären wir vorab.</div>
 <div style="border-top:1px solid rgba(255,255,255,.35);padding-top:14px"><div class="sm" id="cd2s">Anmeldeschluss heute, 18:00 Uhr · noch</div><div class="cd" id="cd2">–</div></div>
 <a class="btn" id="wa2" href="https://wa.me/4917645961547">Zusagen per WhatsApp →</a>
