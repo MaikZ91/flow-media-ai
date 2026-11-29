@@ -42,6 +42,7 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - **Logo & Profilbild (Maik, 19.10.2026):** Dateien in `marketing/brand/` (Regeln im README dort). Nur `profilbild_ki.png` bleibt **sehr klein** (Profilbild, kleiner Kreis, Abspann-Signatur), weil es Maik aus der Nähe nicht ähnlich genug sieht. Der Schriftzug „Flow Media AI“ wird noch entwickelt; bis dahin Wortmarke wie auf der Landingpage. Wellen-Zeichen = Entwurf (Ähnlichkeit zum Tailwind-CSS-Logo vor finaler Nutzung klären).
 - **Nicht** der schwarze Kupfer-Flyer-Look von THE TRIBE und nicht der Dating-Look – die Marken bleiben getrennt.
 - Eigenes Material zuerst: Selfie-Videos, Bildschirmaufnahmen, Fotos von Maik beim Bauen. Stock-Clips nur als Nebenmotiv und nie unverändert.
+- **Keine Preise in Reels (Maik, 29.11.2026):** kein Preis im Video und keiner in der Caption, nur „Link in der Bio“. Preise stehen auf den Seiten.
 - **Maiks Selfie-Videos immer im Vollbild 9:16 (Maik, 29.11.2026),** nie als Kasten/Bild-im-Bild. Vorher Drehung (displaymatrix/rotation) und Seitenverhältnis prüfen, nie verzerren (`force_original_aspect_ratio` + `crop`). Ist die Datei zu klein, nach dem Original fragen.
 - Musik nur mit freier Lizenz (z. B. Mixkit); Quelle notieren.
 
