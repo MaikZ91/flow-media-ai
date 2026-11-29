@@ -20,3 +20,4 @@ Neueste oben. Zahlen nach 24 h / 72 h nachtragen (Views · Reach · Saves · Sha
 - 28.11.2026 · R062 „Vom Storyboard zum Video“ (MAGI-2-Workflow) gepostet: https://www.instagram.com/reel/DgSQ8VABqcL/ – ersetzt das versehentlich gelöschte MAGI-2-Reel (DgQyF9MuVYg).
 - 28.11.2026 · Umstellung auf Leads: neue Kampagne 52567944032965 (OUTCOME_LEADS, Lead-Event Datensatz Flow 1012935401238191, 30 $/Tag, R061), alte LPV-Kampagne 52567837237365 pausiert.
 - 28.11.2026 15:22 · Challenge Tag 6/31 · Story „Kalt duschen. Mein Start.“ (Maiks echte Routine, KI-Clip Higgsfield MAGI-2 ohne Gesicht, 12,5 Credits) + Umfrage A/B als Text · Säule Challenge · https://www.instagram.com/stories/flow.media.ai/4040420844236529775
+- 29.11.2026 09:02 · R063 „Mein Freitag, 18 Uhr“ (persönlich, Flow Success Circle; echte Fotos + MAGI-2-Animation aus Münster-Foto, 12,5 Credits; Musik MZ.9 Falling Leaves) gepostet: https://www.instagram.com/reel/DgUWjn8T6rw/ · zusätzlich als Story
