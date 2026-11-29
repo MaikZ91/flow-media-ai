@@ -1,0 +1,20 @@
+Tag 7/31 · Claude klingt nicht nach dir? Liegt selten an Claude.
+
+Das sind die 3 Fixes, die bei mir den Unterschied gemacht haben:
+
+01 · Gib ihm dein Profil
+Eine Datei mit: wer du bist, für wen du arbeitest, wie du klingst und was du nie schreiben würdest. Claude liest sie bei jeder Aufgabe mit. Bei mir heißt sie CLAUDE.md und liegt im Projektordner.
+
+02 · Mach einen Skill draus
+Alles, was du öfter brauchst (Posts, Angebote, Mails), schreibst du einmal als Anleitung. Mein Skill „Creative Director“ sorgt dafür, dass jeder Post gleich nach mir aussieht, egal an welchem Tag.
+
+03 · Korrektur = Regel
+Jedes „Nee, so nicht“ kommt als Regel in die Datei. Dann passiert der gleiche Fehler kein zweites Mal.
+
+Welcher Fix fehlt dir noch? Schreib mir die Nummer 👇
+Und speicher dir den Post für später.
+
+B-Roll mit KI erstellt (Higgsfield MAGI-2).
+🎵 MZ.9 – Independence 2.1 · @mz.9_nyc
+
+#31TageSichtbar #ClaudeAI #KIfürSelbstständige #FlowMediaAI #KITipps
