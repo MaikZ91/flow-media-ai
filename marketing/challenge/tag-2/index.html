@@ -233,6 +233,8 @@ nav.level-choice .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax
 @media(min-width:760px){.how{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .how div{padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2);font-size:15px}
 .how b{display:block;color:#fff;margin-bottom:2px}
+.steps .how b{font:600 16px var(--f-body);text-transform:none}.steps .how b::before{content:none}
+.steps li .how{margin-top:10px}
 .bonus-badge{justify-self:start;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;color:#050505;font:700 11px var(--f-label);letter-spacing:.18em;text-transform:uppercase}
 .rounds{list-style:none;display:grid;gap:14px;counter-reset:r}
 .round{counter-increment:r;position:relative;padding:clamp(18px,3vw,26px);border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
@@ -340,7 +342,13 @@ Per Du, freundlich, kurze Sätze.
     </details>
     <details class="lesson-panel lesson-fold lesson-practice" id="setup-basic">
       <summary><span class="fold-heading"><span class="label">Praktische Umsetzung</span><span class="fold-title">Schreib die CLAUDE.md mit deinem Agenten</span></span><span class="section-time">8 Min.</span></summary>
-      <div class="fold-body"><ol class="steps"><li><b>Projektordner öffnen</b><span>Öffne <code>flow-workshop</code> wie gestern in Codex oder im Bereich „Code“ von Claude. Darin liegt deine <code>projektkarte.html</code>. Keine Karte? Dann zuerst <a href="../tag-1/#basic">Tag 1</a> machen.</span></li>
+      <div class="fold-body"><ol class="steps"><li id="ordner-oeffnen"><b>Projektordner öffnen</b><span>Öffne deinen Ordner <code>flow-workshop</code> von gestern. Darin liegt deine <code>projektkarte.html</code>. Keine Karte? Dann zuerst <a href="../tag-1/#basic">Tag 1</a> machen. So geht's:</span>
+   <div class="how">
+     <div><b>Claude (Desktop)</b>Links auf „Code“ klicken. Unten am Eingabefeld auf die Ordner-Auswahl klicken, „Ordner öffnen“ wählen und <code>flow-workshop</code> aussuchen. Der Ordnername steht danach unten am Eingabefeld.</div>
+     <div><b>Codex-App</b>Unten am Eingabefeld auf die Projekt- bzw. Ordner-Auswahl klicken, Ordner hinzufügen und <code>flow-workshop</code> auswählen. Danach arbeitet Codex in diesem Ordner.</div>
+     <div><b>Terminal</b>Tippe <code>cd</code> und ein Leerzeichen. Zieh dann den Ordner <code>flow-workshop</code> aus dem Finder bzw. Explorer per Drag &amp; Drop ins Terminal, der Pfad erscheint automatisch. Enter drücken. Mit <code>ls</code> (Windows: <code>dir</code>) prüfen, ob <code>projektkarte.html</code> da ist. Dann <code>claude</code> oder <code>codex</code> starten.</div>
+   </div>
+   <span style="margin-top:8px">Tipp: Im Finder (Mac) per Rechtsklick auf den Ordner → „Dienste“ → „Neues Terminal beim Ordner“, unter Windows per Rechtsklick → „Im Terminal öffnen“. Dann bist du direkt im richtigen Ordner.</span></li>
  <li><b>Angaben ergänzen</b><span>Wähle dein Tool und fülle die vier Felder im Prompt-Generator aus.</span></li>
  <li><b>Auftrag starten</b><span>Kopiere den Prompt in die App. Beantworte die Rückfragen des Agenten und lies die fertige Datei einmal durch.</span></li>
  <li><b>Neue Sitzung starten</b><span>Danach kommt der Beweis: In einer <strong>frischen Sitzung</strong> testest du, ob dein Agent dich kennt. <a href="#pruefen-basic">Zum Test</a></span></li></ol>
@@ -377,9 +385,9 @@ Per Du, freundlich, kurze Sätze.
       <p class="big"><span aria-hidden="true">↻</span><b>Neue Sitzung. Null Erinnerung.</b></p>
       <p>Nur so siehst du, ob die Datei wirkt: Der Agent in der neuen Sitzung weiß nichts von eurem Gespräch eben. Er hat nur deine <code data-file>CLAUDE.md</code>. Wenn er dich trotzdem kennt, funktioniert dein Handbuch.</p>
       <div class="how">
-        <div><b>Claude (Desktop)</b>Im Bereich „Code“ eine neue Sitzung starten (Plus bzw. „Neue Sitzung“), wieder den Ordner <code>flow-workshop</code> wählen.</div>
+        <div><b>Claude (Desktop)</b>Im Bereich „Code“ eine neue Sitzung starten (Plus bzw. „Neue Sitzung“) und unten am Eingabefeld wieder den Ordner <code>flow-workshop</code> wählen.</div>
         <div><b>Codex-App</b>Eine neue Aufgabe bzw. einen neuen Thread im selben Projektordner starten.</div>
-        <div><b>Terminal</b>Agent beenden (<code>/exit</code>) und im selben Ordner neu starten mit <code>claude</code> oder <code>codex</code>.</div>
+        <div><b>Terminal</b>Agent beenden (<code>/exit</code>) und im selben Ordner neu starten mit <code>claude</code> oder <code>codex</code>. Neues Fenster? Erst wieder mit <code>cd</code> in den Ordner (siehe <a href="#ordner-oeffnen">Ordner öffnen</a>).</div>
       </div>
       <p>Gib in der neuen Sitzung diesen Prompt ein:</p>
       <textarea class="prompt" id="test-prompt" readonly data-template="test" style="min-height:11rem"></textarea>
@@ -412,7 +420,7 @@ Per Du, freundlich, kurze Sätze.
   </section>
   <div class="lesson-panel" style="margin-bottom:14px"><p class="label">Vorab</p><p style="margin-top:8px">Was du im Chat sagst, gilt nur jetzt. Was in der Datei steht, gilt in jeder Sitzung. Heute baust du ein, dass dein Agent dir jede Korrektur als dauerhafte Regel vorschlägt. Wähle dein Tool, die Prompts passen sich an:</p><div class="tool-switch" role="radiogroup" aria-label="Dein Tool"><label><input type="radio" name="tool-advanced" value="claude" data-tool checked>Claude Code → CLAUDE.md</label><label><input type="radio" name="tool-advanced" value="codex" data-tool>Codex → AGENTS.md</label></div><p class="source"><a href="../../../flow-dna/?kurs=ki-basics&amp;lektion=11">Mehr zu Regeln: KI Basics, Lektion 11</a></p></div>
   <ol class="rounds">
-    <li class="round" id="setup-advanced"><h3>Gedächtnis einbauen</h3><p>Im selben Projektordner wie Basic. Der Agent ergänzt eine Lern-Regel, den Abschnitt „Gelernt“ und eine Brücke, damit Claude Code und Codex dieselben Regeln nutzen.</p>
+    <li class="round" id="setup-advanced"><h3>Gedächtnis einbauen</h3><p>Im selben Projektordner wie Basic (so öffnest du ihn: <a href="#ordner-oeffnen">Ordner öffnen</a>). Der Agent ergänzt eine Lern-Regel, den Abschnitt „Gelernt“ und eine Brücke, damit Claude Code und Codex dieselben Regeln nutzen.</p>
       <textarea class="prompt" id="terminal-prompt" readonly data-template="advanced" style="min-height:17rem"></textarea>
       <div class="copy-row"><button type="button" data-copy="terminal-prompt" class="btn pri" hidden>Prompt kopieren</button><span role="status"></span></div></li>
     <li class="round reset" id="generator-advanced"><span class="flag">↻ Neue Sitzung</span><h3>Die Vorher-Antwort</h3><p>Starte eine neue Sitzung. Stell die Aufgabe, an der du deinen Agenten trainieren willst. Er speichert seine erste Antwort.</p>
