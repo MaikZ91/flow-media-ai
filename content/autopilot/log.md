@@ -26,3 +26,4 @@ Neueste oben. Zahlen nach 24 h / 72 h nachtragen (Views · Reach · Saves · Sha
 - 29.11.2026 19:01 · R066 Ankündigung 7 Days AI Challenge (Maiks Selfie-Video im Flow-Rahmen, Wort-Untertitel, CTA Link in der Bio) gepostet: https://www.instagram.com/reel/DgVbHMbyU_C/ · zusätzlich als Story
 - 29.11.2026 20:18 · R066 gelöscht (verzerrt, Kasten, Preis); ersetzt durch R067 Ankündigung 7 Days AI Challenge, Vollbild ohne Preis: https://www.instagram.com/reel/DgVj-iOhYGt/ · zusätzlich als Story
 - 29.11.2026 21:55 · R068 Werbespot „Ideen werden real“ (MAGI-2, 15 s, Kino-Look) gepostet: https://www.instagram.com/reel/DgVvDL9hL9W/ · zusätzlich als Story
+- 30.11.2026 06:46 · R069 Teaser „Tag 1 läuft – steig noch ein“ (MAGI-2, 15 s, Silber-Kino-Look) gepostet: https://www.instagram.com/reel/DgWr2hhBOPU/ · zusätzlich als Story
