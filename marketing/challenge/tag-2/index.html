@@ -225,6 +225,24 @@ nav.level-choice .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax
 .compare{display:grid;gap:10px;margin-top:14px}
 @media(min-width:760px){.compare{grid-template-columns:1fr 1fr}}
 .compare div{padding:14px 16px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2)}
+.newsession{position:relative;border:2px solid #fff;background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(16,16,18,.92) 60%)}
+.newsession .big{display:flex;align-items:center;gap:14px;margin:6px 0 10px}
+.newsession .big span{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#fff;color:#050505;font:700 26px var(--f-head)}
+.newsession .big b{font:700 clamp(28px,6vw,44px)/1 var(--f-head);text-transform:uppercase;color:#fff}
+.how{display:grid;gap:10px;margin:14px 0}
+@media(min-width:760px){.how{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.how div{padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2);font-size:15px}
+.how b{display:block;color:#fff;margin-bottom:2px}
+.bonus-badge{justify-self:start;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;color:#050505;font:700 11px var(--f-label);letter-spacing:.18em;text-transform:uppercase}
+.rounds{list-style:none;display:grid;gap:14px;counter-reset:r}
+.round{counter-increment:r;position:relative;padding:clamp(18px,3vw,26px);border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+.round::before{content:"Runde " counter(r);display:inline-block;margin-bottom:8px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;font:600 10.5px var(--f-label);letter-spacing:.16em;text-transform:uppercase;color:#fff}
+.round h3{font-size:clamp(22px,3.6vw,30px);line-height:1.1;margin-bottom:8px}
+.round .prompt{min-height:9rem;margin-top:10px}
+.round .copy-row{margin-top:10px}
+.round.reset{border:2px solid #fff}
+.round.reset .flag{display:inline-block;margin:4px 0 8px;padding:5px 12px;border-radius:999px;background:#fff;color:#050505;font:700 11px var(--f-label);letter-spacing:.14em;text-transform:uppercase}
+.round ul{margin:10px 0 0;padding-left:1.2em}.round li+li{margin-top:6px}
 .compare b{display:block;color:#fff;font:500 19px var(--f-head);text-transform:uppercase;margin-bottom:4px}
 </style>
 </head>
@@ -246,7 +264,7 @@ nav.level-choice .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax
       <div class="fact"><b>15 Min.</b><span>Aufgabe</span></div>
       <div class="fact"><b>CLAUDE.md oder AGENTS.md</b><span>Claude Code oder Codex</span></div>
     </div>
-    <div class="cta"><a class="btn pri" href="#basic">Basic starten</a><a class="btn" href="#advanced">Advanced ansehen</a><a class="btn" href="#zeitplan">15-Minuten-Timer</a></div>
+    <div class="cta"><a class="btn pri" href="#basic">Basic starten</a><a class="btn" href="#advanced">Bonusaufgabe ansehen</a><a class="btn" href="#zeitplan">15-Minuten-Timer</a></div>
   </div>
 </header>
 <section class="stmt" aria-labelledby="goal"><div class="wrap goal">
@@ -258,7 +276,7 @@ nav.level-choice .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax
 </div></section>
 <nav class="level-choice" aria-label="Schwierigkeitsstufe"><div class="wrap">
   <a href="#basic"><span class="label">Level 01 · Basic</span><strong>Das Handbuch</strong><span>CLAUDE.md aus deiner Projektkarte, getestet mit dem Agenten-Ausweis.</span></a>
-  <a href="#advanced"><span class="label">Level 02 · Advanced · Optional</span><strong>Das Gedächtnis</strong><span>Deine CLAUDE.md lernt aus Korrekturen und gilt für Claude und Codex.</span></a>
+  <a href="#advanced"><span class="label">Bonusaufgabe · Advanced</span><strong>Das Gedächtnis-Experiment</strong><span>Dein Agent lernt aus 3 Korrekturen. Ergebnis: eine Vorher/Nachher-Karte.</span></a>
 </div></nav>
 <section class="sec pace" id="zeitplan" aria-labelledby="pace-title"><div class="wrap">
   <div class="sec-head"><span class="label">Timer für Basic oder Advanced</span><h2 id="pace-title">In 15 Minuten<br><span class="chrome">zum Ausweis.</span></h2><p>Du arbeitest im selben Projektordner wie gestern (<code>flow-workshop</code> mit deiner <code>projektkarte.html</code>). Starte den Timer, sobald er in Codex oder Claude geöffnet ist. Das Video dauert etwa 1½ Minuten extra.</p></div>
@@ -324,7 +342,8 @@ Per Du, freundlich, kurze Sätze.
       <summary><span class="fold-heading"><span class="label">Praktische Umsetzung</span><span class="fold-title">Schreib die CLAUDE.md mit deinem Agenten</span></span><span class="section-time">8 Min.</span></summary>
       <div class="fold-body"><ol class="steps"><li><b>Projektordner öffnen</b><span>Öffne <code>flow-workshop</code> wie gestern in Codex oder im Bereich „Code“ von Claude. Darin liegt deine <code>projektkarte.html</code>. Keine Karte? Dann zuerst <a href="../tag-1/#basic">Tag 1</a> machen.</span></li>
  <li><b>Angaben ergänzen</b><span>Wähle dein Tool und fülle die vier Felder im Prompt-Generator aus.</span></li>
- <li><b>Auftrag starten</b><span>Kopiere den Prompt in die App. Beantworte die Rückfragen des Agenten und lies die fertige Datei einmal durch.</span></li></ol>
+ <li><b>Auftrag starten</b><span>Kopiere den Prompt in die App. Beantworte die Rückfragen des Agenten und lies die fertige Datei einmal durch.</span></li>
+ <li><b>Neue Sitzung starten</b><span>Danach kommt der Beweis: In einer <strong>frischen Sitzung</strong> testest du, ob dein Agent dich kennt. <a href="#pruefen-basic">Zum Test</a></span></li></ol>
     <div class="exercise">
       <details class="prompt-explainer">
         <summary>Was macht der Prompt?</summary>
@@ -349,11 +368,20 @@ Per Du, freundlich, kurze Sätze.
     </div></div>
     </details>
     <details class="lesson-panel lesson-fold lesson-result" id="datei-basic">
-      <summary><span class="fold-heading"><span class="label">Dein Ergebnis</span><span class="fold-title">Teste dein Handbuch mit dem Ausweis</span></span><span class="section-time">3 Min.</span></summary>
-      <div class="fold-body"><ol class="file-check">
-        <li>Im Ordner <code>flow-workshop</code> liegt jetzt <code data-file>CLAUDE.md</code>. Öffne sie einmal: Steht alles richtig drin?</li>
-        <li id="pruefen-basic">Starte eine <strong>neue Sitzung</strong> (neuer Chat bzw. neue Aufgabe) im selben Ordner und gib diesen Prompt ein. Der Agent hat jetzt keine Erinnerung an vorhin, nur die Datei:</li>
-      </ol>
+      <summary><span class="fold-heading"><span class="label">Dein Ergebnis</span><span class="fold-title">Prüfe deine Datei</span></span><span class="section-time">1 Min.</span></summary>
+      <div class="fold-body"><p>Im Ordner <code>flow-workshop</code> liegt jetzt <code data-file>CLAUDE.md</code> neben deiner <code>projektkarte.html</code>. Öffne sie einmal: Stimmen Projekt, Ton und Regeln? Wenn nicht, sag es dem Agenten direkt, er korrigiert die Datei.</p><a href="#pruefen-basic">Weiter zum Test in der neuen Sitzung</a></div>
+    </details>
+    <details class="lesson-panel lesson-fold newsession" id="pruefen-basic" open>
+      <summary><span class="fold-heading"><span class="label">Der Beweis · Wichtig</span><span class="fold-title">Starte eine neue Sitzung</span></span><span class="section-time">3 Min.</span></summary>
+      <div class="fold-body">
+      <p class="big"><span aria-hidden="true">↻</span><b>Neue Sitzung. Null Erinnerung.</b></p>
+      <p>Nur so siehst du, ob die Datei wirkt: Der Agent in der neuen Sitzung weiß nichts von eurem Gespräch eben. Er hat nur deine <code data-file>CLAUDE.md</code>. Wenn er dich trotzdem kennt, funktioniert dein Handbuch.</p>
+      <div class="how">
+        <div><b>Claude (Desktop)</b>Im Bereich „Code“ eine neue Sitzung starten (Plus bzw. „Neue Sitzung“), wieder den Ordner <code>flow-workshop</code> wählen.</div>
+        <div><b>Codex-App</b>Eine neue Aufgabe bzw. einen neuen Thread im selben Projektordner starten.</div>
+        <div><b>Terminal</b>Agent beenden (<code>/exit</code>) und im selben Ordner neu starten mit <code>claude</code> oder <code>codex</code>.</div>
+      </div>
+      <p>Gib in der neuen Sitzung diesen Prompt ein:</p>
       <textarea class="prompt" id="test-prompt" readonly data-template="test" style="min-height:11rem"></textarea>
       <div class="copy-row"><button type="button" data-copy="test-prompt" class="btn pri" hidden>Test-Prompt kopieren</button><span role="status"></span></div>
       <p style="margin-top:14px">Öffne <code>agent-ausweis.html</code> im Browser. Erkennst du dich wieder? Dann wirkt dein Handbuch. Mach einen Screenshot.</p><a href="#teilen">So teilst du dein Ergebnis</a> · <a href="#checkliste-basic">Zur Checkliste</a></div>
@@ -361,69 +389,53 @@ Per Du, freundlich, kurze Sätze.
   </div>
 </div></section>
 <section class="sec level advanced" id="advanced"><div class="wrap">
-  <div class="sec-head"><span class="label level-label">Level 02 · Advanced · Optional</span><h2>Das<br><span class="chrome">Gedächtnis.</span></h2><p>Für alle, die Basic geschafft haben: Deine CLAUDE.md lernt ab jetzt aus deinen Korrekturen und funktioniert in Claude Code und Codex.</p></div>
+  <div class="sec-head"><span class="bonus-badge">Bonusaufgabe · Advanced · ca. 20 Min.</span><h2>Das Gedächtnis-<br><span class="chrome">Experiment.</span></h2><p>Für alle, die Basic geschafft haben. Du bringst deinem Agenten in drei Korrekturen bei, wie du es willst, und beweist mit einem Vorher/Nachher, dass er es in jeder neuen Sitzung noch weiß.</p></div>
+  <div class="goal" style="margin-bottom:30px">
+    <div><p class="label">Dein Bonus-Ergebnis</p><h3 style="font-size:clamp(28px,5vw,44px);line-height:1.05;margin:10px 0 12px">Die Vorher/Nachher-<span class="chrome">Karte.</span></h3><p>Dieselbe Aufgabe, zweimal gestellt: einmal vor dem Training, einmal danach in einer frischen Sitzung. Dazwischen die drei Regeln, die dein Agent gelernt hat. Ein Screenshot, auf dem jeder sieht: Mein Agent lernt.</p></div>
+    <figure class="example"><iframe src="vorher-nachher.html" title="Beispiel Vorher/Nachher-Karte Stadtgarten" loading="lazy" style="height:640px"></iframe><figcaption><a href="vorher-nachher.html">Beispiel öffnen</a></figcaption></figure>
+  </div>
   <section class="lesson-guide lesson-panel" aria-label="Lernfortschritt">
     <div class="guide-next" hidden>
       <p class="label" data-next-label>Nächster Schritt</p>
-      <h3 data-next-title aria-live="polite">Projektordner öffnen</h3>
-      <a class="btn pri" data-next-link href="#setup-advanced">Zum Setup</a>
+      <h3 data-next-title aria-live="polite">Gedächtnis einbauen</h3>
+      <a class="btn pri" data-next-link href="#setup-advanced">Zu Runde 1</a>
     </div>
       <fieldset class="checklist" id="checkliste-advanced" data-checklist="advanced">
-        <legend>Deine Checkliste</legend>
+        <legend>Deine Bonus-Checkliste</legend>
         <p class="checklist-count" role="status" hidden></p>
-        <label><input type="checkbox" value="ordner"><span>Meine CLAUDE.md aus Basic liegt im geöffneten Projektordner.</span></label>
-        <label><input type="checkbox" value="briefing"><span>Ich habe den Gedächtnis-Prompt ausgeführt.</span></label>
-        <label><input type="checkbox" value="datei"><span>Die Lern-Regel steht in der Datei, und es gibt beide Dateinamen (CLAUDE.md und AGENTS.md).</span></label>
-        <label><input type="checkbox" value="geprüft"><span>Ich habe eine Korrektur gegeben, die Regel wurde eingetragen und erscheint im neuen Ausweis.</span></label>
-        <label><input type="checkbox" value="geteilt"><span>Ich habe den Ausweis mit meiner ersten gelernten Regel geteilt.</span></label>
+        <label><input type="checkbox" value="gedaechtnis"><span>Runde 1: Lern-Regel und Abschnitt „Gelernt“ sind in meiner Datei.</span></label>
+        <label><input type="checkbox" value="vorher"><span>Runde 2: Die Vorher-Antwort liegt in <code>vorher.md</code>.</span></label>
+        <label><input type="checkbox" value="training"><span>Runde 3: Drei Korrekturen gegeben, drei Regeln unter „Gelernt“.</span></label>
+        <label><input type="checkbox" value="nachher"><span>Runde 4 und 5: In einer neuen Sitzung entstanden <code>nachher.md</code> und meine Vorher/Nachher-Karte.</span></label>
+        <label><input type="checkbox" value="geteilt"><span>Ich habe die Karte in der Challenge-Gruppe geteilt.</span></label>
       </fieldset>
   </section>
-  <div class="lesson-layout">
-    <details class="lesson-panel lesson-fold">
-      <summary><span class="fold-heading"><span class="label">Background &amp; Theorie</span><span class="fold-title">Korrektur = Regel</span></span><span class="section-time">Vorbereitung</span></summary>
-      <div class="fold-body"><p>Was du im Chat sagst, gilt nur jetzt. Was in der CLAUDE.md steht, gilt in jeder Sitzung. Die stärkste Gewohnheit: Jede Korrektur, die du zweimal geben musstest, wird eine Regel in der Datei. Heute baust du das ein, damit dein Agent es dir selbst vorschlägt.</p>
-      <p style="margin-top:10px">Und weil Claude Code <code>CLAUDE.md</code> liest und Codex <code>AGENTS.md</code>, legst du eine Brücke an: Die zweite Datei verweist auf die erste. So pflegst du nur eine.</p>
-    <p class="source"><a href="../../../flow-dna/?kurs=ki-basics&amp;lektion=11">Regeln in Flow DNA (KI Basics, Lektion 11)</a></p></div>
-    </details>
-    <details class="lesson-panel lesson-fold">
-      <summary><span class="fold-heading"><span class="label">Deine Aufgabe</span><span class="fold-title">Gib deinem Agenten ein Gedächtnis</span></span><span class="section-time">2 Min.</span></summary>
-      <div class="fold-body"><p>Du ergänzt deine CLAUDE.md um eine Lern-Regel und einen Abschnitt „Gelernt“. Dann testest du es: eine kleine Aufgabe, eine Korrektur, und die neue Regel landet in der Datei und im Ausweis.</p></div>
-    </details>
-    <details class="lesson-panel lesson-fold lesson-practice" id="setup-advanced">
-      <summary><span class="fold-heading"><span class="label">Praktische Umsetzung</span><span class="fold-title">Bau die lernende CLAUDE.md</span></span><span class="section-time">8 Min.</span></summary>
-      <div class="fold-body"><ol class="steps"><li><b>Projektordner öffnen</b><span>Derselbe Ordner wie in Basic, in der App oder im Terminal (<code>cd</code> in den Ordner, dann <code>claude</code> oder <code>codex</code>).</span></li>
- <li><b>Gedächtnis einbauen</b><span>Wähle dein Tool und gib den Prompt unten ein.</span></li>
- <li><b>Testen</b><span>Gib eine kleine Aufgabe, z. B. „Schreib mir drei Ideen für einen Instagram-Post zu meinem Projekt.“ Dann korrigiere: „Kürzer, höchstens ein Satz pro Idee.“ Stimme zu, wenn der Agent die Regel eintragen will.</span></li></ol>
-    <div class="exercise">
-      <details class="prompt-explainer">
-        <summary>Was macht der Prompt?</summary>
-        <p>Er fügt eine Regel hinzu, die den Agenten nach jeder Korrektur fragen lässt, ob er sie dauerhaft speichern soll. Er trägt nichts ohne deine Zustimmung ein. Außerdem legt er die zweite Datei für das jeweils andere Tool an.</p>
-      </details>
-      <div class="prompt-generator" id="generator-advanced" data-generator hidden>
-        <h4>Dein Tool <span class="section-time">1 von 8 Min.</span></h4>
-        <div class="tool-switch" role="radiogroup" aria-label="Dein Tool"><label><input type="radio" name="tool-advanced" value="claude" data-tool checked>Claude Code → CLAUDE.md</label><label><input type="radio" name="tool-advanced" value="codex" data-tool>Codex → AGENTS.md</label></div>
-      </div>
-      <label for="terminal-prompt">Gedächtnis-Prompt</label>
-      <textarea class="prompt" id="terminal-prompt" readonly data-template="advanced"></textarea>
-      <div class="copy-row"><button type="button" data-copy="terminal-prompt" class="btn pri" hidden>Prompt kopieren</button><span role="status"></span></div>
-    </div></div>
-    </details>
-    <details class="lesson-panel lesson-fold lesson-result" id="datei-advanced">
-      <summary><span class="fold-heading"><span class="label">Dein Ergebnis</span><span class="fold-title">Prüfe, ob dein Agent gelernt hat</span></span><span class="section-time">3 Min.</span></summary>
-      <div class="fold-body"><ol class="file-check">
-        <li>Öffne <code data-file>CLAUDE.md</code>: Unter „Gelernt“ steht jetzt deine erste Regel. Daneben liegt <code data-other>AGENTS.md</code> mit dem Verweis.</li>
-        <li id="pruefen-advanced">Starte eine neue Sitzung und baue den Ausweis neu, mit dem Test-Prompt aus Basic. Jetzt sollte der Abschnitt „Gelernt“ darauf zu sehen sein.</li>
-      </ol>
-      <p>Mach einen Screenshot vom neuen Ausweis und schreib beim Teilen dazu, welche Regel dein Agent gelernt hat.</p><a href="#teilen">So teilst du dein Ergebnis</a> · <a href="#checkliste-advanced">Zur Checkliste</a></div>
-    </details>
-  </div>
+  <div class="lesson-panel" style="margin-bottom:14px"><p class="label">Vorab</p><p style="margin-top:8px">Was du im Chat sagst, gilt nur jetzt. Was in der Datei steht, gilt in jeder Sitzung. Heute baust du ein, dass dein Agent dir jede Korrektur als dauerhafte Regel vorschlägt. Wähle dein Tool, die Prompts passen sich an:</p><div class="tool-switch" role="radiogroup" aria-label="Dein Tool"><label><input type="radio" name="tool-advanced" value="claude" data-tool checked>Claude Code → CLAUDE.md</label><label><input type="radio" name="tool-advanced" value="codex" data-tool>Codex → AGENTS.md</label></div><p class="source"><a href="../../../flow-dna/?kurs=ki-basics&amp;lektion=11">Mehr zu Regeln: KI Basics, Lektion 11</a></p></div>
+  <ol class="rounds">
+    <li class="round" id="setup-advanced"><h3>Gedächtnis einbauen</h3><p>Im selben Projektordner wie Basic. Der Agent ergänzt eine Lern-Regel, den Abschnitt „Gelernt“ und eine Brücke, damit Claude Code und Codex dieselben Regeln nutzen.</p>
+      <textarea class="prompt" id="terminal-prompt" readonly data-template="advanced" style="min-height:17rem"></textarea>
+      <div class="copy-row"><button type="button" data-copy="terminal-prompt" class="btn pri" hidden>Prompt kopieren</button><span role="status"></span></div></li>
+    <li class="round reset" id="generator-advanced"><span class="flag">↻ Neue Sitzung</span><h3>Die Vorher-Antwort</h3><p>Starte eine neue Sitzung. Stell die Aufgabe, an der du deinen Agenten trainieren willst. Er speichert seine erste Antwort.</p>
+      <textarea class="prompt" id="vorher-prompt" readonly data-template="vorher"></textarea>
+      <div class="copy-row"><button type="button" data-copy="vorher-prompt" class="btn pri" hidden>Prompt kopieren</button><span role="status"></span></div></li>
+    <li class="round" id="datei-advanced"><h3>Trainiere ihn mit 3 Korrekturen</h3><p>Bleib in dieser Sitzung und korrigiere die Antwort dreimal, jeweils mit einer Nachricht. Nach jeder Korrektur schlägt dein Agent eine Regel vor. Antworte mit „Ja, eintragen“. Ideen:</p>
+      <ul><li>„Kürzer, höchstens drei Sätze.“</li><li>„Ende immer mit einer Frage an meine Community.“</li><li>„Keine Emojis und keine Werbesprache. Lieber ein konkreter Tipp.“</li><li>Oder deine eigenen: Was nervt dich an KI-Texten am meisten?</li></ul>
+      <p style="margin-top:10px">Danach stehen drei Regeln unter „Gelernt“ in <code data-file>CLAUDE.md</code>.</p></li>
+    <li class="round reset" id="pruefen-advanced"><span class="flag">↻ Neue Sitzung</span><h3>Die Nachher-Antwort</h3><p>Wieder eine frische Sitzung, ohne Erinnerung an das Training. Exakt dieselbe Aufgabe wie in Runde 2. Jetzt zeigt sich, ob dein Agent gelernt hat.</p>
+      <textarea class="prompt" id="nachher-prompt" readonly data-template="nachher"></textarea>
+      <div class="copy-row"><button type="button" data-copy="nachher-prompt" class="btn pri" hidden>Prompt kopieren</button><span role="status"></span></div></li>
+    <li class="round"><h3>Bau deine Vorher/Nachher-Karte</h3><p>In derselben Sitzung baut dein Agent die Karte zum Teilen.</p>
+      <textarea class="prompt" id="karte-prompt" readonly data-template="karte" style="min-height:12rem"></textarea>
+      <div class="copy-row"><button type="button" data-copy="karte-prompt" class="btn pri" hidden>Prompt kopieren</button><span role="status"></span></div>
+      <p style="margin-top:12px">Öffne <code>vorher-nachher.html</code> im Browser und mach einen Screenshot. <a href="#teilen">So teilst du dein Ergebnis</a></p></li>
+  </ol>
 </div></section>
 <section class="sec" id="teilen"><div class="wrap">
   <div class="sec-head"><span class="label">Ergebnis in der Gruppe <span class="section-time">2 Min.</span></span><h2>Zeig, was dein<br><span class="chrome">Agent weiß.</span></h2></div>
   <div class="lesson-panel share">
     <p>Poste einen Screenshot deines Agenten-Ausweises in der Challenge-Gruppe. Schneide Adressleiste und Desktop weg. Ergänze zwei kurze Zeilen:</p>
     <blockquote><p><strong>Mein Agent kennt mich</strong> · Stadtgarten, per Du, nie giftige Pflanzen ohne Warnung.</p><p><strong>Das hat mich überrascht</strong> · Er wusste alles in einer neuen Sitzung, ohne dass ich etwas erklärt habe.</p></blockquote>
-    <p>Advanced dabei? Schreib die Regel dazu, die dein Agent heute gelernt hat.</p>
+    <p><strong>Bonus geschafft?</strong> Teile deine Vorher/Nachher-Karte und schreib dazu, welche Korrektur den größten Unterschied gemacht hat.</p>
   </div>
 </div></section>
 <section class="final"><div class="wrap">
@@ -450,7 +462,7 @@ function revealCurrentLesson() {
 window.addEventListener("hashchange", revealCurrentLesson);
 revealCurrentLesson();
 
-const nextActions = [["Projektordner öffnen","Zum Setup","setup"],["Prompt ausfüllen und ausführen","Zum Prompt","generator"],["Datei im Projektordner prüfen","Zum Ergebnis","datei"],["In neuer Sitzung testen","Zum Test-Prompt","pruefen"],["Ausweis in der Gruppe teilen","Zur Anleitung fürs Teilen","teilen"]];
+const NEXT = {basic: [["Projektordner öffnen","Zum Setup","setup"],["Prompt ausfüllen und ausführen","Zum Prompt","generator"],["Datei im Projektordner prüfen","Zur Datei","datei"],["Neue Sitzung starten und testen","Zur neuen Sitzung","pruefen"],["Ausweis in der Gruppe teilen","Zur Anleitung fürs Teilen","teilen"]], advanced: [["Runde 1: Gedächtnis einbauen","Zu Runde 1","setup"],["Runde 2: Neue Sitzung, Vorher-Antwort","Zu Runde 2","generator"],["Runde 3: Drei Korrekturen geben","Zu Runde 3","datei"],["Runde 4 und 5: Nachher-Antwort und Karte","Zu Runde 4","pruefen"],["Karte in der Gruppe teilen","Zur Anleitung fürs Teilen","teilen"]]};
 document.querySelectorAll("[data-checklist]").forEach(list => {
   const key = "flow-challenge-day2-checklist-" + list.dataset.checklist;
   const items = [...list.querySelectorAll('input[type="checkbox"]')];
@@ -468,7 +480,7 @@ document.querySelectorAll("[data-checklist]").forEach(list => {
       if (i === nextIndex) item.setAttribute("aria-current", "step");
       else item.removeAttribute("aria-current");
     });
-    const action = nextActions[nextIndex];
+    const action = NEXT[list.dataset.checklist][nextIndex];
     nextLabel.textContent = action ? "Schritt " + (nextIndex + 1) + " von " + items.length : "Checkliste abgeschlossen";
     nextTitle.textContent = action ? action[0] : "Für heute bist du fertig.";
     nextLink.hidden = !action;
@@ -578,7 +590,10 @@ Fehlt in der Projektkarte etwas Wichtiges, frag mich zuerst. Zeig mir zum Schlus
 2. Füge am Ende den Abschnitt „# Gelernt“ hinzu, vorerst leer.
 3. Damit ${v.otherTool} dieselben Regeln nutzt, leg die Datei ${v.other} an. Sie enthält nur: „Lies und befolge ${v.file} in diesem Ordner. Dort stehen alle Regeln.“
 
-Zeig mir zum Schluss beide Dateien und nenne die relativen Pfade. Ändere sonst nichts.`
+Zeig mir zum Schluss beide Dateien und nenne die relativen Pfade. Ändere sonst nichts.`,
+  vorher: v => `Schreib mir einen kurzen Instagram-Post zu meinem Projekt. Speichere deine Antwort zusätzlich unverändert in der Datei vorher.md in diesem Ordner.`,
+  nachher: v => `Schreib mir einen kurzen Instagram-Post zu meinem Projekt. Halte dich an alle Regeln aus ${v.file}, auch die unter „Gelernt“. Speichere deine Antwort zusätzlich unverändert in der Datei nachher.md in diesem Ordner.`,
+  karte: v => `Lies vorher.md, nachher.md und den Abschnitt „Gelernt“ in ${v.file}. Bau daraus eine eigenständige HTML-Datei namens vorher-nachher.html mit der Überschrift „Mein Agent hat gelernt.“: links „Vorher“ mit dem Text aus vorher.md, rechts „Nachher“ mit dem Text aus nachher.md, darunter „Die Regeln, die mein Agent gelernt hat“ als nummerierte Liste. Hebe die Nachher-Seite sichtbar hervor. CSS direkt in der Datei, auf dem Handy untereinander, keine externen Abhängigkeiten. Nenne mir zum Schluss den relativen Pfad.`
 };
 const projectPrompts = [...document.querySelectorAll("textarea[data-template]")];
 function updateProjectPrompts() {
