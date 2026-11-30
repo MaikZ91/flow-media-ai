@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T00:24+00:00",
+ "stand": "2026-11-30T13:52+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,182 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Quick Docs, Sheets und Slides: AWS startet Büro-Anwendungen für KI-Agenten",
+   "s": "AWS startet eigene KI-Office-Tools für Dokumente, Tabellen und Präsentationen. Der Artikel Quick Docs, Sheets und Slides: AWS startet Büro-Anwendungen für KI-Agenten erschien zuerst auf The Decoder .",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/",
+   "d": "2026-11-30T13:39:13+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 12.0
+  },
+  {
+   "t": "Moralisch fragwürdig: Hedgefonds-Manager lässt seine Dates heimlich von Claude auswerten",
+   "s": "Im Leben eines Hedgefonds-Managers spielt KI eine wichtige Rolle – das gilt auch für seine romantischen Beziehungen. Chatbots nutzt er heimlich beim Dating. Nachahmen sollte man das nicht.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/moralisch-fragwuerdig-hedgefonds-manager-laesst-seine-dates-heimlich-von-claude-auswerten-1776025",
+   "d": "2026-11-30T13:30:49+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.9
+  },
+  {
+   "t": "Wohl wegen KI: Japan leidet unter Flut an erfolgreichen Cyberangriffen",
+   "s": "Leistungsfähige KI-Modelle helfen Kriminellen bei Cyberattacken und davon gab es in Japan zuletzt eine Flut. Das Land ist strukturell schlecht vorbereitet.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Wohl-wegen-KI-Japan-leidet-unter-Flut-an-erfolgreichen-Cyberangriffen-11542420.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-11-30T12:51:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.8
+  },
+  {
+   "t": "heise+ | Wie KI-Agenten die Entwicklungsumgebung neu verteilen",
+   "s": "Mit ACP, MCP und Co. verteilen sich die Fähigkeiten der IDE auf viele Werkzeuge – eine Kolumne über die Zukunft des Entwickleralltags.",
+   "q": "heise",
+   "l": "https://www.heise.de/hintergrund/Wie-KI-Agenten-die-Entwicklungsumgebung-neu-verteilen-11538811.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "d": "2026-11-30T12:30:00+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten",
+    "Coding mit KI"
+   ],
+   "n": 2,
+   "r": 25.8
+  },
+  {
+   "t": "Wenn die Prüfsoftware irrt: Ausgezeichneter Autor musste nach KI-Verdacht seine Unschuld beweisen",
+   "s": "Nach einem KI-Vorwurf in The Atlantic hat das Caine-Prize-Komitee den Autor Simbarashe Kundizeza entlastet. Statt auf KI-Detektoren wie Pangram zu setzen, wertete das Gremium Metadaten, Zeitstempel früher Entwürfe und …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/wenn-die-pruefsoftware-irrt-ausgezeichneter-autor-musste-nach-ki-verdacht-seine-unschuld-beweisen/",
+   "d": "2026-11-30T12:18:14+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.7
+  },
+  {
+   "t": "KI-Boom unter Druck: Was Anleger aus den Börsenturbulenzen lernen können",
+   "s": "Die jüngsten Kursausschläge zeigen, wie anfällig der KI-Boom ist. Worauf Anleger jetzt achten sollten und wie sie ihr Depot gegen weitere Turbulenzen wappnen.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-boom-unter-druck-was-anleger-aus-den-boersenturbulenzen-lernen-koennen-1775823",
+   "d": "2026-11-30T12:00:14+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.7
+  },
+  {
+   "t": "\"Das Rennen um die Sprachmodelle haben wir verpasst\": Dieses Startup sieht Industrial AI als größte Chance für Europa",
+   "s": "Industrial AI soll das nächste große Ding werden. Ein deutsch-schweizerisches Startup baut Software, die Ingenieure besser macht. Die Gründer sind überzeugt: So",
+   "q": "t3n",
+   "l": "https://t3n.de/news/das-rennen-um-die-sprachmodelle-haben-wir-verpasst-dieses-startup-sieht-industrial-ai-als-groesste-chance-fuer-europa-1774288",
+   "d": "2026-11-30T11:00:31+00:00",
+   "lang": "de",
+   "tags": [
+    "Mistral & Europa"
+   ],
+   "n": 1,
+   "r": 11.5
+  },
+  {
+   "t": "KI und Kryptografie: Gerüchte um bevorstehende Bekanntgabe eines Durchbruchs",
+   "s": "In der Fachwelt kursieren Gerüchte, KI könnte etablierte Verschlüsselungsverfahren geknackt haben. Ein neues Expertengremium will Forschungsergebnisse bewerten.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-11-30T10:13:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.4
+  },
+  {
+   "t": "Amazon will eigene KI-Chips direkt an andere Unternehmen verkaufen",
+   "s": "Amazon will seine eigenen KI-Chips künftig direkt an andere Unternehmen verkaufen, um mit Nvidia, AMD und Google zu konkurrieren. Der Artikel Amazon will eigene KI-Chips direkt an andere Unternehmen verkaufen erschien …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/amazon-will-eigene-ki-chips-direkt-an-andere-unternehmen-verkaufen/",
+   "d": "2026-11-30T10:01:35+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini",
+    "Nvidia & Chips"
+   ],
+   "n": 1,
+   "r": 17.4
+  },
+  {
+   "t": "Digitalminister hält Altersprüfung auch bei KI für denkbar",
+   "s": "Vor vier Jahren begann mit ChatGPT der KI-Hype. Chatbots gehören längst auch zum Alltag bei Kindern und Jugendlichen. Braucht es da ebenfalls Altersgrenzen?",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Digitalminister-haelt-Alterspruefung-auch-bei-KI-fuer-denkbar-11542044.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-11-30T07:47:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 23.0
+  },
+  {
+   "t": "ChatGPT nur mit Ausweis? Wie die digitale Wallet Kinder vor KI schützen könnte",
+   "s": "Vielerorts wird über die negativen Folgen von Künstlicher Intelligenz für Kinder und Jugendliche diskutiert. Um sie zu schützen, hält Digitalminister Wildberger die Einführung einer Altersgrenze für denkbar. Eine …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-altersgrenze-wildberger-digitale-wallet-1775936",
+   "d": "2026-11-30T07:30:31+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 22.9
+  },
+  {
+   "t": "Innovation in Unternehmen: Warum KI kein Beschleuniger ist",
+   "s": "KI-Agenten beschleunigen Entwicklung, jedoch profitieren Unternehmen davon mitunter nicht – es hakt nämlich im Prozess. Das beobachtet Unternehmensberater Christoph Schmiedinger. Im Podcast t3n Arbeit in Progress …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/innovation-in-unternehmen-warum-ki-kein-beschleuniger-ist-1775782",
+   "d": "2026-11-30T06:30:42+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten",
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 12.8
+  },
+  {
+   "t": "KI-Rechenzentren in den USA setzen auf eigene Gaskraftwerke – doch das hat Folgen für das Klima",
+   "s": "Insbesondere in den USA werden KI-Rechenzentren immer öfter ohne Netzanschluss gebaut. Die Energie kommt von eigenen Gasturbinen. Das mag schneller für die Inbe",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-rechenzentren-usa-gaskraftwerke-klima-1775049",
+   "d": "2026-11-30T04:55:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.5
+  },
+  {
+   "t": "Sicherheitsvorfall bei OpenAI: Warum ein KI-Agent plötzlich Mails weiterleiten wollte",
+   "s": "OpenAI hat einen erneuten Vorfall beim KI-Training zu vermelden. Demnach hat ein Agent bei einer vermeintlich einfachen Aufgabe plötzlich ganz andere Aktionen vorgenommen. Wie es dazu kommen konnte.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/openai-ki-agent-kontrollverlust-sicherheitsvorfall-1774567",
+   "d": "2026-11-29T20:05:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "KI-Agenten"
+   ],
+   "n": 2,
+   "r": 25.0
+  },
   {
    "t": "Kryptografie-Experten von Stanford, MIT und Johns Hopkins bereiten gemeinsames Statement vor",
    "s": "Rund um KI-Labore und Kryptografie verdichten sich Hinweise auf eine große Ankündigung: Die neu formierte Cryptography Incident Review Group – 21 Experten von Stanford, MIT und Johns Hopkins – hat bereits ein erstes …",
@@ -16,7 +192,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.1
+   "r": 4.9
   },
   {
    "t": "Weniger Personal am Bohrturm: Wie KI in der US-Ölindustrie gefährliche Jobs ablöst",
@@ -29,7 +205,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 9.0
+   "r": 6.8
   },
   {
    "t": "KI gegen Mythen: Warum ein Chatbot Verschwörungstheoretiker ins Wanken bringt",
@@ -40,80 +216,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.0
-  },
-  {
-   "t": "Streit zwischen Apple und OpenAI eskaliert: ChatGPT-Anbieter reicht Gegenklage ein",
-   "s": "Die Auseinandersetzung zwischen Apple und OpenAI um den angeblichen Diebstahl von Geschäftsgeheimnissen zur Hardware-Entwicklung ist eskaliert. Nach Apples Klage im Juli 2026 hat der ChatGPT-Anbieter jetzt Gegenklage …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/apple-openai-gegenklage-1775901",
-   "d": "2026-11-29T18:13:27+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Apple"
-   ],
-   "n": 1,
-   "r": 17.0
-  },
-  {
-   "t": "Nordkorea stellt eigenen Chatbot vor: Diese Fragen sind für Nutzer tabu",
-   "s": "Die nordkoreanische Regierung schottet ihre Bürger:innen ab und beschränkt dabei, auf welche Online-Inhalte sie zugreifen dürfen. Dasselbe soll auch für den ersten öffentlich vorgestellten Chatbot gelten.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/nordkorea-stellt-eigenen-chatbot-vor-diese-fragen-sind-fuer-nutzer-tabu-1775899",
-   "d": "2026-11-29T17:46:41+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.9
-  },
-  {
-   "t": "Supercomputer-Simulation: KI berechnet die Geschichte unserer Milchstraße",
-   "s": "Blicke von der Erde in den Nachthimmel zeigen immer nur eine kurze Momentaufnahme aus Milliarden Jahren Kosmosgeschichte. Wer diesen Wandel im Computer nachstellen will, wurde bislang regelmäßig von explodierenden …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/milchstrasse-simulation-ki-supercomputer-astrophysik-1774940",
-   "d": "2026-11-29T16:35:00+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Blase & Geld"
-   ],
-   "n": 1,
-   "r": 8.7
-  },
-  {
-   "t": "KI im Katastrophenfall: Warum das Survival LLM eine schlechte Idee ist",
-   "s": "Survival LLM ist ein lokales KI-Modell, das euch im Katastrophenfall mit möglicherweise überlebenswichtigen Informationen versorgt. Warum das in der Praxis weni",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-katastrophenfall-survival-llm-risiko-1773996",
-   "d": "2026-11-29T15:05:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.4
-  },
-  {
-   "t": "KI im Alltag: Warum ältere Generationen jetzt massiv aufholen",
-   "s": "Vier Jahre nach dem Start von ChatGPT nutzen 81 Prozent der Deutschen generative KI-Tools. Besonders stark angestiegen ist die KI-Nutzung bei älteren Menschen ab 65 Jahren. Deutlich gewachsen ist aber auch die Sorge vor …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-nutzung-boomer-risiken-tuev-umfrage-1775096",
-   "d": "2026-11-29T14:15:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 12.3
-  },
-  {
-   "t": "Smarte Betrüger entlarvt: Wie Südkorea KI-Schummler im Examen stoppte",
-   "s": "Bei der landesweiten Hochschulaufnahmeprüfung in Südkorea soll es keinen Raum für Schummler geben. Um Betrüger zu entlarven, die heimlich Smartphones nutzen wollten, hatte sich das Bildungsministerium deshalb zuvor …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/suedkorea-pruefung-ki-schummler-betrug-1774868",
-   "d": "2026-11-29T13:35:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.2
+   "r": 4.8
   },
   {
    "t": "heise+ | Sycophancy: Warum schmeichelnde Chatbots ein Problem sind",
@@ -124,7 +227,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 3.9
   },
   {
    "t": "Philosoph Thomas Nagel hält mögliches KI-Bewusstsein für \"einfach lächerlich\"",
@@ -135,7 +238,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 3.8
   },
   {
    "t": "Anthropic widerspricht Sabotage-Vorwürfen gegen Claude bei KI-Programmieraufgaben",
@@ -150,20 +253,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 17.9
-  },
-  {
-   "t": "KI im Unternehmen: Diese 4 Regeln führen statt Drei-Jahres-Pläne zum Erfolg",
-   "s": "Die meisten Unternehmen setzen inzwischen KI ein, aber nur jedes neunte schult alle Beschäftigten darin. Volker Oshege hält den Ruf nach dem großen KI-Plan für wenig zielführend: Ein solcher Plan sichert vor allem die …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-unternehmen-regeln-statt-masterplan-1774944",
-   "d": "2026-11-29T12:00:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Bildung & Schule"
-   ],
-   "n": 1,
-   "r": 7.9
+   "r": 15.7
   },
   {
    "t": "Black Friday war laut Stripe-Daten der bisher geschäftigste Tag für KI-Shopping-Agenten",
@@ -176,7 +266,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 19.7
+   "r": 17.5
   },
   {
    "t": "OpenAIs GPT-6.2 Astra findet in 22 Minuten, was ein Historiker jahrelang vergeblich suchte",
@@ -189,7 +279,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 9.4
   },
   {
    "t": "Hobby-Astronomen entdecken mit OpenAI Codex mögliche neue Exoplaneten in alten NASA-Daten",
@@ -202,7 +292,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.4
+   "r": 9.2
   },
   {
    "t": "Wenn KI die KI überwacht: Neue Studie deckt Lücken in gängigen Sicherheitstests auf",
@@ -215,44 +305,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.4
-  },
-  {
-   "t": "Terence Tao erwartet \"Big Math\", nennt aktuelle KI-Beweise aber \"Giftmüll\"",
-   "s": "Terence Tao skizziert im Hard-Fork-Podcast seine Vision von \"Big Math\": Statt Einzelkämpfertum sollen Mensch-KI-Teams tausende Probleme systematisch kartieren. Zugleich kritisiert er KI-Beweise großer Tech-Konzerne als …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/terence-tao-erwartet-big-math-nennt-aktuelle-ki-beweise-aber-giftmuell/",
-   "d": "2026-11-28T14:05:01+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 2.3
-  },
-  {
-   "t": "Britisches Parlament fordert von Anthropic ungeschwärzten METR-Sicherheitsbericht",
-   "s": "Das britische Parlament erhöht den Druck auf Anthropic: Ausschussvorsitzender Liam Byrne fordert bis zum 4. Dezember die ungeschwärzte Fassung des METR-Sicherheitsberichts zur KI‑Beschleunigung. METR hatte kritisiert, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/",
-   "d": "2026-11-28T13:31:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 8.2
-  },
-  {
-   "t": "Robotik-Startup Embo sammelt 110 Millionen Dollar für Roboter-KI mit World Models ein",
-   "s": "Embo sammelt 110 Millionen Dollar Seed-Kapital ein, um mit World Models ein universelles Roboter-Gehirn zu bauen. Die KI lernt aus Internetvideos, wie die physische Welt funktioniert, und übt motorische Fähigkeiten in …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/robotik-startup-embo-sammelt-110-millionen-dollar-fuer-roboter-ki-mit-world-models-ein/",
-   "d": "2026-11-28T10:28:18+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 5.7
+   "r": 6.2
   },
   {
    "t": "Developer-Häppchen: Twig sortiert sprachgerecht, Qt Creator steuert KI-Agenten",
@@ -265,7 +318,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 5.1
+   "r": 4.0
   },
   {
    "t": "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“",
@@ -348,55 +401,6 @@
    "r": 22.0
   },
   {
-   "t": "Post zum Freitag: GTA 6 – Wie KI die Spielregeln der Gaming-Branche verändert",
-   "s": "KI verändert nicht nur die Spieleentwicklung, sondern auch die Machtverhältnisse der Branche. GTA 6 könnte zum Symbol eines grundlegenden Umbruchs werden.",
-   "q": "heise",
-   "l": "https://www.heise.de/meinung/Post-zum-Freitag-GTA-6-Wie-KI-die-Spielregeln-der-Gaming-Branche-veraendert-11539751.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-11-27T09:00:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "t": "Bundesregierung will KI-Anbieter zur Kasse bitten",
-   "s": "KI-Systeme konkurrieren mit Werken von Kreativen. Die Bundesregierung fordert dafür eine Vergütung. Auch Medien sollen besser geschützt werden.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Bundesregierung-will-KI-Anbieter-zur-Kasse-bitten-11540057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-11-27T07:31:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "t": "Freitag: SAPs massiver Stellenabbau wegen KI, FBI-Falle für Ransomware-Betrüger",
-   "s": "KI bedroht 10.000 SAP-Stellen + Betrug an Ransomware-Opfern + Südostasien ohne Nvidias KI-Server + Temu in Europa für Verbraucherschutz + Datenschutz-Podcast",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Freitag-SAPs-massiver-Stellenabbau-wegen-KI-FBI-Falle-fuer-Ransomware-Betrueger-11539951.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-11-27T05:15:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Mistral & Europa",
-    "Regulierung & AI Act"
-   ],
-   "n": 1,
-   "r": 8.0
-  },
-  {
-   "t": "Nvidia stoppt offenbar Lieferungen von KI-Servern an einige Länder Südostasiens",
-   "s": "Nach dem gegen Chinas KI-Branche gerichteten US-Exportverbot sollen Dell und Supermicro auf Geheiß Nvidias keine Server mehr nach Südostasien verschicken.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Nvidia-stoppt-offenbar-Lieferungen-von-KI-Servern-an-einige-Laender-Suedostasiens-11539931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-11-27T04:34:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Nvidia & Chips"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
    "t": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "s": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
    "q": "OpenAI",
@@ -443,8 +447,8 @@
     "KI-Agenten",
     "Coding mit KI"
    ],
-   "n": 1,
-   "r": 8.0
+   "n": 2,
+   "r": 18.0
   },
   {
    "t": "Clay helps sales teams win with Codex and ChatGPT",
@@ -496,8 +500,8 @@
     "OpenAI",
     "KI-Agenten"
    ],
-   "n": 1,
-   "r": 10.0
+   "n": 2,
+   "r": 20.0
   },
   {
    "t": "Perplexity and Intelligence",
@@ -523,6 +527,18 @@
  ],
  "videos": [
   {
+   "id": "Jg3x4YFKIug",
+   "t": "KI-Pionier: „DIESE Jobs sind am SICHERSTEN!“ Das solltest du deinen Kindern raten (Marcus Hutter)",
+   "q": "Everlast AI Clips",
+   "d": "2026-11-30T10:15:25+00:00",
+   "lang": "de",
+   "tags": [
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 9.4
+  },
+  {
    "id": "rWVpGPxQ8Xc",
    "t": "„Zuse und von Neumann waren wie HUND und KATZE!“ Streit um den 1. Computer (Prof. Klaus Mainzer)",
    "q": "Everlast AI Clips",
@@ -530,7 +546,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.6
+   "r": 3.4
   },
   {
    "id": "2uRGY2YyPKM",
@@ -542,7 +558,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 7.6
+   "r": 5.4
   },
   {
    "id": "eiRBD8W3H3M",
@@ -554,7 +570,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 21.5
+   "r": 19.2
   },
   {
    "id": "eVwvXYo6Acc",
@@ -564,7 +580,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.6
+   "r": 0.0
   },
   {
    "id": "fVqmbi5cNGU",
@@ -669,16 +685,6 @@
    ],
    "n": 1,
    "r": 6.0
-  },
-  {
-   "id": "p_sZXuPyTPA",
-   "t": "Die KI-Steuer kommt: Deutschland will besteuern, was es noch gar NICHT gibt!",
-   "q": "Everlast AI Clips",
-   "d": "2026-11-25T10:15:12+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "id": "hwWlEuI359w",
@@ -983,27 +989,27 @@
  ],
  "themen": [
   {
-   "name": "OpenAI",
-   "meldungen": 7,
+   "name": "Claude / Anthropic",
+   "meldungen": 4,
    "quellen": 4
   },
   {
-   "name": "Claude / Anthropic",
-   "meldungen": 5,
+   "name": "KI-Agenten",
+   "meldungen": 8,
    "quellen": 3
   },
   {
-   "name": "KI-Agenten",
-   "meldungen": 4,
-   "quellen": 2
-  },
-  {
-   "name": "Apple",
-   "meldungen": 3,
-   "quellen": 2
+   "name": "OpenAI",
+   "meldungen": 6,
+   "quellen": 3
   },
   {
    "name": "Jobs & Arbeit",
+   "meldungen": 4,
+   "quellen": 3
+  },
+  {
+   "name": "Coding mit KI",
    "meldungen": 2,
    "quellen": 2
   },
@@ -1013,12 +1019,12 @@
    "quellen": 2
   },
   {
-   "name": "KI-Blase & Geld",
-   "meldungen": 1,
+   "name": "Apple",
+   "meldungen": 2,
    "quellen": 1
   },
   {
-   "name": "Coding mit KI",
+   "name": "Mistral & Europa",
    "meldungen": 1,
    "quellen": 1
   }
@@ -1062,12 +1068,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 59.35,
+   "preis": 66.35,
    "cur": "HKD",
-   "d1": 10.73,
-   "m1": -6.2,
+   "d1": 11.79,
+   "m1": 4.6,
    "spark": [
-    65.3,
     63.45,
     64.45,
     62.1,
@@ -1088,9 +1093,10 @@
     62.9,
     55.55,
     53.6,
-    59.35
+    59.35,
+    66.35
    ],
-   "t": "2026-11-27T08:08+00:00"
+   "t": "2026-11-30T08:08+00:00"
   },
   {
    "name": "Tesla",
