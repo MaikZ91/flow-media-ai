@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T17:56+00:00",
+ "stand": "2026-11-30T00:24+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,55 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Kryptografie-Experten von Stanford, MIT und Johns Hopkins bereiten gemeinsames Statement vor",
+   "s": "Rund um KI-Labore und Kryptografie verdichten sich Hinweise auf eine große Ankündigung: Die neu formierte Cryptography Incident Review Group – 21 Experten von Stanford, MIT und Johns Hopkins – hat bereits ein erstes …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/",
+   "d": "2026-11-29T19:01:31+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.1
+  },
+  {
+   "t": "Weniger Personal am Bohrturm: Wie KI in der US-Ölindustrie gefährliche Jobs ablöst",
+   "s": "Debatten über künstliche Intelligenz drehen sich vor allem um Bürojobs, Texte und Softwareentwicklung. Körperliche Schwerstarbeit im Freien gilt gemeinhin als geschützt vor Algorithmen. Jetzt hat die Software auch raue …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-us-oelindustrie-automatisierung-jobs-1775916",
+   "d": "2026-11-29T18:40:17+00:00",
+   "lang": "de",
+   "tags": [
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 9.0
+  },
+  {
+   "t": "KI gegen Mythen: Warum ein Chatbot Verschwörungstheoretiker ins Wanken bringt",
+   "s": "Verschwörungstheoretiker:innen sind Diskussionspartner:innen gegenüber wenig offen. Legen Chatbots ihnen jedoch Beweise und Argumente vor, reagieren sie erstaun",
+   "q": "t3n",
+   "l": "https://t3n.de/news/debunkbot-ki-verschwoerungstheorien-widerlegen-1733227",
+   "d": "2026-11-29T18:40:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.0
+  },
+  {
+   "t": "Streit zwischen Apple und OpenAI eskaliert: ChatGPT-Anbieter reicht Gegenklage ein",
+   "s": "Die Auseinandersetzung zwischen Apple und OpenAI um den angeblichen Diebstahl von Geschäftsgeheimnissen zur Hardware-Entwicklung ist eskaliert. Nach Apples Klage im Juli 2026 hat der ChatGPT-Anbieter jetzt Gegenklage …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/apple-openai-gegenklage-1775901",
+   "d": "2026-11-29T18:13:27+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Apple"
+   ],
+   "n": 1,
+   "r": 17.0
+  },
   {
    "t": "Nordkorea stellt eigenen Chatbot vor: Diese Fragen sind für Nutzer tabu",
    "s": "Die nordkoreanische Regierung schottet ihre Bürger:innen ab und beschränkt dabei, auf welche Online-Inhalte sie zugreifen dürfen. Dasselbe soll auch für den ersten öffentlich vorgestellten Chatbot gelten.",
@@ -16,7 +65,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 8.0
+   "r": 6.9
   },
   {
    "t": "Supercomputer-Simulation: KI berechnet die Geschichte unserer Milchstraße",
@@ -29,18 +78,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 9.8
-  },
-  {
-   "t": "Kryptografie-Experten von Stanford, MIT und Johns Hopkins bereiten gemeinsames Statement vor",
-   "s": "Rund um KI-Labore und Kryptografie verdichten sich Hinweise auf eine große Ankündigung: Die neu formierte Cryptography Incident Review Group – 21 Experten von Stanford, MIT und Johns Hopkins – hat bereits ein erstes …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/",
-   "d": "2026-11-29T15:25:31+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 7.6
+   "r": 8.7
   },
   {
    "t": "KI im Katastrophenfall: Warum das Survival LLM eine schlechte Idee ist",
@@ -51,7 +89,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.4
   },
   {
    "t": "KI im Alltag: Warum ältere Generationen jetzt massiv aufholen",
@@ -64,7 +102,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.4
+   "r": 12.3
   },
   {
    "t": "Smarte Betrüger entlarvt: Wie Südkorea KI-Schummler im Examen stoppte",
@@ -75,7 +113,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.3
+   "r": 6.2
   },
   {
    "t": "heise+ | Sycophancy: Warum schmeichelnde Chatbots ein Problem sind",
@@ -86,7 +124,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "t": "Philosoph Thomas Nagel hält mögliches KI-Bewusstsein für \"einfach lächerlich\"",
@@ -97,7 +135,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "t": "Anthropic widerspricht Sabotage-Vorwürfen gegen Claude bei KI-Programmieraufgaben",
@@ -112,7 +150,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 19.0
+   "r": 17.9
   },
   {
    "t": "KI im Unternehmen: Diese 4 Regeln führen statt Drei-Jahres-Pläne zum Erfolg",
@@ -125,7 +163,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 9.0
+   "r": 7.9
   },
   {
    "t": "Black Friday war laut Stripe-Daten der bisher geschäftigste Tag für KI-Shopping-Agenten",
@@ -138,7 +176,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 20.8
+   "r": 19.7
   },
   {
    "t": "OpenAIs GPT-6.2 Astra findet in 22 Minuten, was ein Historiker jahrelang vergeblich suchte",
@@ -151,7 +189,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.6
   },
   {
    "t": "Hobby-Astronomen entdecken mit OpenAI Codex mögliche neue Exoplaneten in alten NASA-Daten",
@@ -164,21 +202,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.5
-  },
-  {
-   "t": "Wenn KI-Agenten ausbrechen wollen: So testet Anthropic die Sicherheit",
-   "s": "Anthropic-Modelle finden immer wieder Wege, um aus seiner Testumgebung zu entkommen. Um herauszufinden, wie groß die Versuchung tatsächlich ist, haben Anthropic-Forscher jetzt einen neuen Test entwickelt.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/anthropic-ki-agenten-sicherheit-ausbruch-test-1775175",
-   "d": "2026-11-29T08:00:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 16.3
+   "r": 11.4
   },
   {
    "t": "Wenn KI die KI überwacht: Neue Studie deckt Lücken in gängigen Sicherheitstests auf",
@@ -191,7 +215,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 8.4
   },
   {
    "t": "Terence Tao erwartet \"Big Math\", nennt aktuelle KI-Beweise aber \"Giftmüll\"",
@@ -202,7 +226,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.4
+   "r": 2.3
   },
   {
    "t": "Britisches Parlament fordert von Anthropic ungeschwärzten METR-Sicherheitsbericht",
@@ -215,7 +239,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.2
   },
   {
    "t": "Robotik-Startup Embo sammelt 110 Millionen Dollar für Roboter-KI mit World Models ein",
@@ -228,7 +252,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 6.8
+   "r": 5.7
   },
   {
    "t": "Developer-Häppchen: Twig sortiert sprachgerecht, Qt Creator steuert KI-Agenten",
@@ -241,7 +265,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 6.2
+   "r": 5.1
   },
   {
    "t": "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“",
@@ -485,32 +509,6 @@
    "tags": [],
    "n": 1,
    "r": 0.0
-  },
-  {
-   "t": "Combatting adversarial distillation",
-   "s": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-   "q": "OpenAI",
-   "l": "https://openai.com/index/combatting-adversarial-distillation",
-   "d": "2026-11-20T10:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
-  },
-  {
-   "t": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "s": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-   "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/hebbia",
-   "d": "2026-11-20T00:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
   }
  ],
  "kanaele": [
@@ -532,7 +530,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.6
   },
   {
    "id": "2uRGY2YyPKM",
@@ -544,7 +542,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.7
+   "r": 7.6
   },
   {
    "id": "eiRBD8W3H3M",
@@ -556,7 +554,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 22.6
+   "r": 21.5
   },
   {
    "id": "eVwvXYo6Acc",
@@ -566,7 +564,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.7
+   "r": 1.6
   },
   {
    "id": "fVqmbi5cNGU",
@@ -986,28 +984,33 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 6,
+   "meldungen": 7,
    "quellen": 4
   },
   {
    "name": "Claude / Anthropic",
-   "meldungen": 6,
-   "quellen": 4
+   "meldungen": 5,
+   "quellen": 3
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 5,
-   "quellen": 3
+   "meldungen": 4,
+   "quellen": 2
+  },
+  {
+   "name": "Apple",
+   "meldungen": 3,
+   "quellen": 2
+  },
+  {
+   "name": "Jobs & Arbeit",
+   "meldungen": 2,
+   "quellen": 2
   },
   {
    "name": "Google Gemini",
    "meldungen": 2,
    "quellen": 2
-  },
-  {
-   "name": "Apple",
-   "meldungen": 2,
-   "quellen": 1
   },
   {
    "name": "KI-Blase & Geld",
@@ -1016,11 +1019,6 @@
   },
   {
    "name": "Coding mit KI",
-   "meldungen": 1,
-   "quellen": 1
-  },
-  {
-   "name": "Jobs & Arbeit",
    "meldungen": 1,
    "quellen": 1
   }
