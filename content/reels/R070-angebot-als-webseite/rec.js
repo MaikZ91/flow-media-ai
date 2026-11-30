@@ -1,0 +1,23 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();
+const ctx=await b.newContext({viewport:{width:540,height:960},recordVideo:{dir:'rec',size:{width:540,height:960}}});
+const p=await ctx.newPage();
+await p.goto('file:///home/user/flow-media-ai/angebote/v-c421f5/index.html');
+await p.evaluate(()=>{
+ document.querySelector('.for').innerHTML='Persönliches Angebot · <strong>Beispiel</strong>';
+ const h=document.querySelector('.hero h1');h.innerHTML='Holt euch <span class="hl">neue Kunden</span> ins Studio.';
+ document.querySelectorAll('.strip,#preis,footer,.ki').forEach(e=>e.style.display='none');
+ document.documentElement.style.scrollBehavior='smooth';
+ const st=document.createElement('style');st.textContent='::-webkit-scrollbar{display:none}';document.head.appendChild(st);
+});
+const W=ms=>p.waitForTimeout(ms);
+const go=async(sel,off=0)=>{await p.evaluate(([s,o])=>{const y=document.querySelector(s).getBoundingClientRect().top+scrollY+o;scrollTo({top:y,behavior:'smooth'})},[sel,off])};
+const marks={};const t0=Date.now();const mark=n=>marks[n]=(Date.now()-t0)/1000;
+mark('hero');await W(3000);
+mark('pain');await go('#pain .pipe',-40);await W(3500);
+mark('cockpit');await go('#cockpit .dev',-20);await W(4500);
+await p.click('[data-t="3"]');await W(3000);
+mark('agent');await go('#agent .dev',-10);await W(9500);
+mark('lead');await go('#leadagent .dev',-20);await W(5000);
+mark('end');
+await ctx.close();await b.close();require('fs').writeFileSync('marks.json',JSON.stringify(marks));console.log(marks)})();
