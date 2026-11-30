@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stadtgarten – Beispiel Pflanzen-Finder</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e8e8cb;color:#183426;font:16px/1.5 system-ui,sans-serif}
+main{width:min(100%,560px);margin:0 auto;padding:clamp(14px,4vw,28px)}
+h1{margin:0;font:400 clamp(32px,8vw,48px)/1 Georgia,serif;letter-spacing:-.03em}
+h1 em{color:#3f7a4f}
+.k{margin:0 0 6px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#3f6b4f}
+fieldset{margin:18px 0 0;padding:0;border:0}
+legend{margin-bottom:8px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;inset:0}
+.opts span{display:inline-block;padding:11px 16px;border:1.5px solid #244331;border-radius:999px;background:#f9f7df;font-weight:600;cursor:pointer}
+.opts input:checked+span{background:#143e31;color:#f8f6dc}
+.opts input:focus-visible+span{outline:3px solid #7bb987;outline-offset:2px}
+#out{display:grid;gap:10px;margin-top:20px}
+.p{padding:12px 14px;border:1px solid #c9d3a6;border-radius:14px;background:#f9f7df}
+.p b{display:block;font-size:17px}
+.hint{padding:12px 14px;border-radius:14px;background:#eef1d2;color:#3f6b4f}
+footer{margin-top:18px;font-size:.82rem;color:#4d6b57}
+</style>
+</head>
+<body>
+<main>
+  <p class="k">Beispiel-Prototyp</p>
+  <h1>Pflanzen-<em>Finder.</em></h1>
+  <fieldset><legend>Wie viel Sonne hat dein Balkon?</legend><div class="opts">
+    <label><input type="radio" name="licht" value="sonne"><span>Sonnig</span></label>
+    <label><input type="radio" name="licht" value="halb"><span>Halbschatten</span></label>
+    <label><input type="radio" name="licht" value="schatten"><span>Schattig</span></label></div></fieldset>
+  <fieldset><legend>Wie viel Platz hast du?</legend><div class="opts">
+    <label><input type="radio" name="platz" value="klein"><span>Ein paar Töpfe</span></label>
+    <label><input type="radio" name="platz" value="mittel"><span>Ein Kasten oder mehr</span></label></div></fieldset>
+  <div id="out" aria-live="polite"><p class="hint">Wähle Licht und Platz, dann siehst du passende Pflanzen.</p></div>
+  <footer>Beispiel · 7 Days AI Challenge, Tag 5 · Pflegetipps vereinfacht</footer>
+</main>
+<script>
+const P = [
+  ["Basilikum", ["sonne"], "klein", "Warm und sonnig, nicht über die Blätter gießen."],
+  ["Tomaten", ["sonne"], "mittel", "Großer Topf, Stab zum Anbinden, regelmäßig gießen."],
+  ["Erdbeeren", ["sonne", "halb"], "klein", "Im Kasten oder in der Ampel, Früchte nicht auf der Erde liegen lassen."],
+  ["Minze", ["halb", "schatten"], "klein", "Immer im eigenen Topf, sie wuchert sonst alles zu."],
+  ["Pflücksalat", ["halb"], "mittel", "Außen ernten, dann wächst er weiter."],
+  ["Schnittlauch", ["sonne", "halb"], "klein", "Regelmäßig schneiden, dann bleibt er buschig."],
+  ["Spinat", ["halb", "schatten"], "mittel", "Mag es kühl, gut für Frühjahr und Herbst."],
+  ["Petersilie", ["halb", "schatten"], "klein", "Gleichmäßig feucht halten, keine Staunässe."]
+];
+const out = document.getElementById("out"), KEY = "pflanzen-finder";
+function show() {
+  const l = document.querySelector('[name=licht]:checked')?.value, p = document.querySelector('[name=platz]:checked')?.value;
+  try { localStorage.setItem(KEY, JSON.stringify({ l, p })) } catch {}
+  if (!l || !p) { out.innerHTML = '<p class="hint">Wähle Licht und Platz, dann siehst du passende Pflanzen.</p>'; return }
+  const hits = P.filter(x => x[1].includes(l) && (p === "mittel" || x[2] === "klein"));
+  out.innerHTML = hits.length ? hits.map(x => `<div class="p"><b>${x[0]}</b>${x[3]}</div>`).join("") : '<p class="hint">Dafür kenne ich noch keine Pflanze. Versuch es mit mehr Platz.</p>';
+}
+try { const s = JSON.parse(localStorage.getItem(KEY) || "{}"); for (const [n, v] of [["licht", s.l], ["platz", s.p]]) { const i = v && document.querySelector(`[name=${n}][value=${v}]`); if (i) i.checked = true } } catch {}
+document.addEventListener("change", show); show();
+</script>
+</body>
+</html>
