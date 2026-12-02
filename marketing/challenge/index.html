@@ -237,6 +237,31 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:#fff}
   </div>
 </section>
 
+<section class="sec" id="express-einstieg" aria-labelledby="express-heading" hidden>
+  <div class="wrap"><div class="sec-head"><span class="label">7-Tage-Challenge · Express</span><h2 id="express-heading">Steig noch ein.<br><span class="chrome">Hol die ersten Tage auf.</span></h2><p>Bis Donnerstag, 3. Dezember, 23:59 Uhr deutscher Zeit kannst du noch in die laufende Challenge einsteigen. Wenn du die verpassten Aufgaben nachholst, kannst du den vergünstigten Pilotplatz fürs 30 Tage Bootcamp anfragen.</p></div>
+  <p id="express-countdown" role="timer" aria-label="Verbleibende Zeit" style="font:700 clamp(38px,8vw,72px)/1 var(--f-head);font-variant-numeric:tabular-nums;margin-bottom:20px"></p>
+  <a class="btn pri" href="#pakete">Zur Challenge-Anmeldung</a> <a class="btn" href="../bootcamp/#express">Zum Bootcamp-Angebot</a></div>
+</section>
+<section class="sec" aria-labelledby="bootcamp-heading">
+  <div class="wrap"><div class="sec-head"><span class="label">Nach der Challenge</span><h2 id="bootcamp-heading">Gib deiner Idee <span class="chrome">PS.</span></h2><p>Im 30 Tage Bootcamp arbeitest du mit individuellen KI-Aufgaben und Maiks WhatsApp-Begleitung an deinem eigenen Projekt.</p></div><a class="btn" href="../bootcamp/">30 Tage Bootcamp ansehen</a></div>
+</section>
+<script>
+(() => {
+  const section = document.getElementById("express-einstieg");
+  const display = document.getElementById("express-countdown");
+  const until = Date.parse("2026-12-04T00:00:00+01:00");
+  function tick() {
+    const seconds = Math.ceil((until - Date.now()) / 1000);
+    section.hidden = seconds <= 0;
+    if (seconds <= 0) return false;
+    display.textContent = [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60].map(n => String(n).padStart(2, "0")).join(":");
+    return true;
+  }
+  if (tick()) {
+    const ticker = setInterval(() => { if (!tick()) clearInterval(ticker); }, 1000);
+  }
+})();
+</script>
 <section class="sec" id="pakete">
   <div class="wrap">
     <div class="sec-head"><span class="label rv">Teilnahme</span><h2 class="rv d1">Wähle dein<br><span class="chrome">Level.</span></h2><p class="rv d2">Alle Pakete enthalten die komplette Challenge. Der Unterschied ist, wie viel persönliche Begleitung du dazu willst.</p></div>
