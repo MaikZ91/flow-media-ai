@@ -118,11 +118,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .real-example{border:1px solid var(--line);margin-top:24px;padding:clamp(15px,3vw,26px);background:#101011}.real-example summary{cursor:pointer;font-weight:700;color:#fff}.real-example .actions{margin-top:14px}.real-example p{margin-top:10px}
 .story-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}.story-actions p{font-size:.85rem}.in-frame{animation:appear .38s cubic-bezier(.15,.7,.25,1) both}@keyframes appear{from{opacity:.15;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
 .flow{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.flow article{padding:clamp(16px,3vw,27px);border-right:1px solid var(--line);display:grid;gap:8px}.flow article:last-child{border-right:0}.letter{font:700 62px/.96 var(--head);color:#7192ff}.flow strong{font:700 1rem var(--head);text-transform:uppercase}.flow small{color:#ccc;font:600 .72rem var(--label)}
-.host{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr);gap:clamp(22px,5vw,70px);align-items:center}.host figure{margin:0;overflow:hidden;background:#131316;border:1px solid var(--line)}.host img{object-fit:cover;aspect-ratio:4/4.2;object-position:center 25%;filter:grayscale(1) contrast(1.12)}.host .sec-head{margin:0}.host .actions{margin-top:18px}.host .quote{font-size:clamp(17px,2vw,22px);color:#fff}.media{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,.7fr);gap:clamp(15px,5vw,70px);align-items:center}.film-player{display:grid;justify-items:center}.film-screen{position:relative;width:min(100%,335px);display:grid;justify-items:center}.film-titles{position:absolute;inset:auto 5% 21%;color:white;text-shadow:0 2px 6px #000,0 0 14px #000;text-align:center;pointer-events:none;font:700 clamp(20px,4vw,36px)/1.05 var(--head);text-transform:uppercase}.film-titles.swap{animation:appear .24s ease both}.media video{aspect-ratio:9/16;max-width:335px;max-height:62svh;object-fit:contain;background:#101014;border:1px solid var(--line);justify-self:center}.media .note{font-size:.82rem;margin-top:13px}
+.host{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1fr);gap:clamp(22px,5vw,70px);align-items:center}.host figure{margin:0;overflow:hidden;background:#131316;border:1px solid var(--line)}.host img{object-fit:cover;aspect-ratio:4/4.2;object-position:center 25%;filter:grayscale(1) contrast(1.12)}.host .sec-head{margin:0}.host .actions{margin-top:18px}.host .quote{font-size:clamp(17px,2vw,22px);color:#fff}.media{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,.7fr);gap:clamp(15px,5vw,70px);align-items:center}.film-player{display:grid;justify-items:center}.film-screen{position:relative;width:min(100%,335px);display:grid;justify-items:center}.media video{aspect-ratio:9/16;max-width:335px;max-height:62svh;object-fit:contain;background:#101014;border:1px solid var(--line);justify-self:center}.media .note{font-size:.82rem;margin-top:13px}
 .prices .panel{grid-template-rows:auto auto 1fr auto}.prices .first{border-color:#a1a1aa;background:linear-gradient(135deg,#242426,#101010)}.price{font:700 58px/1 var(--head)}.note{font-size:.86rem;margin-top:14px}.faq{margin-top:25px;border-top:1px solid var(--line)}.faq details{border-bottom:1px solid var(--line);padding:13px 3px}.faq summary{font-weight:700;cursor:pointer}.faq p{margin-top:7px}.end{background:linear-gradient(140deg,#19191c,#060606 80%)}footer{border-top:1px solid var(--line);font-size:.86rem;color:#ccc}footer .wrap{flex-wrap:wrap}[hidden]{display:none!important}
 @media(max-width:850px){.hero-photo{width:86%;object-position:62% 25%}.story-grid{min-height:0}.flow{grid-template-columns:1fr 1fr}.flow article:nth-child(2){border-right:0}.flow article:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:640px){.hero{min-height:630px}.hero-photo{width:100%;height:465px;object-position:54% 18%}.hero::before{background:linear-gradient(0deg,#050505 2%,#05050511 60%) top/100% 465px no-repeat}.hero .wrap{padding-top:348px}.hero h1{font-size:clamp(53px,14vw,76px)}.hero .lead{font-size:16px}.hero h1{margin-top:12px}.express .wrap,.three,.two,.host,.story-grid,.media{grid-template-columns:1fr}.story-steps{grid-template-columns:repeat(2,1fr);border-right:0;border-bottom:1px solid var(--line)}.story-step{grid-template-columns:22px 1fr;padding:9px 2px;gap:6px}.story-step strong{font-size:.78rem}.story-step small{font-size:.66rem}.app-view{grid-template-columns:1fr}.story-actions{align-items:flex-start}.host img{aspect-ratio:4/3}.metrics{margin-top:20px}.nav img{width:89px}.nav .btn{font-size:.65rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.in-frame,.film-titles.swap{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.in-frame{animation:none}}
 </style>
 </head>
 <body>
@@ -143,7 +143,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </div></section>
 <section class="sec" id="film"><div class="wrap media">
 <div class="sec-head"><p class="label">Bootcamp-Trailer</p><h2>Wie lange liegt<br><span class="chrome">deine Idee schon?</span></h2><p>Schau dir an, wie aus einem ersten Gedanken ein Projekt wird. Was würdest du bauen, wenn du jeden Tag einen klaren nächsten Schritt hättest?</p><div class="actions"><a class="btn pri" href="#projekt">Den Projektverlauf ansehen</a></div></div>
-<div class="film-player"><div class="film-screen"><video id="bootcamp-film" controls playsinline preload="none" poster="../challenge/img/maik_front.jpg" aria-label="Bootcamp-Trailer mit Maik"><source src="https://d8j0ntlcm91z4.cloudfront.net/user_33soiMw6ir1A3KbolrJYre9VBA3/hf_20261202_185427_9e3dde29-d755-4cc4-9e1f-661a185a0d58.mp4" type="video/mp4"></video><span id="film-title" class="film-titles" aria-hidden="true"></span></div><p class="note">KI-generierte Filmszenen auf Basis von Maiks Porträts.</p></div>
+<div class="film-player"><div class="film-screen"><video id="bootcamp-film" controls playsinline preload="none" poster="../challenge/img/maik_front.jpg" aria-label="Bootcamp-Trailer mit Maik"><source src="bootcamp-trailer.mp4" type="video/mp4"></video></div><p class="note">KI-generierte Filmszenen auf Basis von Maiks Porträts.</p></div>
 </div></section>
 <section class="sec story" id="projekt"><div class="wrap" id="demo">
 <div class="sec-head"><p class="label">Ein Beispiel für deinen Projektverlauf</p><h2>Am Anfang steht ein Satz.<br><span class="chrome">Am Ende etwas zum Zeigen.</span></h2><p>Spiel die vier FLOW-Phasen durch. Dieselbe Methode führt zu unterschiedlichen Ergebnissen, je nachdem, was du bauen willst.</p></div>
@@ -193,18 +193,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </main>
 <footer><div class="wrap"><span>© 2026 Flow Media AI</span><a href="../challenge/">7-Tage-Challenge</a><a href="../landing-page/impressum.html">Impressum</a><a href="../landing-page/datenschutz.html">Datenschutz</a></div></footer>
 <script>
-const film = document.getElementById("bootcamp-film");
-const filmTitle = document.getElementById("film-title");
-const titles = [[2.3,"Wie lange liegt deine Idee schon?"],[5,"Eine Idee. Ein erster Schritt."],[8.6,"Deine Aufgaben. Dein Projekt."],[10.3,"Mach deine Idee mit KI real."],[Infinity,"30 Tage Bootcamp · Mit Maik"]];
-function filmCaption() {
-  const title = film.paused ? "" : titles.find(([end]) => film.currentTime < end)?.[1] || "";
-  if (filmTitle.textContent === title) return;
-  filmTitle.textContent = title;
-  filmTitle.classList.remove("swap");
-  void filmTitle.offsetWidth;
-  filmTitle.classList.add("swap");
-}
-["play","pause","timeupdate","seeked","ended"].forEach(event => film.addEventListener(event, filmCaption));
 const contact = "4917645961547";
 document.querySelectorAll("[data-interest]").forEach(link => {
   link.href = "https://wa.me/" + contact + "?text=" + encodeURIComponent("Hi Maik, ich interessiere mich für das 30 Tage Bootcamp (" + link.dataset.interest + "). Meine Idee: ");
