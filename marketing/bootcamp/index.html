@@ -124,6 +124,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @media(max-width:640px){.hero{min-height:630px}.hero-photo{width:100%;height:465px;object-position:54% 18%}.hero::before{background:linear-gradient(0deg,#050505 2%,#05050511 60%) top/100% 465px no-repeat}.hero .wrap{padding-top:348px}.hero h1{font-size:clamp(53px,14vw,76px)}.hero .lead{font-size:16px}.hero h1{margin-top:12px}.express .wrap,.three,.two,.host,.story-grid,.media{grid-template-columns:1fr}.story-steps{grid-template-columns:repeat(2,1fr);border-right:0;border-bottom:1px solid var(--line)}.story-step{grid-template-columns:22px 1fr;padding:9px 2px;gap:6px}.story-step strong{font-size:.78rem}.story-step small{font-size:.66rem}.app-view{grid-template-columns:1fr}.story-actions{align-items:flex-start}.host img{aspect-ratio:4/3}.metrics{margin-top:20px}.nav img{width:89px}.nav .btn{font-size:.65rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.in-frame{animation:none}}
  .hero-photo{content:url("ps-race.jpg");width:65%;object-position:center 63%}.hero h1{font-size:clamp(64px,7.8vw,112px);line-height:1.02}.ps-mission h2{margin-bottom:38px}.ps-mission h3{font-size:26px}.hero .wrap{padding-top:90px}@media(max-width:600px){.hero-photo{width:100%;height:420px;object-position:center 58%}.hero .wrap{padding-top:325px}.hero h1{font-size:clamp(52px,13.2vw,76px)}}
+.boot-videos{display:grid;grid-template-columns:1fr 1fr;gap:32px}.boot-videos article{min-width:0}.boot-videos h3{font-size:clamp(23px,3vw,34px);margin:0 0 18px}.boot-videos .film-screen{max-width:100%;height:600px;background:#0b0b0b;border:1px solid #ffffff25;border-radius:22px;overflow:hidden}.boot-videos video{width:100%;height:100%;object-fit:contain;display:block}.boot-videos p{color:#aaa;font-size:14px;margin:14px 0 0}@media(max-width:650px){.boot-videos{grid-template-columns:1fr}.boot-videos .film-screen{height:auto;aspect-ratio:9/16}}
 </style>
 </head>
 <body>
@@ -137,15 +138,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p class="lead">Deine Idee braucht einen Start. Im 30-Tage-Bootcamp baust du mit KI an deinem eigenen Projekt. Jeden Tag ein konkreter Schritt in rund 15 Minuten. Ich begleite dich in der WhatsApp-Gruppe, gebe Feedback und halte dich in Bewegung.</p>
 <div class="actions"><a class="btn pri" href="#pilot">Beim Pilot mitmachen</a><a class="btn" href="#film">Trailer ansehen</a></div>
 <div class="metrics"><div><b>30 Tage</b><small>für dein eigenes Projekt</small></div><div><b>15 Minuten</b><small>pro Tagesaufgabe</small></div><div><b>Mit Maik</b><small>persönlich in der Gruppe</small></div></div>
-</div></header>
+</div></header><section class="sec" id="film"><div class="wrap"><div class="sec-head"><p class="label">30 Tage Bootcamp · Mit Maik</p><h2>Dein Start.<br><span class="chrome">Meine Ansage.</span></h2></div><div class="boot-videos">
+<article><h3>Das habe ich mit dir vor.</h3><div class="film-screen"><video id="maik-announcement" controls playsinline preload="metadata" poster="maik-video-poster.jpg" aria-label="Maik kündigt das 30-Tage-Bootcamp an"><source src="maik-bootcamp.mp4" type="video/mp4"></video></div><p>Ich erkläre dir, wie wir deine Idee gemeinsam in die Umsetzung bringen.</p></article>
+<article><h3>Bring deine Idee auf die Straße.</h3><div class="film-screen"><video id="bootcamp-film" controls playsinline preload="metadata" poster="ps-race.jpg" aria-label="Cinematischer Bootcamp-Trailer"><source src="bootcamp-ps-reel.mp4" type="video/mp4"></video></div><p>Der Bootcamp-Trailer. Rennszenen mit MAGI-2 erstellt.</p></article>
+</div><div class="actions"><a class="btn pri" href="#pilot">Pilotplatz anfragen</a><a class="btn" href="bootcamp-avatar-reel.mp4" download>Reel mit Maik herunterladen</a></div></div></section>
 <section class="sec express" id="express" hidden><div class="wrap">
 <div><p class="label">7-Tage-AI-Challenge · Express</p><h2>Spät dran? Hol auf.</h2><p>Steig bis Donnerstagabend in die laufende 7-Tage-Challenge ein und hol die verpassten Aufgaben nach. Damit kannst du den günstigeren Bootcamp-Pilotpreis für Challenge-Teilnehmende anfragen.</p></div>
 <div class="panel"><div class="clock" id="express-clock" role="timer" aria-label="Verbleibende Zeit"></div><p>Bis Donnerstag, 3. Dezember, 23:59 Uhr deutscher Zeit.</p><div><a class="btn pri" href="../challenge/#pakete">Zur Challenge-Anmeldung</a></div></div>
 </div></section>
-<section class="sec" id="film"><div class="wrap media">
-<div class="sec-head"><p class="label">Bootcamp-Trailer</p><h2>Deine Idee.<br><span class="chrome">Endlich auf der Strecke.</span></h2><p>Schau dir an, wie aus einem ersten Gedanken ein Projekt wird. Was würdest du bauen, wenn du jeden Tag einen klaren nächsten Schritt hättest?</p><div class="actions"><a class="btn pri" href="#projekt">Den Projektverlauf ansehen</a></div></div>
-<div class="film-player"><div class="film-screen"><video id="bootcamp-film" controls playsinline preload="none" poster="ps-race.jpg" aria-label="Bootcamp-Trailer mit Maik"><source src="bootcamp-ps-reel.mp4" type="video/mp4"></video></div><p class="note">MAGI-2-Rennszenen, kombiniert mit Originalfotos von Maik.</p></div>
-</div></section>
+
 <section class="sec ps-mission"><div class="wrap"><p class="label">30 Tage Bootcamp · Für Gründer und Selbstständige</p><h2>Du bringst die Idee.<br><span class="chrome">Wir bringen sie ins Rollen.</span></h2><div class="grid three"><article class="panel"><h3>Dein Einsatz</h3><p>Du reservierst dir täglich rund 15 Minuten, setzt die Aufgabe um und zeigst deinen Zwischenstand. Kleine Schritte zählen. Dranbleiben gehört dazu.</p></article><article class="panel"><h3>Dein Projekt</h3><p>Website, App oder Automatisierung. Du fokussierst eine erste Version, baust sie, holst Feedback ein und verbesserst sie mit der FLOW-Methode.</p></article><article class="panel"><h3>Mein Antrieb</h3><p>Ich begleite dich persönlich in der WhatsApp-Gruppe. Mit Feedback, Rückfragen und dem Schubs, der dir hilft, deine nächste Aufgabe wirklich umzusetzen.</p></article></div></div></section><section class="sec story" id="projekt"><div class="wrap" id="demo">
 <div class="sec-head"><p class="label">Ein Beispiel für deinen Projektverlauf</p><h2>Am Anfang steht ein Satz.<br><span class="chrome">Am Ende etwas zum Zeigen.</span></h2><p>Spiel die vier FLOW-Phasen durch. Dieselbe Methode führt zu unterschiedlichen Ergebnissen, je nachdem, was du bauen willst.</p></div>
 <div class="story-controls" aria-label="Beispielprojekt auswählen">
@@ -287,5 +288,5 @@ if (ctx) {
   requestAnimationFrame(paint);
 }
 </script>
-</body>
+<script>document.querySelectorAll('video').forEach(current=>current.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==current)other.pause()})));</script></body>
 </html>
