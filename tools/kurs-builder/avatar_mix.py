@@ -36,20 +36,21 @@ bg = os.path.join(CACHE, f"av-{kid}-{vid}-bg.mp4"); jpg = out[:-4] + ".jpg"
 subprocess.run(["node", os.path.join(HERE, "render.js"), data, aud, bg, jpg, "25", str(sc[0]["dur"] - 0.6)], check=True)
 # 3) layout per scene: big on first and last scene and on 'title'/'stamp', otherwise small circle
 big = [j == 0 or j == len(sc) - 1 or s["k"] in ("title", "stamp") for j, s in enumerate(sc)]
+if os.environ.get("AV_CROP"): big = [j == 0 or s["k"] == "title" for j, s in enumerate(sc)]  # card would cover the stamp headline
 expr_big = "+".join(f"between(t,{s['start']},{s['start']+s['dur']})" for s, b in zip(sc, big) if b) or "0"
 CROP = os.environ.get("AV_CROP")  # "w:h:x:y": clip without green screen (Video Agent: white bg, HeyGen mark below) -> framed card
 if CROP:
     cw, ch = map(int, CROP.split(":")[:2]); q = min(cw, ch)
     key = f"[1:v]fps=25,crop={CROP},format=yuva420p,split[ka][kb];"
-    bigv = "[ka]scale=520:-2,pad=iw+8:ih+8:4:4:white[big];"          # framed card, right side
+    bigv = f"[ka]crop={round(ch*330/470)}:{ch},scale=324:464,pad=330:470:3:3:white[big];"  # fills the title photo slot (330x470 at 886,110)
     small = f"[kb]crop={q}:{q}:({cw}-{q})/2:0,"
 else:
     key = "[1:v]fps=25,chromakey=0x00FF00:0.16:0.06,despill=green,format=yuva420p,split[ka][kb];"
     bigv = "[ka]scale=-2:800,crop=520:800:(iw-520)/2:0[big];"           # right column, full height
     small = "[kb]crop=iw:iw:0:ih*0.06,"
 small += "scale=210:210,format=yuva420p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='if(lte(hypot(X-105,Y-105),103),alpha(X,Y),0)'[sm];"
-ring = "color=c=white:s=218x218,format=yuva420p,geq=lum='lum(X,Y)':cb=128:cr=128:a='if(between(hypot(X-109,Y-109),103,109),255,0)'[ring];"
-comp = (f"[0:v][big]overlay=W-w-{30 if CROP else 10}:{'(H-h)/2' if CROP else 0}:enable='{expr_big}'[v1];"
+ring = f"color=c=white:s=218x218:d={total},format=yuva420p,geq=lum='lum(X,Y)':cb=128:cr=128:a='if(between(hypot(X-109,Y-109),103,109),255,0)'[ring];"
+comp = (f"[0:v][big]overlay={886 if CROP else 'W-w-10'}:{110 if CROP else 0}:enable='{expr_big}'[v1];"
         f"[v1][ring]overlay=W-w-34:H-h-96:enable='not({expr_big})'[v2];"
         f"[v2][sm]overlay=W-w-38:H-h-100:enable='not({expr_big})',"
         f"drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='KI-Avatar mit Maiks Stimme':fontsize=13:fontcolor=white@0.7:x=w-tw-24:y=18[v]")
