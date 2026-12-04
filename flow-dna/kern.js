@@ -74,7 +74,7 @@
     try {
       const r = await fetch(SB + "/rest/v1/flow_dna_feedback", { method: "POST", headers: { "content-type": "application/json", apikey: SBK, Authorization: "Bearer " + SBK, Prefer: "return=minimal" }, body: JSON.stringify({ kind, ref, stelle: stelle || null, text, name: f.name.value.trim() || null }) });
       if (!r.ok) throw new Error(r.status);
-      f.text.value = ""; m.textContent = "✓ Danke! " + (vst ? "Dein Feedback" : "Dein Kommentar") + " ist bei Maik angekommen."; m.classList.add("ok"); f.dispatchEvent(new CustomEvent("dna-fb-ok", { bubbles: true }));
+      f.text.value = ""; m.textContent = "✓ Danke! " + (vst ? "Dein Feedback" : "Dein Kommentar") + " ist bei Maik angekommen."; m.classList.add("ok"); f.dispatchEvent(new CustomEvent("dna-fb-ok", { bubbles: true, detail: { text, stelle } }));
     } catch (err) { m.textContent = "Das hat nicht geklappt – bitte nochmal versuchen."; }
     btn.disabled = false;
   });
