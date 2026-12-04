@@ -28,8 +28,11 @@ norm = lambda x: "".join(c for c in x.lower() if c.isalnum())
 starts, i = [0.0], 0
 for s in scenes[1:]:
     first = norm(s["say"].split()[0])
-    while i < len(words) and norm(words[i].word) != first: i += 1
-    if i == len(words): sys.exit(f"Szenenstart nicht gefunden: {s['say'][:40]}")
+    j = next((x for x in range(i, len(words)) if norm(words[x].word) == first), None)
+    if j is None:  # Whisper mishears ("Merk" -> "Merkt"): fall back to the 4-letter prefix
+        j = next((x for x in range(i, len(words)) if len(first) >= 4 and norm(words[x].word)[:4] == first[:4]), None)
+    if j is None: sys.exit(f"Szenenstart nicht gefunden: {s['say'][:40]}")
+    i = j
     starts.append(max(0.0, words[i].start - 0.15)); i += 1
 starts.append(total)
 sc = [{**s, "say": s["say"].replace(" von Maik", ""), "start": round(starts[j], 2), "dur": round(starts[j + 1] - starts[j], 2)} for j, s in enumerate(scenes)]
