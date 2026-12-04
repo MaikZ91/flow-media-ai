@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:540px;height:960px;overflow:hidden;background:#050505;color:#fff;font-family:Inter,sans-serif}
+#st{position:absolute;inset:0;overflow:hidden}
+.lines{position:absolute;inset:0;width:100%;height:100%}
+.lines path{fill:none;stroke-width:1.2}
+.glow{position:absolute;width:520px;height:520px;left:10px;top:250px;border-radius:50%;background:radial-gradient(circle,rgba(47,91,255,.42),rgba(47,91,255,0) 65%);filter:blur(10px)}
+.photo{position:absolute;inset:0;background:url(maik.jpg) center 8%/cover;filter:grayscale(1) contrast(1.15) brightness(.8)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.35) 0%,rgba(5,5,5,.05) 30%,rgba(5,5,5,.55) 52%,rgba(5,5,5,.95) 100%)}
+.grain{position:absolute;inset:-50%;width:200%;height:200%;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");pointer-events:none}
+.lab{font:600 11px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.lab b{color:#2F5BFF;font-weight:600}
+.h{font:700 64px/.92 Oswald;text-transform:uppercase;letter-spacing:-.005em}
+.sh{background:linear-gradient(100deg,#fff 0%,#fff 38%,#9fb4ff 50%,#fff 62%,#fff 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.blue{color:#2F5BFF}
+.phone{position:absolute;left:50%;top:50%;width:300px;height:649px;margin:-324px 0 0 -150px;border-radius:44px;padding:9px;background:linear-gradient(145deg,#2a2b30,#0d0d10);box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 90px rgba(0,0,0,.7),0 0 70px rgba(47,91,255,.25);transform-style:preserve-3d}
+.phone .scr{width:100%;height:100%;border-radius:36px;overflow:hidden;background:#F4F3EF;position:relative}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.phone .isl{position:absolute;top:16px;left:50%;width:84px;height:24px;margin-left:-42px;border-radius:14px;background:#000;z-index:2}
+.phone .ref{position:absolute;inset:9px;border-radius:36px;background:linear-gradient(120deg,rgba(255,255,255,.14),rgba(255,255,255,0) 35%);pointer-events:none}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);font:600 11px Montserrat;letter-spacing:.16em;text-transform:uppercase}
+.pill i{width:7px;height:7px;border-radius:50%;background:#2F5BFF;box-shadow:0 0 10px #2F5BFF}
+.card{border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);padding:16px 20px}
+.stat{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid rgba(255,255,255,.14);padding:12px 0}
+.stat b{font:700 72px/.9 Oswald;min-width:120px}.stat span{font:600 14px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.circ{width:112px;height:112px;border-radius:50%;background:url(maik.jpg) center 22%/170%;filter:grayscale(1) contrast(1.1);box-shadow:0 0 0 3px #fff,0 0 40px rgba(47,91,255,.5)}
+.ai{position:absolute;right:16px;top:16px;font:500 9px Inter;color:rgba(255,255,255,.5)}
+.L{position:absolute}
+.cC{filter:saturate(.75) contrast(1.08) brightness(.9)!important}
+.clip{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12) brightness(.85)}
+.cshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.25) 0%,rgba(5,5,5,0) 30%,rgba(5,5,5,.5) 55%,rgba(5,5,5,.95) 100%)}
+.kl{position:absolute;left:34px;top:30px;font:500 10px Inter;color:rgba(255,255,255,.55);letter-spacing:.04em}
+</style></head><body><div id="st"></div>
+<script>
+const S=document.getElementById('st'),clamp=(a,b,x)=>Math.max(a,Math.min(b,x)),E=t=>1-Math.pow(1-clamp(0,1,t),3),io=(t,a,d=.35)=>E((t-a)/d);
+const B=60/144,T1=8*B,T2=T1+8*B,T3=T2+6*B,T4=T3+18*B,T5=T4+6*B,T6=T5+6*B,T7=T6+4*B,T8=T7+4*B,TEND=T8+10*B;
+const CH=[[0,'01','Dein Fortschritt','auf einen Blick'],[.55,'02','Jede Lektion','als Story'],[2.08,'03','Video','ansehen'],[3.12,'04','Das Wichtigste','in einem Satz'],[3.81,'05','Prompt','kopieren'],[4.71,'06','Machen ·','hell oder dunkel'],[5.68,'07','Geschafft.','Nächste Lektion'],[6.72,'08','Schritt für','Schritt weiter']].map(c=>[c[0]+T3,...c.slice(1)]);
+const lines=t=>{let p='';for(let i=0;i<7;i++){const y=120+i*120,a=40+i*8,ph=t*0.9+i*.7;let d=`M -20 ${y}`;for(let x=0;x<=580;x+=20)d+=` L ${x} ${(y+Math.sin(x/90+ph)*a*Math.sin(ph*.5+i)).toFixed(1)}`;p+=`<path d="${d}" stroke="${i===3?'rgba(47,91,255,.75)':'rgba(255,255,255,'+(.08+i%3*.04)+')'}"/>`}return `<svg class="lines" viewBox="0 0 540 960" preserveAspectRatio="none">${p}</svg>`};
+const shimmer=t=>`background-position:${(100-((t*40)%300))}% 0`;
+const pad=n=>String(n).padStart(4,'0');
+const clip=(dir,t0,t,z0,z1,n)=>{const i=clamp(1,n,Math.round((t-t0)*25)+1),k=(t-t0)/4;return `<img class="clip im ${dir}" src="${dir}/f${pad(i)}.jpg" style="transform:scale(${z0+(z1-z0)*k})">`};
+const ai='<div class="kl">KI-Clip aus Maiks Fotos</div>';
+const big=(t,a,lines,top,size=70)=>`<div class="L h" style="left:34px;top:${top}px;width:480px;font-size:${size}px">${lines.map((l,j)=>`<div class="${l[1]||''}" style="opacity:${a===0&&j===0?1:io(t,a+j*.35,.2)};transform:translateY(${a===0&&j===0?0:16*(1-io(t,a+j*.35,.3))}px)">${l[0]}</div>`).join('')}</div>`;
+async function draw(t){let h='';
+ if(t<T1){ // HOOK clip A: overwhelmed at laptop
+  h=clip('cA',0,t,1.0,1.06,NA)+'<div class="cshade"></div>'+ai+`<div class="L" style="left:34px;top:548px"><div class="lab">Kennst du das? <b>●</b></div></div>`+big(t,-2,[['Zu viele'],['KI-Tutorials?','blue']],578,78)+`<div class="L" style="left:34px;top:752px;opacity:${io(t,1.6,.3)};font:500 17px Inter;color:rgba(255,255,255,.85)">Und keins bringt dich ins Machen.</div>`;
+ } else if(t<T2){ // clip B: Münster, phone
+  h=clip('cB',T1,t,1.04,1.0,NB)+'<div class="cshade"></div>'+ai+`<div class="L" style="left:34px;top:520px;opacity:${io(t,T1,.2)}"><div class="lab"><b>●</b> Flow DNA All-In</div></div>`+big(t,T1+.05,[['Das einzige'],['KI-Tutorial,'],['das du brauchst.','blue sh']],552,64);
+ } else if(t<T8){ // PHONE scenes
+  const ft=t-T2+(t>=T6?.14:0),fi=Math.round(ft*25);
+  const inP=io(t,T2,.5),rotY=Math.sin(t*.6)*7-(1-inP)*25,rotX=4+Math.cos(t*.5)*2,sc=.82+.06*inP+(t>T3&&t<T4?.03:0),ty=t>=T3&&t<T4?95:70;
+  const cnt=(a,lab,n,word,t0,d)=>`<div class="L" style="left:34px;top:70px;opacity:${io(t,t0,.2)}"><div class="lab"><b>●</b> ${lab}</div><div class="h sh" style="font-size:88px;margin-top:10px;${shimmer(t)}">${n===null?word:Math.min(n,Math.max(1,Math.floor(io(t,t0,d)*n)))+' '+word}</div></div>`;
+  let top='';
+  if(t<T3)top=cnt(0,'Alles in einer App',11,'Kurse.',T2,1.0);
+  else if(t<T4){const c=[...CH].reverse().find(c=>t>=c[0]);top=`<div class="L" style="left:34px;top:62px;width:480px"><div class="lab" style="opacity:${io(t,c[0],.15)}"><b>${c[1]}</b> · So lernst du</div><div class="h" style="font-size:52px;margin-top:10px;opacity:${io(t,c[0],.18)};transform:translateX(${-22*(1-io(t,c[0],.3))}px)">${c[2]}<br><span class="blue">${c[3]}</span></div></div>`}
+  else if(t<T5)top=cnt(0,'Dazu der Skill Store',40,'Skills.',T4,1.0);
+  else if(t<T6)top=cnt(0,'Immer auf Stand',null,'KI-News.',T5,1);
+  else if(t<T7)top=cnt(0,'Dein KI-Coach',null,'Frag Maik.',T6,1);
+  else top=cnt(0,'Workshops & Circle',null,'Community.',T7,1);
+  // quick flash on every phone-scene change
+  const cuts=[T3,T4,T5,T6,T7],fl=Math.max(0,...cuts.map(c=>t>=c&&t<c+.12?1-(t-c)/.12:0));
+  h=lines(t)+`<div class="glow" style="top:330px;opacity:${.6+.4*Math.sin(t*2)}"></div>${top}
+   <div style="position:absolute;inset:0;perspective:1400px"><div class="phone" style="top:${50+ty/9.6}%;transform:translateY(${(1-inP)*300}px) rotateY(${rotY}deg) rotateX(${rotX}deg) scale(${sc})"><div class="scr"><img class="im" src="ff/f${pad(clamp(1,NF,fi+1))}.jpg"><div class="isl"></div></div><div class="ref"></div></div></div>
+   ${t>CH[1][0]&&t<CH[3][0]?'<div class="ai" style="top:190px;right:auto;left:34px;font-size:11px">Im Video: Maiks KI-Avatar mit seiner Stimme</div>':''}
+   <div style="position:absolute;inset:0;background:#fff;opacity:${fl*.35};pointer-events:none"></div>`;
+ } else { // CTA clip C: into camera
+  h=clip('cC',T8,t,1.08,1.0,NC)+'<div class="cshade"></div>'+ai+`<div class="L" style="left:34px;top:500px;opacity:${io(t,T8+.2,.3)}"><div class="lab"><b>●</b> Flow DNA All-In</div></div>`+big(t,T8+.35,[['Alle Kurse.'],['Alle Skills.'],['Eine App.','blue']],532,66)+`<div class="L" style="left:34px;top:742px;opacity:${io(t,T8+1.6,.3)}"><span class="pill" style="font-size:13px;padding:12px 22px"><i></i>Link in der Bio</span></div>`;
+ }
+ S.innerHTML=h+'<div class="grain" style="transform:translate('+((t*37)%20-10)+'px,'+((t*53)%20-10)+'px)"></div>';
+ await Promise.all([...document.querySelectorAll('.im')].map(im=>im.complete?0:new Promise(r=>{im.onload=im.onerror=r})));
+}
+window.TEND=TEND;const NA=130,NB=130,NC=130,NF=463;
+</script></body></html>
