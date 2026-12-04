@@ -1,0 +1,53 @@
+<!doctype html><html lang="de"><head><title>KI Basics · V4 Checkliste</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#EDEDEA">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="kern.css">
+<style>
+:root{--bg:#EDEDEA;--card:#fff;--ink:#0B0B0B;--mut:rgba(11,11,11,.55);--line:rgba(11,11,11,.1);--acc:#2F5BFF}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 120px}
+.nav{display:flex;align-items:center;gap:10px;margin-bottom:14px}.nav button{width:42px;height:42px;border-radius:14px;background:var(--card);font-size:18px}
+.card{background:var(--card);border-radius:22px;padding:18px;margin-bottom:12px}
+.headc{display:flex;gap:16px;align-items:center}
+.ring{flex:0 0 74px;height:74px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--p)*1turn),var(--line) 0);display:grid;place-items:center}
+.ring::after{content:attr(data-t);width:58px;height:58px;border-radius:50%;background:var(--card);display:grid;place-items:center;font:700 18px Oswald}
+.headc .h{font-size:28px;margin-top:4px}
+.it{background:var(--card);border-radius:18px;margin-bottom:8px;overflow:hidden;scroll-margin-top:14px}
+.it>.rw{display:flex;align-items:center;gap:12px;padding:14px}
+.cb{flex:0 0 30px;height:30px;border-radius:50%;border:2px solid rgba(11,11,11,.25);display:grid;place-items:center;color:#fff;font-size:15px;transition:.2s}
+.it.ok .cb{background:#2E9E5B;border-color:#2E9E5B}
+.it .tt{flex:1;text-align:left}.it .tt b{display:block;font-weight:600}.it.ok .tt b{color:var(--mut);text-decoration:line-through}.it .tt small{font-size:12px;color:var(--mut)}
+.it .chev{color:var(--mut);transition:.2s}.it.open .chev{transform:rotate(90deg)}
+.it .bd{display:none;padding:2px 16px 18px 56px}.it.open .bd{display:block}
+@media(max-width:420px){.it .bd{padding-left:16px}}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(237,237,234,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar button{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:612px;margin:0 auto;padding:16px 20px;border-radius:18px;background:var(--ink);color:#fff;text-align:left}
+.bar small{display:block;font:600 10px Montserrat;letter-spacing:.14em;text-transform:uppercase;opacity:.6}.bar b{font-weight:600}
+.ls{display:flex;align-items:center;gap:12px;width:100%;padding:14px;background:var(--card);border-radius:16px;margin-bottom:6px;text-align:left}
+.ls i{font:700 17px Oswald;font-style:normal;width:26px;color:var(--mut)}.ls span{flex:1}.ls .pb{width:54px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.ls .pb b{display:block;height:100%;background:var(--acc)}
+.ls.ok .pb b{background:#2E9E5B}.ls span.pb{flex:0 0 54px}
+.grp{margin:20px 4px 8px}
+</style></head><body>
+<div class="wrap" id="app"></div><div class="bar" id="bar"></div>
+<script src="../kurse.js"></script><script src="../kurse-auto.js"></script><script src="kern.js"></script>
+<script>
+let L=KA.start,open=null;
+function home(){L=-1;const K=KA.kurs,n=KA.next(),d=KA.done().length;let g="";
+ document.getElementById("app").innerHTML=`<div class="card headc"><div class="ring" style="--p:${d/K.lektionen.length}" data-t="${d}/${K.lektionen.length}"></div><div><div class="cap">Kurs ${K.nr}</div><div class="h">KI Basics</div></div></div>
+ ${K.lektionen.map((l,i)=>{const b=KA.bereich(i),h=b!==g?(g=b,`<div class="cap grp">${KA.esc(b)}</div>`):"",p=KA.pct(i);return h+`<button class="ls${p>=1?" ok":""}" data-o="${i}"><i>${KA.nr(i)}</i><span>${KA.esc(KA.titel(i))}</span><span class="pb"><b style="width:${p*100}%"></b></span></button>`}).join("")}`;
+ document.getElementById("bar").innerHTML=`<button data-o="${n}"><span><small>Weitermachen</small><b>${KA.nr(n)} · ${KA.esc(KA.titel(n))}</b></span><span>→</span></button>`}
+function lesson(){const S=KA.steps(KA.lek(L),L),D=KA.stepsDone(L),req=S.filter(s=>!s.opt),dn=req.filter(s=>D.includes(s.id)).length;if(open===null){const f=S.find(s=>!D.includes(s.id)&&!s.opt);open=f?f.id:""}
+ document.getElementById("app").innerHTML=`<div class="nav"><button data-home>←</button><div class="cap">${KA.esc(KA.bereich(L))}</div></div>
+ <div class="card headc"><div class="ring" style="--p:${dn/req.length}" data-t="${dn}/${req.length}"></div><div><div class="cap">Lektion ${KA.nr(L)}</div><div class="h">${KA.esc(KA.titel(L))}</div></div></div>
+ ${S.map(s=>`<div class="it${D.includes(s.id)?" ok":""}${s.id===open?" open":""}" id="i-${s.id}"><div class="rw"><button class="cb" data-ck="${s.id}" aria-label="abhaken">${D.includes(s.id)?"✓":""}</button><button class="tt" data-f="${s.id}"><b>${KA.esc(s.t)}</b><small>${KA.esc(s.kurz)}${s.min?" · "+s.min:""}${s.opt?" · optional":""}</small></button><span class="chev">›</span></div><div class="bd c">${s.html}</div></div>`).join("")}`;
+ const n=S.find(s=>!D.includes(s.id)&&!s.opt),cur=S.find(s=>s.id===open);
+ document.getElementById("bar").innerHTML=n?`<button data-ok="${(cur&&!D.includes(cur.id))?cur.id:n.id}"><span><small>${cur&&!D.includes(cur.id)?"Abhaken & weiter":"Nächster Schritt"}</small><b>${KA.esc((cur&&!D.includes(cur.id)?cur:n).t)}</b></span><span>✓</span></button>`
+  :L<KA.kurs.lektionen.length-1?`<button data-o="${L+1}"><span><small>Lektion erledigt · weiter</small><b>${KA.nr(L+1)} · ${KA.esc(KA.titel(L+1))}</b></span><span>→</span></button>`:`<button data-home><span><small>Kurs erledigt</small><b>Zur Übersicht</b></span><span>→</span></button>`}
+function go(id){const el=document.getElementById("i-"+id);el&&el.scrollIntoView({behavior:"smooth",block:"start"})}
+document.addEventListener("click",e=>{const o=e.target.closest("[data-o]");if(o){L=+o.dataset.o;open=null;lesson();scrollTo(0,0);return}
+ if(e.target.closest("[data-home]")){home();scrollTo(0,0);return}
+ const c=e.target.closest("[data-ck]");if(c){KA.setStep(L,c.dataset.ck,!KA.stepsDone(L).includes(c.dataset.ck));lesson();return}
+ const f=e.target.closest("[data-f]");if(f){open=open===f.dataset.f?"":f.dataset.f;lesson();go(f.dataset.f);return}
+ const ok=e.target.closest("[data-ok]");if(ok){const id=ok.dataset.ok;KA.setStep(L,id);const S=KA.steps(KA.lek(L),L),D=KA.stepsDone(L),n=S.find(s=>!D.includes(s.id)&&!s.opt);open=n?n.id:"";lesson();n&&setTimeout(()=>go(n.id),30)}});
+L>=0?lesson():home();
+</script></body></html>

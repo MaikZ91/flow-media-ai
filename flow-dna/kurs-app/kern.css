@@ -1,0 +1,25 @@
+/* Kurs-App – gemeinsame Inhalts-Bausteine. Varianten setzen --bg, --card, --ink, --mut, --line, --acc */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.h{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.005em;line-height:.95}
+.cap{font:600 11px/1.2 Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.c p{margin:0 0 12px}.c p:last-child{margin-bottom:0}
+.c ul,.c ol{margin:0 0 12px;padding-left:22px}.c li{margin:0 0 7px}
+.c b{font-weight:600}.c a{color:var(--acc)}
+.c code{font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+.c figure{margin:12px 0}.c img{max-width:100%;border-radius:12px;display:block}.c figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+.c .satz{font:600 20px/1.35 Inter,sans-serif}
+.c .auf{font:600 18px/1.4 Inter,sans-serif}
+.kv{width:100%;aspect-ratio:16/10;background:#000;border-radius:16px;display:block}
+.pm{margin:10px 0 14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.pm code{display:block;white-space:pre-wrap;padding:14px;background:none;font-size:13px}
+.pm button{width:100%;padding:12px;border-top:1px solid var(--line);font:600 13px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.kq b{display:block;font-size:17px;margin-bottom:10px}
+.kq button{display:block;width:100%;text-align:left;padding:14px 16px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.kq button.ok{border-color:#2E9E5B;background:rgba(46,158,91,.14)}.kq button.no{border-color:#D64545;background:rgba(214,69,69,.12)}
+.kq .erg{margin-top:6px;color:var(--mut)}
+.ln{display:grid;gap:8px;margin-top:10px}.ln a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}
+.ln a span{display:block;font-size:13px;color:var(--mut)}
+.ki-label{font-size:11px;color:var(--mut)}

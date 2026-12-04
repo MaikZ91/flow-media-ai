@@ -1,0 +1,48 @@
+<!doctype html><html lang="de"><head><title>KI Basics · V3 Lernpfad</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0B0B0B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="kern.css">
+<style>
+:root{--bg:#0B0B0B;--card:#16171B;--ink:#fff;--mut:rgba(255,255,255,.6);--line:rgba(255,255,255,.13);--acc:#2F5BFF}
+.top{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:rgba(11,11,11,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .h{font-size:22px}.xp{display:flex;align-items:center;gap:8px;font:600 13px Montserrat}.xp i{display:block;width:90px;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.xp i b{display:block;height:100%;background:var(--acc)}
+.path{max-width:520px;margin:0 auto;padding:10px 0 80px}
+.ber{margin:34px 18px 18px;padding:16px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.ber .h{font-size:24px;margin-top:4px}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;margin:0 auto 26px;width:150px}
+.node button{width:76px;height:76px;border-radius:50%;background:var(--card);border:2px solid var(--line);font:700 26px Oswald;box-shadow:0 6px 0 rgba(255,255,255,.08)}
+.node.dn button{background:#fff;color:#000;border-color:#fff;box-shadow:0 6px 0 #9a9a9a}
+.node.cur button{background:var(--acc);border-color:var(--acc);box-shadow:0 6px 0 #1b3bbf;animation:pu 1.8s infinite}
+@keyframes pu{50%{transform:scale(1.07)}}
+.node span{margin-top:12px;text-align:center;font:600 13px/1.25 Inter;color:var(--mut)}.node.cur span{color:var(--ink)}
+.node.cur::before{content:"START";position:absolute;top:-30px;padding:5px 10px;border-radius:8px;background:#fff;color:#000;font:700 11px Montserrat;letter-spacing:.12em}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9;display:none}.scrim.on{display:block}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:10;max-height:92vh;overflow-y:auto;background:#121317;border-radius:26px 26px 0 0;border-top:1px solid var(--line);transform:translateY(102%);transition:transform .32s cubic-bezier(.2,.7,.2,1);padding:10px 18px calc(30px + env(safe-area-inset-bottom));max-width:680px;margin:0 auto}
+.sheet.on{transform:none}.grab{width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 16px}
+.sheet .h.t{font-size:36px;margin:6px 0 18px}
+.st{border-top:1px solid var(--line)}.st>button{display:flex;align-items:center;gap:14px;width:100%;padding:16px 2px;text-align:left}
+.st .ck{flex:0 0 28px;height:28px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;font-size:15px}
+.st.ok .ck{background:var(--acc);border-color:var(--acc)}.st .tt{flex:1}.st .tt b{display:block;font-weight:600}.st .tt small{color:var(--mut);font-size:12px}
+.st .bd{display:none;padding:0 0 18px}.st.open .bd{display:block}
+.go{display:block;width:100%;margin-top:14px;padding:15px;border-radius:16px;background:var(--acc);font:600 13px Montserrat;letter-spacing:.1em;text-transform:uppercase}
+</style></head><body>
+<header class="top"><div class="h">KI Basics</div><div class="xp" id="xp"></div></header>
+<main class="path" id="path"></main>
+<div class="scrim" id="scrim" data-close></div><section class="sheet" id="sheet"></section>
+<script src="../kurse.js"></script><script src="../kurse-auto.js"></script><script src="kern.js"></script>
+<script>
+let L=-1,open="";const X=[0,60,80,40,-40,-80,-60,0];
+function path(){const K=KA.kurs,n=KA.next(),d=KA.done().length;document.getElementById("xp").innerHTML=`${d}/${K.lektionen.length}<i><b style="width:${d/K.lektionen.length*100}%"></b></i>`;let g="";
+ document.getElementById("path").innerHTML=K.lektionen.map((l,i)=>{const b=KA.bereich(i),[a,z]=b.split(" · "),h=b!==g?(g=b,`<div class="ber"><div class="cap">${KA.esc(a)}</div><div class="h">${KA.esc(z||a)}</div></div>`):"";
+  return h+`<div class="node${KA.isDone(i)?" dn":i===n?" cur":""}" style="transform:translateX(${X[i%8]}px)"><button data-o="${i}">${KA.isDone(i)?"✓":KA.nr(i)}</button><span>${KA.esc(KA.titel(i))}</span></div>`}).join("")}
+function sheet(){const S=KA.steps(KA.lek(L),L),D=KA.stepsDone(L);if(open===null){const f=S.find(s=>!D.includes(s.id));open=f?f.id:""}
+ document.getElementById("sheet").innerHTML=`<div class="grab"></div><div class="cap">Lektion ${KA.nr(L)} · ${S.filter(s=>D.includes(s.id)).length}/${S.length} Schritte</div><h2 class="h t">${KA.esc(KA.titel(L))}</h2>
+ ${S.map(s=>`<div class="st${D.includes(s.id)?" ok":""}${s.id===open?" open":""}" id="s-${s.id}"><button data-f="${s.id}"><span class="ck">${D.includes(s.id)?"✓":""}</span><span class="tt"><b>${KA.esc(s.t)}</b><small>${KA.esc(s.kurz)}${s.min?" · "+s.min:""}${s.opt?" · optional":""}</small></span><span>${s.id===open?"−":"+"}</span></button><div class="bd c">${s.html}<button class="go" data-ok="${s.id}">${D.includes(s.id)?"✓ Erledigt":"Erledigt"}</button></div></div>`).join("")}`}
+function show(i){L=i;open=null;sheet();document.getElementById("sheet").classList.add("on");document.getElementById("scrim").classList.add("on");document.getElementById("sheet").scrollTop=0}
+function close(){document.querySelectorAll("video").forEach(v=>v.pause());document.getElementById("sheet").classList.remove("on");document.getElementById("scrim").classList.remove("on");path()}
+document.addEventListener("click",e=>{const o=e.target.closest("[data-o]");if(o)return show(+o.dataset.o);if(e.target.closest("[data-close]"))return close();
+ const f=e.target.closest("[data-f]");if(f){open=open===f.dataset.f?"":f.dataset.f;sheet();return}
+ const ok=e.target.closest("[data-ok]");if(ok){KA.setStep(L,ok.dataset.ok);const S=KA.steps(KA.lek(L),L),D=KA.stepsDone(L),n=S.find(s=>!D.includes(s.id)&&!s.opt);open=n?n.id:"";sheet();if(!n)setTimeout(close,500);else document.getElementById("s-"+n.id).scrollIntoView({behavior:"smooth",block:"start"})}});
+path();setTimeout(()=>{const c=document.querySelector(".node.cur");c&&c.scrollIntoView({block:"center"})},50);if(KA.start>=0)show(KA.start);
+</script></body></html>
