@@ -225,6 +225,52 @@ nav button.cbtn{gap:2px}nav button.cbtn img{width:50px;height:50px;border-radius
 .ws .bonus{margin-top:10px;font-size:13px;color:var(--ink);border-left:3px solid var(--blue);padding-left:8px}
 .legal{font-size:13px;color:var(--mute);margin:10px 0 0}.legal a{color:var(--ink)}
 .hd a{display:flex}
+/* Kurs-App im Story-Format (Maik, 04.12.2026): Kursseite mit Fortschrittsring, Lektion als Story, ein Schritt pro Bildschirm, Hell/Dunkel */
+.k6h{display:flex;gap:16px;align-items:center;border:2px solid #0B0B0B;background:#fff;padding:16px;margin:10px 0 8px}
+.k6h>.tx{flex:1;min-width:0}.k6h h2{margin:2px 0 0!important}
+.k6r{flex:0 0 84px;height:84px;border-radius:50%;background:conic-gradient(#2F5BFF calc(var(--p)*1turn),#E4E3DE 0);display:grid;place-items:center}
+.k6r::after{content:attr(data-t);width:66px;height:66px;border-radius:50%;background:#fff;display:grid;place-items:center;font:700 20px Oswald}
+.k6c{display:block;width:100%;text-align:left;margin:12px 0 18px;padding:20px;background:#0B0B0B;color:#fff;border:0;cursor:pointer}
+.k6c small{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;opacity:.65}.k6c b{display:block;font:700 28px/1 Oswald;text-transform:uppercase;margin:8px 0 14px}
+.k6c span{display:inline-block;padding:11px 18px;border-radius:99px;background:#2F5BFF;font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase}
+.k6g{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#6B6B66;margin:20px 0 4px}
+.k6l{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 2px;border:0;border-bottom:1px solid rgba(11,11,11,.12);background:none;color:inherit;font:500 15px/1.35 Inter;cursor:pointer}
+.k6l i{font:700 18px Oswald;font-style:normal;color:#6B6B66;width:28px}.k6l>span{flex:1}.k6l small{display:block;font:600 10px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:#2F5BFF}
+.k6l .rg{flex:0 0 26px;height:26px;border-radius:50%;background:conic-gradient(#2F5BFF calc(var(--p)*1turn),#E4E3DE 0);display:grid;place-items:center}
+.k6l .rg::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--paper,#F4F3EF)}.k6l .rg.ok{background:#2F5BFF}.k6l .rg.ok::after{content:"✓";background:none;color:#fff;font-size:13px;display:grid;place-items:center}
+.k6l .lk{flex:0 0 26px;text-align:center}
+/* Story */
+#kst{--bg:#F4F3EF;--card:#fff;--ink:#0B0B0B;--mut:rgba(11,11,11,.56);--line:rgba(11,11,11,.12);--acc:#2F5BFF;position:fixed;inset:0;z-index:55;background:var(--bg);color:var(--ink);display:none;flex-direction:column;font:400 16px/1.55 Inter,sans-serif}
+#kst[data-th=dark]{--bg:#050505;--card:#131418;--ink:#fff;--mut:rgba(255,255,255,.6);--line:rgba(255,255,255,.13);color-scheme:dark}
+#kst.on{display:flex}#kst button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#kst .sg{display:flex;gap:4px;padding:calc(10px + env(safe-area-inset-top)) 14px 8px}#kst .sg i{flex:1;height:3px;border-radius:2px;background:var(--line)}#kst .sg i.ok{background:var(--ink)}#kst .sg i.on{background:linear-gradient(90deg,var(--ink) 50%,var(--line) 50%)}
+#kst .hd{display:flex;align-items:center;gap:10px;padding:4px 14px 8px}#kst .hd .cp{flex:1;min-width:0;font:600 11px/1.3 Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+#kst .rb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line)!important;display:grid;place-items:center;font-size:17px!important}
+#kst .mr{flex:0 0 38px;height:38px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--p)*1turn),var(--line) 0);display:grid;place-items:center}
+#kst .mr::after{content:attr(data-t);width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font:700 11px Oswald}
+#kst .bd{flex:1;overflow-y:auto;padding:8px 20px 28px;width:100%;max-width:680px;margin:0 auto;-webkit-overflow-scrolling:touch}
+#kst .bd>div{animation:k6in .28s cubic-bezier(.2,.7,.2,1)}@keyframes k6in{from{opacity:0;transform:translateX(26px)}}
+#kst .bd .ca{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+#kst .bd h2{font:700 40px/.95 Oswald;text-transform:uppercase;margin:6px 0 18px;overflow-wrap:anywhere}
+#kst .c p{margin:0 0 12px}#kst .c ul,#kst .c ol{margin:0 0 12px;padding-left:22px}#kst .c li{margin:0 0 7px}#kst .c b{font-weight:600}#kst .c a{color:var(--acc)}
+#kst .c code{font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+#kst .c figure{margin:12px 0}#kst .c img{max-width:100%;border-radius:12px;display:block}#kst .c figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+#kst .c .st1{font:600 20px/1.35 Inter}#kst .c .au{font:600 18px/1.4 Inter}
+#kst video{width:100%;aspect-ratio:16/10;background:#000;border-radius:16px;display:block;margin-bottom:10px}
+#kst .vt{font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+#kst .pm{margin:10px 0 14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+#kst .pm code{display:block;white-space:pre-wrap;padding:14px;background:none;font-size:13px}
+#kst .pm button{width:100%;padding:12px;border-top:1px solid var(--line);font:600 13px Montserrat;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+#kst .kq button{display:block;width:100%;text-align:left;padding:14px 16px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+#kst .kq button.ok{border-color:#2E9E5B;background:rgba(46,158,91,.14)}#kst .kq button.no{border-color:#D64545;background:rgba(214,69,69,.12)}#kst .kq b{display:block;font-size:17px;margin-bottom:10px}
+#kst .ln{display:grid;gap:8px;margin-top:10px}#kst .ln a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}#kst .ln a span{display:block;font-size:13px;color:var(--mut)}
+#kst .gl{color:inherit;border-bottom:1px dotted var(--acc)!important;padding:0}
+#kst .ft{display:flex;gap:10px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);width:100%;max-width:680px;margin:0 auto}
+#kst .ft button{padding:16px;border-radius:99px;font:600 13px Montserrat!important;letter-spacing:.1em;text-transform:uppercase}
+#kst .ft .bk{border:1px solid var(--line)!important;width:60px}#kst .ft .fw{flex:1;background:var(--ink)!important;color:var(--bg)!important}
+#kst .fin{text-align:center;padding-top:30px}#kst .fin h2{font-size:64px}
+#kst .sh{display:inline-block;margin-top:14px;padding:10px 16px;border:1px solid var(--line)!important;border-radius:99px;font:600 12px Montserrat!important;letter-spacing:.08em;text-transform:uppercase}
+body.k6lock{overflow:hidden}
 </style></head><body>
 <div class="app">
   <header class="hd">
@@ -396,52 +442,81 @@ const kDone=id=>{try{return JSON.parse(localStorage.getItem("dna-kurs-done-"+id)
 // Lektion im neuen Aufbau (Kurse mit "satz"): In einem Satz → Mach jetzt → Mini-Check → Mehr (aufklappbar). Fachbegriffe antippbar.
 const kChk=id=>{try{return JSON.parse(localStorage.getItem("dna-kurs-check-"+id)||"{}")}catch(e){return{}}};
 function glo(h,G,used){if(!G)return h;Object.keys(G).sort((a,b)=>b.length-a.length).forEach(t=>{if(used[t])return;const re=new RegExp("(^|[^A-Za-zÄÖÜäöüß])("+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?:s|e|en|n)?)(?![A-Za-zÄÖÜäöüß])");let inB=false;h=h.split(/(<[^>]+>)/).map(seg=>{if(seg[0]==="<"){if(/^<(button|a|code)\b/.test(seg))inB=true;else if(/^<\/(button|a|code)>/.test(seg))inB=false;return seg}if(inB||used[t])return seg;return seg.replace(re,(m,a,w)=>{used[t]=1;return a+`<button type="button" class="gl" data-gl="${DNA.esc(t)}">${w}</button>`})}).join("")});return h}
-function lekNeu(k,l,i,dn){const G=k.glossar,U={},c=l.check,ans=kChk(k.id)[i],has=ans!==undefined;
- return `<div class="lb">${l.frei?`<button type="button" class="ksh" data-kshare="${i}">🔗 Link zu dieser Lektion teilen</button>`:""}
-  <div class="ks1"><small>In einem Satz</small><p>${glo(DNA.esc(l.satz),G,U)}</p></div>
-  ${l.aufgabe?`<div class="tk"><small>Mach jetzt</small>${DNA.esc(l.aufgabe)}</div>`:""}
-  ${c?`<div class="kq"><small>Mini-Check</small><b>${DNA.esc(c.f)}</b>${c.a.map((a,j)=>`<button type="button" data-kq="${i},${j}" class="${has?(j===c.r?"ok":j===ans?"no":""):""}">${has&&j===c.r?"✓ ":has&&j===ans?"✗ ":""}${DNA.esc(a)}</button>`).join("")}${has?`<p>${ans===c.r?"Richtig. ":"Nicht ganz. "}${DNA.esc(c.e)}</p>`:""}</div>`:""}
-  ${l.abschnitte?l.abschnitte.map(([t,h])=>`<div class="ab"${k.id==="ki-basics"&&i===7&&t==="Optional · Terminal für Fortgeschrittene"?' id="terminal"':""}><h4>${DNA.esc(t)}</h4>${h}</div>`).join(""):""}
-  <details class="km"${l.abschnitte?" open":""}><summary>Mehr: Prompt zum Kopieren, Erklärung, Punkte</summary>
-   ${l.prompt?`<div class="pm"><code>${DNA.esc(l.prompt)}</code><button type="button" data-kcopy="${i}">Kopieren</button></div>`:""}
-   ${l.text?`<p>${glo(l.text,G,U)}</p>`:""}
-   ${l.punkte?`<ul>${l.punkte.map(x=>`<li>${glo(x,G,U)}</li>`).join("")}</ul>`:""}
-   ${l.links?`<div class="ln">${l.links.map(([t,u,n])=>`<a href="${u}"${u[0]==="?"?"":` target="_blank" rel="noopener"`}><b>${DNA.esc(t)} ↗</b><span>${DNA.esc(n)}</span></a>`).join("")}</div>`:""}
-  </details>
-  <button type="button" class="dn ${dn?"ok":""}" data-kdone="${i}">${dn?"✓ Erledigt":"Als erledigt markieren"}</button></div>`}
 document.addEventListener("click",e=>{const q=e.target.closest("[data-kq]");if(q){const [i,j]=q.dataset.kq.split(",").map(Number);const A=kChk(kursId);A[i]=j;try{localStorage.setItem("dna-kurs-check-"+kursId,JSON.stringify(A))}catch(err){}const y=view.scrollTop;kurse();view.scrollTop=y;return}
  const g=e.target.closest("[data-gl]");let b=document.getElementById("glb");if(g){const k=K.kurse.find(x=>x.id===kursId);const d=k&&k.glossar&&k.glossar[g.dataset.gl];if(!d)return;if(!b){b=document.createElement("div");b.id="glb";document.body.appendChild(b)}b.innerHTML=`<small>Kurz erklärt</small><b>${DNA.esc(g.dataset.gl)}</b><p>${DNA.esc(d)}</p>`;b.classList.add("on");return}
  if(b)b.classList.remove("on")});
-function kursPlayer(k){const D=kDone(k.id),L=k.lektionen;const nD=D.length;const op=kOffen(k);
- const cur=kLek<0?{src:k.intro.video,poster:k.intro.poster,t:"Intro · "+k.intro.titel}:(()=>{const l=L[kLek];const v=l.videos&&l.videos[kVid];return v?{src:v[0],poster:v[1],t:`Lektion ${String(kLek+1).padStart(2,"0")} · ${v[2]}`}:null})();
- document.getElementById("meta").innerHTML=`<span>Kurs ${k.nr}</span><span>${nD} / ${L.length} erledigt</span>`;
+// Kurs-App im Story-Format (Maik, 04.12.2026): jede Lektion wird in Schritte zerlegt (Video → Das Wichtigste → Abschnitte → Beispiele → Prompt → Aufgabe → Mini-Check),
+// ein Schritt pro Bildschirm. Fortschritt je Schritt in "dna-kurs-steps-<kurs>", Lektion erledigt in "dna-kurs-done-<kurs>". Hell/Dunkel im Player ("dna-theme").
+const kSt=id=>{try{return JSON.parse(localStorage.getItem("dna-kurs-steps-"+id)||"{}")}catch(e){return{}}};
+const kNr=i=>String(i+1).padStart(2,"0");
+function kSteps(k,i){const E=DNA.esc,G=k.glossar,U={},S=[];
+ if(i<0){S.push({id:"video",kurz:"Intro",t:k.intro.titel,h:`<video controls playsinline preload="metadata" poster="${k.intro.poster}" src="${k.intro.video}"></video>${k.hinweis?`<p class="vt">${E(k.hinweis)}</p>`:""}`});
+  if(k.special)S.push({id:"special",kurz:k.special.label,t:k.special.titel,h:`<p>${E(k.special.text)}</p><ul>${k.special.punkte.map(x=>`<li>${E(x)}</li>`).join("")}</ul>`});return S}
+ const l=k.lektionen[i];
+ if(l.folgt)return[{id:"folgt",kurz:"Folgt",t:"Diese Lektion folgt bald",h:`${l.text?`<p>${l.text}</p>`:""}<p>Sobald sie fertig ist, findest du sie genau hier.</p>`}];
+ (l.videos||[]).forEach((v,j)=>S.push({id:"video"+(j||""),kurz:l.videos.length>1?`Video ${j+1}/${l.videos.length}`:"Video",t:l.videos.length>1?v[2]:"Schau das Video",h:`<video controls playsinline preload="metadata" poster="${v[1]}" src="${v[0]}"></video>`}));
+ const t1=l.satz?`<p class="st1">${glo(E(l.satz),G,U)}</p>`:"";
+ S.push({id:"satz",kurz:"Verstehen",t:"Das Wichtigste",h:t1+(l.text?`<p${l.satz?"":' class="st1"'}>${glo(l.text,G,U)}</p>`:"")+(l.punkte?`<${l.optional?"ol":"ul"}>${l.punkte.map(x=>`<li>${glo(x,G,U)}</li>`).join("")}</${l.optional?"ol":"ul"}>`:"")});
+ (l.abschnitte||[]).forEach(([t,h],j)=>S.push({id:"ab"+j,kurz:t.replace(/^(Optional|Aufgabe|Variante [AB]) · /,""),t,opt:/^Optional/.test(t),h}));
+ if(l.beispiele)S.push({id:"bsp",kurz:"Beispiele",t:"So sieht das Ergebnis aus",h:`<div class="ln">${l.beispiele.map(([t,u,n])=>`<a href="${u}" target="_blank" rel="noopener"><b>${E(t)} ↗</b><span>${E(n)}</span></a>`).join("")}</div>`});
+ if(l.prompt)S.push({id:"prompt",kurz:"Prompt",t:"Prompt kopieren",h:`<p>Kopier den Prompt und schick ihn deiner KI. Ersetze die Teile in eckigen Klammern.</p><div class="pm"><code>${E(l.prompt)}</code><button type="button" data-kcopy="ab">Kopieren</button></div>`});
+ if(l.aufgabe||l.links)S.push({id:"aufgabe",kurz:"Machen",t:l.aufgabe?"Deine Aufgabe":"Links & Werkzeuge",h:`${l.aufgabe?`<p class="au">${E(l.aufgabe)}</p>`:""}${l.links?`<div class="ln">${l.links.map(([t,u,n])=>`<a href="${u}"${u[0]==="?"?"":` target="_blank" rel="noopener"`}><b>${E(t)} ↗</b><span>${E(n)}</span></a>`).join("")}</div>`:""}`});
+ if(l.check){const c=l.check,ans=kChk(k.id)[i],has=ans!==undefined;S.push({id:"check",kurz:"Check",t:"Kurz prüfen",h:`<div class="kq"><b>${E(c.f)}</b>${c.a.map((a,j)=>`<button type="button" data-sq="${j}" class="${has?(j===c.r?"ok":j===ans?"no":""):""}">${has&&j===c.r?"✓ ":has&&j===ans?"✗ ":""}${E(a)}</button>`).join("")}${has?`<p>${ans===c.r?"Richtig. ":"Nicht ganz. "}${E(c.e)}</p>`:""}</div>`})}
+ return S}
+const kPct=(k,i)=>{if(kDone(k.id).includes(i))return 1;const S=kSteps(k,i).filter(s=>!s.opt),d=kSt(k.id)[i]||[];return S.filter(s=>d.includes(s.id)).length/S.length};
+function kSetStep(k,i,id){if(i<0)return;const A=kSt(k.id),s=(A[i]||[]).filter(x=>x!==id);s.push(id);A[i]=s;try{localStorage.setItem("dna-kurs-steps-"+k.id,JSON.stringify(A))}catch(e){}
+ if(kSteps(k,i).filter(x=>!x.opt).every(x=>s.includes(x.id))){const D=kDone(k.id);if(!D.includes(i)){D.push(i);try{localStorage.setItem("dna-kurs-done-"+k.id,JSON.stringify(D))}catch(e){}}}}
+const kTheme=()=>{try{return localStorage.getItem("dna-theme")==='"dark"'||localStorage.getItem("dna-theme")==="dark"?"dark":"light"}catch(e){return"light"}};
+let kS={k:null,i:-1,s:0,S:[]};
+function kLekAuf(k,i){const L=k.lektionen;return i<0||kOffen(k)||(L[i]&&L[i].frei)}
+function kStory(k,i,at){if(!kLekAuf(k,i)){kPrev=false;kurse();return}const S=kSteps(k,i),d=i<0?[]:(kSt(k.id)[i]||[]);let s=typeof at==="string"?S.findIndex(x=>x.id===at):S.findIndex(x=>!d.includes(x.id)&&!x.opt);if(s<0||kDone(k.id).includes(i)&&typeof at!=="string")s=0;
+ kS={k,i,s,S};let el=document.getElementById("kst");if(!el){el=document.createElement("section");el.id="kst";el.innerHTML=`<div class="sg"></div><div class="hd"><span class="mr"></span><div class="cp"></div><button type="button" class="rb" data-sth></button><button type="button" class="rb" data-sx aria-label="Schließen">×</button></div><div class="bd"></div><div class="ft"><button type="button" class="bk" data-sbk aria-label="Zurück">←</button><button type="button" class="fw" data-sfw>Weiter</button></div>`;document.body.appendChild(el);
+  let x0=null;const bd=el.querySelector(".bd");bd.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});bd.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)<70||e.target.closest("video,.pm,pre"))return;el.querySelector(dx<0?"[data-sfw]":"[data-sbk]").click()})}
+ el.dataset.th=kTheme();el.classList.add("on");document.body.classList.add("k6lock");kShow()}
+function kShow(){const {k,i,S,s}=kS,el=document.getElementById("kst"),E=DNA.esc,fin=s>=S.length,L=k.lektionen;
+ el.querySelectorAll("video").forEach(v=>v.pause());
+ el.querySelector(".sg").innerHTML=S.map((x,j)=>`<i class="${j<s?"ok":j===s?"on":""}"></i>`).join("");
+ const req=S.filter(x=>!x.opt),d=i<0?[]:(kSt(k.id)[i]||[]),dn=kDone(k.id).includes(i)?req.length:req.filter(x=>d.includes(x.id)).length,mr=el.querySelector(".mr");
+ mr.style.setProperty("--p",fin?1:i<0?s/S.length:dn/req.length);mr.dataset.t=fin?"✓":i<0?"00":dn+"/"+req.length;
+ el.querySelector(".cp").textContent=(i<0?"Intro":"Lektion "+kNr(i))+(fin?" · geschafft":` · ${s+1}/${S.length}`);
+ el.querySelector("[data-sth]").textContent=el.dataset.th==="dark"?"☀":"☾";
+ const nx=i+1<L.length?i+1:-2,nxOk=nx>=0&&kLekAuf(k,nx);
+ el.querySelector(".bd").innerHTML=fin?`<div class="fin"><div class="ca">${i<0?"Intro":"Lektion "+kNr(i)}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${E(i<0?k.intro.titel:k.module[i])}${i<0?"":" ist erledigt."}</p>${i>=0&&L[i].frei?`<button type="button" class="sh" data-kshare="${i}">🔗 Link zu dieser Lektion teilen</button>`:""}</div>`
+  :`<div><div class="ca">${E(S[s].kurz)}${S[s].opt?" · optional":""}</div><h2>${E(S[s].t)}</h2><div class="c">${S[s].h}</div></div>`;
+ el.querySelector(".bd").scrollTop=0;el.querySelector("[data-sbk]").style.visibility=s>0?"visible":"hidden";
+ el.querySelector("[data-sfw]").textContent=fin?(nxOk?`Weiter: Lektion ${kNr(nx)} →`:nx>=0?"Kurs freischalten":"Zur Kursübersicht"):s===S.length-1?(i<0?"Los geht's":"Lektion abschließen"):S[s].opt?"Überspringen":"Weiter"}
+function kClose(){const el=document.getElementById("kst");if(!el)return;el.querySelectorAll("video").forEach(v=>v.pause());el.classList.remove("on");document.body.classList.remove("k6lock");if(kursId)kurse()}
+document.addEventListener("click",e=>{const el=document.getElementById("kst");if(!el||!el.classList.contains("on"))return;
+ if(e.target.closest("[data-sx]"))return kClose();
+ if(e.target.closest("[data-sth]")){el.dataset.th=el.dataset.th==="dark"?"light":"dark";try{localStorage.setItem("dna-theme",JSON.stringify(el.dataset.th))}catch(err){}kShow();return}
+ if(e.target.closest("[data-sbk]")){if(kS.s>0){kS.s--;kShow()}return}
+ const q=e.target.closest("[data-sq]");if(q){const A=kChk(kS.k.id);A[kS.i]=+q.dataset.sq;try{localStorage.setItem("dna-kurs-check-"+kS.k.id,JSON.stringify(A))}catch(err){}const id=kS.S[kS.s].id;kS.S=kSteps(kS.k,kS.i);kS.s=kS.S.findIndex(x=>x.id===id);kShow();return}
+ if(e.target.closest("[data-sfw]")){const {k,i,S,s}=kS;if(s>=S.length){const nx=i+1<k.lektionen.length?i+1:-2;if(nx>=0&&kLekAuf(k,nx))kStory(k,nx);else{kClose();if(nx>=0){kPrev=false;kurse()}}return}
+  if(!S[s].opt)kSetStep(k,i,S[s].id);kS.s++;kShow()}});
+function kursPlayer(k){const D=kDone(k.id),L=k.lektionen,E=DNA.esc,op=kOffen(k);
+ const n=L.findIndex((l,i)=>!D.includes(i)&&!l.optional&&!l.bonus&&!l.folgt&&kLekAuf(k,i)),start=D.length===0&&n<=0?-1:n,w=k.titel.split(" "),last=w.pop();
+ document.getElementById("meta").innerHTML=`<span>Kurs ${k.nr}</span><span>${D.length} / ${L.length} erledigt</span>`;
  view.innerHTML=`<div class="kd kp"><button type="button" class="back" data-kurs="">← Alle Kurse</button>
-  <h2>${DNA.esc(k.titel)}</h2><p class="sub">${DNA.esc(k.untertitel)}</p><div class="meta">${DNA.esc(k.level)} · ${DNA.esc(k.dauer)} · ${L.length} Lektionen</div>
-  ${cur?`<video id="kvid" controls playsinline preload="metadata" poster="${cur.poster}" src="${cur.src}"></video><p class="now">▶ ${DNA.esc(cur.t)}</p>`:`<div class="cv" style="background-image:url(${DNA.esc(k.bild)})"><span>Folgt</span></div><p class="now">&nbsp;</p>`}
-  ${op?"":`<div class="kpv"><small>Kostenlose Lektion</small>Diese Lektion ist frei für alle. Die übrigen ${L.length-L.filter(l=>l.frei).length} Lektionen schaltest du mit dem Kurs-Code oder dem Komplettpaket frei.<br><button type="button" class="btnx o" style="color:#0B0B0B" data-kzu>Ganzen Kurs freischalten</button></div>`}
-  ${k.hinweis?`<p class="hz">${DNA.esc(k.hinweis)}</p>`:""}
-  ${k.special&&kLek<0?`<div class="ksp"><small>★ ${DNA.esc(k.special.label)}</small><b>${DNA.esc(k.special.titel)}</b><p>${DNA.esc(k.special.text)}</p><ul>${k.special.punkte.map(x=>`<li>${DNA.esc(x)}</li>`).join("")}</ul></div>`:""}
-  <ol><li class="${kLek<0?"on":""}"><button type="button" class="lh" data-klek="-1"><i>00</i><span>Intro: ${DNA.esc(k.intro.titel)}</span><em>▶</em></button></li>${L.map((l,i)=>{const on=i===kLek,dn=D.includes(i);if(!op&&!l.frei)return `${k.bereiche&&k.bereiche[i]?`<li class="kbh">${DNA.esc(k.bereiche[i])}</li>`:""}<li class="lz${l.live?" lv":""}"><button type="button" class="lh" data-kzu><i>${String(i+1).padStart(2,"0")}</i><span>${DNA.esc(k.module[i])}</span><em>🔒</em></button></li>`;
-   const st=l.live?(dn?"✓ Live":"● Live"):l.folgt?"Folgt":l.bonus?(dn?"✓ Bonus":"Bonus"):l.optional?(dn?"✓ Optional":"Optional"):dn?"✓":"▶";
-   return `${k.bereiche&&k.bereiche[i]?`<li class="kbh">${DNA.esc(k.bereiche[i])}</li>`:""}<li class="${on?"on":""}${l.live?" lv":""}"><button type="button" class="lh" data-klek="${i}"><i>${String(i+1).padStart(2,"0")}</i><span>${DNA.esc(k.module[i])}</span><em class="${dn?"ok":""}">${st}</em></button>
-   ${on&&l.satz?lekNeu(k,l,i,dn):on?`<div class="lb">${l.frei?`<button type="button" class="ksh" data-kshare="${i}">🔗 Link zu dieser Lektion teilen</button>`:""}${l.text?`<p>${l.text}</p>`:""}
-    ${l.abschnitte?l.abschnitte.map(([t,h])=>`<div class="ab"><h4>${DNA.esc(t)}</h4>${h}</div>`).join(""):""}
-    ${l.videos&&l.videos.length>1?`<div class="vs">${l.videos.map((v,j)=>`<button type="button" class="${j===kVid?"on":""}" data-kvid="${j}">▶ ${DNA.esc(v[2])}</button>`).join("")}</div>`:""}
-    ${l.prompt?`<div class="pm"><code>${DNA.esc(l.prompt)}</code><button type="button" data-kcopy="${i}">Kopieren</button></div>`:""}
-    ${l.punkte?`<${l.optional?"ol":"ul"}${l.optional?' class="opt" style="padding-left:30px"':""}>${l.punkte.map(x=>`<li>${x}</li>`).join("")}</${l.optional?"ol":"ul"}>`:""}
-    ${l.links?`<div class="ln">${l.links.map(([t,u,n])=>`<a href="${u}"${u[0]==="?"?"":` target="_blank" rel="noopener"`}><b>${DNA.esc(t)} ↗</b><span>${DNA.esc(n)}</span></a>`).join("")}</div>`:""}
-    ${l.beispiele?`<p class="sh">So sieht das Ergebnis aus</p><div class="ln">${l.beispiele.map(([t,u,n])=>`<a href="${u}" target="_blank" rel="noopener"><b>${DNA.esc(t)} ↗</b><span>${DNA.esc(n)}</span></a>`).join("")}</div>`:""}
-    ${l.aufgabe?`<div class="tk"><small>Deine Aufgabe</small>${DNA.esc(l.aufgabe)}</div>`:""}
-    ${l.folgt?"":`<button type="button" class="dn ${dn?"ok":""}" data-kdone="${i}">${dn?"✓ Erledigt":"Als erledigt markieren"}</button>`}</div>`:""}</li>`}).join("")}</ol>
+  <div class="k6h"><div class="k6r" style="--p:${D.length/L.length}" data-t="${D.length}/${L.length}"></div><div class="tx"><div class="meta" style="margin:0">Kurs ${k.nr} · ${E(k.level)}</div><h2>${E(w.join(" "))} <span style="color:#2F5BFF">${E(last)}</span></h2></div></div>
+  <p class="sub">${E(k.untertitel)}</p><div class="meta">${E(k.dauer)} · ${L.length} Lektionen</div>
+  ${op?"":`<div class="kpv"><small>Kostenlose Lektion</small>${L.filter(l=>l.frei).length} Lektion${L.filter(l=>l.frei).length>1?"en sind":" ist"} frei für alle. Die übrigen ${L.length-L.filter(l=>l.frei).length} schaltest du mit dem Kurs-Code oder dem Komplettpaket frei.<br><button type="button" class="btnx o" style="color:#0B0B0B" data-kzu>Ganzen Kurs freischalten</button></div>`}
+  ${n<0&&start!==-1?"":`<button type="button" class="k6c" data-ks="${start}"><small>${start<0?"Starte hier":"Weiter mit Lektion "+kNr(start)}</small><b>${E(start<0?"Intro: "+k.intro.titel:k.module[start])}</b><span>▶ ${start<0||kPct(k,start)===0?"Starten":"Fortsetzen"}</span></button>`}
+  <button type="button" class="k6l" data-ks="-1"><i>00</i><span>Intro: ${E(k.intro.titel)}</span><span class="lk">▶</span></button>
+  ${L.map((l,i)=>{const b=k.bereiche&&k.bereiche[i]?`<div class="k6g">${E(k.bereiche[i])}</div>`:"",tag=l.live?"Live":l.folgt?"Folgt":l.bonus?"Bonus":l.optional?"Optional":l.frei&&!op?"Frei":"";
+   if(!kLekAuf(k,i))return b+`<button type="button" class="k6l" data-kzu><i>${kNr(i)}</i><span>${E(k.module[i])}</span><span class="lk">🔒</span></button>`;
+   const p=kPct(k,i);return b+`<button type="button" class="k6l" data-ks="${i}"><i>${kNr(i)}</i><span>${tag?`<small>${tag}</small>`:""}${E(k.module[i])}</span><span class="rg${p>=1?" ok":""}" style="--p:${p}"></span></button>`}).join("")}
   ${k.vorlagen?`<h3>Vorlagen-Paket</h3><div class="ln"><a href="${k.vorlagen}" target="_blank" rel="noopener" download><b>⬇ Vorlagen-Paket (PDF)</b><span>Über mich · Foto-Liste · Branchen-Check · Pflichtseiten · alle Prompts</span></a></div>`:""}
-  ${k.spick?`<h3>Spickzettel</h3><div class="sp">${k.spick.map(([t,c])=>`<div><b>${DNA.esc(t)}</b><pre>${DNA.esc(c)}</pre></div>`).join("")}</div>`:""}
-  ${k.faq?`<h3>Häufige Stolpersteine</h3>${k.faq.map(([q,a])=>`<details><summary>${DNA.esc(q)}</summary><p>${a}</p></details>`).join("")}`:""}
-  ${k.showcase?`<h3>Gebaut mit dem Kurs</h3>${k.showcase.length?`<div class="ln">${k.showcase.map(([t,u,n])=>`<a href="${u}" target="_blank" rel="noopener"><b>${DNA.esc(t)} ↗</b><span>${DNA.esc(n)}</span></a>`).join("")}</div>`:""}<div class="tk"><small>Deine Seite hier?</small>Fertig gebaut? Schick mir den Link – mit deinem OK zeige ich sie hier als Beispiel.</div><a class="btnx o" style="color:#0B0B0B;margin-top:6px" href="${DNA.wa(`Hi Maik, meine Seite aus dem Kurs „${k.titel}“ ist fertig – du darfst sie gern im Showcase zeigen: `)}" target="_blank" rel="noopener">Meine Seite einreichen</a>`:""}
-  ${DNA.fbBox("kurs",k.id,kLek<0?"Intro":"Lektion "+String(kLek+1).padStart(2,"0")+" · "+k.module[kLek],"Kommentar zum Kurs")}
-  ${k.ende?(()=>{const req=L.map((l,i)=>l.optional||l.bonus?-1:i).filter(i=>i>=0);const fertig=req.every(i=>D.includes(i));const t=k.ende.titel.split(" ");const last=t.pop();
-   return `<div class="end"><span class="tag">${fertig?"✓ Kurs abgeschlossen":"Am Ende des Kurses"}</span><h4>${DNA.esc(t.join(" "))} <span>${DNA.esc(last)}</span></h4><p>${DNA.esc(k.ende.text)}</p>
+  ${k.spick?`<h3>Spickzettel</h3><div class="sp">${k.spick.map(([t,c])=>`<div><b>${E(t)}</b><pre>${E(c)}</pre></div>`).join("")}</div>`:""}
+  ${k.faq?`<h3>Häufige Stolpersteine</h3>${k.faq.map(([q,a])=>`<details><summary>${E(q)}</summary><p>${a}</p></details>`).join("")}`:""}
+  ${k.showcase?`<h3>Gebaut mit dem Kurs</h3>${k.showcase.length?`<div class="ln">${k.showcase.map(([t,u,n])=>`<a href="${u}" target="_blank" rel="noopener"><b>${E(t)} ↗</b><span>${E(n)}</span></a>`).join("")}</div>`:""}<div class="tk"><small>Deine Seite hier?</small>Fertig gebaut? Schick mir den Link – mit deinem OK zeige ich sie hier als Beispiel.</div><a class="btnx o" style="color:#0B0B0B;margin-top:6px" href="${DNA.wa(`Hi Maik, meine Seite aus dem Kurs „${k.titel}“ ist fertig – du darfst sie gern im Showcase zeigen: `)}" target="_blank" rel="noopener">Meine Seite einreichen</a>`:""}
+  ${DNA.fbBox("kurs",k.id,"","Kommentar zum Kurs")}
+  ${k.ende?(()=>{const req=L.map((l,i)=>l.optional||l.bonus?-1:i).filter(i=>i>=0);const fertig=req.every(i=>D.includes(i));const t=k.ende.titel.split(" ");const la=t.pop();
+   return `<div class="end"><span class="tag">${fertig?"✓ Kurs abgeschlossen":"Am Ende des Kurses"}</span><h4>${E(t.join(" "))} <span>${E(la)}</span></h4><p>${E(k.ende.text)}</p>
    ${A.supportGruppe?`<a class="btnx b" href="${A.supportGruppe}" target="_blank" rel="noopener">Tech-Support-Gruppe</a>`:""}
-   <a class="btnx o" style="color:#0B0B0B" href="${DNA.wa(`Hi Maik, ich habe den Kurs „${k.titel}“ ${fertig?"abgeschlossen":"gemacht"} und hätte gern meinen Website-Check. Hier ist meine Seite: `)}" target="_blank" rel="noopener">Website-Check anfragen</a></div>`})():""}</div>`}
+   <a class="btnx o" style="color:#0B0B0B" href="${DNA.wa(`Hi Maik, ich habe den Kurs „${k.titel}“ ${fertig?"abgeschlossen":"gemacht"} und hätte gern meinen Website-Check. Hier ist meine Seite: `)}" target="_blank" rel="noopener">Website-Check anfragen</a></div>`})():""}</div>`;
+ if(kLek!==-1||kAuto){const i=kLek,a=kAuto;kLek=-1;kAuto=null;kStory(k,i,a||undefined)}}
+let kAuto=null;
+document.addEventListener("click",e=>{const ks=e.target.closest("[data-ks]");if(ks&&kursId){const k=K.kurse.find(x=>x.id===kursId);k&&kStory(k,+ks.dataset.ks)}});
 function kurse(){const M=kVorgemerkt();
  if(kursId){const k=K.kurse.find(x=>x.id===kursId);if(k&&k.lektionen&&(kOffen(k)||kPrev)){kursPlayer(k);return}if(k){const lk=k.status==="live";document.getElementById("meta").innerHTML=`<span>Kurs ${k.nr}</span><span>${lk?"Mit Kurs-Code":"Coming soon"}</span>`;
   view.innerHTML=`<div class="kd"><button type="button" class="back" data-kurs="">← Alle Kurse</button><div class="cv" style="background-image:url(${DNA.esc(k.bild)})"><span>${lk?"Fertig · mit Code":"Coming soon"}</span></div>
@@ -528,5 +603,5 @@ function helix(t){let a="",b="",r="";for(let x=0;x<=84;x+=3){const p=x/11+t/700,
  if(!matchMedia("(prefers-reduced-motion: reduce)").matches)requestAnimationFrame(helix)}
 requestAnimationFrame(helix);
 view.addEventListener("scroll",()=>{if(tab==="list")document.getElementById("ctl").classList.toggle("min",view.scrollTop>40)});
-cartCount();{const sq=new URLSearchParams(location.search).get("skill");if(sq&&DNA.skills&&DNA.skills.some(x=>x.id===sq))setTimeout(()=>DNA.openDetail(sq),400)}{const q0=new URLSearchParams(location.search),kq=q0.get("kurs");if(kq&&K.kurse.some(x=>x.id===kq)){kursId=kq;const kk=K.kurse.find(x=>x.id===kq),n=+q0.get("lektion")-1;if(kk.lektionen&&kk.lektionen[n]){kLek=n;kPrev=!!kk.lektionen[n].frei;setTimeout(()=>{const terminal=location.hash==="#terminal"&&document.getElementById("terminal");const o=terminal||document.querySelector(".kp li.on");o&&o.scrollIntoView()},300)}}}{const t0=new URLSearchParams(location.search).get("kurs")?"kurse":new URLSearchParams(location.search).get("tab");if(["angebote","news","community","kurse","coach","more"].includes(t0)){goTab(t0);if(t0==="community"&&location.hash==="#kal")setTimeout(()=>{const k=document.getElementById("kal");k&&k.scrollIntoView()},50)}else render()}
+cartCount();{const sq=new URLSearchParams(location.search).get("skill");if(sq&&DNA.skills&&DNA.skills.some(x=>x.id===sq))setTimeout(()=>DNA.openDetail(sq),400)}{const q0=new URLSearchParams(location.search),kq=q0.get("kurs");if(kq&&K.kurse.some(x=>x.id===kq)){kursId=kq;const kk=K.kurse.find(x=>x.id===kq),n=+q0.get("lektion")-1;if(kk.lektionen&&kk.lektionen[n]){kLek=n;kPrev=!!kk.lektionen[n].frei;if(location.hash==="#terminal")kAuto=(kSteps(kk,n).find(x=>/Terminal/.test(x.t))||{}).id||null}}}{const t0=new URLSearchParams(location.search).get("kurs")?"kurse":new URLSearchParams(location.search).get("tab");if(["angebote","news","community","kurse","coach","more"].includes(t0)){goTab(t0);if(t0==="community"&&location.hash==="#kal")setTimeout(()=>{const k=document.getElementById("kal");k&&k.scrollIntoView()},50)}else render()}
 </script></body></html>
