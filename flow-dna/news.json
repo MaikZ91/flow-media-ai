@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T04:27+00:00",
+ "stand": "2026-12-04T14:58+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,227 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Bill Gates warnt vor einer Welle von Cyberangriffen, wie sie die Welt noch nicht gesehen hat",
+   "s": "Bill Gates hält KI-gestützte Angriffe auf Banken, Krankenhäuser und kritische Infrastruktur für unvermeidlich, bevor KI-Code den unsicheren menschlichen Code in fünf bis sechs Jahren ablöse. In einem offenen Brief …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/bill-gates-warnt-vor-einer-welle-von-cyberangriffen-wie-sie-die-welt-noch-nicht-gesehen-hat/",
+   "d": "2026-12-04T14:36:53+00:00",
+   "lang": "de",
+   "tags": [
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 11.9
+  },
+  {
+   "t": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
+   "s": "Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T14:22:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Meta / Llama"
+   ],
+   "n": 1,
+   "r": 11.9
+  },
+  {
+   "t": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
+   "s": "Wer sensible Daten oder eigenen Quellcode nicht an Cloud-Anbieter in den USA oder China schicken will, kann KI-Modelle auch auf eigener Hardware laufen lassen.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T14:00:00+00:00",
+   "lang": "de",
+   "tags": [
+    "DeepSeek & China"
+   ],
+   "n": 1,
+   "r": 11.8
+  },
+  {
+   "t": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
+   "s": "Das experimentelle Web-Tool Pillowfort, das Anfang Dezember vorgestellt wurde, macht aus wenigen Sätzen lauffähige Spiele. EU-Nutzer sind vorerst außen vor.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T13:01:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini",
+    "Mistral & Europa"
+   ],
+   "n": 1,
+   "r": 17.7
+  },
+  {
+   "t": "Google gibt Websites neue Frist: Wer Verschlüsselung nicht umstellt, wird im Browser blockiert",
+   "s": "Google Chrome will ab März 2027 Zertifizierungsstellen mit ECDSA-P-256-Schlüsseln das Vertrauen entziehen und so den Umstieg auf Post-Quanten-Kryptografie erzwingen. Websites ohne quantensichere Zertifikate bekommen …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/",
+   "d": "2026-12-04T11:58:26+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini"
+   ],
+   "n": 1,
+   "r": 13.5
+  },
+  {
+   "t": "KI findet 5.000 Lücken in Fritzbox: So wichtig ist jetzt dein Update",
+   "s": "Eine KI hat die Firmware der beliebten Fritzbox-Router unter die Lupe genommen und dabei 5.000 potenzielle Lücken entdeckt. Ein Teil soll mit dem jüngsten Update behoben worden sein. Das Stopfen der restlichen Lücken …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/fritzbox-sicherheitsluecken-ki-update-1776660",
+   "d": "2026-12-04T11:55:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
+  {
+   "t": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
+   "s": "Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T11:54:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Apple",
+    "KI-Agenten",
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 19.5
+  },
+  {
+   "t": "Meta schließt nicht gekennzeichnete KI-Inhalte auf Instagram von Empfehlungen aus",
+   "s": "Meta schließt nicht gekennzeichnete, fotorealistische KI-Inhalte auf Instagram künftig von den Empfehlungen aus und weitet die Kennzeichnungspflicht auf KI-generierte Bilder aus. Bei wiederholten Verstößen wird das …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/meta-schliesst-nicht-gekennzeichnete-ki-inhalte-auf-instagram-von-empfehlungen-aus/",
+   "d": "2026-12-04T11:35:54+00:00",
+   "lang": "de",
+   "tags": [
+    "Meta / Llama",
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 13.4
+  },
+  {
+   "t": "Keine Angst vor dem Scheitern: Warum Chefs mit KI experimentieren sollten",
+   "s": "Viele Führungskräfte verordnen ihren Unternehmen eine KI-Kur. Wer sich aber traut, selbst mit den Tools zu experimentieren und seine Ergebnisse zu teilen, wirkt dabei viel glaubwürdiger, weiß unser Kolumnist.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/keine-angst-vor-dem-scheitern-warum-chefs-mit-ki-experimentieren-sollten-1774343",
+   "d": "2026-12-04T11:07:25+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.4
+  },
+  {
+   "t": "Unveröffentlichte Forschung von Anthropic und OpenAI löste NSA-Warnung zur Verschlüsselung aus",
+   "s": "Unveröffentlichte Forschungsergebnisse von OpenAI und Anthropic haben laut Financial Times die jüngsten Verschlüsselungswarnungen von US-Behörden ausgelöst – KI könnte bestehende Kryptografie-Standards früher als …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/unveroeffentlichte-forschung-von-anthropic-und-openai-loeste-nsa-warnung-zur-verschluesselung-aus/",
+   "d": "2026-12-04T11:00:36+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic"
+   ],
+   "n": 3,
+   "r": 39.3
+  },
+  {
+   "t": "Vor möglichem Börsengang: OpenAI liegt laut Bericht fast 20 Prozent unter der eigenen Umsatzprognose",
+   "s": "OpenAI verfehlt seine interne Umsatzprognose um fast 20 Prozent – der hochgerechnete Jahresumsatz stagniert bei 50 Milliarden US-Dollar, vor allem wegen des schwachen Starts von GPT-6.2. Gleichzeitig hat Konkurrent …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/vor-moeglichem-boersengang-openai-liegt-laut-bericht-fast-20-prozent-unter-der-eigenen-umsatzprognose/",
+   "d": "2026-12-04T10:52:35+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "KI-Blase & Geld"
+   ],
+   "n": 2,
+   "r": 25.3
+  },
+  {
+   "t": "OpenAI wächst offenbar deutlich langsamer als erwartet",
+   "s": "OpenAIs Umsatzwachstum hat sich einem Bericht zufolge deutlich verlangsamt. Zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T10:09:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.2
+  },
+  {
+   "t": "Alibaba veröffentlicht offenes Modell Qwen4-35B-A3B für längere Agenten-Aufgaben",
+   "s": "Qwen veröffentlicht mit Qwen4-35B-A3B ein offenes Sprachmodell mit Bildverarbeitung, das die Architektur des Flaggschiffs Qwen4-Max nutzt – bei nur 3 von 35 Milliarden aktiven Parametern. Laut Artificial Analysis ist es …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/alibaba-veroeffentlicht-offenes-modell-qwen4-35b-a3b-fuer-laengere-agenten-aufgaben/",
+   "d": "2026-12-04T09:16:36+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten",
+    "KI-Blase & Geld"
+   ],
+   "n": 1,
+   "r": 13.1
+  },
+  {
+   "t": "Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte",
+   "s": "Unser Autor wollte seine Bestzeit im Halbmarathon verbessern und griff dafür auf einen von Claude generierten Trainingsplan und die Daten von Strava zurück. Wie",
+   "q": "t3n",
+   "l": "https://t3n.de/news/claude-trainingsplan-halbmarathon-bestzeit-1776722",
+   "d": "2026-12-04T08:00:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 12.8
+  },
+  {
+   "t": "Bankenverband warnt: KI macht Online-Betrüger schneller und gefährlicher",
+   "s": "Mehr als ein Drittel der Befragten hatte in den vergangenen ein bis zwei Jahren mit Online-Betrug zu tun. Der Bankenverband warnt vor einer neuen Dynamik durch KI – was das für Verbraucher bedeutet.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/bankenverband-warnt-ki-macht-online-betrueger-schneller-und-gefaehrlicher-1776903",
+   "d": "2026-12-04T07:30:11+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.8
+  },
+  {
+   "t": "Bankenverband warnt: KI macht Betrüger schneller",
+   "s": "Laut einer Umfrage des Bundesverbands deutscher Banken war mehr als ein Drittel der Deutschen schon mit Online-Betrug konfrontiert. KI beschleunige Angriffe.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Bankenverband-warnt-KI-macht-Betrueger-schneller-11548782.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T05:54:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.5
+  },
+  {
+   "t": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
+   "s": "Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T05:52:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic"
+   ],
+   "n": 3,
+   "r": 38.5
+  },
   {
    "t": "Ex-Mitarbeiter wirft Anthropic vor, OpenAI als Feindbild zu brauchen",
    "s": "Ex-Anthropic-Teamleiter Shaya Zarkesh wirft seinem früheren Arbeitgeber vor, OpenAI als Feindbild zu nutzen, um das eigene Entwicklungstempo zu rechtfertigen und dabei eigene Sicherheitsversprechen aufzuweichen. In …",
@@ -20,7 +241,7 @@
     "Jobs & Arbeit"
    ],
    "n": 3,
-   "r": 40.7
+   "r": 38.9
   },
   {
    "t": "OpenAI warnt: KI-Modelle erkennen zunehmend, wenn sie getestet werden",
@@ -33,7 +254,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 10.8
   },
   {
    "t": "Google veröffentlicht MedGemma 2 als offenes KI-Modell für das Gesundheitswesen",
@@ -47,7 +268,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 14.3
+   "r": 12.6
   },
   {
    "t": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
@@ -58,7 +279,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.2
+   "r": 4.4
   },
   {
    "t": "Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden",
@@ -71,7 +292,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 10.0
+   "r": 8.2
   },
   {
    "t": "Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment",
@@ -82,7 +303,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.9
+   "r": 4.2
   },
   {
    "t": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
@@ -96,7 +317,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 13.7
+   "r": 12.0
   },
   {
    "t": "\"Post-KI-Standards\" dringend nötig: Warum NSA, BSI und Big Tech plötzlich bei der Verschlüsselung Tempo machen",
@@ -110,21 +331,8 @@
     "Google Gemini",
     "Apple"
    ],
-   "n": 3,
-   "r": 41.7
-  },
-  {
-   "t": "Mistral stellt Physik-KI \"Crashtral\" für schnellere Crashtests vor",
-   "s": "Mistral AI überträgt die Transformer-Architektur auf Fahrzeugphysik: Das neue Modell \"Crashtral\" berechnet Verformungen bei Frontalaufprallen in Sekunden statt Stunden. Trainiert auf über 40.000 Simulationen, zeigt es …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/mistral-stellt-physik-ki-crashtral-fuer-schnellere-crashtests-vor/",
-   "d": "2026-12-03T14:00:08+00:00",
-   "lang": "de",
-   "tags": [
-    "Mistral & Europa"
-   ],
-   "n": 1,
-   "r": 9.6
+   "n": 2,
+   "r": 29.9
   },
   {
    "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -137,22 +345,8 @@
     "OpenAI",
     "KI-Blase & Geld"
    ],
-   "n": 1,
-   "r": 13.6
-  },
-  {
-   "t": "Führende KI-Modelle werden immer schwerer überwachbar",
-   "s": "Laut einem neuen Bericht von UK AISI werden führende KI-Modelle immer schwerer überwachbar. OpenAIs GPT-6 Astra löst komplexe Mathematikaufgaben ganz ohne sichtbaren Rechenweg, und Anthropics Claude Mythos 5.2 vermutet …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/fuehrende-ki-modelle-werden-immer-schwerer-ueberwachbar/",
-   "d": "2026-12-03T12:50:24+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 3,
-   "r": 37.4
+   "n": 2,
+   "r": 21.8
   },
   {
    "t": "How we measure alignment",
@@ -163,24 +357,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 5.3
-  },
-  {
-   "t": "Nach Schutzmaßnahmen bei Anthropic und OpenAI: Googles Gemini 4 wird zum Ziel chinesischer Destillationsversuche",
-   "s": "Chinesische KI-Entwickler nehmen verstärkt Googles Gemini 4 Carbon und Gemini 4 Neon per Destillation ins Visier, nachdem Anthropic und OpenAI den Schutz bei Claude und GPT-6 Astra verschärft haben. Der Nutzen bleibt …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/nach-schutzmassnahmen-bei-anthropic-und-openai-googles-gemini-4-wird-zum-ziel-chinesischer-destillationsversuche/",
-   "d": "2026-12-03T11:49:52+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic",
-    "Google Gemini",
-    "DeepSeek & China",
-    "Coding mit KI"
-   ],
-   "n": 3,
-   "r": 51.2
+   "r": 3.5
   },
   {
    "t": "Fritz: KI liefert 5000 Funde in FritzOS",
@@ -191,93 +368,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.2
-  },
-  {
-   "t": "Siri AI: Apple plant offenbar (sehr) strenge Limits für Nichtzahler",
-   "s": "Im Code von iOS 27 Beta 3 finden sich Informationen, wie viele Token Nutzer ohne und mit Bezahlung verbraten dürfen. Die Grenzen sind offenbar eng.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Siri-AI-Apple-plant-offenbar-sehr-strenge-Limits-fuer-Nichtzahler-11546937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T10:35:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Apple",
-    "Coding mit KI"
-   ],
-   "n": 1,
-   "r": 13.0
-  },
-  {
-   "t": "Haufe X360: Warum KI im ERP eine Architekturfrage ist und kein Chatbot-Feature",
-   "s": "KI im ERP soll mehr können, als Fragen beantworten. Am Beispiel des Cloud-ERP-Systems Haufe X360 zeigt sich, weshalb Datenzugriff, klare Berechtigungen und kontrollierte Prozesse wichtiger sind als ein leistungsfähiger …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/aufe-x360-ki-im-erp-1776290",
-   "d": "2026-12-03T10:30:48+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.0
-  },
-  {
-   "t": "Sicherheitsanalyse: KI findet 5.000 potenzielle Lücken in der Fritzbox",
-   "s": "Eine KI hat die Firmware der beliebten Fritzbox-Router unter die Lupe genommen und dabei 5.000 potenzielle Lücken entdeckt. Ein Teil soll mit dem jüngsten Update behoben worden sein. Das Stopfen der restlichen Lücken …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-luecken-fritzbox-1776660",
-   "d": "2026-12-03T09:30:55+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.8
-  },
-  {
-   "t": "NSA, CISA und ONCD warnen vor KI-Risiken für aktuelle Verschlüsselungssysteme",
-   "s": "NSA, CISA und ONCD warnen vor Risiken für aktuelle Verschlüsselungssysteme durch KI-Modelle, die laut US-Firmen extrem komplexe kryptografische Mathematik lösen können. Eine akute Gefahr sehen die Behörden nicht, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/nsa-cisa-und-oncd-warnen-vor-ki-risiken-fuer-aktuelle-verschluesselungssysteme/",
-   "d": "2026-12-03T08:30:43+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.7
-  },
-  {
-   "t": "Custom Instructions: So bringst du ChatGPT und Claude bei, wie du arbeitest",
-   "s": "Mit Custom Instructions legst du einmal fest, wie die KI mit dir arbeiten soll. Im Podcast t3n MeisterPrompter erfährst du, wie du sie einrichtest und wo ihre Grenzen liegen.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/custom-instructions-chatgpt-claude-gemini-beibringen-wie-du-arbeitest-1776457",
-   "d": "2026-12-03T08:30:43+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic",
-    "Jobs & Arbeit"
-   ],
-   "n": 3,
-   "r": 38.7
-  },
-  {
-   "t": "Kampf gegen KI-Songflut: So wehren sich Spotify und Co.",
-   "s": "KI-Songs fluten Spotify und Deezer. Die Streamingdienste versuchen, gegenzusteuern. Aber wie gut können sie künstlich generierte Musik erkennen?",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Kampf-gegen-KI-Songflut-So-wehren-sich-Spotify-und-Co-11547133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T08:02:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.6
-  },
-  {
-   "t": "„Jagged intelligence” erklärt: Warum ChatGPT nie fehlerfrei sein wird – und was wir daraus lernen müssen",
-   "s": "KI-Systeme sind in vielen Bereichen leistungsfähig, scheitern aber in anderen völlig unerwartet. KI-Experte Holger Hoos erklärt, warum wir mit „jagged intellige",
-   "q": "t3n",
-   "l": "https://t3n.de/news/jagged-intelligence-erklaert-warum-chatgpt-nie-fehlerfrei-sein-wird-und-was-wir-daraus-lernen-muessen-1776607",
-   "d": "2026-12-03T08:00:18+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 10.6
+   "r": 3.4
   },
   {
    "t": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -288,59 +379,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 4.6
-  },
-  {
-   "t": "KI-Songs fluten Spotify und Deezer: Kann die Musikbranche die Welle noch stoppen?",
-   "s": "KI-Songs fluten Spotify und Deezer. Die Streamingdienste versuchen, gegenzusteuern. Aber wie gut können sie künstlich generierte Musik erkennen? Und lässt sich die Welle überhaupt noch aufhalten?",
-   "q": "t3n",
-   "l": "https://t3n.de/news/musik-streaming-ki-songs-spotify-deezer-1776641",
-   "d": "2026-12-03T07:00:31+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.4
-  },
-  {
-   "t": "#heiseshow: KI knackt Verschlüsselung, ePA-Kritik, Agenten im Betriebssystem",
-   "s": "In der #heiseshow: KI knackt Post-Quantenverschlüsselung auf dem Papier, der Ex-Datenschutzbeauftragte kritisiert die ePA und Signal schützt vor KI-Screenshots.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/heiseshow-KI-knackt-Verschluesselung-ePA-Kritik-Agenten-im-Betriebssystem-11546719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T05:11:00+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten",
-    "Regulierung & AI Act"
-   ],
-   "n": 1,
-   "r": 12.1
-  },
-  {
-   "t": "Google verkürzt Reaktionszeit der KI-Sprachausgabe deutlich mit Gemini 4 Live",
-   "s": "Die neuen Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate sollen nicht nur schneller antworten, sondern auch natürlichere Sprachausgabe bieten.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T04:02:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 2,
-   "r": 19.9
-  },
-  {
-   "t": "Proaktive und persönliche KI-Agenten: OpenAI bringt Dots nach Deutschland",
-   "s": "Nach dem Start in den USA bringt OpenAI seine Dots genannten KI-Agenten auch nach Deutschland. Zunächst ist ihr Einsatz auf Nutzer:innen ab 18 Jahren beschränkt, die über ein ChatGPT-Plus- oder -Pro-Abo verfügen.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-agenten-openai-dots-deutschland-1776630",
-   "d": "2026-12-02T20:38:40+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 32.7
+   "r": 2.8
   },
   {
    "t": "The demand for frontier intelligence",
@@ -353,7 +392,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 6.8
   },
   {
    "t": "How Leave a Nest’s CIO caught an outdated slide with his dot",
@@ -364,89 +403,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 2.6
-  },
-  {
-   "t": "Google bringt mit Gemini 4 Live und Gemini 4 Live Translate neue Echtzeit-Audio-Modelle",
-   "s": "Google startet mit Gemini 4 Live und Gemini 4 Live Translate zwei neue Echtzeit-Audiomodelle. Gemini 4 Live soll mit 0,39 Sekunden Reaktionszeit dreimal schneller antworten als der Vorgänger und sich proaktiv melden, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/",
-   "d": "2026-12-02T19:09:05+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 2,
-   "r": 18.4
-  },
-  {
-   "t": "Riemann-Beweis: KI löst wohl eines der größten Rätsel der Mathematik – doch wer bekommt die Million?",
-   "s": "Das Clay Mathematics Institute prüft, ob für die Lösung der Riemannschen Vermutung überhaupt Anspruch auf das Preisgeld von einer Million Dollar besteht. Anthropics Claude war maßgeblich am Beweis beteiligt. …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/riemann-beweis-ki-loest-wohl-eines-der-groessten-raetsel-der-mathematik-doch-wer-bekommt-die-million/",
-   "d": "2026-12-02T17:41:15+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 8.2
-  },
-  {
-   "t": "ChatGPT: Persönliche KI-Agenten starten in Deutschland",
-   "s": "OpenAI bringt seine persönlichen KI-Agenten nach Europa. Anders als ChatGPT sollen sie längerfristig Aufgaben verfolgen und proaktiv handeln.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-02T14:57:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Mistral & Europa",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 35.7
-  },
-  {
-   "t": "Warum Bild-KI an Mode bisher scheiterte – und was dieses Modell aus Deutschland besser machen soll",
-   "s": "Im Online-Modehandel scheitern gängige Bildgeneratoren regelmäßig an feinen Webmustern, Nähten und kleinen Markenlogos. Ein neues KI-Modell von Black Forest Labs und Graswald AI soll das Problem jetzt beheben.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/black-forest-labs-textur-1-ki-modefotos-1776565",
-   "d": "2026-12-02T14:00:28+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 3.6
-  },
-  {
-   "t": "KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips",
-   "s": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/KI-Update-kompakt-Kryptografie-Kanada-Siri-AI-europaeische-KI-Chips-11544608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-02T14:00:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Apple",
-    "Nvidia & Chips"
-   ],
-   "n": 1,
-   "r": 9.6
-  },
-  {
-   "t": "OpenAI vs. Apple: Gegenklage eingereicht, Vorwürfe gegen Apple-Mitarbeiter",
-   "s": "Apple zufolge hat OpenAI Mitarbeiter abgeworben, von denen einige Geheiminfos mitgenommen haben sollen. Doch angeblich lief das auch umgekehrt, so OpenAI.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/OpenAI-vs-Apple-Gegenklage-eingereicht-Vorwuerfe-gegen-Apple-Mitarbeiter-11544534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-02T12:59:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Apple"
-   ],
-   "n": 3,
-   "r": 31.4
+   "r": 0.8
   },
   {
    "t": "Joint statement on transition to post-quantum cryptography",
@@ -462,8 +419,8 @@
     "Microsoft Copilot",
     "Apple"
    ],
-   "n": 4,
-   "r": 56.6
+   "n": 3,
+   "r": 46.0
   },
   {
    "t": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -475,8 +432,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 16.0
+   "n": 1,
+   "r": 6.0
   },
   {
    "t": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -489,8 +446,8 @@
     "OpenAI",
     "Coding mit KI"
    ],
-   "n": 2,
-   "r": 20.0
+   "n": 1,
+   "r": 10.0
   },
   {
    "t": "Momentic builds software tests that adapt as products change",
@@ -503,8 +460,8 @@
     "OpenAI",
     "KI-Agenten"
    ],
-   "n": 3,
-   "r": 30.0
+   "n": 1,
+   "r": 10.0
   },
   {
    "t": "Bringing dots to more people in ChatGPT",
@@ -516,8 +473,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 16.0
+   "n": 1,
+   "r": 6.0
   },
   {
    "t": "OpenAI and AWS expand partnership at re:Invent",
@@ -531,6 +488,20 @@
    ],
    "n": 1,
    "r": 6.0
+  },
+  {
+   "t": "Netomi unlocks the agentic web for the enterprise",
+   "s": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "q": "OpenAI",
+   "l": "https://openai.com/business/customer-stories/netomi-2026",
+   "d": "2026-11-30T08:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI",
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 10.0
   }
  ],
  "kanaele": [
@@ -545,56 +516,76 @@
  ],
  "videos": [
   {
-   "id": "Rfe_6ItDEiI",
-   "t": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+   "id": "YN35lf3ndhY",
+   "t": "Jensen Huang ist ZURÜCK: Nvidia holt seinen Chef nach dem Spionage-Skandal zurück!",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-04T10:15:09+00:00",
+   "lang": "de",
+   "tags": [
+    "Nvidia & Chips"
+   ],
+   "n": 1,
+   "r": 11.2
+  },
+  {
+   "id": "la8wDFOcAbM",
+   "t": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
    "q": "OpenAI",
-   "d": "2026-12-04T03:46:51+00:00",
+   "d": "2026-12-04T07:00:38+00:00",
    "lang": "en",
    "tags": [
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.9
+   "r": 12.7
   },
   {
-   "id": "1Wg2EFB9hvs",
-   "t": "Built-in delegation with Decisions",
+   "id": "Y0TCFh57s2A",
+   "t": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
    "q": "OpenAI",
-   "d": "2026-12-04T02:50:36+00:00",
+   "d": "2026-12-04T07:00:26+00:00",
    "lang": "en",
-   "tags": [],
+   "tags": [
+    "OpenAI"
+   ],
    "n": 1,
-   "r": 7.7
+   "r": 12.7
   },
   {
-   "id": "KaJxrRVUeDE",
-   "t": "Built-in delegation with Responses",
+   "id": "7WAElql7uJM",
+   "t": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
    "q": "OpenAI",
-   "d": "2026-12-04T02:50:36+00:00",
+   "d": "2026-12-04T07:00:15+00:00",
    "lang": "en",
-   "tags": [],
+   "tags": [
+    "OpenAI"
+   ],
    "n": 1,
-   "r": 7.7
+   "r": 12.7
   },
   {
-   "id": "Sxn7LP2ijrg",
-   "t": "Evaluating GPT-Live",
+   "id": "rjs6HzIq_xc",
+   "t": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
    "q": "OpenAI",
-   "d": "2026-12-04T02:50:36+00:00",
+   "d": "2026-12-04T07:00:12+00:00",
    "lang": "en",
-   "tags": [],
+   "tags": [
+    "OpenAI"
+   ],
    "n": 1,
-   "r": 7.7
+   "r": 12.7
   },
   {
-   "id": "_ilyEipQSSA",
-   "t": "Client delegation",
+   "id": "tivikEpFTIY",
+   "t": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
    "q": "OpenAI",
-   "d": "2026-12-04T02:50:36+00:00",
+   "d": "2026-12-04T07:00:10+00:00",
    "lang": "en",
-   "tags": [],
+   "tags": [
+    "OpenAI"
+   ],
    "n": 1,
-   "r": 7.7
+   "r": 12.7
   },
   {
    "id": "XIuZWuY_MB0",
@@ -606,7 +597,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.3
+   "r": 6.5
   },
   {
    "id": "Hbi1jcRsUXg",
@@ -618,7 +609,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 10.0
+   "r": 8.2
   },
   {
    "id": "wBvmv8VeeXI",
@@ -630,7 +621,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 9.0
+   "r": 7.2
   },
   {
    "id": "rQktQuQajV0",
@@ -642,7 +633,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 20.9
+   "r": 19.2
   },
   {
    "id": "FuJ3VSXser8",
@@ -654,7 +645,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 6.0
+   "r": 4.2
   },
   {
    "id": "Kquq6Cu25dM",
@@ -664,7 +655,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.0
+   "r": 0.0
   },
   {
    "id": "qDpU-JsDfz4",
@@ -676,7 +667,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 6.9
+   "r": 6.0
   },
   {
    "id": "OMJP67YRNXc",
@@ -721,16 +712,6 @@
    ],
    "n": 1,
    "r": 2.0
-  },
-  {
-   "id": "rWVpGPxQ8Xc",
-   "t": "„Zuse und von Neumann waren wie HUND und KATZE!“ Streit um den 1. Computer (Prof. Klaus Mainzer)",
-   "q": "Everlast AI Clips",
-   "d": "2026-11-29T10:15:13+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "id": "2uRGY2YyPKM",
@@ -1005,28 +986,18 @@
  ],
  "themen": [
   {
-   "name": "OpenAI",
-   "meldungen": 19,
-   "quellen": 4
-  },
-  {
    "name": "Claude / Anthropic",
-   "meldungen": 7,
-   "quellen": 4
+   "meldungen": 6,
+   "quellen": 5
   },
   {
    "name": "Google Gemini",
-   "meldungen": 7,
+   "meldungen": 6,
    "quellen": 4
   },
   {
-   "name": "KI-Agenten",
-   "meldungen": 5,
-   "quellen": 3
-  },
-  {
-   "name": "Apple",
-   "meldungen": 5,
+   "name": "OpenAI",
+   "meldungen": 20,
    "quellen": 3
   },
   {
@@ -1035,12 +1006,22 @@
    "quellen": 3
   },
   {
-   "name": "Jobs & Arbeit",
+   "name": "KI-Agenten",
+   "meldungen": 4,
+   "quellen": 3
+  },
+  {
+   "name": "Apple",
    "meldungen": 3,
    "quellen": 3
   },
   {
    "name": "KI-Blase & Geld",
+   "meldungen": 4,
+   "quellen": 2
+  },
+  {
+   "name": "Meta / Llama",
    "meldungen": 2,
    "quellen": 2
   }
@@ -1050,10 +1031,10 @@
    "name": "SpaceX",
    "sym": "SPCX",
    "info": "Raumfahrt · KI-Rechenzentren",
-   "preis": 138.74,
+   "preis": 133.6,
    "cur": "USD",
-   "d1": -0.81,
-   "m1": 2.1,
+   "d1": -3.7,
+   "m1": -1.7,
    "spark": [
     135.92,
     123.62,
@@ -1075,18 +1056,19 @@
     137.92,
     137.5,
     139.87,
-    138.74
+    138.74,
+    133.6
    ],
-   "t": "2026-12-03T21:00+00:00"
+   "t": "2026-12-04T14:57+00:00"
   },
   {
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 60.45,
+   "preis": 58.45,
    "cur": "HKD",
-   "d1": -4.05,
-   "m1": -5.0,
+   "d1": -7.22,
+   "m1": -8.2,
    "spark": [
     66.95,
     64.5,
@@ -1109,18 +1091,18 @@
     64.1,
     64.5,
     63.0,
-    60.45
+    58.45
    ],
-   "t": "2026-12-04T03:59+00:00"
+   "t": "2026-12-04T08:08+00:00"
   },
   {
    "name": "Tesla",
    "sym": "TSLA",
    "info": "Optimus-Roboter · KI",
-   "preis": 424.76,
+   "preis": 414.49,
    "cur": "USD",
-   "d1": 0.04,
-   "m1": 10.3,
+   "d1": -2.42,
+   "m1": 7.6,
    "spark": [
     385.19,
     343.69,
@@ -1142,18 +1124,19 @@
     413.73,
     424.46,
     424.59,
-    424.76
+    424.76,
+    414.48
    ],
-   "t": "2026-12-03T21:00+00:00"
+   "t": "2026-12-04T14:57+00:00"
   },
   {
    "name": "Nvidia",
    "sym": "NVDA",
    "info": "KI-Chips",
-   "preis": 150.57,
+   "preis": 140.49,
    "cur": "USD",
-   "d1": -0.76,
-   "m1": -24.8,
+   "d1": -6.7,
+   "m1": -29.8,
    "spark": [
     200.13,
     181.6,
@@ -1175,18 +1158,19 @@
     152.55,
     156.67,
     151.72,
-    150.57
+    150.57,
+    140.49
    ],
-   "t": "2026-12-03T21:00+00:00"
+   "t": "2026-12-04T14:58+00:00"
   },
   {
    "name": "Alphabet",
    "sym": "GOOGL",
    "info": "Google · Gemini",
-   "preis": 291.71,
+   "preis": 289.5,
    "cur": "USD",
-   "d1": 0.03,
-   "m1": 1.0,
+   "d1": -0.76,
+   "m1": 0.2,
    "spark": [
     288.93,
     282.57,
@@ -1208,18 +1192,19 @@
     295.16,
     299.98,
     291.63,
-    291.71
+    291.71,
+    289.5
    ],
-   "t": "2026-12-03T21:00+00:00"
+   "t": "2026-12-04T14:58+00:00"
   },
   {
    "name": "Microsoft",
    "sym": "MSFT",
    "info": "Copilot · OpenAI-Partner",
-   "preis": 467.11,
+   "preis": 456.79,
    "cur": "USD",
-   "d1": -1.98,
-   "m1": -16.0,
+   "d1": -2.21,
+   "m1": -17.8,
    "spark": [
     555.8,
     535.93,
@@ -1241,9 +1226,10 @@
     487.2,
     475.46,
     476.54,
-    467.11
+    467.11,
+    456.79
    ],
-   "t": "2026-12-03T21:00+00:00"
+   "t": "2026-12-04T14:58+00:00"
   },
   {
    "name": "Anthropic",
