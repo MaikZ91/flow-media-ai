@@ -189,6 +189,17 @@ span.enl { display: inline-block; color: #fff; border-radius: 4px; padding: 0 5p
 .crm-form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 12px 12px } .crm-form label { display: grid; gap: 4px; font-size: 12px; font-weight: 600; color: var(--muted) } .crm-form .w, .crm-form fieldset, .crm-form .crm-act, .crm-form .crm-umf { grid-column: 1 / -1 }
 .crm-form input, .crm-form select, .crm-form textarea { font: inherit; font-size: 14px; color: var(--text, inherit); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card) } .crm-form textarea { min-height: 110px }
 .crm-q { border: 1px solid var(--line); border-radius: 8px; display: flex; flex-wrap: wrap; gap: 8px 14px; padding: 8px 10px } .crm-q legend { font-size: 12px; font-weight: 600; color: var(--muted) } .crm-q .chk { display: flex; align-items: center; gap: 6px; font-weight: 400; color: inherit }
+.igw { margin: 0 0 16px; padding: 18px; border-radius: 18px; border: 2px solid #e1306c; background: linear-gradient(135deg, rgba(131,58,180,.08), rgba(253,29,29,.05) 55%, rgba(252,176,69,.08)) }
+.igw .k { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #e1306c }
+.igw h3 { margin: 6px 0 2px; font-size: 22px }
+.igw .sub { display: block; margin-bottom: 12px }
+.igw pre { white-space: pre-wrap; font: inherit; font-size: 14px; line-height: 1.45; margin: 0 0 14px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.6); border: 1px solid rgba(0,0,0,.08); max-height: 220px; overflow: auto }
+.igw .big { display: block; width: 100%; padding: 16px; border: 0; border-radius: 14px; background: #e1306c; color: #fff; font: inherit; font-size: 18px; font-weight: 700; cursor: pointer }
+.igw .row2 { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap }
+.igw .row2 > * { flex: 1; text-align: center }
+.igw.leer { border-color: rgba(0,0,0,.15); text-align: center }
+details.igl > summary { cursor: pointer; list-style: none }
+details.igl > summary::-webkit-details-marker { display: none }
 .igl { flex: none; margin: 0 0 22px; border: 1px solid rgba(225,48,108,.35); border-radius: 16px; overflow: hidden }
 .igl h3 { margin: 0; padding: 12px 16px; font-size: 15px; display: flex; gap: 10px; align-items: center; background: linear-gradient(135deg, rgba(131,58,180,.12), rgba(253,29,29,.08) 55%, rgba(252,176,69,.1)) }
 .igl h3 span { font-weight: 400; opacity: .7 }
@@ -1654,7 +1665,7 @@ function umfDetail(r) {
 const igHandle = c => { const m = String(c.kontakt || "").match(/instagram\.com\/([A-Za-z0-9_.]+)/i) || String(c.kontakt || "").match(/(?:^|\s)@([A-Za-z0-9_.]{2,})/); return m ? m[1].replace(/\.$/, "") : "" };
 const igDm = c => { const n = String(c.notes || ""), i = n.search(/DM-Entwurf[^\n]*:\n/); return i < 0 ? "" : n.slice(n.indexOf("\n", i) + 1).trim() };
 function copyText(t) {
-  const a = document.createElement("textarea"); a.value = t; a.setAttribute("readonly", ""); a.style.position = "fixed"; a.style.opacity = "0"; document.body.appendChild(a); a.select();
+  const a = document.createElement("textarea"); a.value = t; a.setAttribute("readonly", ""); a.style.position = "fixed"; a.style.opacity = "0"; document.body.appendChild(a); a.select(); a.setSelectionRange(0, t.length);
   let ok = false; try { ok = document.execCommand("copy") } catch {} a.remove();
   if (!ok && navigator.clipboard) { navigator.clipboard.writeText(t).catch(() => {}); ok = true }
   return ok;
@@ -1683,13 +1694,26 @@ function crmCard(c, full = false) {
 let igJump = false;
 function markSent(c) { const day = new Date().toLocaleDateString("de-DE"); saveCrm({ ...c, dmAm: day, next: "Antwort abwarten (DM am " + day + " geschickt)", notes: (c.notes || "") + "\n\nDM per Instagram geschickt am " + day + "." }) }
 // Back from Instagram: bring the next open lead into view
-document.addEventListener("visibilitychange", () => { if (!document.hidden && igJump && view === "crm") setTimeout(() => { const n = document.getElementById("ig-next"); if (n) n.scrollIntoView({ behavior: "smooth", block: "center" }); igJump = false }, 400) });
+document.addEventListener("visibilitychange", () => { if (!document.hidden && igJump && view === "crm") setTimeout(() => { const n = document.querySelector(".igw"); if (n) n.scrollIntoView({ behavior: "smooth", block: "start" }); igJump = false }, 400) });
+// One lead at a time: copy the message, open the Instagram chat, mark sent, show the next one
+const igSkip = new Set();
+const tsOf = v => typeof v === "number" ? v : Date.parse(v) || 0;
+const igLeads = () => crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead").sort((a, b) => (a.dmAm ? 1 : 0) - (b.dmAm ? 1 : 0) || tsOf(b.createdAt) - tsOf(a.createdAt));
+function igWork() {
+  const L = igLeads(); if (!L.length) return "";
+  const open = L.filter(c => !c.dmAm), c = open.find(x => !igSkip.has(x.id)) || open[0];
+  if (!c) return `<div class="igw leer"><h3>Alle Leads angeschrieben 🎉</h3><span class="sub">${L.length} DMs geschickt</span></div>`;
+  return `<div class="igw"><span class="k">Lead abarbeiten · noch ${open.length} offen</span><h3>${esc(c.name)}</h3><span class="sub">@${esc(igHandle(c))} · ${esc(c.kurz || "")}</span>
+    <pre>${esc(igDm(c))}</pre>
+    <button type="button" class="big" data-crm-dm="${c.id}">✉ Kopieren &amp; Instagram öffnen</button>
+    <div class="row2"><a class="mini" href="https://www.instagram.com/${encodeURIComponent(igHandle(c))}/" target="_blank" rel="noopener">Profil ansehen</a><button type="button" class="mini" data-ig-skip="${c.id}">Überspringen</button><button type="button" class="mini" data-crm-open="${c.id}">Text bearbeiten</button></div></div>`;
+}
 function igList() {
-  const L = crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead").sort((a, b) => (a.dmAm ? 1 : 0) - (b.dmAm ? 1 : 0) || (b.createdAt || 0) - (a.createdAt || 0));
+  const L = igLeads();
   if (!L.length) return "";
   const offen = L.filter(c => !c.dmAm).length, nextId = (L.find(c => !c.dmAm) || {}).id;
-  return `<div class="igl"><h3>Instagram-Leads <span>${offen} offen · ${L.length - offen} geschickt</span></h3><ul>${L.map(c => { const h = igHandle(c);
-    return `<li class="${c.dmAm ? "done" : ""}${c.id === nextId ? " next" : ""}" ${c.id === nextId ? 'id="ig-next"' : ""}>${c.id === nextId ? '<span class="nx">Als Nächstes</span>' : ""}<span class="who"><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></span><span class="st ${c.dmAm ? "s" : ""}">${c.dmAm ? "geschickt " + esc(String(c.dmAm).slice(0, 6)) : "offen"}</span><button type="button" class="go" data-crm-dm="${c.id}">DM</button>${readOnly ? "" : `<button type="button" class="ok ${c.dmAm ? "on" : ""}" data-crm-sent="${c.id}" title="Als gesendet markieren">✓</button>`}</li>` }).join("")}</ul></div>`;
+  return `<details class="igl"><summary><h3>Alle Instagram-Leads <span>${offen} offen · ${L.length - offen} geschickt · aufklappen</span></h3></summary><ul>${L.map(c => { const h = igHandle(c);
+    return `<li class="${c.dmAm ? "done" : ""}${c.id === nextId ? " next" : ""}" ${c.id === nextId ? 'id="ig-next"' : ""}>${c.id === nextId ? '<span class="nx">Als Nächstes</span>' : ""}<span class="who"><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></span><span class="st ${c.dmAm ? "s" : ""}">${c.dmAm ? "geschickt " + esc(String(c.dmAm).slice(0, 6)) : "offen"}</span><button type="button" class="go" data-crm-dm="${c.id}">DM</button>${readOnly ? "" : `<button type="button" class="ok ${c.dmAm ? "on" : ""}" data-crm-sent="${c.id}" title="Als gesendet markieren">✓</button>`}</li>` }).join("")}</ul></details>`;
 }
 function renderCrm() {
   const list = crm.slice().sort((a, b) => (a.name || "").localeCompare(b.name || "", "de"));
@@ -1703,6 +1727,7 @@ function renderCrm() {
   const umfBody = !WEB ? `<div class="note">Die Umfrage-Antworten gibt es in der Web-Version deines Boards.</div>` : umf.error ? `<div class="note">${esc(umf.error)} <button type="button" class="mini" data-umf-reload>Erneut laden</button></div>` : umf.loading && !umf.loaded ? `<p class="sub">Lade Antworten …</p>` : ans || `<p class="sub">Noch keine Antworten.</p>`;
   return `<section class="panel stats crm">
     <div class="cal-head"><h2 style="margin:0">Kontakte</h2><span class="sub">${crm.length} Kontakte · ${umf.rows.length} Umfrage-Antworten</span>${readOnly ? "" : `<button type="button" class="mini" data-crm-new>+ Kontakt</button>`}<a class="mini" href="https://maikz91.github.io/flow-media-ai/flow-dna/umfrage/" target="_blank" rel="noopener">Umfrage öffnen</a></div>
+    ${igWork()}
     ${igList()}
     <div class="crm-cols">${cols}</div>
     ${crmUi.open && crm.find(c => c.id === crmUi.open) ? `<div class="crm-edit">${crmCard(crm.find(c => c.id === crmUi.open), true)}</div>` : ""}
@@ -1721,7 +1746,8 @@ document.addEventListener("click", e => {
     const ok = copyText(igDm(c)); window.open("https://ig.me/m/" + encodeURIComponent(igHandle(c)), "_blank", "noopener");
     // Send mode: tapping DM marks the lead as sent right away; the next open lead gets highlighted. ✓ undoes it.
     if (!readOnly && !c.dmAm) { markSent(c); igJump = true }
-    toast(ok ? "Kopiert & als gesendet markiert – im Chat einfügen und senden" : "Kopieren ging nicht – Text bitte markieren"); return }
+    toast(ok ? "Text kopiert – in Instagram einfügen und senden. Der nächste Lead wartet schon." : "Kopieren ging nicht – Text bitte markieren"); return }
+  const sk = t.closest("[data-ig-skip]"); if (sk) { igSkip.add(sk.dataset.igSkip); render(); return }
   const sb = t.closest("[data-crm-sent]"); if (sb) { const c = crm.find(x => x.id === sb.dataset.crmSent); if (!c) return;
     if (c.dmAm) { saveCrm({ ...c, dmAm: null, next: "DM schicken (Entwurf in den Notizen)" }); return }
     markSent(c); toast("Als gesendet markiert"); return }
