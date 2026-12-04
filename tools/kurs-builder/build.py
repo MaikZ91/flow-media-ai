@@ -36,6 +36,7 @@ def video(kid, nr, vid, crumb, scenes, force=False):
     sig = hashlib.sha1(json.dumps([crumb, scenes], ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     sigf = os.path.join(CACHE, f"{kid}-{vid}.sig")
     if not force and os.path.exists(mp4) and os.path.exists(sigf) and open(sigf).read() == sig: return
+    if not force and os.path.exists(os.path.join(out, vid + ".avatar")): return  # hand-made avatar video (avatar_mix.py), keep it
     t, sc, aud = 0.0, [], []
     for s in scenes:
         f, d = tts(sprech(s["say"])); dur = round(max(3.0, d + 0.75), 2)

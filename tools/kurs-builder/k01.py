@@ -256,4 +256,4 @@ assert len(NEU) == len(KURS["lektionen"])
 for _l, _n in zip(KURS["lektionen"], NEU): _l.update(_n)
 KURS["intro"]["scenes"].insert(1, INTRO_LISA)
 KURS["glossar"] = GLOSSAR
-KURS["hinweis"] = "Animierte Videos mit KI-Stimme (gekennzeichnet). Lisa und ihre Physio-Praxis sind ein frei erfundenes Beispiel. Jede Lektion endet mit einer Aufgabe."
+KURS["hinweis"] = "Animierte Videos mit KI-Stimme, das Intro mit Maiks KI-Avatar und seiner Stimme (gekennzeichnet). Lisa und ihre Physio-Praxis sind ein frei erfundenes Beispiel. Jede Lektion endet mit einer Aufgabe."
