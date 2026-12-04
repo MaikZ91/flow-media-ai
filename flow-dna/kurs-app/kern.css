@@ -23,3 +23,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .ln{display:grid;gap:8px;margin-top:10px}.ln a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}
 .ln a span{display:block;font-size:13px;color:var(--mut)}
 .ki-label{font-size:11px;color:var(--mut)}
+:root{--acc:#2F5BFF}
+/* Hell / Dunkel – Schalter in jeder Variante (Maik, 04.12.2026). Gilt über alle Varianten (localStorage "dna-theme"). */
+html[data-theme=dark]{--bg:#050505;--card:#131418;--ink:#fff;--mut:rgba(255,255,255,.6);--line:rgba(255,255,255,.13);--bar:rgba(5,5,5,.9);--inv:#000;color-scheme:dark}
+html[data-theme=light]{--bg:#F4F3EF;--card:#fff;--ink:#0B0B0B;--mut:rgba(11,11,11,.56);--line:rgba(11,11,11,.12);--bar:rgba(244,243,239,.92);--inv:#fff;color-scheme:light}
+body{transition:background .25s,color .25s}
+.thm{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:17px;line-height:1}

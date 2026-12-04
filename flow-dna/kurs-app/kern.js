@@ -29,7 +29,12 @@
   }
   const done = () => ls("dna-kurs-done-" + KURS.id, []);
   const stepDone = () => ls("dna-kurs-steps-" + KURS.id, {});
+  // Hell/Dunkel: gespeicherte Wahl, sonst der Standard der Variante (<html data-default="dark|light">)
+  const root = document.documentElement;
+  const theme = () => root.dataset.theme;
+  root.dataset.theme = ls("dna-theme", null) || root.dataset.default || "dark";
   const KA = window.KA = {
+    theme, themeBtn: () => `<button type="button" class="thm" data-thm aria-label="Hell oder dunkel">${theme() === "dark" ? "☀" : "☾"}</button>`,
     kurs: KURS, esc, nr, fix, steps,
     lek: i => KURS.lektionen[i], titel: i => KURS.module[i],
     bereich: i => { let b = ""; Object.keys(KURS.bereiche || {}).forEach(k => { if (+k <= i) b = KURS.bereiche[k] }); return b },
@@ -46,6 +51,7 @@
     const cp = e.target.closest("[data-copy],[data-kcopy]");
     if (cp) { const t = cp.previousElementSibling.textContent; const ok = () => { cp.textContent = "✓ Kopiert"; setTimeout(() => cp.textContent = "Kopieren", 1500) };
       (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(ok, () => { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); ok() }); return }
+    if (e.target.closest("[data-thm]")) { root.dataset.theme = theme() === "dark" ? "light" : "dark"; lsSet("dna-theme", theme()); document.querySelectorAll("[data-thm]").forEach(b => b.textContent = theme() === "dark" ? "☀" : "☾"); const m = document.querySelector('meta[name=theme-color]'); m && (m.content = theme() === "dark" ? "#050505" : "#F4F3EF"); return }
     const q = e.target.closest("[data-kq]");
     if (q) { const box = q.closest(".kq"), i = +box.dataset.ki; const A = ls("dna-kurs-check-" + KURS.id, {}); A[i] = +q.dataset.kq; lsSet("dna-kurs-check-" + KURS.id, A); box.outerHTML = checkHtml(KURS.lektionen[i], i); KA.onCheck && KA.onCheck(i) }
   });

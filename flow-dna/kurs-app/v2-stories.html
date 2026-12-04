@@ -1,15 +1,14 @@
-<!doctype html><html lang="de"><head><title>KI Basics · V2 Stories</title>
+<!doctype html><html lang="de" data-default="light"><head><title>KI Basics · V2 Stories</title>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#F4F3EF">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="kern.css">
 <style>
-:root{--bg:#F4F3EF;--card:#fff;--ink:#0B0B0B;--mut:rgba(11,11,11,.55);--line:rgba(11,11,11,.12);--acc:#2F5BFF}
-#home{padding:22px 18px 40px;max-width:640px;margin:0 auto}
+#home{padding:22px 18px 40px;max-width:640px;margin:0 auto}.hrow{display:flex;justify-content:space-between;align-items:center}
 #home .h.big{font-size:54px;margin:8px 0 6px}#home .h.big em{font-style:normal;color:var(--acc)}
-.cont{display:block;width:100%;text-align:left;margin:22px 0 26px;padding:22px;border-radius:26px;background:#0B0B0B;color:#fff}
+.cont{display:block;width:100%;text-align:left;margin:22px 0 26px;padding:22px;border-radius:26px;background:var(--ink);color:var(--bg)}
 .cont small{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;opacity:.6}.cont b{display:block;font:700 30px/1 Oswald;text-transform:uppercase;margin:8px 0 14px}
-.cont span{display:inline-block;padding:11px 18px;border-radius:99px;background:var(--acc);font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase}
+.cont span{display:inline-block;padding:11px 18px;border-radius:99px;background:var(--acc);color:#fff;font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase}
 .grp{margin:22px 0 8px}
 .row{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:12px 4px;border-bottom:1px solid var(--line)}
 .row i{font:700 18px Oswald;color:var(--mut);width:28px;font-style:normal}.row span{flex:1;font-weight:500}
@@ -22,7 +21,7 @@
 .body .h{font-size:42px;margin:6px 0 18px}
 .foot{display:flex;gap:10px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg);max-width:640px;width:100%;margin:0 auto}
 .foot button{padding:16px;border-radius:99px;font:600 13px Montserrat;letter-spacing:.1em;text-transform:uppercase}
-.foot .bk{border:1px solid var(--line);width:60px}.foot .fw{flex:1;background:var(--ink);color:#fff}
+.foot .bk{border:1px solid var(--line);width:60px}.foot .fw{flex:1;background:var(--ink);color:var(--bg)}
 .slide{animation:in .28s cubic-bezier(.2,.7,.2,1)}@keyframes in{from{opacity:0;transform:translateX(30px)}}
 .fin{text-align:center;padding-top:40px}.fin .h{font-size:64px}
 </style></head><body>
@@ -33,7 +32,7 @@
 <script>
 let L=-1,s=0,S=[];
 function home(){const n=KA.next(),K=KA.kurs;let g="";
- document.getElementById("home").innerHTML=`<div class="cap">Kurs ${K.nr} · ${KA.done().length} / ${K.lektionen.length} erledigt</div><h1 class="h big">KI <em>Basics.</em></h1><p style="color:var(--mut)">${KA.esc(K.untertitel)}</p>
+ document.getElementById("home").innerHTML=`<div class="hrow"><div class="cap">Kurs ${K.nr} · ${KA.done().length} / ${K.lektionen.length} erledigt</div>${KA.themeBtn()}</div><h1 class="h big">KI <em>Basics.</em></h1><p style="color:var(--mut)">${KA.esc(K.untertitel)}</p>
  <button class="cont" data-o="${n}"><small>Weiter mit Lektion ${KA.nr(n)}</small><b>${KA.esc(KA.titel(n))}</b><span>▶ Starten</span></button>
  ${K.lektionen.map((l,i)=>{const b=KA.bereich(i),h=b!==g?(g=b,`<div class="cap grp">${KA.esc(b)}</div>`):"";const p=KA.pct(i);return h+`<button class="row" data-o="${i}"><i>${KA.nr(i)}</i><span>${KA.esc(KA.titel(i))}</span><span class="ring${p>=1?" ok":""}" style="--p:${p}"></span></button>`}).join("")}`}
 function open(i){L=i;S=KA.steps(KA.lek(i),i);const D=KA.stepsDone(i);s=Math.max(0,S.findIndex(x=>!D.includes(x.id)));if(KA.isDone(i))s=0;document.getElementById("st").classList.add("on");show()}

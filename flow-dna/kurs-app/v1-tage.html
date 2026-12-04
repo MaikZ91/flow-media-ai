@@ -1,39 +1,38 @@
-<!doctype html><html lang="de"><head><title>KI Basics · V1 Tage</title>
+<!doctype html><html lang="de" data-default="dark"><head><title>KI Basics · V1 Tage</title>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#050505">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="kern.css">
 <style>
-:root{--bg:#050505;--card:#111214;--ink:#fff;--mut:rgba(255,255,255,.6);--line:rgba(255,255,255,.13);--acc:#2F5BFF}
-.top{position:sticky;top:0;z-index:5;background:rgba(5,5,5,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:var(--bar);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 10px}
-.bar .h{font-size:20px}.bar .cap b{color:var(--ink)}
+.bar .h{font-size:20px}.bar .rt{display:flex;align-items:center;gap:12px}.bar .cap b{color:var(--ink)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px 18px 14px;scroll-snap-type:x mandatory;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto;scroll-snap-align:start;text-align:left;padding:10px 14px;border:1px solid var(--line);border-radius:16px;min-width:150px;max-width:210px}
 .chip small{display:block;font:600 10px Montserrat;letter-spacing:.14em;color:var(--mut)}
 .chip span{display:block;font:700 16px/1.1 Oswald;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.chip.on{background:#fff;color:#000;border-color:#fff}.chip.on small{color:#555}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on small{color:inherit;opacity:.6}
 .chip.dn small::after{content:" ✓";color:#2E9E5B}
 .hero{padding:30px 20px 8px}
 .hero .pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:7px 14px;font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase}
 .hero .pill i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
-.hero h1{font-size:46px;margin:18px 0 12px}.hero h1 em{font-style:normal;color:rgba(255,255,255,.45)}
-.prog{display:flex;gap:4px;margin:18px 0 6px}.prog i{flex:1;height:4px;border-radius:2px;background:var(--line)}.prog i.ok{background:#fff}
+.hero h1{font-size:46px;margin:18px 0 12px}.hero h1 em{font-style:normal;color:var(--mut)}
+.prog{display:flex;gap:4px;margin:18px 0 6px}.prog i{flex:1;height:4px;border-radius:2px;background:var(--line)}.prog i.ok{background:var(--ink)}
 .folds{padding:10px 14px 20px}
 .f{scroll-margin-top:150px;border:1px solid var(--line);border-radius:20px;margin:0 0 10px;background:var(--card);overflow:hidden}
 .f>button{display:flex;gap:14px;align-items:center;width:100%;padding:16px;text-align:left}
 .f .n{flex:0 0 36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:700 15px Oswald}
-.f.ok .n{background:#fff;color:#000;border-color:#fff}
+.f.ok .n{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .f .tt{flex:1}.f .tt b{display:block;font:700 19px/1.1 Oswald;text-transform:uppercase}.f .tt small{font-size:12px;color:var(--mut)}
 .f .ar{transition:transform .25s;color:var(--mut)}.f.open .ar{transform:rotate(180deg)}
 .f .bd{display:none;padding:0 16px 16px}.f.open .bd{display:block}
-.go{display:block;width:100%;margin-top:14px;padding:15px;border-radius:99px;background:#fff;color:#000;font:600 13px Montserrat;letter-spacing:.1em;text-transform:uppercase}
+.go{display:block;width:100%;margin-top:14px;padding:15px;border-radius:99px;background:var(--ink);color:var(--bg);font:600 13px Montserrat;letter-spacing:.1em;text-transform:uppercase}
 .f.ok .go{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.nxt{margin:6px 14px 40px;padding:22px;border-radius:22px;background:var(--acc);text-align:left;width:calc(100% - 28px)}
+.nxt{margin:6px 14px 40px;padding:22px;border-radius:22px;background:var(--acc);color:#fff;text-align:left;width:calc(100% - 28px)}
 .nxt small{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;opacity:.8}.nxt b{display:block;font:700 26px/1 Oswald;text-transform:uppercase;margin-top:6px}
 @media(min-width:760px){.wrap{max-width:720px;margin:0 auto}}
 </style></head><body>
-<header class="top"><div class="bar"><div class="h">KI Basics</div><div class="cap" id="cnt"></div></div><div class="chips" id="chips"></div></header>
+<header class="top"><div class="bar"><div class="h">KI Basics</div><div class="rt"><div class="cap" id="cnt"></div><span id="thm"></span></div></div><div class="chips" id="chips"></div></header>
 <div class="wrap" id="app"></div>
 <script src="../kurse.js"></script><script src="../kurse-auto.js"></script><script src="kern.js"></script>
 <script>
@@ -51,5 +50,5 @@ function render(){const l=KA.lek(cur),S=KA.steps(l,cur),D=KA.stepsDone(cur);if(o
 document.addEventListener("click",e=>{const l=e.target.closest("[data-l]");if(l){cur=+l.dataset.l;open=null;render();scrollTo(0,0);return}
  const f=e.target.closest("[data-f]");if(f){open=open===f.dataset.f?"":f.dataset.f;render();const el=document.getElementById("f-"+f.dataset.f);el&&el.scrollIntoView({block:"start",behavior:"smooth"});return}
  const ok=e.target.closest("[data-ok]");if(ok){KA.setStep(cur,ok.dataset.ok);const S=KA.steps(KA.lek(cur),cur),D=KA.stepsDone(cur),n=S.find(s=>!D.includes(s.id)&&!s.opt);open=n?n.id:"";render();if(n){const el=document.getElementById("f-"+n.id);setTimeout(()=>el.scrollIntoView({block:"start",behavior:"smooth"}),50)}}});
-render();
+render();document.getElementById("thm").innerHTML=KA.themeBtn();
 </script></body></html>
