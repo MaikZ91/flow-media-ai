@@ -8,15 +8,12 @@ html,body{width:540px;height:960px;background:transparent;overflow:hidden}
 .logo{position:absolute;top:34px;left:0;right:0;display:flex;justify-content:center}
 .logo img{height:20px}
 .head{position:absolute;top:70px;left:0;right:0;text-align:center;font:700 13px Montserrat,sans-serif;letter-spacing:.32em;text-shadow:0 2px 12px #000}
-.gantry{position:absolute;top:118px;left:50%;transform:translateX(-50%);display:flex;gap:16px;padding:14px 20px;background:rgba(8,8,10,.82);border:1px solid #2A2A2A;border-radius:14px}
-.gantry i{width:44px;height:44px;border-radius:50%;background:#141416;border:2px solid #2a2a2e;box-shadow:inset 0 3px 8px #000}
-.gantry i.on{background:radial-gradient(circle at 40% 35%,#9fb5ff,#2F5BFF 55%,#132a8c);border-color:#5b7dff;box-shadow:0 0 28px #2F5BFFcc,0 0 60px #2F5BFF66}
 .num{position:absolute;left:0;right:0;top:250px;text-align:center;font:700 430px/1 Oswald,sans-serif;letter-spacing:-.02em;text-shadow:0 10px 60px rgba(0,0,0,.7)}
 .day{position:absolute;left:0;right:0;top:700px;text-align:center}
 .day small{display:block;font:700 14px Montserrat,sans-serif;letter-spacing:.3em;color:#cfcfd4;margin-bottom:8px}
 .day b{font:700 40px/1.05 Oswald,sans-serif;text-transform:uppercase;text-shadow:0 4px 24px #000}
 .big{position:absolute;left:24px;right:24px;text-align:center;font:700 74px/1.14 Oswald,sans-serif;text-transform:uppercase;text-shadow:0 6px 40px rgba(0,0,0,.8)}
-.big .b{color:#fff;background:#2F5BFF;padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.big .b{display:inline-block;color:#fff;background:#2F5BFF;padding:6px 16px 4px;margin:22px 0 20px;line-height:1.05}
 .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(0,0,0,.55),rgba(0,0,0,0) 70%)}
 .end{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.15),rgba(5,5,5,.55) 45%,rgba(5,5,5,.85))}
 .end .t1{position:absolute;top:290px;left:0;right:0;text-align:center;font:700 80px/.95 Oswald,sans-serif;text-transform:uppercase;white-space:nowrap}
@@ -41,7 +38,6 @@ function draw(t) {
     const pop = k <= 4 && t < 5 ? 1 + 0.35 * (1 - ease(local / 0.25)) : 1;
     const op = t < 5 ? ease(local / 0.12) : 1;
     h += `<div class="head">5 TAGE · 15 MINUTEN AM TAG</div>`;
-    h += `<div class="gantry">${[0,1,2,3,4].map(i => `<i class="${i < lit ? "on" : ""}"></i>`).join("")}</div>`;
     const n = t < 5 ? 5 - k : 1;
     h += `<div class="num" style="transform:scale(${pop});opacity:${op}">${n}</div>`;
     const d = DAYS[t < 5 ? k : 4];
