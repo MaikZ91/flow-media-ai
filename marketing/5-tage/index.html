@@ -286,12 +286,28 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "ht
 </script>
 <style>
 .lhero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;padding:110px 0 56px}
-.lhero .bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.55)}
-.lhero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,5,5,.2) 0%,rgba(5,5,5,.55) 45%,#050505 92%)}
-.lights{display:flex;gap:12px;margin-bottom:26px}
-.lights i{width:34px;height:34px;border-radius:50%;background:#1b1b1d;border:2px solid #2c2c30;box-shadow:inset 0 2px 6px #000}
-.lights i.on{background:radial-gradient(circle at 40% 35%,#ff6b6b,#d10f0f 60%,#7a0000);border-color:#ff3b3b;box-shadow:0 0 24px #ff1e1e99}
-.big5{font:700 clamp(120px,30vw,230px)/.8 var(--f-head);color:#fff;letter-spacing:-.02em;margin:0 0 6px}
+.lhero .bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(.62)}
+.lhero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,5,5,.25) 0%,rgba(5,5,5,.35) 35%,rgba(5,5,5,.8) 70%,#050505 96%)}
+.lhero .flash{position:absolute;inset:0;z-index:5;background:#fff;opacity:0;pointer-events:none}
+.lhero .flash.on{animation:flash .55s ease-out}
+@keyframes flash{0%{opacity:.95}100%{opacity:0}}
+.cdrow{display:flex;align-items:center;gap:clamp(16px,4vw,32px);margin:0 0 6px}
+.big5{font:700 clamp(150px,42vw,260px)/.8 var(--f-head);color:#fff;letter-spacing:-.02em;margin:0;min-width:.62em;text-shadow:0 10px 50px rgba(0,0,0,.6)}
+.big5.pop{animation:cdpop .9s cubic-bezier(.2,.9,.2,1) both}
+@keyframes cdpop{0%{opacity:0;transform:scale(1.7);filter:blur(16px)}22%{opacity:1;filter:blur(0)}100%{opacity:1;transform:scale(1);filter:blur(0)}}
+.daylbl{display:flex;flex-direction:column;gap:8px;transition:opacity .4s}
+.daylbl small{font:600 12px var(--f-label);letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.daylbl b{font:700 clamp(24px,5.4vw,44px)/1 var(--f-head);text-transform:uppercase;color:#fff;max-width:9ch}
+.daylbl .bar{position:relative;width:min(220px,40vw);height:3px;background:rgba(255,255,255,.18);border-radius:3px;overflow:hidden;margin-top:6px}
+.daylbl .bar i{position:absolute;inset:0;background:#2F5BFF;transform-origin:left;transform:scaleX(0)}
+.daylbl.swap b,.daylbl.swap small{animation:lbl .5s ease both}
+@keyframes lbl{from{opacity:0;transform:translateY(10px)}}
+.lhero.run .daylbl{opacity:1}.lhero .daylbl{opacity:0}
+.lhero h1 span{transition:clip-path .8s cubic-bezier(.2,.9,.2,1),transform .8s cubic-bezier(.2,.9,.2,1)}
+.lhero.run h1 span{clip-path:inset(0 0 100% 0);transform:translateY(40%)}
+.lhero.done h1 span{clip-path:inset(0 0 -10% 0);transform:none}
+.lhero.done h1 span+span{transition-delay:.15s}
+@media(min-width:900px){.lhero .bg{left:auto;width:48%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%);filter:brightness(.75)}.lhero::before{background:linear-gradient(90deg,#050505 38%,rgba(5,5,5,.15) 70%),linear-gradient(180deg,transparent 80%,#050505)}}
 .lhero h1{font-size:clamp(44px,11vw,104px)}
 .lhero h1 span{display:block}
 .lhero .lead{font-size:clamp(17px,2.2vw,20px);max-width:44ch;margin:18px 0 22px;color:rgba(255,255,255,.82)}
@@ -342,10 +358,10 @@ footer #consent-slot{margin-left:12px}
 </div></nav>
 <main id="top">
 <header class="lhero">
-  <img class="bg" src="../bootcamp/ps-race.jpg" alt="" fetchpriority="high">
+  <video class="bg" id="hv" src="hero.mp4" poster="hero-poster.jpg" muted playsinline autoplay loop preload="auto" aria-hidden="true"></video>
+  <div class="flash" id="flash"></div>
   <div class="wrap">
-    <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-    <p class="big5" aria-hidden="true" id="big">5</p>
+    <div class="cdrow" aria-hidden="true"><p class="big5" id="big">5</p><div class="daylbl" id="dl"><small>Tag 1</small><b>KI einrichten</b><span class="bar"><i id="bar"></i></span></div></div>
     <h1><span>Tage.</span><span class="chrome">Deine Idee wird real.</span></h1>
     <p class="lead">Die kostenlose KI-Challenge für Gründer und Selbstständige. Jeden Tag 15 Minuten, eine Aufgabe, ein Ergebnis. Am fünften Tag steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.</p>
     <div class="start"><span class="pill free">Kostenlos</span><span class="pill">15 Min. pro Tag</span><span class="pill" id="start-pill">Start: Montag</span></div>
@@ -430,16 +446,31 @@ function tick() {
 }
 tick(); setInterval(tick, 30000);
 
-// Start lights: 5 on, one by one, then lights out
+// Hero countdown 5 -> 1, synced to the cuts of the background video, then "lights out"
 (() => {
-  const L = [...document.querySelectorAll(".lights i")], big = document.getElementById("big");
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { L.forEach(l => l.classList.add("on")); return; }
-  let i = 0;
-  function step() {
-    if (i < 5) { L[i].classList.add("on"); i++; setTimeout(step, 700); }
-    else { setTimeout(() => { L.forEach(l => l.classList.remove("on")); i = 0; setTimeout(step, 1800); }, 900); }
+  const hero = document.querySelector(".lhero"), v = document.getElementById("hv"), big = document.getElementById("big"),
+    dl = document.getElementById("dl"), bar = document.getElementById("bar"), flash = document.getElementById("flash");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); return; }
+  const DAYS = ["KI einrichten", "Dein Agent kennt dich", "Dein erster Skill", "Dein Video", "Deine Projektseite"];
+  hero.classList.add("run");
+  let t0 = null, shown = -1, over = false;
+  const now = () => (!v.paused && v.currentTime > 0 && v.currentTime < 6) ? v.currentTime : (performance.now() - t0) / 1000;
+  function show(k) {
+    shown = k; big.textContent = 5 - k;
+    big.classList.remove("pop"); void big.offsetWidth; big.classList.add("pop");
+    dl.querySelector("small").textContent = "Tag " + (k + 1); dl.querySelector("b").textContent = DAYS[k];
+    dl.classList.remove("swap"); void dl.offsetWidth; dl.classList.add("swap");
   }
-  setTimeout(step, 500);
+  function frame() {
+    const t = now();
+    if (t < 5) { const k = Math.floor(t); if (k > shown) show(k); bar.style.transform = `scaleX(${t / 5})`; return requestAnimationFrame(frame); }
+    if (over) return; over = true;
+    flash.classList.add("on"); big.textContent = "5"; big.classList.remove("pop"); void big.offsetWidth; big.classList.add("pop");
+    hero.classList.remove("run"); hero.classList.add("done");
+  }
+  const go = () => { if (t0 === null) { t0 = performance.now(); frame(); } };
+  v.addEventListener("playing", go, {once: true});
+  setTimeout(go, 1200);
 })();
 
 // Join: straight into the WhatsApp group
