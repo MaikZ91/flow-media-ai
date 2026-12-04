@@ -8,7 +8,12 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from inhalte import KURSE
 kid, vid, av, out = sys.argv[1:5]
 k = KURSE[kid]
-scenes = k["intro"]["scenes"] if vid == "L00" else k["lektionen"][int(vid[1:]) - 1]["scenes"]
+if vid == "L00": scenes = k["intro"]["scenes"]
+else:  # same scenes as build.py, including the closing task scene
+    l = k["lektionen"][int(vid[1:]) - 1]
+    scenes = l["scenes"] + [{"k": "title", "kicker": f"Lektion {int(vid[1:]):02d} · Deine Aufgabe", "h": "Jetzt *du.*", "say": "Deine Aufgabe: " + l["aufgabe"], "size": None, "pic": False}]
+CROP = os.environ.get("AV_CROP")  # "w:h:x:y": clip without green screen (Video Agent: avatar on white, HeyGen mark below) -> AI cutout
+if CROP: scenes = [{**s, "pic": False} for s in scenes]  # the cutout replaces the title photo
 CACHE = os.path.join(HERE, ".cache"); os.makedirs(CACHE, exist_ok=True)
 # 1) words with timestamps
 from faster_whisper import WhisperModel
@@ -36,24 +41,26 @@ bg = os.path.join(CACHE, f"av-{kid}-{vid}-bg.mp4"); jpg = out[:-4] + ".jpg"
 subprocess.run(["node", os.path.join(HERE, "render.js"), data, aud, bg, jpg, "25", str(sc[0]["dur"] - 0.6)], check=True)
 # 3) layout per scene: big on first and last scene and on 'title'/'stamp', otherwise small circle
 big = [j == 0 or j == len(sc) - 1 or s["k"] in ("title", "stamp") for j, s in enumerate(sc)]
-if os.environ.get("AV_CROP"): big = [j == 0 or s["k"] == "title" for j, s in enumerate(sc)]  # card would cover the stamp headline
+if CROP: big = [j == 0 for j in range(len(sc))]  # cutout would cover later headlines
 expr_big = "+".join(f"between(t,{s['start']},{s['start']+s['dur']})" for s, b in zip(sc, big) if b) or "0"
-CROP = os.environ.get("AV_CROP")  # "w:h:x:y": clip without green screen (Video Agent: white bg, HeyGen mark below) -> framed card
+inputs = ["-i", bg, "-i", av]
 if CROP:
     cw, ch = map(int, CROP.split(":")[:2]); q = min(cw, ch)
-    key = f"[1:v]fps=25,crop={CROP},format=yuva420p,split[ka][kb];"
-    bigv = f"[ka]crop={round(ch*330/470)}:{ch},scale=324:464,pad=330:470:3:3:white[big];"  # fills the title photo slot (330x470 at 886,110)
-    small = f"[kb]crop={q}:{q}:({cw}-{q})/2:0,"
+    matte = os.path.join(CACHE, f"av-{kid}-{vid}-matte.mp4")
+    subprocess.run([sys.executable, os.path.join(HERE, "avatar_matte.py"), av, matte, CROP], check=True); inputs += ["-i", matte]
+    key = f"[1:v]fps=25,crop={CROP},format=rgba[c];[2:v]fps=25,format=gray[m];[c][m]alphamerge,format=yuva420p,split[ka][kb];"
+    bigv = "[ka]scale=470:-2,format=yuva420p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='alpha(X,Y)*min(1,(H-Y)/70)'[big];"  # free-standing, soft bottom edge
+    small = f"[kb]crop={q}:{q}:({cw}-{q})/2:0,scale=210:210[sc];color=c=0x1c1c1c:s=210x210:d={total}[dk];[dk][sc]overlay,"
 else:
     key = "[1:v]fps=25,chromakey=0x00FF00:0.16:0.06,despill=green,format=yuva420p,split[ka][kb];"
     bigv = "[ka]scale=-2:800,crop=520:800:(iw-520)/2:0[big];"           # right column, full height
     small = "[kb]crop=iw:iw:0:ih*0.06,"
 small += "scale=210:210,format=yuva420p,geq=lum='lum(X,Y)':cb='cb(X,Y)':cr='cr(X,Y)':a='if(lte(hypot(X-105,Y-105),103),alpha(X,Y),0)'[sm];"
 ring = f"color=c=white:s=218x218:d={total},format=yuva420p,geq=lum='lum(X,Y)':cb=128:cr=128:a='if(between(hypot(X-109,Y-109),103,109),255,0)'[ring];"
-comp = (f"[0:v][big]overlay={886 if CROP else 'W-w-10'}:{110 if CROP else 0}:enable='{expr_big}'[v1];"
+comp = (f"[0:v][big]overlay={'W-w-40' if CROP else 'W-w-10'}:{'H-h-112' if CROP else 0}:enable='{expr_big}'[v1];"
         f"[v1][ring]overlay=W-w-34:H-h-96:enable='not({expr_big})'[v2];"
         f"[v2][sm]overlay=W-w-38:H-h-100:enable='not({expr_big})',"
         f"drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:text='KI-Avatar mit Maiks Stimme':fontsize=13:fontcolor=white@0.7:x=w-tw-24:y=18[v]")
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", bg, "-i", av, "-filter_complex", key + bigv + small + ring + comp,
+subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", key + bigv + small + ring + comp,
                 "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "24", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
 print("✓", out, f"{total:.1f}s", [(s["k"], s["start"], b) for s, b in zip(sc, big)])
