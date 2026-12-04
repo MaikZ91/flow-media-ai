@@ -43,7 +43,7 @@
   const cartGet = () => { try { return JSON.parse(localStorage.getItem("dna-cart") || "[]") } catch (e) { return [] } };
   const cartSet = c => { try { localStorage.setItem("dna-cart", JSON.stringify(c)) } catch (e) { } document.dispatchEvent(new Event("dna-cart")) };
   const paketCode = () => { try { return localStorage.getItem("dna-paket-code") || "" } catch (e) { return "" } };
-  const PAKET = { id: "paket-alles", icon: "🎓", name: "Flow DNA All-In: alle Kurse + alle Skills + das Buch", preis: 199, normal: 499, text: "Testangebot: alle Online-Kurse, alle Skills aus dem Flow DNA Store und das Buch – einmal zahlen. Bedingung: Du gibst nach den Lektionen kurz Feedback." };
+  const PAKET = { id: "paket-alles", icon: "🎓", name: "Flow DNA All-In: alle Kurse + alle Skills + das Buch", preis: 199, normal: 499, text: "Testangebot: alle Online-Kurse, alle Skills aus dem Flow DNA Store und das Buch – einmal zahlen, Zugriff bis 30.06.2027. Bedingung: Du gibst nach den Lektionen kurz Feedback." };
   const cartLine = it => { if (it.sid === PAKET.id) return { s: PAKET, o: { id: "kauf", name: "Komplettpaket", einheit: "einmalig" }, n: 0, p: PAKET.preis }; const s = D.skills.find(x => x.id === it.sid), o = D.optionen.find(x => x.id === it.oid); return s && o ? { s, o, n: it.n, p: vp(s, o.id, it.n) } : null };
   function cartAdd(sid, oid, n) { const c = cartGet().filter(x => x.sid !== sid); c.push({ sid, oid, n: n || 0 }); cartSet(c) }
   function openCart() {
