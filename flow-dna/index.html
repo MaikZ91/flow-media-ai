@@ -268,7 +268,23 @@ nav button.cbtn{gap:2px}nav button.cbtn img{width:50px;height:50px;border-radius
 #kst .ft{display:flex;gap:10px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);width:100%;max-width:680px;margin:0 auto}
 #kst .ft button{padding:16px;border-radius:99px;font:600 13px Montserrat!important;letter-spacing:.1em;text-transform:uppercase}
 #kst .ft .bk{border:1px solid var(--line)!important;width:60px}#kst .ft .fw{flex:1;background:var(--ink)!important;color:var(--bg)!important}
-#kst .fin{text-align:center;padding-top:30px}#kst .fin h2{font-size:64px}
+#kst .fin{text-align:center;padding-top:30px}
+#kst .kcl{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px 16px;margin:0 0 8px;border:1px solid var(--line)!important;border-radius:14px;background:var(--card)!important}
+#kst .kcl i{flex:0 0 24px;height:24px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font:700 14px Inter;font-style:normal;color:transparent;margin-top:1px}
+#kst .kcl.on i{background:var(--acc);border-color:var(--acc);color:#fff}
+#kst .kcl.on span{color:var(--mut);text-decoration:line-through}
+#kst .clg{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:16px 0 8px}
+#kst .kfb{text-align:left;margin:30px 0 0;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--card);display:grid;gap:10px}
+#kst .kfb b{font:700 22px/1.1 Oswald;text-transform:uppercase}
+#kst .kfr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#kst .kfr button{padding:12px 6px;border:1px solid var(--line)!important;border-radius:14px;font-size:24px!important;display:grid;gap:4px;justify-items:center}
+#kst .kfr button span{font:600 11px Montserrat;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+#kst .kfr button.on{border-color:var(--acc)!important;background:rgba(47,91,255,.12)!important}
+#kst .kfb textarea,#kst .kfb input{width:100%;font:15px Inter;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);box-sizing:border-box}
+#kst .kfb .kfs{padding:14px;border-radius:99px;background:var(--acc)!important;color:#fff!important;font:600 13px Montserrat!important;letter-spacing:.1em;text-transform:uppercase}
+#kst .kfb .dna-fbmsg{margin:0;font-size:13px;color:var(--mut)}#kst .kfb .dna-fbmsg.ok{color:#2E9E5B}
+#kst .kfbok{margin-top:26px;color:#2E9E5B;font-weight:600}
+#kst .fin h2{font-size:64px}
 #kst .sh{display:inline-block;margin-top:14px;padding:10px 16px;border:1px solid var(--line)!important;border-radius:99px;font:600 12px Montserrat!important;letter-spacing:.08em;text-transform:uppercase}
 body.k6lock{overflow:hidden}
 </style></head><body>
@@ -457,12 +473,15 @@ function kSteps(k,i){const E=DNA.esc,G=k.glossar,U={},S=[];
  (l.videos||[]).forEach((v,j)=>S.push({id:"video"+(j||""),kurz:l.videos.length>1?`Video ${j+1}/${l.videos.length}`:"Video",t:l.videos.length>1?v[2]:"Schau das Video",h:`<video controls playsinline preload="metadata" poster="${v[1]}" src="${v[0]}"></video>`}));
  const t1=l.satz?`<p class="st1">${glo(E(l.satz),G,U)}</p>`:"";
  S.push({id:"satz",kurz:"Verstehen",t:"Das Wichtigste",h:t1+(l.text?`<p${l.satz?"":' class="st1"'}>${glo(l.text,G,U)}</p>`:"")+(l.punkte?`<${l.optional?"ol":"ul"}>${l.punkte.map(x=>`<li>${glo(x,G,U)}</li>`).join("")}</${l.optional?"ol":"ul"}>`:"")});
- (l.abschnitte||[]).forEach(([t,h],j)=>S.push({id:"ab"+j,kurz:t.replace(/^(Optional|Aufgabe|Variante [AB]) · /,""),t,opt:/^Optional/.test(t),h}));
+ const CL=[];(l.abschnitte||[]).forEach(([t,h],j)=>{h=h.replace(/<ul>\s*(<li>\s*☐[\s\S]*?)<\/ul>/g,(m,li)=>{const it=li.split(/<\/li>/).map(x=>x.replace(/^\s*<li>\s*☐\s*/,"").trim()).filter(Boolean);if(it.length)CL.push([t.replace(/^(Optional|Aufgabe|Variante [AB]) · /,""),it]);return""});
+  if(h.replace(/<[^>]+>|\s/g,""))S.push({id:"ab"+j,kurz:t.replace(/^(Optional|Aufgabe|Variante [AB]) · /,""),t,opt:/^Optional/.test(t),h})});
  if(l.beispiele)S.push({id:"bsp",kurz:"Beispiele",t:"So sieht das Ergebnis aus",h:`<div class="ln">${l.beispiele.map(([t,u,n])=>`<a href="${u}" target="_blank" rel="noopener"><b>${E(t)} ↗</b><span>${E(n)}</span></a>`).join("")}</div>`});
  if(l.prompt)S.push({id:"prompt",kurz:"Prompt",t:"Prompt kopieren",h:`<p>Kopier den Prompt und schick ihn deiner KI. Ersetze die Teile in eckigen Klammern.</p><div class="pm"><code>${E(l.prompt)}</code><button type="button" data-kcopy="ab">Kopieren</button></div>`});
  if(l.aufgabe||l.links)S.push({id:"aufgabe",kurz:"Machen",t:l.aufgabe?"Deine Aufgabe":"Links & Werkzeuge",h:`${l.aufgabe?`<p class="au">${E(l.aufgabe)}</p>`:""}${l.links?`<div class="ln">${l.links.map(([t,u,n])=>`<a href="${u}"${u[0]==="?"?"":` target="_blank" rel="noopener"`}><b>${E(t)} ↗</b><span>${E(n)}</span></a>`).join("")}</div>`:""}`});
+ if(CL.length){const on=kCl(k.id)[i]||[],all=CL.flatMap(x=>x[1]);let n=0;S.push({id:"liste",kurz:"Abhaken",t:"Checkliste",h:`<p class="vt">${on.length} von ${all.length} abgehakt</p>${CL.map(([t,it])=>`${CL.length>1?`<div class="clg">${E(t)}</div>`:""}${it.map(x=>{const j=n++;return`<button type="button" class="kcl${on.includes(j)?" on":""}" data-kcl="${j}"><i>✓</i><span>${x}</span></button>`}).join("")}`).join("")}<p class="vt" style="margin-top:14px">Alles abgehakt? Dann hast du die Lektion wirklich umgesetzt.</p>`})}
  if(l.check){const c=l.check,ans=kChk(k.id)[i],has=ans!==undefined;S.push({id:"check",kurz:"Check",t:"Kurz prüfen",h:`<div class="kq"><b>${E(c.f)}</b>${c.a.map((a,j)=>`<button type="button" data-sq="${j}" class="${has?(j===c.r?"ok":j===ans?"no":""):""}">${has&&j===c.r?"✓ ":has&&j===ans?"✗ ":""}${E(a)}</button>`).join("")}${has?`<p>${ans===c.r?"Richtig. ":"Nicht ganz. "}${E(c.e)}</p>`:""}</div>`})}
  return S}
+const kCl=id=>{try{return JSON.parse(localStorage.getItem("dna-kurs-cl-"+id))||{}}catch(e){return{}}},kFb=id=>{try{return JSON.parse(localStorage.getItem("dna-kurs-fb-"+id))||{}}catch(e){return{}}};
 const kPct=(k,i)=>{if(kDone(k.id).includes(i))return 1;const S=kSteps(k,i).filter(s=>!s.opt),d=kSt(k.id)[i]||[];return S.filter(s=>d.includes(s.id)).length/S.length};
 function kSetStep(k,i,id){if(i<0)return;const A=kSt(k.id),s=(A[i]||[]).filter(x=>x!==id);s.push(id);A[i]=s;try{localStorage.setItem("dna-kurs-steps-"+k.id,JSON.stringify(A))}catch(e){}
  if(kSteps(k,i).filter(x=>!x.opt).every(x=>s.includes(x.id))){const D=kDone(k.id);if(!D.includes(i)){D.push(i);try{localStorage.setItem("dna-kurs-done-"+k.id,JSON.stringify(D))}catch(e){}}}}
@@ -471,7 +490,7 @@ let kS={k:null,i:-1,s:0,S:[]};
 function kLekAuf(k,i){const L=k.lektionen;return i<0||kOffen(k)||(L[i]&&L[i].frei)}
 function kStory(k,i,at){if(!kLekAuf(k,i)){kPrev=false;kurse();return}const S=kSteps(k,i),d=i<0?[]:(kSt(k.id)[i]||[]);let s=typeof at==="string"?S.findIndex(x=>x.id===at):S.findIndex(x=>!d.includes(x.id)&&!x.opt);if(s<0||kDone(k.id).includes(i)&&typeof at!=="string")s=0;
  kS={k,i,s,S};let el=document.getElementById("kst");if(!el){el=document.createElement("section");el.id="kst";el.innerHTML=`<div class="sg"></div><div class="hd"><span class="mr"></span><div class="cp"></div><button type="button" class="rb" data-sth></button><button type="button" class="rb" data-sx aria-label="Schließen">×</button></div><div class="bd"></div><div class="ft"><button type="button" class="bk" data-sbk aria-label="Zurück">←</button><button type="button" class="fw" data-sfw>Weiter</button></div>`;document.body.appendChild(el);
-  let x0=null;const bd=el.querySelector(".bd");bd.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});bd.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)<70||e.target.closest("video,.pm,pre"))return;el.querySelector(dx<0?"[data-sfw]":"[data-sbk]").click()})}
+  let x0=null;const bd=el.querySelector(".bd");bd.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});bd.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)<70||e.target.closest("video,.pm,pre,form"))return;el.querySelector(dx<0?"[data-sfw]":"[data-sbk]").click()})}
  el.dataset.th=kTheme();el.classList.add("on");document.body.classList.add("k6lock");kShow()}
 function kShow(){const {k,i,S,s}=kS,el=document.getElementById("kst"),E=DNA.esc,fin=s>=S.length,L=k.lektionen;
  el.querySelectorAll("video").forEach(v=>v.pause());
@@ -481,14 +500,17 @@ function kShow(){const {k,i,S,s}=kS,el=document.getElementById("kst"),E=DNA.esc,
  el.querySelector(".cp").textContent=(i<0?"Intro":"Lektion "+kNr(i))+(fin?" · geschafft":` · ${s+1}/${S.length}`);
  el.querySelector("[data-sth]").textContent=el.dataset.th==="dark"?"☀":"☾";
  const nx=i+1<L.length?i+1:-2,nxOk=nx>=0&&kLekAuf(k,nx);
- el.querySelector(".bd").innerHTML=fin?`<div class="fin"><div class="ca">${i<0?"Intro":"Lektion "+kNr(i)}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${E(i<0?k.intro.titel:k.module[i])}${i<0?"":" ist erledigt."}</p>${i>=0&&L[i].frei?`<button type="button" class="sh" data-kshare="${i}">🔗 Link zu dieser Lektion teilen</button>`:""}</div>`
+ el.querySelector(".bd").innerHTML=fin?`<div class="fin"><div class="ca">${i<0?"Intro":"Lektion "+kNr(i)}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${E(i<0?k.intro.titel:k.module[i])}${i<0?"":" ist erledigt."}</p>${i>=0&&L[i].frei?`<button type="button" class="sh" data-kshare="${i}">🔗 Link zu dieser Lektion teilen</button>`:""}${i<0?"":kFb(k.id)[i]?`<p class="kfbok">✓ Danke für dein Feedback zu dieser Lektion.</p>`:`<form class="dna-fb kfb" data-fb="kurs|${E(k.id)}|${E(("Lektion "+kNr(i)+" · "+k.module[i]).slice(0,160))}" data-kfbi="${i}"><b>Wie verständlich war die Lektion?</b><input type="hidden" name="vst"><div class="kfr"><button type="button" data-kv="verständlich">👍<span>Alles klar</span></button><button type="button" data-kv="teilweise unklar">🤔<span>Teilweise</span></button><button type="button" data-kv="nicht verständlich">😕<span>Unklar</span></button></div><textarea name="text" rows="3" maxlength="1900" placeholder="Was war unklar, was fehlt dir? (optional)"></textarea><input name="name" maxlength="80" placeholder="Name (optional)" autocomplete="name"><input name="web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><button type="submit" class="kfs">Feedback senden</button><p class="dna-fbmsg">Geht direkt an Maik. Damit wird der Kurs besser.</p></form>`}</div>`
   :`<div><div class="ca">${E(S[s].kurz)}${S[s].opt?" · optional":""}</div><h2>${E(S[s].t)}</h2><div class="c">${S[s].h}</div></div>`;
  el.querySelector(".bd").scrollTop=0;el.querySelector("[data-sbk]").style.visibility=s>0?"visible":"hidden";
  el.querySelector("[data-sfw]").textContent=fin?(nxOk?`Weiter: Lektion ${kNr(nx)} →`:nx>=0?"Kurs freischalten":"Zur Kursübersicht"):s===S.length-1?(i<0?"Los geht's":"Lektion abschließen"):S[s].opt?"Überspringen":"Weiter"}
+document.addEventListener("dna-fb-ok",e=>{const f=e.target,i=f.dataset.kfbi;if(i===undefined||!kS.k)return;const A=kFb(kS.k.id);A[i]=1;try{localStorage.setItem("dna-kurs-fb-"+kS.k.id,JSON.stringify(A))}catch(err){}});
 function kClose(){const el=document.getElementById("kst");if(!el)return;el.querySelectorAll("video").forEach(v=>v.pause());el.classList.remove("on");document.body.classList.remove("k6lock");if(kursId)kurse()}
 document.addEventListener("click",e=>{const el=document.getElementById("kst");if(!el||!el.classList.contains("on"))return;
  if(e.target.closest("[data-sx]"))return kClose();
  if(e.target.closest("[data-sth]")){el.dataset.th=el.dataset.th==="dark"?"light":"dark";try{localStorage.setItem("dna-theme",JSON.stringify(el.dataset.th))}catch(err){}kShow();return}
+ const cl=e.target.closest("[data-kcl]");if(cl){const A=kCl(kS.k.id),j=+cl.dataset.kcl,a=(A[kS.i]||[]).filter(x=>x!==j);if(!cl.classList.contains("on"))a.push(j);A[kS.i]=a;try{localStorage.setItem("dna-kurs-cl-"+kS.k.id,JSON.stringify(A))}catch(err){}const sc=el.querySelector(".bd").scrollTop;kS.S=kSteps(kS.k,kS.i);kShow();el.querySelector(".bd").scrollTop=sc;return}
+ const kv=e.target.closest("[data-kv]");if(kv){const f=kv.closest("form");f.vst.value=kv.dataset.kv;f.querySelectorAll("[data-kv]").forEach(b=>b.classList.toggle("on",b===kv));return}
  if(e.target.closest("[data-sbk]")){if(kS.s>0){kS.s--;kShow()}return}
  const q=e.target.closest("[data-sq]");if(q){const A=kChk(kS.k.id);A[kS.i]=+q.dataset.sq;try{localStorage.setItem("dna-kurs-check-"+kS.k.id,JSON.stringify(A))}catch(err){}const id=kS.S[kS.s].id;kS.S=kSteps(kS.k,kS.i);kS.s=kS.S.findIndex(x=>x.id===id);kShow();return}
  if(e.target.closest("[data-sfw]")){const {k,i,S,s}=kS;if(s>=S.length){const nx=i+1<k.lektionen.length?i+1:-2;if(nx>=0&&kLekAuf(k,nx))kStory(k,nx);else{kClose();if(nx>=0){kPrev=false;kurse()}}return}

@@ -64,13 +64,17 @@
     <button type="submit">Kommentar senden</button><p class="dna-fbmsg">Wird gespeichert, damit Maik ihn lesen kann. Bitte keine Passwörter oder Kundendaten.</p></form>`;
   document.addEventListener("submit", async e => {
     const f = e.target.closest("[data-fb]"); if (!f) return; e.preventDefault();
-    const [kind, ref, stelle] = f.dataset.fb.split("|"), m = f.querySelector(".dna-fbmsg"), btn = f.querySelector("button"), text = f.text.value.trim();
-    if (f.web.value) return; if (text.length < 3) { m.textContent = "Bitte schreib kurz, was dir aufgefallen ist."; return }
+    const [kind, ref, stelle] = f.dataset.fb.split("|"), m = f.querySelector(".dna-fbmsg"), btn = f.querySelector("button[type=submit]"), vst = f.vst ? f.vst.value : "";
+    let text = f.text.value.trim();
+    if (f.web.value) return;
+    if (f.vst && !vst) { m.textContent = "Tipp kurz an, wie verständlich die Lektion war."; return }
+    if (vst) text = "Verständlich: " + vst + (text ? " · " + text : "");
+    if (text.length < 3) { m.textContent = "Bitte schreib kurz, was dir aufgefallen ist."; return }
     btn.disabled = true; m.textContent = "Sende …";
     try {
       const r = await fetch(SB + "/rest/v1/flow_dna_feedback", { method: "POST", headers: { "content-type": "application/json", apikey: SBK, Authorization: "Bearer " + SBK, Prefer: "return=minimal" }, body: JSON.stringify({ kind, ref, stelle: stelle || null, text, name: f.name.value.trim() || null }) });
       if (!r.ok) throw new Error(r.status);
-      f.text.value = ""; m.textContent = "✓ Danke! Dein Kommentar ist bei Maik angekommen."; m.classList.add("ok");
+      f.text.value = ""; m.textContent = "✓ Danke! " + (vst ? "Dein Feedback" : "Dein Kommentar") + " ist bei Maik angekommen."; m.classList.add("ok"); f.dispatchEvent(new CustomEvent("dna-fb-ok", { bubbles: true }));
     } catch (err) { m.textContent = "Das hat nicht geklappt – bitte nochmal versuchen."; }
     btn.disabled = false;
   });
