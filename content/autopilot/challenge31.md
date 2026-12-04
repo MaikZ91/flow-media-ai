@@ -21,7 +21,7 @@
 | [6](#tag-6) | Behind the scenes | Story | — | Eine echte Routine zeigen, dazu Umfrage (als Text: A oder B) | ✓ 28.11. Story kalt duschen (MAGI-2-Clip) https://www.instagram.com/stories/flow.media.ai/4040420844236529775 |
 | [7](#tag-7) | Demonstration / Proof | B-Roll-Reel | Mini-Tutorial oder Tipps, die echte Teilprobleme lösen | Emoji-Frage: „Haben dir die Tipps geholfen?“ (als Text) | ✓ 29.11. Reel „3 Fixes“ https://www.instagram.com/reel/DgVCaDfBxK_/ + Story |
 | [8](#tag-8) | Behind the scenes | Story | — | Sprechstory, max. 1 Minute: was du in Woche 1 gelernt hast | ✓ 30.11. Reel „Angebot als Webseite statt PDF“ (Learning Woche 1, statt Sprechstory) https://www.instagram.com/reel/DgYLkHXOct4/ + Story |
-| [9](#tag-9) | PAS | Talking-Head-Reel | Ein Problem der Zielgruppe aufgreifen, am Ende einen Lösungsimpuls | Foto aus dem Alltag, Frage nach dem größten Problem | geplant 04.12.: Reel R073 „eigenes Werbe-Dashboard“ (Bildschirmaufnahme) |
+| [9](#tag-9) | PAS | Talking-Head-Reel | Ein Problem der Zielgruppe aufgreifen, am Ende einen Lösungsimpuls | Foto aus dem Alltag, Frage nach dem größten Problem | ✓ 04.12. Reel R073 „eigenes Werbe-Dashboard“ https://www.instagram.com/reel/Dgh_QHYJtPS/ + Story |
 | [10](#tag-10) | Behind the scenes | Story | — | Win des Tages zeigen, was schwer war oder worauf du stolz bist | offen |
 | [11](#tag-11) | PAS | B-Roll-Reel | Anzeichen aufzählen, dass jemand zur Zielgruppe gehört; Auflösung in der Caption | Video: woran du gemerkt hast, dass du etwas ändern musstest | offen |
 | [12](#tag-12) | Behind the scenes | Story | — | Situation aus dem Arbeitsalltag, Abstimmung | offen |
