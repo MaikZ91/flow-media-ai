@@ -1,0 +1,33 @@
+// Records real interaction with the Flow DNA course app (phone size) for the R074 reel.
+const {chromium} = require('playwright'); const fs = require('fs'); const path = require('path');
+const D = __dirname, BASE = 'http://127.0.0.1:8765/flow-dna/';
+(async () => {
+  const b = await chromium.launch();
+  const c = await b.newContext({viewport: {width: 390, height: 844}, deviceScaleFactor: 2, recordVideo: {dir: D + '/rec', size: {width: 780, height: 1688}}});
+  await c.route(/kurse\/ki-basics\/videos\/L0[01]\.mp4/, r => { const n = r.request().url().match(/L0[01]/)[0]; r.fulfill({status: 200, contentType: 'video/webm', body: fs.readFileSync(path.join(D, n + '.webm'))}) });
+  const p = await c.newPage(); const w = ms => p.waitForTimeout(ms);
+  await p.goto(BASE + 'index.html');
+  await p.evaluate(() => { localStorage.setItem('dna-kurse-alle', String(Date.now() + 864e5 * 30)); localStorage.setItem('dna-kurs-done-ki-basics', '[]'); localStorage.setItem('dna-theme', '"light"') });
+  await p.goto(BASE + 'index.html?tab=kurse'); await w(1200);
+  const t0 = Date.now(); const mark = n => console.log('MARK', n, ((Date.now() - t0) / 1000).toFixed(2));
+  mark('kurse');
+  await p.mouse.wheel(0, 500); await w(700); await p.mouse.wheel(0, -500); await w(500);
+  await p.goto(BASE + 'index.html?kurs=ki-basics'); await w(900); mark('home');
+  await p.click('.k6c'); await w(300); mark('intro');
+  await p.evaluate(() => { const v = document.querySelector('#kst video'); v.muted = true; v.play() }); await w(3200);
+  await p.click('[data-sfw]'); await w(400);
+  await p.click('[data-sfw]'); await w(500); mark('l01video');
+  await p.evaluate(() => { const v = document.querySelector('#kst video'); v.muted = true; v.currentTime = 1; v.play() }); await w(3000);
+  await p.click('[data-sfw]'); await w(1500); mark('satz');
+  await p.click('[data-sfw]'); await w(700); mark('prompt');
+  await p.click('#kst .pm button'); await w(1000);
+  await p.click('[data-sfw]'); await w(1300); mark('aufgabe');
+  await p.click('[data-sth]'); await w(1200); mark('dark');
+  await p.click('[data-sfw]'); await w(1000);
+  await p.click('#kst [data-sfw]'); await w(1500); mark('fin');
+  await p.click('[data-sx]'); await w(1500); mark('home2');
+  await p.mouse.wheel(0, 700); await w(1200);
+  await c.close(); await b.close();
+  const f = fs.readdirSync(D + '/rec').filter(x => x.endsWith('.webm')).map(x => D + '/rec/' + x).sort((a, b) => fs.statSync(b).mtimeMs - fs.statSync(a).mtimeMs)[0];
+  fs.renameSync(f, D + '/app.webm'); console.log('saved app.webm');
+})();
