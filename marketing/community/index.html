@@ -195,6 +195,38 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
       .perks li { font-size: 10px; }
       .term-head { font-size: 10px; letter-spacing: .06em; }
     }
+
+    /* Begrüßung als Chat: erst kurz vorstellen, dann in die Gruppe */
+    .hi { position: fixed; inset: 0; z-index: 50; display: none; align-items: flex-end; justify-content: center; background: rgba(5,5,5,.72); backdrop-filter: blur(6px); }
+    .hi.open { display: flex; }
+    .hi-box { width: min(520px, 100%); max-height: 92svh; display: flex; flex-direction: column; background: rgba(14,16,28,.96); border: 1px solid rgba(47,91,255,.45); border-radius: 26px 26px 0 0; box-shadow: 0 -20px 80px rgba(47,91,255,.25); overflow: hidden; animation: hiUp .35s cubic-bezier(.2,.8,.2,1); }
+    @media (min-width: 600px) { .hi { align-items: center; } .hi-box { border-radius: 26px; } }
+    @keyframes hiUp { from { transform: translateY(40px); opacity: 0 } to { transform: none; opacity: 1 } }
+    .hi-head { display: flex; align-items: center; gap: 12px; padding: 16px 18px; border-bottom: 1px solid var(--rule); }
+    .hi-head img { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px #fff; }
+    .hi-head b { display: block; font: 700 18px Oswald, sans-serif; text-transform: uppercase; letter-spacing: .01em; }
+    .hi-head small { font: 600 11px Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #7CE3A0; }
+    .hi-x { margin-left: auto; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.08); color: #fff; font-size: 22px; cursor: pointer; }
+    .hi-log { flex: 1; overflow-y: auto; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+    .msg { max-width: 86%; padding: 11px 15px; border-radius: 18px 18px 18px 6px; background: rgba(255,255,255,.09); font: 400 15.5px/1.45 Inter, sans-serif; animation: hiIn .3s ease both; }
+    .msg.me { align-self: flex-end; border-radius: 18px 18px 6px 18px; background: var(--blue); white-space: pre-wrap; overflow-wrap: anywhere; }
+    @keyframes hiIn { from { transform: translateY(8px); opacity: 0 } to { transform: none; opacity: 1 } }
+    .typing { display: inline-flex; gap: 4px; padding: 14px 16px; }
+    .typing i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.6); animation: hiDot 1s infinite; }
+    .typing i:nth-child(2) { animation-delay: .15s } .typing i:nth-child(3) { animation-delay: .3s }
+    @keyframes hiDot { 0%,60%,100% { opacity: .3 } 30% { opacity: 1 } }
+    .hi-form { padding: 12px 14px 16px; border-top: 1px solid var(--rule); display: grid; gap: 8px; }
+    .hi-form[hidden] { display: none; }
+    .hi-form textarea { width: 100%; min-height: 96px; resize: vertical; padding: 12px 14px; border-radius: 16px; border: 1.5px solid rgba(255,255,255,.25); background: rgba(255,255,255,.05); color: #fff; font: 400 16px/1.4 Inter, sans-serif; }
+    .hi-form textarea:focus { outline: none; border-color: var(--blue); }
+    .hi-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .hi-row small { font: 400 12px/1.35 Inter, sans-serif; color: rgba(255,255,255,.55); }
+    .hi-row small a { color: rgba(255,255,255,.75); }
+    .hi-send, .hi-go { min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--blue); color: #fff; font: 700 15px Montserrat, sans-serif; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; white-space: nowrap; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+    .hi-send:disabled { opacity: .5; cursor: default; }
+    .hi-err { min-height: 0; margin: 0; font: 500 13px Inter, sans-serif; color: #ff9b9b; }
+    .hi-go { align-self: flex-start; margin-top: 4px; background: #25D366; color: #06210f; animation: hiIn .3s ease both; }
+    @media (prefers-reduced-motion: reduce) { .hi-box, .msg, .hi-go { animation: none } .typing i { animation: none } }
   </style>
 </head>
 <body>
@@ -224,9 +256,9 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
               <li>Kostenlos</li>
             </ul>
             <div class="options">
-              <a class="join-option primary" data-join-role="gruendung" href="https://chat.whatsapp.com/ISZDY5m97kS1OEJp5jflPw" aria-label="Gründer:in: kostenlos in WhatsApp beitreten"><small>01 · Check-in</small><b>Gründer:in</b><span class="bar"></span></a>
-              <a class="join-option primary" data-join-role="selbststaendig" href="https://chat.whatsapp.com/ISZDY5m97kS1OEJp5jflPw" aria-label="Selbstständig: kostenlos in WhatsApp beitreten"><small>02 · Check-in</small><b>Selbstständig</b><span class="bar"></span></a>
-              <a class="join-option" data-join-role="angestellt" href="https://chat.whatsapp.com/ISZDY5m97kS1OEJp5jflPw" aria-label="Angestellt: kostenlos in WhatsApp beitreten"><small>03 · Check-in</small><b>Angestellt</b><span class="bar"></span></a>
+              <a class="join-option primary" data-join-role="gruendung" href="#hallo" aria-label="Gründer:in: kostenlos in WhatsApp beitreten"><small>01 · Check-in</small><b>Gründer:in</b><span class="bar"></span></a>
+              <a class="join-option primary" data-join-role="selbststaendig" href="#hallo" aria-label="Selbstständig: kostenlos in WhatsApp beitreten"><small>02 · Check-in</small><b>Selbstständig</b><span class="bar"></span></a>
+              <a class="join-option" data-join-role="angestellt" href="#hallo" aria-label="Angestellt: kostenlos in WhatsApp beitreten"><small>03 · Check-in</small><b>Angestellt</b><span class="bar"></span></a>
             </div>
             <p class="fine">Kostenlos beitreten · WhatsApp · nur mitlesen ist okay</p>
           </div>
@@ -245,6 +277,18 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
       <span id="consent-slot"></span>
     </footer>
   </div>
+<div class="hi" id="hi" role="dialog" aria-modal="true" aria-labelledby="hi-name" hidden>
+  <div class="hi-box">
+    <div class="hi-head"><img src="img/maik_avatar_96.jpg" alt="" width="42" height="42"><div><b id="hi-name">Maik</b><small>● online</small></div><button class="hi-x" type="button" id="hi-x" aria-label="Schließen">×</button></div>
+    <div class="hi-log" id="hi-log" aria-live="polite"></div>
+    <form class="hi-form" id="hi-form" hidden novalidate>
+      <label for="hi-text" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Erzähl kurz über dich</label>
+      <textarea id="hi-text" maxlength="1000" placeholder="z. B. Ich bin Lena, Hochzeitsfotografin. Ich will mit KI meine Anfragen schneller beantworten."></textarea>
+      <p class="hi-err" id="hi-err" role="alert"></p>
+      <div class="hi-row"><small>Liest nur Maik. <a href="../landing-page/datenschutz.html#community-intro">Datenschutz</a></small><button class="hi-send" type="submit" id="hi-send">Senden</button></div>
+    </form>
+  </div>
+</div>
   <script>
     const params = new URLSearchParams(location.search);
     const attribution = {
@@ -291,13 +335,65 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
         }).catch(() => {});
       } catch {}
     }
+    // Begrüßung als Chat: kurz vorstellen, Antwort landet bei Maik (Supabase), dann WhatsApp-Link
+    const SB = "https://ykleosfvtqcmqxqihnod.supabase.co";
+    const SBKEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
+    const WA = "https://chat.whatsapp.com/ISZDY5m97kS1OEJp5jflPw";
+    const hi = document.getElementById("hi"), log = document.getElementById("hi-log"), form = document.getElementById("hi-form");
+    const wait = ms => new Promise(r => setTimeout(r, calm.matches ? 0 : ms));
+    let role = "", started = false, sent = false;
+    async function say(text, pause = 700) {
+      const t = document.createElement("div"); t.className = "msg typing"; t.innerHTML = "<i></i><i></i><i></i>";
+      log.append(t); log.scrollTop = log.scrollHeight; await wait(pause);
+      t.className = "msg"; t.textContent = text; log.scrollTop = log.scrollHeight; await wait(250);
+    }
+    const GREET = {
+      gruendung: "Cool, dass du gründest.",
+      selbststaendig: "Cool, dass du selbstständig bist.",
+      angestellt: "Cool, dass du reinschaust. Die Community ist für Leute, die selbst etwas aufbauen, auch nebenbei."
+    };
+    async function openHi(r) {
+      role = r; hi.hidden = false; hi.classList.add("open"); document.body.style.overflow = "hidden";
+      if (started) { if (!sent) document.getElementById("hi-text").focus(); return; }
+      started = true;
+      await say("Hey, willkommen! Ich bin Maik.", 500);
+      await say("Ich baue mit KI Apps, Tools und Automatisierungen und zeige Gründer:innen und Selbstständigen, wie sie ihre Ideen damit selbst umsetzen. " + GREET[r], 1100);
+      await say("Bevor ich dich reinlasse: Wer bist du, und was reizt dich an KI? Gibt's ein Projekt, an dem du gerade sitzt?", 1000);
+      form.hidden = false; document.getElementById("hi-text").focus({ preventScroll: true }); log.scrollTop = log.scrollHeight;
+      capture("community_intro_open", { join_role: r });
+    }
+    function closeHi() { hi.classList.remove("open"); hi.hidden = true; document.body.style.overflow = ""; }
+    document.getElementById("hi-x").addEventListener("click", closeHi);
+    hi.addEventListener("click", e => { if (e.target === hi) closeHi(); });
+    addEventListener("keydown", e => { if (e.key === "Escape" && hi.classList.contains("open")) closeHi(); });
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      const ta = document.getElementById("hi-text"), err = document.getElementById("hi-err"), btn = document.getElementById("hi-send");
+      const text = ta.value.trim(); err.textContent = "";
+      if (text.length < 15) { err.textContent = "Erzähl mir noch ein bisschen mehr, ein, zwei Sätze reichen."; return; }
+      btn.disabled = true; btn.textContent = "…";
+      try {
+        const r = await fetch(SB + "/rest/v1/flow_community_intro", { method: "POST", headers: { apikey: SBKEY, Authorization: "Bearer " + SBKEY, "Content-Type": "application/json", Prefer: "return=minimal" },
+          body: JSON.stringify({ rolle: role, text, utm_content: (attribution.utm_content || "").slice(0, 80) || null, ueber_anzeige: !!fbclid }) });
+        if (!r.ok) throw 0;
+      } catch { err.textContent = "Das hat gerade nicht geklappt. Versuch es bitte noch einmal."; btn.disabled = false; btn.textContent = "Senden"; return; }
+      sent = true; form.hidden = true;
+      const me = document.createElement("div"); me.className = "msg me"; me.textContent = text; log.append(me);
+      capture("community_intro_sent", { join_role: role, laenge: text.length }, { send_instantly: true });
+      await say("Danke dir! Ich freu mich, dich kennenzulernen.", 700);
+      await say("Hier geht's in die Community. Stell dich dort gern kurz vor, dann kann ich dich direkt mit den anderen verbinden.", 900);
+      const go = document.createElement("a"); go.className = "hi-go"; go.href = WA; go.textContent = "In die WhatsApp-Community →";
+      go.addEventListener("click", () => {
+        reportLead(role);
+        capture("community_join_click", { cta: "chat", join_role: role }, { send_instantly: true });
+      });
+      log.append(go); log.scrollTop = log.scrollHeight; go.focus({ preventScroll: true });
+    });
     document.querySelectorAll("[data-join-role]").forEach(option => {
       option.addEventListener("click", event => {
-        reportLead(option.dataset.joinRole);
-        const selection = { cta: "hero", join_role: option.dataset.joinRole };
-        capture("community_join_intent", selection, { send_instantly: true });
-        capture("community_join_click", selection, { send_instantly: true });
-        checkIn(option, event);
+        event.preventDefault();
+        capture("community_join_intent", { cta: "hero", join_role: option.dataset.joinRole }, { send_instantly: true });
+        openHi(option.dataset.joinRole);
       });
     });
     document.querySelectorAll("[data-contact]").forEach(option => {

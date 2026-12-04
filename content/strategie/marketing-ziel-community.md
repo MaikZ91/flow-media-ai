@@ -57,3 +57,7 @@ Drehbuch mit vier Varianten (5–7 s) und Testplan: `drehbuch-2-community-reel.m
 2. Neues Reel nach dem stärksten Muster bauen: Hook wie im Original R058 (starkes Bild + Frage, bei der die Zielgruppe nickt), dann ein echtes Problem aus den fünf Säulen (`problem-zu-loesung.md`) und als Lösung die Community, mit klarem Grund zum Beitreten (kostenlos, Stammtisch, Austausch mit Gründern).
 3. Pro Runde immer nur eine Sache ändern (Hook, Mitte oder Schluss), damit klar ist, was wirkt.
 4. Prüfen, ob die Community-Seite selbst bremst: Besucher ohne Beitritt, Scrolltiefe, Klicks auf den Button.
+
+## Begrüßungs-Chat vor dem Beitritt (04.12.2026)
+
+Auslöser: ein unpassender Beitritt aus der Anzeige; seit 30.11. klickten 16 von 34 auf „Angestellt“. Seitdem öffnet jeder Rollen-Knopf auf der Community-Seite einen Chat im Flow-Look: Maik begrüßt (fester Text, kein KI-Bot), stellt eine Frage („Wer bist du, was reizt dich an KI, welches Projekt?“), Freitext Pflicht (mind. 15 Zeichen). Die Antwort landet in Supabase `flow_community_intro` (nur Einfügen öffentlich, Status neu/gesehen/drin/abgelehnt), erst danach kommt der WhatsApp-Knopf. Der Beitritt wird erst bei diesem Knopf an Meta gemeldet (Lead), also nur für Leute, die sich vorgestellt haben. PostHog: `community_intro_open`, `community_intro_sent`, `community_join_click` (cta „chat“). Datenschutz 6c. Vergleichen: Beitritte pro Tag und Kosten pro Lead vor/nach dem 04.12.
