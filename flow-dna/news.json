@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T14:58+00:00",
+ "stand": "2026-12-04T22:34+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,119 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "UBS-Report: 440 \"Moonshot\"-Milliardäre investieren fast 40 Prozent ihres Kapitals in KI",
+   "s": "Laut UBS Billionaire Ambitions Report stieg das globale Milliardärsvermögen um fast 25 Prozent auf 19,7 Billionen Dollar – ein Rekord. 440 sogenannte \"Moonshot\"-Milliardäre investieren dabei fast 40 Prozent ihres …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ubs-report-440-moonshot-milliardaere-investieren-fast-40-prozent-ihres-kapitals-in-ki/",
+   "d": "2026-12-04T18:33:44+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Blase & Geld"
+   ],
+   "n": 1,
+   "r": 9.3
+  },
+  {
+   "t": "Dieser Mann steuert seinen Jeep aus den 90er-Jahren per ChatGPT – so ging er dabei vor",
+   "s": "Einen Jeep aus den 1990er-Jahren per KI steuern? Ein Softwareentwickler hat dieses futuristisch anmutende Szenario in die Realität umgesetzt.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/mann-steuert-seinen-jeep-per-ki-1777107",
+   "d": "2026-12-04T18:00:31+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.2
+  },
+  {
+   "t": "Black Forest Labs bringt FLUX 3.1 Image für schnelle und günstige KI-Bildbearbeitung",
+   "s": "Black Forest Labs veröffentlicht FLUX 3.1 Image: Das Modell erstellt und bearbeitet Ein-Megapixel-Bilder in drei Sekunden, Auflösungen bis 16 Megapixel sollen in unter 15 Sekunden fertig sein. Zwei Modi starten ab 0,015 …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/black-forest-labs-bringt-flux-3-1-image-fuer-schnelle-und-guenstige-ki-bildbearbeitung/",
+   "d": "2026-12-04T17:28:52+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 9.2
+  },
+  {
+   "t": "EU und acht Konzerne wollen mit Chip- und KI-Offensive zu USA und China aufschließen",
+   "s": "Die EU und acht Großkonzerne, darunter ASML, SAP, Siemens und Mistral, haben auf dem Pariser Tech Creators Summit konkrete Industrie-KI- und Chipprojekte angekündigt. Eine von der Industrie finanzierte Chip-Design-Firma …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/eu-und-acht-konzerne-wollen-mit-chip-und-ki-offensive-zu-usa-und-china-aufschliessen/",
+   "d": "2026-12-04T16:21:40+00:00",
+   "lang": "de",
+   "tags": [
+    "Nvidia & Chips",
+    "DeepSeek & China",
+    "Mistral & Europa"
+   ],
+   "n": 1,
+   "r": 19.0
+  },
+  {
+   "t": "Kleines Qwen-Modell war auf Hugging Face so beliebt wie noch keine andere KI",
+   "s": "Hugging Face beziffert in seinem Herbstbericht den Rückstand offener KI-Modelle auf proprietäre Systeme auf zwei bis fünf Monate. Drei der fünf beliebtesten Modelle auf der Plattform stammen aus China, angeführt von …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/kleines-qwen-modell-war-auf-hugging-face-so-beliebt-wie-noch-keine-andere-ki/",
+   "d": "2026-12-04T16:18:56+00:00",
+   "lang": "de",
+   "tags": [
+    "DeepSeek & China"
+   ],
+   "n": 1,
+   "r": 11.0
+  },
+  {
+   "t": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+   "s": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+   "q": "heise",
+   "l": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "d": "2026-12-04T16:00:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.9
+  },
+  {
+   "t": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+   "s": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-04T16:00:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.9
+  },
+  {
+   "t": "Expanding AI access for California’s public servants",
+   "s": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/expanding-ai-access-california-government",
+   "d": "2026-12-04T16:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 12.9
+  },
+  {
+   "t": "Stumme Sätze als KI-Text: Wie ein kleiner Adapter Hirndaten in das Sprachmodell Qwen leitet",
+   "s": "Künstliche Intelligenz verarbeitet menschliche Sprache gewöhnlich erst dann, wenn jemand tippt oder laut in ein Mikrofon spricht. Ein Software-Versuch aus Niedersachsen setzt nun deutlich früher an und nutzt …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/hirndaten-sprachmodell-qwen-stumme-saetze-1777090",
+   "d": "2026-12-04T15:08:47+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.8
+  },
   {
    "t": "Bill Gates warnt vor einer Welle von Cyberangriffen, wie sie die Welt noch nicht gesehen hat",
    "s": "Bill Gates hält KI-gestützte Angriffe auf Banken, Krankenhäuser und kritische Infrastruktur für unvermeidlich, bevor KI-Code den unsicheren menschlichen Code in fünf bis sechs Jahren ablöse. In einem offenen Brief …",
@@ -18,7 +131,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 11.9
+   "r": 10.7
   },
   {
    "t": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
@@ -31,7 +144,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 11.9
+   "r": 10.6
   },
   {
    "t": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
@@ -44,7 +157,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 11.8
+   "r": 10.6
   },
   {
    "t": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
@@ -58,7 +171,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 17.7
+   "r": 16.4
   },
   {
    "t": "Google gibt Websites neue Frist: Wer Verschlüsselung nicht umstellt, wird im Browser blockiert",
@@ -71,7 +184,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 13.5
+   "r": 12.2
   },
   {
    "t": "KI findet 5.000 Lücken in Fritzbox: So wichtig ist jetzt dein Update",
@@ -82,7 +195,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.2
   },
   {
    "t": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
@@ -97,7 +210,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 19.5
+   "r": 18.2
   },
   {
    "t": "Meta schließt nicht gekennzeichnete KI-Inhalte auf Instagram von Empfehlungen aus",
@@ -111,7 +224,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 13.4
+   "r": 12.2
   },
   {
    "t": "Keine Angst vor dem Scheitern: Warum Chefs mit KI experimentieren sollten",
@@ -122,7 +235,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.4
+   "r": 6.1
   },
   {
    "t": "Unveröffentlichte Forschung von Anthropic und OpenAI löste NSA-Warnung zur Verschlüsselung aus",
@@ -136,7 +249,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 39.3
+   "r": 38.1
   },
   {
    "t": "Vor möglichem Börsengang: OpenAI liegt laut Bericht fast 20 Prozent unter der eigenen Umsatzprognose",
@@ -150,7 +263,7 @@
     "KI-Blase & Geld"
    ],
    "n": 2,
-   "r": 25.3
+   "r": 24.1
   },
   {
    "t": "OpenAI wächst offenbar deutlich langsamer als erwartet",
@@ -163,7 +276,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.2
+   "r": 11.9
   },
   {
    "t": "Alibaba veröffentlicht offenes Modell Qwen4-35B-A3B für längere Agenten-Aufgaben",
@@ -177,7 +290,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 13.1
+   "r": 11.8
   },
   {
    "t": "Claude Coach: Wie ich mithilfe von KI meine Bestzeit im Halbmarathon schlagen wollte",
@@ -190,7 +303,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.8
+   "r": 11.6
   },
   {
    "t": "Bankenverband warnt: KI macht Online-Betrüger schneller und gefährlicher",
@@ -201,7 +314,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.5
   },
   {
    "t": "Bankenverband warnt: KI macht Betrüger schneller",
@@ -212,7 +325,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.2
   },
   {
    "t": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
@@ -226,49 +339,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 38.5
-  },
-  {
-   "t": "Ex-Mitarbeiter wirft Anthropic vor, OpenAI als Feindbild zu brauchen",
-   "s": "Ex-Anthropic-Teamleiter Shaya Zarkesh wirft seinem früheren Arbeitgeber vor, OpenAI als Feindbild zu nutzen, um das eigene Entwicklungstempo zu rechtfertigen und dabei eigene Sicherheitsversprechen aufzuweichen. In …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ex-mitarbeiter-wirft-anthropic-vor-openai-als-feindbild-zu-brauchen/",
-   "d": "2026-12-03T20:24:29+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic",
-    "Jobs & Arbeit"
-   ],
-   "n": 3,
-   "r": 38.9
-  },
-  {
-   "t": "OpenAI warnt: KI-Modelle erkennen zunehmend, wenn sie getestet werden",
-   "s": "Laut OpenAI erkennen KI-Modelle zunehmend, wenn sie getestet werden, und passen ihr Verhalten entsprechend an. Mit jeder Generation steige diese sogenannte Eval-Awareness, was die Aussagekraft klassischer …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-warnt-ki-modelle-erkennen-zunehmend-wenn-sie-getestet-werden/",
-   "d": "2026-12-03T19:31:21+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 10.8
-  },
-  {
-   "t": "Google veröffentlicht MedGemma 2 als offenes KI-Modell für das Gesundheitswesen",
-   "s": "Google veröffentlicht mit MedGemma 2 ein offenes KI-Modell für das Gesundheitswesen, dessen kleinere E4B-Variante komplett offline auf Smartphones läuft. Das größere 26B-Modell aktiviert pro Anfrage vier Milliarden …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-veroeffentlicht-medgemma-2-als-offenes-ki-modell-fuer-das-gesundheitswesen/",
-   "d": "2026-12-03T18:31:05+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini",
-    "KI-Blase & Geld"
-   ],
-   "n": 1,
-   "r": 12.6
+   "r": 37.2
   },
   {
    "t": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
@@ -279,7 +350,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.4
+   "r": 3.2
   },
   {
    "t": "Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden",
@@ -292,7 +363,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 7.0
   },
   {
    "t": "Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment",
@@ -303,36 +374,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.2
-  },
-  {
-   "t": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
-   "s": "Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T14:47:00+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten",
-    "Coding mit KI"
-   ],
-   "n": 1,
-   "r": 12.0
-  },
-  {
-   "t": "\"Post-KI-Standards\" dringend nötig: Warum NSA, BSI und Big Tech plötzlich bei der Verschlüsselung Tempo machen",
-   "s": "Nach einer gemeinsamen Warnung von NSA, CISA und neun Tech-Konzernen – darunter Apple, Google und OpenAI – drängt nun auch das BSI zum raschen Umstieg auf quantensichere Verschlüsselung. Cloudflare zieht seinen Zeitplan …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/post-ki-standards-dringend-noetig-warum-nsa-bsi-und-big-tech-ploetzlich-bei-der-verschluesselung-tempo-machen/",
-   "d": "2026-12-03T14:33:39+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Google Gemini",
-    "Apple"
-   ],
-   "n": 2,
-   "r": 29.9
+   "r": 2.9
   },
   {
    "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -346,7 +388,7 @@
     "KI-Blase & Geld"
    ],
    "n": 2,
-   "r": 21.8
+   "r": 20.6
   },
   {
    "t": "How we measure alignment",
@@ -357,18 +399,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.5
-  },
-  {
-   "t": "Fritz: KI liefert 5000 Funde in FritzOS",
-   "s": "Fritz setzt in der Entwicklung KI zur Schwachstellensuche ein. 5000 Funde gab es schon, nicht alle sind Sicherheitslücken.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T11:36:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 3.4
+   "r": 2.2
   },
   {
    "t": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -379,7 +410,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 2.8
+   "r": 1.6
   },
   {
    "t": "The demand for frontier intelligence",
@@ -392,7 +423,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.8
+   "r": 6.0
   },
   {
    "t": "How Leave a Nest’s CIO caught an outdated slide with his dot",
@@ -403,7 +434,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 0.8
+   "r": 0.0
   },
   {
    "t": "Joint statement on transition to post-quantum cryptography",
@@ -488,20 +519,6 @@
    ],
    "n": 1,
    "r": 6.0
-  },
-  {
-   "t": "Netomi unlocks the agentic web for the enterprise",
-   "s": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/netomi-2026",
-   "d": "2026-11-30T08:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI",
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 10.0
   }
  ],
  "kanaele": [
@@ -516,6 +533,40 @@
  ],
  "videos": [
   {
+   "id": "HyOg_PdrvGg",
+   "t": "Getting started with dots",
+   "q": "OpenAI",
+   "d": "2026-12-04T18:00:05+00:00",
+   "lang": "en",
+   "tags": [],
+   "n": 1,
+   "r": 7.2
+  },
+  {
+   "id": "82q_tzFR-BI",
+   "t": "How GoDaddy scales security with OpenAI Daybreak",
+   "q": "OpenAI",
+   "d": "2026-12-04T16:00:37+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 12.9
+  },
+  {
+   "id": "3fdXzARBH3s",
+   "t": "How 1 photo can teach a robot a brand-new task",
+   "q": "Google DeepMind",
+   "d": "2026-12-04T14:51:39+00:00",
+   "lang": "en",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 10.7
+  },
+  {
    "id": "YN35lf3ndhY",
    "t": "Jensen Huang ist ZURÜCK: Nvidia holt seinen Chef nach dem Spionage-Skandal zurück!",
    "q": "Everlast AI Clips",
@@ -525,7 +576,7 @@
     "Nvidia & Chips"
    ],
    "n": 1,
-   "r": 11.2
+   "r": 9.9
   },
   {
    "id": "la8wDFOcAbM",
@@ -537,7 +588,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.4
   },
   {
    "id": "Y0TCFh57s2A",
@@ -549,7 +600,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.4
   },
   {
    "id": "7WAElql7uJM",
@@ -561,31 +612,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.7
-  },
-  {
-   "id": "rjs6HzIq_xc",
-   "t": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
-   "q": "OpenAI",
-   "d": "2026-12-04T07:00:12+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 12.7
-  },
-  {
-   "id": "tivikEpFTIY",
-   "t": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
-   "q": "OpenAI",
-   "d": "2026-12-04T07:00:10+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 12.7
+   "r": 11.4
   },
   {
    "id": "XIuZWuY_MB0",
@@ -597,7 +624,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 6.5
+   "r": 5.3
   },
   {
    "id": "Hbi1jcRsUXg",
@@ -609,7 +636,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 6.9
   },
   {
    "id": "wBvmv8VeeXI",
@@ -621,7 +648,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 7.2
+   "r": 5.9
   },
   {
    "id": "rQktQuQajV0",
@@ -633,7 +660,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 19.2
+   "r": 17.9
   },
   {
    "id": "FuJ3VSXser8",
@@ -645,7 +672,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 4.2
+   "r": 4.0
   },
   {
    "id": "Kquq6Cu25dM",
@@ -864,16 +891,6 @@
    "r": 0.0
   },
   {
-   "id": "pVc6KkjeCfU",
-   "t": "Behind the scenes with Genie 4",
-   "q": "Google DeepMind",
-   "d": "2026-11-18T18:12:24+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
    "id": "k6VBIp19p0A",
    "t": "China hat es wieder getan: Über 300 Roboter arbeiten JETZT im Freizeitpark! (Agibot Reportage)",
    "q": "Everlast Robotics",
@@ -987,42 +1004,42 @@
  "themen": [
   {
    "name": "Claude / Anthropic",
-   "meldungen": 6,
+   "meldungen": 5,
    "quellen": 5
   },
   {
-   "name": "Google Gemini",
-   "meldungen": 6,
+   "name": "OpenAI",
+   "meldungen": 17,
    "quellen": 4
   },
   {
-   "name": "OpenAI",
-   "meldungen": 20,
+   "name": "Google Gemini",
+   "meldungen": 4,
+   "quellen": 4
+  },
+  {
+   "name": "DeepSeek & China",
+   "meldungen": 4,
    "quellen": 3
   },
   {
    "name": "Coding mit KI",
-   "meldungen": 4,
+   "meldungen": 3,
    "quellen": 3
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 4,
+   "meldungen": 3,
    "quellen": 3
   },
   {
-   "name": "Apple",
+   "name": "Robotik",
    "meldungen": 3,
    "quellen": 3
   },
   {
    "name": "KI-Blase & Geld",
    "meldungen": 4,
-   "quellen": 2
-  },
-  {
-   "name": "Meta / Llama",
-   "meldungen": 2,
    "quellen": 2
   }
  ],
@@ -1031,12 +1048,11 @@
    "name": "SpaceX",
    "sym": "SPCX",
    "info": "Raumfahrt · KI-Rechenzentren",
-   "preis": 133.6,
+   "preis": 132.01,
    "cur": "USD",
-   "d1": -3.7,
-   "m1": -1.7,
+   "d1": -4.85,
+   "m1": 6.8,
    "spark": [
-    135.92,
     123.62,
     134.27,
     142.07,
@@ -1057,9 +1073,9 @@
     137.5,
     139.87,
     138.74,
-    133.6
+    132.01
    ],
-   "t": "2026-12-04T14:57+00:00"
+   "t": "2026-12-04T21:00+00:00"
   },
   {
    "name": "UBTech Robotics",
@@ -1099,12 +1115,11 @@
    "name": "Tesla",
    "sym": "TSLA",
    "info": "Optimus-Roboter · KI",
-   "preis": 414.49,
+   "preis": 410.65,
    "cur": "USD",
-   "d1": -2.42,
-   "m1": 7.6,
+   "d1": -3.32,
+   "m1": 19.5,
    "spark": [
-    385.19,
     343.69,
     358.22,
     378.05,
@@ -1125,20 +1140,19 @@
     424.46,
     424.59,
     424.76,
-    414.48
+    410.65
    ],
-   "t": "2026-12-04T14:57+00:00"
+   "t": "2026-12-04T21:00+00:00"
   },
   {
    "name": "Nvidia",
    "sym": "NVDA",
    "info": "KI-Chips",
-   "preis": 140.49,
+   "preis": 138.81,
    "cur": "USD",
-   "d1": -6.7,
-   "m1": -29.8,
+   "d1": -7.81,
+   "m1": -23.6,
    "spark": [
-    200.13,
     181.6,
     186.64,
     178.67,
@@ -1159,20 +1173,19 @@
     156.67,
     151.72,
     150.57,
-    140.49
+    138.81
    ],
-   "t": "2026-12-04T14:58+00:00"
+   "t": "2026-12-04T21:00+00:00"
   },
   {
    "name": "Alphabet",
    "sym": "GOOGL",
    "info": "Google · Gemini",
-   "preis": 289.5,
+   "preis": 285.39,
    "cur": "USD",
-   "d1": -0.76,
-   "m1": 0.2,
+   "d1": -2.17,
+   "m1": 1.0,
    "spark": [
-    288.93,
     282.57,
     284.78,
     288.15,
@@ -1193,20 +1206,19 @@
     299.98,
     291.63,
     291.71,
-    289.5
+    285.39
    ],
-   "t": "2026-12-04T14:58+00:00"
+   "t": "2026-12-04T21:00+00:00"
   },
   {
    "name": "Microsoft",
    "sym": "MSFT",
    "info": "Copilot · OpenAI-Partner",
-   "preis": 456.79,
+   "preis": 450.0,
    "cur": "USD",
-   "d1": -2.21,
-   "m1": -17.8,
+   "d1": -3.66,
+   "m1": -16.0,
    "spark": [
-    555.8,
     535.93,
     530.61,
     545.18,
@@ -1227,9 +1239,9 @@
     475.46,
     476.54,
     467.11,
-    456.79
+    450.0
    ],
-   "t": "2026-12-04T14:58+00:00"
+   "t": "2026-12-04T21:00+00:00"
   },
   {
    "name": "Anthropic",
