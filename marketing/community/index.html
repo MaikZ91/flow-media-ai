@@ -225,7 +225,10 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
     .hi-send, .hi-go { min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; background: var(--blue); color: #fff; font: 700 15px Montserrat, sans-serif; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; white-space: nowrap; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
     .hi-send:disabled { opacity: .5; cursor: default; }
     .hi-err { min-height: 0; margin: 0; font: 500 13px Inter, sans-serif; color: #ff9b9b; }
-    .hi-go { align-self: flex-start; margin-top: 4px; background: #25D366; color: #06210f; animation: hiIn .3s ease both; }
+    .hi-go { align-self: stretch; margin-top: 4px; background: #25D366; color: #06210f; animation: hiIn .3s ease both; }
+    .hi-go { white-space: normal; text-align: center; padding: 10px 18px; }
+    .hi-go.alt { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.5); }
+    .hi-more { align-self: center; margin-top: 2px; font: 500 13px Inter, sans-serif; color: rgba(255,255,255,.65); }
     @media (prefers-reduced-motion: reduce) { .hi-box, .msg, .hi-go { animation: none } .typing i { animation: none } }
   </style>
 </head>
@@ -258,7 +261,7 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
             <div class="options">
               <a class="join-option primary" data-join-role="gruendung" href="#hallo" aria-label="Gründer:in: kostenlos in WhatsApp beitreten"><small>01 · Check-in</small><b>Gründer:in</b><span class="bar"></span></a>
               <a class="join-option primary" data-join-role="selbststaendig" href="#hallo" aria-label="Selbstständig: kostenlos in WhatsApp beitreten"><small>02 · Check-in</small><b>Selbstständig</b><span class="bar"></span></a>
-              <a class="join-option" data-join-role="angestellt" href="#hallo" aria-label="Angestellt: kostenlos in WhatsApp beitreten"><small>03 · Check-in</small><b>Angestellt</b><span class="bar"></span></a>
+              <a class="join-option" data-join-role="ki_interessiert" href="#hallo" aria-label="KI-interessiert: kostenlos in WhatsApp beitreten"><small>03 · Check-in</small><b>KI-interessiert</b><span class="bar"></span></a>
             </div>
             <p class="fine">Kostenlos beitreten · WhatsApp · nur mitlesen ist okay</p>
           </div>
@@ -289,6 +292,7 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
     </form>
   </div>
 </div>
+  <script src="../5-tage/config.js"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const attribution = {
@@ -350,7 +354,7 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
     const GREET = {
       gruendung: "Cool, dass du gründest.",
       selbststaendig: "Cool, dass du selbstständig bist.",
-      angestellt: "Cool, dass du reinschaust. Die Community ist für Leute, die selbst etwas aufbauen, auch nebenbei."
+      ki_interessiert: "Cool, dass dich KI begeistert. Hier sind vor allem Leute, die selbst etwas aufbauen, auch nebenbei."
     };
     async function openHi(r) {
       role = r; hi.hidden = false; hi.classList.add("open"); document.body.style.overflow = "hidden";
@@ -381,13 +385,23 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
       const me = document.createElement("div"); me.className = "msg me"; me.textContent = text; log.append(me);
       capture("community_intro_sent", { join_role: role, laenge: text.length }, { send_instantly: true });
       await say("Danke dir! Ich freu mich, dich kennenzulernen.", 700);
-      await say("Hier geht's in die Community. Stell dich dort gern kurz vor, dann kann ich dich direkt mit den anderen verbinden.", 900);
-      const go = document.createElement("a"); go.className = "hi-go"; go.href = WA; go.textContent = "In die WhatsApp-Community →";
-      go.addEventListener("click", () => {
-        reportLead(role);
-        capture("community_join_click", { cta: "chat", join_role: role }, { send_instantly: true });
-      });
-      log.append(go); log.scrollTop = log.scrollHeight; go.focus({ preventScroll: true });
+      await say("Übrigens: Jeden Montag startet meine kostenlose 5-Tage-KI-Challenge. 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite.", 1100);
+      await say("Hast du eine Idee, die du schon länger umsetzen willst? Dann mach gern mit, es kostet nichts. Oder du kommst erst mal in die Community.", 1000);
+      const LEAD = role === "gruendung" || role === "selbststaendig";
+      const way = (href, text, ziel, cls) => {
+        const a = document.createElement("a"); a.className = "hi-go" + (cls ? " " + cls : ""); a.href = href; a.textContent = text;
+        if (!LEAD) a.dataset.lead = "nein";
+        a.addEventListener("click", () => {
+          if (LEAD) reportLead(role);
+          capture("community_join_click", { cta: "chat", join_role: role, ziel }, { send_instantly: true });
+        });
+        log.append(a); return a;
+      };
+      const first = way((window.FIVE && FIVE.gruppe) || "../5-tage/", "Zur 5-Tage-Challenge →", "challenge");
+      way(WA, "In die Community →", "community", "alt");
+      const more = document.createElement("a"); more.className = "hi-more"; more.href = "../5-tage/"; more.textContent = "Erst mal ansehen, wie die Challenge läuft";
+      more.addEventListener("click", () => capture("community_challenge_info", { join_role: role }));
+      log.append(more); log.scrollTop = log.scrollHeight; first.focus({ preventScroll: true });
     });
     document.querySelectorAll("[data-join-role]").forEach(option => {
       option.addEventListener("click", event => {
