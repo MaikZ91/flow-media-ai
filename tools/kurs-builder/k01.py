@@ -257,3 +257,16 @@ for _l, _n in zip(KURS["lektionen"], NEU): _l.update(_n)
 KURS["intro"]["scenes"].insert(1, INTRO_LISA)
 KURS["glossar"] = GLOSSAR
 KURS["hinweis"] = "Animierte Videos mit KI-Stimme, das Intro mit Maiks KI-Avatar und seiner Stimme (gekennzeichnet). Lisa und ihre Physio-Praxis sind ein frei erfundenes Beispiel. Jede Lektion endet mit einer Aufgabe."
+
+# Fassung 04.12.2026 (Maik): Aufgaben aus der 5-Tage-Challenge (Tag 1–3) hinter Lektion 08, 10, 13 – Basis + Advanced, Terminal nur als Advanced am Ende.
+from aufgaben_challenge import L08_BASIS, L08_ADV, P8, L10_AB, L13_AB
+_L = KURS["lektionen"]
+_L[7]["abschnitte"] = [a for a in _L[7]["abschnitte"] if a[0] != "Der Test"]
+_L[7]["abschnitte"].insert(-1, L08_BASIS)
+_L[7]["abschnitte"][-1] = ["Optional · Terminal für Fortgeschrittene", L08_ADV]   # Advanced; Titel bleibt (Sprungmarke #terminal)
+_L[7]["prompt"] = P8
+_L[7]["aufgabe"] = "Lass deinen Agenten im Ordner „workshop“ deine erste Projektkarte bauen. Advanced, wenn du magst: dasselbe im Terminal."
+_L[9]["abschnitte"] = L10_AB
+_L[9]["aufgabe"] = "Lass deinen Agenten aus der Projektkarte deine CLAUDE.md schreiben und teste sie in einer neuen Sitzung mit dem Agenten-Ausweis."
+_L[12]["abschnitte"] = L13_AB
+_L[12]["aufgabe"] = "Bau deinen ersten eigenen Skill für eine Aufgabe, die du oft machst, und teste ihn in einer neuen Sitzung."
