@@ -18,3 +18,5 @@ Kennzeichnung im Bild: „Rennszenen mit KI erstellt“ (der Rennfilm ist von Hi
 - `ov.html` – Overlay, `draw(t)` zeichnet den Stand zur Zeit t
 - `render.js` – rendert das Overlay als transparente PNG-Folge
 - `build.sh` – Schnitt, Overlay, Ton → `R072.mp4`, `cover.jpg`
+
+**Nächste Fassung (Maik, 04.12.2026):** Zielgruppe direkt ins Reel, z. B. Zeile „FÜR GRÜNDER & SELBSTSTÄNDIGE“ im Countdown und auf der Endkarte. Die gepostete Fassung und die Anzeige bleiben, wie sie sind; neu rendern, sobald wir das Reel ohnehin ändern.
