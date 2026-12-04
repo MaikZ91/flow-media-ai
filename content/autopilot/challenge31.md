@@ -4,7 +4,7 @@
 
 **Regeln:**
 - Ein Feed-Post pro Tag (Challenge-Slot ca. 16:00 Berlin), dazu eine Story.
-- **Das Datum zählt (Maik, 27.11.):** Tag 1 = 23.11., also Tag N = 22.11. + N Tage (Tag 5 = 27.11., Tag 31 = 23.12.). Verpasste Tage werden nicht nachgeholt, sondern als „ausgelassen“ markiert.
+- **Nachholen statt auslassen (Maik, 04.12.):** Es zählt nicht mehr das Datum. Jeder Lauf nimmt den **ersten offenen Tag** der Tabelle. Fällt ein Tag aus, verschiebt sich der Rest um einen Tag nach hinten, es wird nichts übersprungen. Stand 04.12.: 01.–03.12. sind ausgefallen, deshalb läuft Tag 9 am 04.12., Tag 31 voraussichtlich am 26.12. (Vorher galt: Tag N = 22.11. + N Tage, verpasste Tage ausgelassen; Tag 4 bleibt ausgelassen.)
 - Eigene Fotos und Clips zuerst (Ordner `content/personal`). Stock nur, wenn nichts Eigenes passt.
 - Kein Porträt-Einerlei: höchstens ein Porträt-Post pro Tag, Format wechseln.
 - Kein Reel nur mit Technik. Hook-Pflicht (Text, Bild, Ton).
@@ -21,7 +21,7 @@
 | [6](#tag-6) | Behind the scenes | Story | — | Eine echte Routine zeigen, dazu Umfrage (als Text: A oder B) | ✓ 28.11. Story kalt duschen (MAGI-2-Clip) https://www.instagram.com/stories/flow.media.ai/4040420844236529775 |
 | [7](#tag-7) | Demonstration / Proof | B-Roll-Reel | Mini-Tutorial oder Tipps, die echte Teilprobleme lösen | Emoji-Frage: „Haben dir die Tipps geholfen?“ (als Text) | ✓ 29.11. Reel „3 Fixes“ https://www.instagram.com/reel/DgVCaDfBxK_/ + Story |
 | [8](#tag-8) | Behind the scenes | Story | — | Sprechstory, max. 1 Minute: was du in Woche 1 gelernt hast | ✓ 30.11. Reel „Angebot als Webseite statt PDF“ (Learning Woche 1, statt Sprechstory) https://www.instagram.com/reel/DgYLkHXOct4/ + Story |
-| [9](#tag-9) | PAS | Talking-Head-Reel | Ein Problem der Zielgruppe aufgreifen, am Ende einen Lösungsimpuls | Foto aus dem Alltag, Frage nach dem größten Problem | offen |
+| [9](#tag-9) | PAS | Talking-Head-Reel | Ein Problem der Zielgruppe aufgreifen, am Ende einen Lösungsimpuls | Foto aus dem Alltag, Frage nach dem größten Problem | geplant 04.12.: Reel R073 „eigenes Werbe-Dashboard“ (Bildschirmaufnahme) |
 | [10](#tag-10) | Behind the scenes | Story | — | Win des Tages zeigen, was schwer war oder worauf du stolz bist | offen |
 | [11](#tag-11) | PAS | B-Roll-Reel | Anzeichen aufzählen, dass jemand zur Zielgruppe gehört; Auflösung in der Caption | Video: woran du gemerkt hast, dass du etwas ändern musstest | offen |
 | [12](#tag-12) | Behind the scenes | Story | — | Situation aus dem Arbeitsalltag, Abstimmung | offen |
@@ -32,16 +32,16 @@
 | [17](#tag-17) | Founder Story | B-Roll-Reel | „Ich bin übrigens der/die, der/die …“ mit einem echten Fakt über dich | Frage, womit die Follower gerade am meisten kämpfen | offen |
 | [18](#tag-18) | Behind the scenes | Story | — | Kleiner Alltags-Win, Emoji-Schieberegler (als Text) | offen |
 | [19](#tag-19) | PAS | Karussell | Alte Glaubenssätze gegen neue Wahrheiten | Foto + Frage, welchen Glaubenssatz man loslassen will | offen |
-| [20](#tag-20) | PAS | Story | — | Antworten von gestern mit Reframing-Impuls | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [21](#tag-21) | Demonstration / Proof | Karussell | Checkliste: 5 Dinge, die man heute tun kann, mit CTA am Ende | Foto aus dem Alltag, wie es dir heute geht | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [22](#tag-22) | Demonstration / Proof | Story | — | Selfie-Video mit motivierendem Gedanken, „Let's go!“ | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [23](#tag-23) | Demonstration / Proof | B-Roll-Reel | „Wusstest du, dass …“ mit belegtem Fakt | Anonymes Learning aus Gesprächen, Frage „Kennst du das?“ | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [24](#tag-24) | Demonstration / Proof | Story | — | Abstimmung mit mehreren Optionen, dann Talking-Head-Auflösung | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [25](#tag-25) | Founder Story | Talking-Head-Reel | Persönliche Geschichte, einer deiner bewegenden Momente | Reel als Story, dazu eine passende Frage | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [26](#tag-26) | Behind the scenes | Story | — | Frage: „Worüber soll ich als Nächstes posten?“ | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [27](#tag-27) | Founder Story | B-Roll-Reel | „Es ist X Uhr …“, Einblick in deinen Tag | To-do-Liste als Foto | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [28](#tag-28) | Demonstration / Proof | Story | — | Buch- oder Podcast-Empfehlung zu deinem Thema | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
-| [29](#tag-29) | PAS | Talking-Head-Reel | Problem der Zielgruppe, mit einem Impuls zum Umgang | Reel als Story, Frage „Kennst du das auch?“ | ✓ 24.11. https://www.instagram.com/p/DgIKNe7Dy2v/ |
+| [20](#tag-20) | PAS | Story | — | Antworten von gestern mit Reframing-Impuls | offen |
+| [21](#tag-21) | Demonstration / Proof | Karussell | Checkliste: 5 Dinge, die man heute tun kann, mit CTA am Ende | Foto aus dem Alltag, wie es dir heute geht | offen |
+| [22](#tag-22) | Demonstration / Proof | Story | — | Selfie-Video mit motivierendem Gedanken, „Let's go!“ | offen |
+| [23](#tag-23) | Demonstration / Proof | B-Roll-Reel | „Wusstest du, dass …“ mit belegtem Fakt | Anonymes Learning aus Gesprächen, Frage „Kennst du das?“ | offen |
+| [24](#tag-24) | Demonstration / Proof | Story | — | Abstimmung mit mehreren Optionen, dann Talking-Head-Auflösung | offen |
+| [25](#tag-25) | Founder Story | Talking-Head-Reel | Persönliche Geschichte, einer deiner bewegenden Momente | Reel als Story, dazu eine passende Frage | offen |
+| [26](#tag-26) | Behind the scenes | Story | — | Frage: „Worüber soll ich als Nächstes posten?“ | offen |
+| [27](#tag-27) | Founder Story | B-Roll-Reel | „Es ist X Uhr …“, Einblick in deinen Tag | To-do-Liste als Foto | offen |
+| [28](#tag-28) | Demonstration / Proof | Story | — | Buch- oder Podcast-Empfehlung zu deinem Thema | offen |
+| [29](#tag-29) | PAS | Talking-Head-Reel | Problem der Zielgruppe, mit einem Impuls zum Umgang | Reel als Story, Frage „Kennst du das auch?“ | offen |
 | [30](#tag-30) | Behind the scenes | Story | — | Key Takeaways aus einem Call, Teilnehmer taggen nur mit Absprache | offen |
 | [31](#tag-31) | Behind the scenes | Einzelbild | Emotionale Caption: wie der Monat war, Learnings und Erfolge | Sprech-Story über Erfolge, Learnings und Fails | offen |
 
