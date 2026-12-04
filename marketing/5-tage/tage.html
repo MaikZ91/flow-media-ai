@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>5 Tage KI-Challenge – Die Tage</title>
+<meta name="description" content="Die 5 Tage der kostenlosen KI-Challenge von Flow Media AI: jeden Tag 15 Minuten, ein Ergebnis.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="5 Tage KI-Challenge · Die Tage">
+<meta property="og:description" content="Jeden Tag 15 Minuten. Am Ende steht deine Projektseite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Montserrat:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Black, white, silver. Thin hairlines, chrome type, calm motion. Mobile first. */
+:root{--bg:#050505;--bg2:#0B0B0C;--card:rgba(16,16,18,.82);--white:#fff;--text:rgba(255,255,255,.74);--muted:rgba(255,255,255,.48);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.18);
+ --silver:linear-gradient(100deg,#8d8d93 0%,#f4f4f6 28%,#a9a9b0 50%,#ffffff 72%,#8d8d93 100%);
+ --f-head:"Oswald","Arial Narrow",sans-serif;--f-label:"Montserrat",system-ui,sans-serif;--f-body:"Inter",system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);--r:22px;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 120px,radial-gradient(1200px 600px at 80% -10%,rgba(255,255,255,.05),transparent 60%)}
+.label{font:600 11px var(--f-label);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.chrome{background:var(--silver);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 9s linear infinite}
+@keyframes sheen{to{background-position:-220% 0}}
+h1,h2,h3{font-family:var(--f-head);font-weight:700;text-transform:uppercase;color:var(--white);line-height:.95;letter-spacing:-.005em}
+h2{font-size:clamp(40px,9vw,84px)}
+.sec{padding:96px 0;border-top:1px solid var(--line);position:relative}
+.sec-head{display:grid;gap:18px;margin-bottom:44px}
+.sec-head p{max-width:56ch;font-size:17px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 28px;border-radius:999px;font:600 14px var(--f-label);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:1px solid var(--line2);background:transparent;color:#fff;transition:transform .25s var(--ease),background .3s,border-color .3s,box-shadow .3s}
+.btn:hover{border-color:#fff}
+.btn.pri{background:linear-gradient(180deg,#ffffff,#cfcfd4);color:#050505;border-color:transparent;box-shadow:0 10px 40px -12px rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.15)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 16px 50px -12px rgba(255,255,255,.6)}
+.btn .ar{transition:transform .25s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(5,5,5,.78);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:66px}
+nav img{height:24px;width:auto}
+nav .dt{margin-left:auto;font:600 11px var(--f-label);letter-spacing:.2em;color:var(--muted)}
+nav .btn{padding:11px 16px;font-size:11px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .ph{position:absolute;top:0;left:0;right:0;height:min(56svh,520px);z-index:-2;width:100%;object-fit:cover;object-position:50% 12%;filter:grayscale(1) contrast(1.08) brightness(.7)}
+.hero::before{content:"";position:absolute;top:0;left:0;right:0;height:min(56svh,520px);z-index:-1;background:linear-gradient(180deg,rgba(5,5,5,.5) 0%,rgba(5,5,5,.1) 22%,rgba(5,5,5,.55) 58%,var(--bg) 100%)}
+#lines{position:absolute;inset:0;z-index:-1;width:100%;height:100%;opacity:.9}
+.hero .wrap{padding-top:min(34svh,330px);padding-bottom:56px}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:9px 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(10,10,12,.55);backdrop-filter:blur(8px);font:600 10.5px var(--f-label);letter-spacing:.2em;text-transform:uppercase;color:#e6e6ea}
+.tag i{width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff;animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+.hero h1{font-size:clamp(56px,15.5vw,150px);margin:22px 0 0}
+.hero h1 span{display:block}
+.hero .lead{max-width:44ch;margin:22px 0 0;font-size:clamp(16.5px,2vw,19px);color:rgba(255,255,255,.82)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.fact{padding:12px 16px;border:1px solid var(--line2);border-radius:14px;background:rgba(12,12,14,.7);backdrop-filter:blur(8px)}
+.fact b{display:block;font:500 22px/1.1 var(--f-head);letter-spacing:.02em;color:#fff}
+.fact span{font:600 10px var(--f-label);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.cd{margin-top:18px;font:500 13px var(--f-body);color:var(--muted)}
+.cd b{color:#fff;font-weight:600}
+/* statement */
+.stmt{padding:90px 0;border-top:1px solid var(--line)}
+.stmt p.big{font:500 clamp(28px,6vw,58px)/1.08 var(--f-head);text-transform:uppercase;color:rgba(255,255,255,.28)}
+.stmt p.big b{color:#fff;font-weight:500}
+.stmt p.sm{margin-top:26px;max-width:58ch;font-size:17px}
+/* days */
+.days{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.day{position:relative;padding:26px 24px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden;transition:border-color .4s,transform .4s var(--ease)}
+.day:hover{border-color:var(--line2);transform:translateY(-3px)}
+.day::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at var(--mx,80%) var(--my,0%),rgba(255,255,255,.07),transparent 60%);pointer-events:none}
+.day .top{display:flex;justify-content:space-between;align-items:baseline}
+.day .n{font:700 64px/1 var(--f-head)}
+.day .dt{font:600 10.5px var(--f-label);letter-spacing:.2em;color:var(--muted)}
+.day h3{font-size:25px;line-height:1.05;margin-top:12px}
+.day p{margin-top:10px;font-size:15.5px}
+.day .res{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px;color:#fff}
+.day .res span{display:block;font:600 10px var(--f-label);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.day.last{border-color:rgba(255,255,255,.35);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(16,16,18,.9) 55%)}
+/* flow */
+.steps{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:0;counter-reset:s;border-left:1px solid var(--line2);margin-left:8px}
+.steps li{counter-increment:s;position:relative;padding:0 0 30px 30px}
+.steps li::before{content:"";position:absolute;left:-5px;top:6px;width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 14px rgba(255,255,255,.7)}
+.steps b{display:block;font:500 22px/1.15 var(--f-head);text-transform:uppercase;color:#fff}
+.steps b::before{content:"0" counter(s) "  ";color:var(--muted);font-weight:400}
+.steps span{display:block;margin-top:6px;font-size:15px}
+.steps small{display:inline-block;margin-top:8px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;font:600 10px var(--f-label);letter-spacing:.14em;text-transform:uppercase;color:#e6e6ea}
+/* final */
+.final{padding:120px 0 110px;border-top:1px solid var(--line);text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(38px,8.5vw,92px);max-width:16ch;margin:0 auto}
+.final p{max-width:52ch;margin:24px auto 0;font-size:17px}
+.final .sig{margin-top:22px;font:600 11px var(--f-label);letter-spacing:.24em;text-transform:uppercase;color:#e6e6ea}
+.final .btn{margin-top:34px}
+footer{padding:30px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+footer a{color:var(--muted);text-decoration:none}footer a:hover{color:#fff}
+@media (min-width:760px){
+ .wrap{padding:0 36px}
+ .days{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+
+
+
+
+ .hero{align-items:center}
+ .hero .wrap{padding-top:110px;padding-bottom:70px}
+ .hero .ph{left:auto;width:46%;height:100%;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+ .hero::before{height:auto;inset:0;background:linear-gradient(90deg,var(--bg) 40%,rgba(5,5,5,.2) 75%,rgba(5,5,5,.35) 100%),linear-gradient(180deg,transparent 75%,var(--bg))}
+ .hero h1{font-size:clamp(70px,9vw,132px)}
+
+
+}
+@media (min-width:1080px){.days{grid-template-columns:repeat(4,minmax(0,1fr))}.hero .wrap{padding-bottom:80px}}
+@media (max-width:420px){nav .dt{display:none}nav .btn{margin-left:auto}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+nav .btn{margin-left:auto}
+.hero h1{font-size:clamp(36px,12vw,132px)}
+.hero .lead{max-width:46ch}
+.sec[id],.lesson-panel[id]{scroll-margin-top:80px}
+.steps span{font-size:1rem}
+.exercise{display:grid;gap:16px;max-width:760px}
+.prompt-generator{padding:20px;border:1px solid var(--line2);border-radius:16px;background:var(--bg2)}
+.prompt-generator h4{color:#fff;font:500 24px var(--f-head);margin:0 0 6px}
+.generator-fields{display:grid;gap:12px;margin:16px 0}
+.generator-fields label{display:grid;gap:6px;color:#fff;font-size:14px}
+.generator-fields input{min-width:0;width:100%;padding:10px 12px;border:1px solid var(--line2);border-radius:9px;background:var(--bg);color:#fff;font:inherit;font-size:16px}
+.generator-fields input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.example-prompt{padding:10px 14px;font-size:12px}
+.prompt{padding:18px;border:1px solid var(--line2);border-radius:16px;background:var(--bg2);color:#fff;font:400 1rem/1.65 var(--f-body);white-space:pre-wrap;overflow-wrap:anywhere;width:100%;min-height:19rem;resize:vertical}
+.copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.copy-row button[hidden]{display:none}
+.checklist{display:grid;gap:10px;min-width:0;margin-top:26px;padding:16px;border:1px solid var(--line2);border-radius:12px}
+.checklist legend{padding:0 6px;color:#fff;font-weight:600}
+.checklist-count{font-size:14px}
+.checklist label{cursor:pointer}
+.checklist input{width:17px;height:17px}
+.checklist label{display:flex;align-items:baseline;gap:10px}
+.checklist input{accent-color:#fff;flex:none}
+.source{margin-top:24px}
+.tutorial-video{margin-top:22px}
+.tutorial-video h4{font-size:clamp(24px,4vw,34px);line-height:1.1;margin-bottom:14px}
+.tutorial-video video{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line2);border-radius:var(--r);background:#000}
+.tutorial-video .source{margin-top:12px}
+@media(min-width:760px){.hero h1{font-size:clamp(65px,9vw,132px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.goal,.lesson-layout{display:grid;gap:18px}
+.goal{align-items:center;gap:34px}
+.goal h2{margin-top:16px}
+.example{margin:0}
+.example iframe{display:block;width:100%;height:465px;border:1px solid var(--line2);border-radius:var(--r);background:#e8e8cb}
+@media(max-width:420px){.example iframe{height:430px}}
+.example figcaption{margin-top:10px;font-size:14px;color:var(--text)}
+nav.level-choice{position:static;border:0}
+nav.level-choice .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));height:auto;gap:14px;padding-bottom:38px}
+.level-choice a{display:grid;gap:6px;padding:20px;border:1px solid var(--line2);border-radius:var(--r);background:var(--card);text-decoration:none}
+.level-choice a:hover,.level-choice a:focus-visible{border-color:#fff}
+.level-choice strong{font:500 26px var(--f-head);color:#fff}
+.level-choice a:last-child{background:#181a20}
+.level-label{color:#fff}
+.level.advanced{background:linear-gradient(145deg,#171a21,#09090b 72%)}
+.lesson-panel{min-width:0;padding:clamp(20px,4vw,34px);border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+.lesson-panel h3{font-size:clamp(25px,4vw,36px);line-height:1.08;margin:10px 0 12px}
+.lesson-panel .steps{margin-top:22px}
+.lesson-panel .steps a,.lesson-panel > a{color:#fff}
+.lesson-panel > a{display:inline-block;margin-top:14px}
+.lesson-result{border-color:rgba(255,255,255,.4)}
+.prompt-explainer{padding:14px 16px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2)}
+.prompt-explainer summary{color:#fff;cursor:pointer;font-weight:600}
+.prompt-explainer p{margin-top:10px}
+.file-check{margin:12px 0;padding-left:1.4em}
+.file-check li+li{margin-top:8px}
+.share{max-width:760px}
+.share blockquote{margin:18px 0;padding:14px 18px;border-left:2px solid #fff;background:var(--bg2)}
+.share blockquote p+p{margin-top:8px}
+@media(min-width:760px){
+ .goal{grid-template-columns:1fr 1fr}
+}
+
+.pace-grid{max-width:620px}
+
+
+
+
+
+
+.pace-clock{align-self:start}
+#pace-time{font:500 clamp(48px,9vw,80px)/1.2 var(--f-head);font-variant-numeric:tabular-nums;color:#fff}
+.pace-track{height:6px;margin:12px 0 16px;border-radius:9px;background:#343438;overflow:hidden}
+.pace-track span{display:block;width:0;height:100%;background:#fff;transition:width .8s linear}
+.pace-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pace-actions .btn{padding:10px 14px;font-size:12px}
+
+
+.lesson-guide{display:grid;gap:20px;margin-bottom:20px}
+.lesson-guide .checklist{margin-top:0}
+.guide-next .btn{margin-top:8px}
+.guide-next [hidden]{display:none}
+.lesson-guide .checklist label:has(input[aria-current="step"]){color:#fff;font-weight:600}
+.lesson-guide .checklist label:has(input:checked){color:var(--muted)}
+.lesson-panel[id],.checklist[id],.prompt-generator[id],.file-check li[id]{scroll-margin-top:82px}
+@media(min-width:760px){.lesson-guide{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+.section-time{display:inline-block;margin-left:8px;padding:4px 8px;border:1px solid var(--line2);border-radius:999px;color:#eee;font:600 12px/1.15 var(--f-body);letter-spacing:0;text-transform:none;vertical-align:middle;white-space:nowrap}
+.lesson-fold{padding:0;scroll-margin-top:82px}
+.lesson-fold > summary{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:clamp(8px,2vw,18px);padding:clamp(16px,4vw,28px);cursor:pointer;list-style:none}
+.lesson-fold > summary::-webkit-details-marker{display:none}
+.lesson-fold > summary::after{content:"";width:9px;height:9px;margin:0 4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .18s ease}
+.lesson-fold[open] > summary::after{transform:rotate(225deg)}
+.lesson-fold[open] > summary{border-bottom:1px solid var(--line2)}
+.lesson-fold > summary:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:var(--r)}
+.fold-heading{display:grid;gap:7px}
+.fold-title{color:#fff;font:500 clamp(19px,4vw,28px)/1.14 var(--f-head)}
+.lesson-fold > summary .section-time{margin-left:0;white-space:normal;text-align:center;max-width:105px}
+.fold-body{padding:clamp(16px,4vw,28px)}
+.fold-body > a{display:inline-block;margin-top:14px}
+.why{padding:80px 0 70px;border-top:1px solid var(--line)}
+.why h2{font-size:clamp(40px,8vw,84px)}
+.why .intro{max-width:52ch;margin-top:16px;font-size:17px}
+.chats{display:grid;gap:16px;margin-top:34px}
+@media(min-width:820px){.chats{grid-template-columns:1fr 1fr}}
+.chat{display:flex;flex-direction:column;border:1px solid var(--line2);border-radius:24px;background:var(--bg2);overflow:hidden}
+.chat.with{border:2px solid #fff;box-shadow:0 20px 60px -30px rgba(255,255,255,.35)}
+.chat-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line2)}
+.chat-top b{font:700 20px var(--f-head);text-transform:uppercase;color:#fff}
+.chat.without .chat-top b{color:rgba(255,255,255,.55)}
+.chat-top span{font:600 10px var(--f-label);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.chat-body{display:grid;gap:10px;padding:18px;flex:1}
+.bub{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45}
+.bub.me{justify-self:end;background:#fff;color:#050505;border-bottom-right-radius:4px}
+.bub.ai{justify-self:start;background:#1c1d22;color:#e9e9ee;border-bottom-left-radius:4px}
+.chat.without .bub.ai{background:#1a1a1d;color:rgba(255,255,255,.7)}
+.sys{justify-self:center;padding:5px 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font:600 11px var(--f-label);letter-spacing:.1em;text-transform:uppercase;color:#fff}
+.sys.off{border-color:rgba(255,120,120,.45);color:rgba(255,170,170,.9)}
+.chat-foot{display:flex;align-items:baseline;gap:10px;padding:14px 18px;border-top:1px solid var(--line2)}
+.chat-foot b{font:700 34px/1 var(--f-head);color:#fff}
+.chat.without .chat-foot b{color:rgba(255,170,170,.95)}
+.chat-foot span{font-size:14px}
+.flowline{display:grid;gap:12px;margin-top:22px;list-style:none}
+@media(min-width:820px){.flowline{grid-template-columns:1fr auto 1fr auto 1fr;align-items:center}}
+.flowline li.st{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--line2);border-radius:16px;background:var(--card)}
+.flowline .ic{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:12px;background:#fff;color:#050505;font:700 22px var(--f-head)}
+.flowline b{display:block;color:#fff;font:500 19px/1.1 var(--f-head);text-transform:uppercase}
+.flowline small{font-size:13.5px}
+.flowline li.ar{justify-self:center;color:#fff;font-size:22px}
+@media(max-width:819px){.flowline li.ar{transform:rotate(90deg)}}
+@media(prefers-reduced-motion:no-preference){.chat .bub,.chat .sys{animation:pop .5s var(--ease) both}.chat-body>*:nth-child(2){animation-delay:.25s}.chat-body>*:nth-child(3){animation-delay:.5s}.chat-body>*:nth-child(4){animation-delay:.75s}@keyframes pop{from{opacity:0;transform:translateY(8px)}}}
+.md-sample{margin:14px 0 0;padding:16px 18px;border:1px solid var(--line2);border-radius:14px;background:var(--bg2);color:#fff;font:400 14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.tool-switch{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.tool-switch label{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;cursor:pointer;color:#fff;font-size:14px}
+.tool-switch input{accent-color:#fff}
+.tool-switch label:has(input:checked){border-color:#fff;background:rgba(255,255,255,.08)}
+.compare{display:grid;gap:10px;margin-top:14px}
+@media(min-width:760px){.compare{grid-template-columns:1fr 1fr}}
+.compare div{padding:14px 16px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2)}
+.newsession{position:relative;border:2px solid #fff;background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(16,16,18,.92) 60%)}
+.newsession .big{display:flex;align-items:center;gap:14px;margin:6px 0 10px}
+.newsession .big span{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;background:#fff;color:#050505;font:700 26px var(--f-head)}
+.newsession .big b{font:700 clamp(28px,6vw,44px)/1 var(--f-head);text-transform:uppercase;color:#fff}
+.how{display:grid;gap:10px;margin:14px 0}
+@media(min-width:760px){.how{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.how div{padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--bg2);font-size:15px}
+.how b{display:block;color:#fff;margin-bottom:2px}
+.steps .how b{font:600 16px var(--f-body);text-transform:none}.steps .how b::before{content:none}
+.steps li .how{margin-top:10px}
+.bonus-badge{justify-self:start;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#fff;color:#050505;font:700 11px var(--f-label);letter-spacing:.18em;text-transform:uppercase}
+.rounds{list-style:none;display:grid;gap:14px;counter-reset:r}
+.round{counter-increment:r;position:relative;padding:clamp(18px,3vw,26px);border:1px solid var(--line2);border-radius:var(--r);background:var(--card)}
+.round::before{content:"Runde " counter(r);display:inline-block;margin-bottom:8px;padding:4px 10px;border:1px solid var(--line2);border-radius:999px;font:600 10.5px var(--f-label);letter-spacing:.16em;text-transform:uppercase;color:#fff}
+.round h3{font-size:clamp(22px,3.6vw,30px);line-height:1.1;margin-bottom:8px}
+.round .prompt{min-height:9rem;margin-top:10px}
+.round .copy-row{margin-top:10px}
+.round.reset{border:2px solid #fff}
+.round.reset .flag{display:inline-block;margin:4px 0 8px;padding:5px 12px;border-radius:999px;background:#fff;color:#050505;font:700 11px var(--f-label);letter-spacing:.14em;text-transform:uppercase}
+.round ul{margin:10px 0 0;padding-left:1.2em}.round li+li{margin-top:6px}
+.compare b{display:block;color:#fff;font:500 19px var(--f-head);text-transform:uppercase;margin-bottom:4px}
+</style>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify alias".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: true, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage" }) });
+</script>
+<style>
+/* 5-day app additions */
+.daytabs{position:sticky;top:66px;z-index:40;background:rgba(5,5,5,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.daytabs .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.daytabs .wrap::-webkit-scrollbar{display:none}
+.daytabs a{flex:0 0 auto;display:flex;flex-direction:column;gap:2px;padding:10px 16px;border:1px solid var(--line2);border-radius:16px;text-decoration:none;min-width:112px}
+.daytabs a b{font:700 22px var(--f-head);color:#fff;letter-spacing:.02em}
+.daytabs a small{font:600 10px var(--f-label);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.daytabs a[aria-current="page"]{background:linear-gradient(180deg,#fff,#cfcfd4);border-color:transparent}
+.daytabs a[aria-current="page"] b,.daytabs a[aria-current="page"] small{color:#050505}
+.daytabs a .done{color:#7CFFB2}
+.hero.day-hero{min-height:auto;padding:150px 0 70px}
+.hero.day-hero .ph{height:100%}
+.hero.day-hero::before{height:100%}
+.rule{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;border:1px solid var(--line2);border-radius:var(--r);padding:20px 22px;background:var(--card);margin-top:28px}
+.rule .ic{font:700 26px var(--f-head);color:#fff;line-height:1}
+.rule p{font-size:15px}
+.rule strong{color:#fff}
+.optin{display:flex;gap:10px;align-items:flex-start;margin:14px 0 6px;font-size:14px;cursor:pointer}
+.optin input{margin-top:4px;accent-color:#fff;width:18px;height:18px}
+.wa-share{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.bootcamp-teaser{border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;display:grid;background:var(--card)}
+.bootcamp-teaser img{width:100%;height:260px;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.75)}
+.bootcamp-teaser div{padding:28px 24px;display:grid;gap:14px}
+.bootcamp-teaser h3{font-size:clamp(32px,6vw,54px)}
+@media(min-width:860px){.bootcamp-teaser{grid-template-columns:1.1fr 1fr}.bootcamp-teaser img{height:100%}}
+.bonus-box{border:1px dashed var(--line2);border-radius:var(--r);padding:24px;display:grid;gap:12px}
+.alt-box{margin-top:18px;border-left:2px solid var(--line2);padding-left:16px}
+.alt-box h4{font:600 12px var(--f-label);letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-bottom:6px}
+</style>
+</head>
+<body>
+<nav class="solid" aria-label="Challenge-Navigation"><div class="wrap">
+  <a href="./"><img src="../challenge/img/logo_flow.png" alt="Flow Media AI"></a>
+  <span class="dt" id="nav-dt">5 Tage KI-Challenge</span>
+  <a class="btn" href="./">Zur Übersicht</a>
+</div></nav>
+<div class="daytabs" style="margin-top:66px"><div class="wrap" id="tabs" role="tablist" aria-label="Tage"></div></div>
+<main id="app"></main>
+<footer><div class="wrap"><span>© 2026 Flow Media AI · We build your ideas.</span><span><a href="../landing-page/impressum.html">Impressum</a> · <a href="../landing-page/datenschutz.html">Datenschutz</a></span></div></footer>
+<script src="config.js"></script>
+<script>
+const V = "../../flow-dna/kurse/ki-basics/videos/";
+const FIVE = window.FIVE || {};
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("flow5-" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("flow5-" + k, JSON.stringify(v)); } catch {} }
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cap = (e, p) => { try { posthog.capture(e, p); } catch {} };
+
+/* Shared project fields: what you type on one day is reused on later days. */
+const FIELDS = {
+  name:     ["Projekt- oder Businessname", "Stadtgarten"],
+  idea:     ["Was bietest du an oder was ist deine Idee?", "Ein Pflanzplan für kleine Balkone."],
+  audience: ["Für wen ist das gedacht?", "Menschen mit kleinem Balkon, die Gemüse anbauen möchten."],
+  goal:     ["Was möchtest du erreichen?", "Den Einstieg ins Gärtnern auf wenig Platz erleichtern."],
+  next:     ["Was ist dein nächster Schritt?", "Drei Pflanzen für einen schattigen Balkon auswählen."],
+  style:    ["Wie soll es aussehen? (optional)", "Botanisch, mit dunklem Grün und Creme."],
+  who:      ["Wer bist du? (ein Satz)", "Hobbygärtnerin aus Münster, arbeite Vollzeit im Büro."],
+  tone:     ["Wie soll dein Agent klingen?", "Per Du, freundlich, kurze Sätze, ohne Fachchinesisch."],
+  always:   ["Was soll er immer tun?", "Bei jeder Pflanze Licht- und Platzbedarf nennen."],
+  never:    ["Was soll er nie tun?", "Giftige Pflanzen empfehlen, ohne zu warnen."],
+  task:     ["Welche Aufgabe machst du oft?", "Instagram-Posts für Stadtgarten schreiben"],
+  steps:    ["Wie gehst du dabei vor? (Schritte)", "Thema klären, ein konkreter Tipp, höchstens vier Sätze, Frage am Ende"],
+  good:     ["Was macht ein gutes Ergebnis aus?", "Per Du, ein Tipp mit Licht- und Platzbedarf, keine Werbesprache"],
+  avoid:    ["Was soll nie passieren?", "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten"],
+  topic:    ["Worum geht es in deinem 30-Sekunden-Video?", "Wer ich bin und warum ich Stadtgarten baue"],
+  cta:      ["Was sollen Besucher am Ende tun?", "Sich für die Warteliste eintragen"]
+};
+const val = k => (store.get("f", {})[k] || "").trim();
+const ph = k => "[" + FIELDS[k][0].replace(/\?.*$/, "").replace(/ \(.*\)$/, "") + "]";
+const v = k => val(k) || ph(k);
+const tool = () => store.get("tool", "claude");
+const file = () => tool() === "codex" ? "AGENTS.md" : "CLAUDE.md";
+const skilldir = () => tool() === "codex" ? ".agents/skills" : ".claude/skills";
+const SHARE_ON = () => store.get("share", true);
+const shareLine = what => SHARE_ON() ? `\n\nZum Schluss: Schreib mir eine kurze Nachricht für meine Challenge-Gruppe in WhatsApp, höchstens zwei Zeilen, per Du: was ich heute gebaut habe (${what}) und eine konkrete Frage, zu der ich Feedback möchte.` : "";
+
+const OPEN_FOLDER = `<div class="how">
+  <div><b>Claude (Desktop)</b>Links auf „Code“ klicken. Unten am Eingabefeld auf die Ordner-Auswahl klicken, „Ordner öffnen“ wählen und <code>flow-workshop</code> aussuchen.</div>
+  <div><b>Codex-App</b>Unten am Eingabefeld auf die Projekt- bzw. Ordner-Auswahl klicken, Ordner hinzufügen und <code>flow-workshop</code> auswählen.</div>
+</div>`;
+const NEW_SESSION = `<div class="how">
+  <div><b>Claude (Desktop)</b>Im Bereich „Code“ eine neue Sitzung starten (Plus bzw. „Neue Sitzung“) und unten wieder den Ordner <code>flow-workshop</code> wählen.</div>
+  <div><b>Codex-App</b>Einen neuen Thread im selben Projektordner starten.</div>
+</div>`;
+
+const DAYS = [
+ { n: 1, short: "Get AI Ready", img: "maik_laptop.jpg",
+   h1: ["Get AI", "Ready."],
+   lead: "Du richtest Claude oder Codex in der Desktop-App ein und lässt deinen ersten Agenten eine Projektkarte für deine Idee bauen. Ohne Terminal, ohne Code.",
+   facts: [["15 Min.", "nach der Installation"], ["Desktop-App", "Claude oder Codex"]],
+   build: ["Deine erste", "Projektkarte."], buildText: "Eine kleine Website mit deiner Idee: Name, für wen sie gedacht ist und dein nächster Schritt. Der Screenshot ist dein Einstieg in die Gruppe.",
+   example: "../challenge/tag-1/projektkarte.html",
+   video: ["L08", "Claude oder Codex einrichten", "../../flow-dna/?kurs=ki-basics&lektion=8"],
+   theory: "Ein Workspace ist dein Projektordner. Du gibst dem Agenten ein Briefing und Zugriff auf den Ordner. Er legt die Datei dort ab, und du prüfst im Browser, ob das Ergebnis zu deiner Idee passt. Plane für die Installation einmalig 5–15 Minuten ein.",
+   steps: [
+     ["App installieren", `Lade <a href="https://claude.com/download" target="_blank" rel="noopener">Claude Desktop</a> oder die <a href="https://chatgpt.com/download/" target="_blank" rel="noopener">ChatGPT-App mit Codex</a>, melde dich an und öffne in Claude den Bereich „Code“. Voraussetzung: ein bezahltes Claude-Abo (Pro) oder ChatGPT Plus. Wie es genau geht, zeigt das Video oben.`],
+     ["Projektordner anlegen", `Erstelle einen leeren Ordner namens <code>flow-workshop</code>, zum Beispiel auf dem Schreibtisch, und wähle ihn in der App aus.` + OPEN_FOLDER],
+     ["Prompt ausfüllen", "Fülle die Felder unten aus. Deine Angaben landen direkt im Prompt."],
+     ["Auftrag starten", "Kopiere den Prompt in die App und schick ihn ab. Der Agent fragt vielleicht kurz nach, ob er die Datei anlegen darf: zulassen."]
+   ],
+   fields: ["name", "idea", "audience", "goal", "next", "style"],
+   prompts: [["main", "Prompt für Claude oder Codex", () => `Baue in diesem Projektordner eine eigenständige HTML-Datei namens projektkarte.html. Gestalte eine Projektkarte mit großer Überschrift, einem Satz zur Zielgruppe und einem gut sichtbaren nächsten Schritt. Nutze CSS direkt in der Datei, einen klaren Farbkontrast und ein Layout, das auch auf dem Handy gut lesbar ist. Verzichte auf externe Abhängigkeiten.
+
+Projektname: ${v("name")}
+Angebot oder Idee: ${v("idea")}
+Zielgruppe: ${v("audience")}
+Ziel: ${v("goal")}
+Nächster Schritt: ${v("next")}
+Gewünschter Stil: ${val("style") || "frei wählbar, passend zur Idee"}
+
+Prüfe zum Schluss, ob projektkarte.html im Projektordner liegt, und nenne mir den relativen Pfad.` + shareLine("meine Projektkarte")]],
+   result: "Öffne <code>flow-workshop</code> im Finder oder Datei-Explorer und öffne <code>projektkarte.html</code> per Doppelklick im Browser. Stimmen Name, Zielgruppe und nächster Schritt? Wenn nicht, sag es dem Agenten in einem Satz, er passt die Datei an. Dann Screenshot.",
+   check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe den Prompt ausgefüllt und abgeschickt.", "<code>projektkarte.html</code> ist im Browser offen und passt zu meiner Idee.", "Ich habe den Screenshot mit einem Satz zu mir in der Gruppe gepostet."],
+   share: () => `Tag 1 geschafft: meine Projektkarte für ${v("name")}. ${v("idea")}`,
+   finale: ["Deine Projektkarte", "steht."], finaleText: "Morgen wird aus der Karte das Handbuch, das dein Agent bei jedem Start liest. Dann musst du dich nie wieder erklären."
+ },
+ { n: 2, short: "Dein Agent kennt dich", img: "maik_front.jpg",
+   h1: ["Dein Agent", "kennt dich."],
+   lead: "Jede neue Sitzung fängt bei null an. Ab heute nicht mehr: Deine CLAUDE.md liest dein Agent bei jedem Start zuerst. Er weiß dann, wer du bist, woran du arbeitest und wie er klingen soll.",
+   facts: [["15 Min.", "Aufgabe"], ["CLAUDE.md", "bei Codex: AGENTS.md"]],
+   build: ["Deinen", "Agenten-Ausweis."], buildText: "Erst schreibt dein Agent die CLAUDE.md. Dann startest du eine neue Sitzung und lässt ihn nur aus dieser Datei einen Ausweis bauen: Das weiß mein Agent über mich.",
+   example: "../challenge/tag-2/agent-ausweis.html",
+   video: ["L10", "CLAUDE.md: das Handbuch für deine KI", "../../flow-dna/?kurs=ki-basics&lektion=10"],
+   theory: "Die CLAUDE.md ist eine einfache Textdatei in deinem Projektordner, das Handbuch für deinen Agenten. Claude liest <code>CLAUDE.md</code>, Codex liest <code>AGENTS.md</code>. Gleicher Inhalt, anderer Name. Eine Seite reicht.",
+   steps: [
+     ["Ordner öffnen", "Öffne <code>flow-workshop</code> von gestern in der App. Darin liegt deine <code>projektkarte.html</code>." + OPEN_FOLDER],
+     ["Vier Felder ausfüllen", "Wer du bist, wie dein Agent klingen soll, was er immer und nie tun soll."],
+     ["Auftrag starten", "Prompt kopieren, abschicken, Rückfragen kurz beantworten."],
+     ["Neue Sitzung, Test", "Jetzt kommt der Beweis: In einer frischen Sitzung baut der Agent den Ausweis nur aus der Datei." + NEW_SESSION]
+   ],
+   fields: ["who", "tone", "always", "never"], toolSwitch: true,
+   prompts: [["main", "Prompt 1 · Handbuch schreiben", () => `Lies die Datei projektkarte.html in diesem Projektordner. Schreib daraus eine Datei namens ${file()} in denselben Ordner. Sie ist das Handbuch für jeden Agenten, der hier arbeitet: Er liest sie bei jedem Start zuerst. Halte sie kurz, höchstens eine Seite, in einfachem Markdown:
+
+# Projekt
+Name, Idee, Zielgruppe, Ziel und nächster Schritt aus der Projektkarte.
+
+# Über mich
+${v("who")}
+
+# So arbeiten wir
+Ton: ${v("tone")}
+
+# Regeln
+- Immer: ${v("always")}
+- Nie: ${v("never")}
+- Nichts erfinden. Fehlt eine Angabe, frag nach.
+
+Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies die Datei ${file()} in diesem Projektordner und nutze nur, was dort steht. Bau daraus eine eigenständige HTML-Datei namens agent-ausweis.html: einen Steckbrief im Ausweis-Look mit der Überschrift „Das weiß mein Agent über mich“. Zeig Projektname, für wen, Ziel, wie er klingen soll und meine Regeln. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("meinen Agenten-Ausweis")]],
+   result: "Öffne <code>agent-ausweis.html</code> im Browser. Erkennst du dich wieder? Dann wirkt dein Handbuch, und zwar in jeder Sitzung ab jetzt. Screenshot machen.",
+   check: ["Mein Ordner mit <code>projektkarte.html</code> ist geöffnet.", "Prompt 1 ist durch, die CLAUDE.md liegt im Ordner.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "Der Ausweis zeigt, was mein Agent über mich weiß.", "Ich habe den Screenshot in der Gruppe gepostet."],
+   share: () => `Tag 2: Mein Agent kennt mich jetzt. Er weiß, dass er ${v("tone").toLowerCase()} klingen soll.`,
+   finale: ["Dein Agent", "kennt dich."], finaleText: "Morgen bringst du ihm bei, wie du eine Aufgabe erledigst: dein erster Skill."
+ },
+ { n: 3, short: "Dein erster Skill", img: "maik_laptop.jpg",
+   h1: ["Einmal erklären.", "Immer können."],
+   lead: "Gestern hat dein Agent gelernt, wer du bist. Heute lernt er, wie du eine Aufgabe erledigst. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
+   facts: [["15 Min.", "Aufgabe"], ["SKILL.md", "eine Anleitung pro Aufgabe"]],
+   build: ["Deine", "Skill-Karte."], buildText: "Du baust einen Skill für eine Aufgabe, die du oft machst, zum Beispiel Posts in deinem Stil. Dann testest du in einer neuen Sitzung, ob er ihn von selbst nutzt. Morgen setzt du ihn für dein Video ein.",
+   example: "../challenge/tag-3/skill-karte.html",
+   video: ["L13", "Skills: eigene KI-Fähigkeiten", "../../flow-dna/?kurs=ki-basics&lektion=13"],
+   theory: "Ein Skill ist ein Ordner mit einer Datei <code>SKILL.md</code>. Oben steht eine kurze Beschreibung, daran erkennt dein Agent, wann der Skill dran ist. Die CLAUDE.md sagt, <strong>wer du bist</strong>. Ein Skill sagt, <strong>wie du eine Aufgabe erledigst</strong>.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>. Darin liegen Projektkarte und CLAUDE.md." + OPEN_FOLDER],
+     ["Aufgabe beschreiben", "Welche Aufgabe machst du oft, wie gehst du vor, was ist gut, was soll nie passieren. Tipp: Nimm Texte für Social Media, die brauchst du morgen."],
+     ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."],
+     ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]
+   ],
+   fields: ["task", "steps", "good", "avoid"], toolSwitch: true,
+   prompts: [["main", "Prompt 1 · Skill bauen", () => `Bau mit mir einen Skill für diese wiederkehrende Aufgabe: ${v("task")}.
+
+Lies zuerst ${file()} in diesem Projektordner, damit der Skill zu meinem Projekt und meinem Ton passt.
+
+Leg dann den Ordner ${skilldir()}/<kurzer-name>/ an (klein, mit Bindestrichen, z. B. post-schreiben) und darin die Datei SKILL.md mit:
+
+1. Ganz oben zwischen zwei Zeilen mit --- die Felder name (der Ordnername) und description: ein bis zwei Sätze, wofür der Skill da ist und wann er genutzt werden soll.
+2. # Ablauf: diese Schritte als nummerierte Liste: ${v("steps")}
+3. # Gutes Ergebnis: ${v("good")}
+4. # Nie: ${v("avoid")}
+5. # Prüfe vor der Ausgabe: eine kurze Checkliste aus den Punkten oben.
+
+Ergänze in ${file()} unter „# Skills“ eine Zeile mit Skill-Name und Pfad. Zeig mir zum Schluss die SKILL.md.`],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht.
+
+Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine eigenständige HTML-Datei namens skill-karte.html mit der Überschrift „Mein erster Skill“: Name des Skills, wofür er da ist, wann er greift, seine Schritte und dein Ergebnis von eben als Test. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("meinen ersten Skill")]],
+   result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter ein Ergebnis in deinem Stil? Dann hat dein Agent ihn von selbst geladen.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, die SKILL.md liegt im Skill-Ordner.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "<code>skill-karte.html</code> ist offen.", "Ich habe die Skill-Karte in der Gruppe gepostet."],
+   share: () => `Tag 3: Mein erster Skill. Ab jetzt erledigt mein Agent „${v("task")}“ nach meinem Ablauf.`,
+   finale: ["Dein Skill", "steht."], finaleText: "Morgen setzt du ihn ein: Dein Agent schreibt dir ein 30-Sekunden-Video, und du nimmst es auf."
+ },
+ { n: 4, short: "Skill im Einsatz", img: "maik_front.jpg",
+   h1: ["Zeig dich.", "30 Sekunden."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich, er hat deinen Skill, und er schreibt dir ein Skript für ein kurzes Video über dich und dein Projekt. Dazu baut er dir einen Teleprompter. Du sprichst nur noch ab.",
+   facts: [["15 Min.", "inklusive Aufnahme"], ["Handy + Laptop", "kein Studio nötig"]],
+   build: ["Dein", "30-Sekunden-Video."], buildText: "Ein Skript in deinem Ton, ein Teleprompter im Browser und ein kurzes Video, das du in der Gruppe zeigst. Morgen kommt es auf deine Projektseite.",
+   example: "beispiele/teleprompter.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute siehst du, wie CLAUDE.md und Skill zusammenspielen: Du sagst einen Satz, der Agent kennt Projekt, Zielgruppe und Ton und liefert ein Skript, das nach dir klingt. 30 Sekunden sind etwa 70 gesprochene Wörter.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Thema eintragen", "Ein Satz reicht. Den Rest weiß dein Agent aus deiner CLAUDE.md."],
+     ["Skript + Teleprompter", "Prompt abschicken. Lies das Skript einmal laut. Klingt etwas nicht nach dir? Sag es dem Agenten in einem Satz."],
+     ["Aufnehmen", "Öffne <code>teleprompter.html</code> am Laptop, stell das Handy hochkant direkt davor (Frontkamera, Augenhöhe, Fenster vor dir) und drück Start. Ein Versuch, höchstens zwei. Perfekt muss es nicht sein."],
+     ["Speichern", "Schick dir das Video vom Handy auf den Laptop und leg es als <code>vorstellung.mp4</code> in <code>flow-workshop</code>. Das brauchst du morgen."]
+   ],
+   fields: ["topic"], toolSwitch: true,
+   prompts: [["main", "Prompt · Skript und Teleprompter", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Schreib mir ein Skript für ein 30-Sekunden-Video, das ich hochkant in die Handykamera spreche. Thema: ${v("topic")}.
+
+Aufbau:
+1. Hook: ein Satz, der in den ersten 3 Sekunden hält.
+2. Wer ich bin und was ich mache, für wen.
+3. Ein konkretes Beispiel oder Bild.
+4. Ein Satz zum Schluss, der zum Mitmachen oder Nachfragen einlädt.
+
+Höchstens 75 Wörter, gesprochene Sprache, kurze Sätze, in meinem Ton aus ${file()}. Passt einer meiner Skills, nutze ihn und sag mir, welchen. Erfinde keine Zahlen oder Erfolge.
+
+Speichere das Skript in video-skript.md. Bau dann eine eigenständige HTML-Datei namens teleprompter.html: das Skript in sehr großer Schrift, weiß auf schwarz, mittig, oben ein Start/Pause-Knopf und ein Regler für die Geschwindigkeit, der Text scrollt langsam nach oben. Leertaste startet und pausiert. CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("mein 30-Sekunden-Video")]],
+   alt: ["Kamerascheu?", "Kein Problem. Lass dir statt des Videos einen Profiltext schreiben: „Schreib mir aus meiner CLAUDE.md eine Instagram-Bio (höchstens 150 Zeichen) und einen Vorstellungs-Post, nutze meinen Skill.“ Dazu ein Selfie bei Tageslicht vor ruhigem Hintergrund. Bio, Post und Foto zeigst du in der Gruppe."],
+   result: "Du hast <code>video-skript.md</code>, <code>teleprompter.html</code> und dein Video. Poste das Video in der Gruppe. Wir geben dir Feedback zu Hook und Ausstrahlung, nicht zur Technik.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Skript und Teleprompter sind fertig, das Skript klingt nach mir.", "Ich habe das Video aufgenommen (oder Bio + Foto gemacht).", "<code>vorstellung.mp4</code> liegt im Ordner.", "Ich habe das Video in der Gruppe gepostet und um Feedback gebeten."],
+   share: () => `Tag 4: Mein 30-Sekunden-Video, Skript von meinem Agenten. Wie wirkt der Einstieg auf euch?`,
+   finale: ["Du bist", "sichtbar."], finaleText: "Morgen baust du aus allem eine Projektseite für deine Idee. Mit deinem Video drauf."
+ },
+ { n: 5, short: "Dein Projekt", img: "maik_laptop.jpg",
+   h1: ["Von der Idee", "zum Projekt."],
+   lead: "Projektkarte, Handbuch, Skill, Video: Heute setzt dein Agent alles zu einer Projektseite für deine Idee zusammen. In 15 Minuten. Das ist der Moment, an dem aus einer Idee etwas wird, das du zeigen kannst.",
+   facts: [["15 Min.", "Aufgabe"], ["Eine Seite", "mit deinem Video"]],
+   build: ["Deine", "Projektseite."], buildText: "Eine echte Landingpage für deine Idee: wofür, für wen, was es löst, dein Video und ein klarer nächster Schritt für Besucher.",
+   example: "beispiele/projektseite.html",
+   theory: "Das ist der Kern von allem, was du diese Woche gelernt hast: Der Agent arbeitet nicht mehr bei null. Er nimmt deine CLAUDE.md für Inhalt und Ton, deinen Skill für die Texte und deine Dateien als Material. Du gibst nur noch die Richtung vor.",
+   steps: [
+     ["Ordner öffnen", "<code>flow-workshop</code> mit allem von dieser Woche." + OPEN_FOLDER],
+     ["Ziel eintragen", "Was sollen Besucher am Ende tun? Warteliste, Nachricht, Termin?"],
+     ["Seite bauen lassen", "Prompt kopieren, abschicken. Gefällt dir etwas nicht, sag es in einem Satz."],
+     ["Öffnen und zeigen", "Öffne <code>projektseite/index.html</code> im Browser, scroll einmal durch und mach eine Bildschirmaufnahme oder zwei Screenshots."]
+   ],
+   fields: ["cta", "style"], toolSwitch: true,
+   prompts: [["main", "Prompt · Projektseite", () => `Lies ${file()}, projektkarte.html, video-skript.md (falls vorhanden) und meine Skills in ${skilldir()}/ in diesem Projektordner.
+
+Bau mir eine Landingpage für mein Projekt im Ordner projektseite/ als eine Datei index.html:
+1. Oben: Projektname und ein Satz, was es für wen löst.
+2. Das Problem meiner Zielgruppe in zwei, drei Sätzen.
+3. Meine Lösung in drei kurzen Punkten.
+4. Liegt vorstellung.mp4 im Projektordner, kopiere sie nach projektseite/ und binde sie als Video im Hochformat ein (controls, playsinline). Sonst ein Platzhalter „Video folgt“.
+5. Kurz über mich, aus ${file()}.
+6. Am Ende ein großer Knopf: ${v("cta")}.
+
+Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde keine Kunden, Zahlen oder Bewertungen. Stil: ${val("style") || "passend zu meiner Projektkarte"}. Mobile first, CSS direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("meine Projektseite")]],
+   result: "Öffne <code>projektseite/index.html</code> im Browser. Das ist dein Projekt, gebaut in fünf Tagen à 15 Minuten. Poste eine Bildschirmaufnahme in der Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe das Ziel eingetragen und den Prompt abgeschickt.", "<code>projektseite/index.html</code> ist offen, mein Video ist drauf.", "Ich habe die Seite einmal angepasst, bis sie mir gefällt.", "Ich habe meine Projektseite in der Gruppe gezeigt."],
+   share: () => `Tag 5: Meine Projektseite für ${v("name")} steht, mit Video. Fünf Tage, je 15 Minuten.`,
+   bonus: true, bootcamp: true,
+   finale: ["Du hast", "gebaut."], finaleText: "Fünf Tage, je 15 Minuten: Projektkarte, Handbuch, Skill, Video, Projektseite. Das ist der Anfang. Im Bootcamp machst du daraus in 30 Tagen ein echtes Projekt."
+ }
+];
+
+const GROUP_RULE = `<div class="rule"><span class="ic" aria-hidden="true">!</span><p><strong>So nutzt du die Gruppe:</strong> Poste dein Ergebnis und hol dir Feedback, das ist der wichtigste Teil. Fragen stellst du nur, wenn du <strong>technisch festhängst</strong> und nicht weiterkommst. Neue Projektideen und allgemeine KI-Fragen klären wir im Bootcamp.</p></div>`;
+
+function tabs(cur) {
+  const done = store.get("done", {});
+  document.getElementById("tabs").innerHTML = DAYS.map(d => `<a role="tab" href="#tag-${d.n}" ${d.n === cur ? 'aria-current="page"' : ""}><small>Tag ${d.n}${done[d.n] ? ' <span class="done">✓</span>' : ""}</small><b>${esc(d.short)}</b></a>`).join("");
+  document.querySelector('.daytabs [aria-current]')?.scrollIntoView({inline: "center", block: "nearest"});
+}
+
+function render(n) {
+  const d = DAYS[n - 1];
+  document.title = `Tag ${n} – ${d.short} | 5 Tage KI-Challenge`;
+  document.getElementById("nav-dt").textContent = `TAG ${n} VON 5`;
+  tabs(n);
+  const fieldHtml = d.fields.map(k => `<label>${esc(FIELDS[k][0])}<input type="text" data-f="${k}" maxlength="300" placeholder="${esc(FIELDS[k][1])}" value="${esc(val(k))}"></label>`).join("");
+  const toolSw = d.toolSwitch ? `<div class="tool-switch" role="radiogroup" aria-label="Dein Tool"><label><input type="radio" name="tool" value="claude" ${tool() === "claude" ? "checked" : ""}>Claude → CLAUDE.md</label><label><input type="radio" name="tool" value="codex" ${tool() === "codex" ? "checked" : ""}>Codex → AGENTS.md</label></div>` : "";
+  const prompts = d.prompts.map(([id, label]) => `${id === "test" ? `<p class="big" style="margin-top:26px"><span aria-hidden="true">↻</span> <b>Neue Sitzung starten, dann:</b></p>` : ""}<label for="p-${id}">${esc(label)}</label><textarea class="prompt" id="p-${id}" readonly data-p="${id}" style="min-height:14rem"></textarea><div class="copy-row"><button type="button" class="btn pri" data-copy="p-${id}">Prompt kopieren</button><span role="status"></span></div>`).join("");
+  const checks = store.get("chk-" + n, []);
+  const video = d.video ? `<div class="tutorial-video"><h4>${esc(d.video[1])}</h4><video controls playsinline preload="none" poster="${V}${d.video[0]}.jpg"><source src="${V}${d.video[0]}.mp4" type="video/mp4"></video><p class="source"><a href="${d.video[2]}">Textanleitung in Flow DNA</a></p></div>` : "";
+  document.getElementById("app").innerHTML = `
+<header class="hero day-hero">
+  <img class="ph" src="../challenge/img/${d.img}" alt="">
+  <div class="wrap">
+    <span class="tag"><i aria-hidden="true"></i>5 Tage KI-Challenge · Tag ${n}</span>
+    <h1><span>${esc(d.h1[0])}</span><span class="chrome">${esc(d.h1[1])}</span></h1>
+    <p class="lead">${d.lead}</p>
+    <div class="facts">${d.facts.map(f => `<div class="fact"><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("")}</div>
+    <div class="cta"><a class="btn pri" href="#los-${n}">Los geht's</a><a class="btn" href="#timer-${n}">15-Minuten-Timer</a></div>
+    ${GROUP_RULE}
+  </div>
+</header>
+<section class="stmt"><div class="wrap goal">
+  <div><p class="label">Das baust du heute</p><h2>${esc(d.build[0])}<br><span class="chrome">${esc(d.build[1])}</span></h2><p class="sm">${d.buildText}</p></div>
+  <figure class="example"><iframe src="${d.example}" title="Beispiel" loading="lazy"></iframe><figcaption><a href="${d.example}" target="_blank">Beispiel öffnen</a> · Beispielprojekt „Stadtgarten“</figcaption></figure>
+</div></section>
+<section class="sec pace" id="timer-${n}"><div class="wrap">
+  <div class="sec-head"><span class="label">Dein Timer</span><h2>15 Minuten.<br><span class="chrome">Mehr nicht.</span></h2><p>Starte, sobald dein Ordner in der App offen ist.</p></div>
+  <div class="lesson-panel pace-clock"><div id="pace-time" role="timer">15:00</div><div class="pace-track" aria-hidden="true"><span></span></div><p id="pace-status" role="status">Bereit, wenn du es bist.</p><div class="pace-actions"><button type="button" class="btn pri" id="pace-toggle">Timer starten</button><button type="button" class="btn" id="pace-reset">Zurücksetzen</button></div></div>
+</div></section>
+<section class="sec level basic" id="los-${n}"><div class="wrap">
+  <div class="sec-head"><span class="label">Tag ${n} · Schritt für Schritt</span><h2>${esc(d.build[0])}<br><span class="chrome">${esc(d.build[1])}</span></h2></div>
+  <section class="lesson-guide lesson-panel"><fieldset class="checklist" data-day="${n}"><legend>Deine Checkliste</legend><p class="checklist-count" role="status"></p>
+    ${d.check.map((c, i) => `<label><input type="checkbox" value="${i}" ${checks.includes(i) ? "checked" : ""}><span>${c}</span></label>`).join("")}
+  </fieldset></section>
+  <div class="lesson-layout">
+    <details class="lesson-panel lesson-fold"><summary><span class="fold-heading"><span class="label">Kurz erklärt</span><span class="fold-title">Worum es heute geht</span></span><span class="section-time">${d.video ? "Video · ca. 1½ Min." : "1 Min."}</span></summary><div class="fold-body"><p>${d.theory}</p>${video}</div></details>
+    <details class="lesson-panel lesson-fold lesson-practice" open><summary><span class="fold-heading"><span class="label">Umsetzung</span><span class="fold-title">So gehst du vor</span></span><span class="section-time">10 Min.</span></summary><div class="fold-body">
+      <ol class="steps">${d.steps.map(s => `<li><b>${esc(s[0])}</b><span>${s[1]}</span></li>`).join("")}</ol>
+      ${d.alt ? `<div class="alt-box"><h4>${esc(d.alt[0])}</h4><p>${esc(d.alt[1])}</p></div>` : ""}
+      <div class="exercise"><div class="prompt-generator"><h4>Deine Angaben</h4><p>Was du hier einträgst, merkt sich die Seite auch für die nächsten Tage.</p>${toolSw}<div class="generator-fields">${fieldHtml}</div><button type="button" class="btn example-prompt" data-example>Beispiel „Stadtgarten“ laden</button>
+      <label class="optin"><input type="checkbox" data-share-opt ${SHARE_ON() ? "checked" : ""}><span>Am Ende soll mir der Agent gleich einen kurzen Text für die Gruppe schreiben (optional)</span></label></div>
+      ${prompts}</div>
+    </div></details>
+    <details class="lesson-panel lesson-fold lesson-result" open><summary><span class="fold-heading"><span class="label">Dein Ergebnis</span><span class="fold-title">Prüfen und Screenshot</span></span><span class="section-time">2 Min.</span></summary><div class="fold-body"><p>${d.result}</p></div></details>
+  </div>
+</div></section>
+<section class="sec" id="teilen-${n}"><div class="wrap">
+  <div class="sec-head"><span class="label">Ergebnis in der Gruppe</span><h2>Zeig, was du<br><span class="chrome">gebaut hast.</span></h2></div>
+  <div class="lesson-panel share">
+    <p>Poste deinen Screenshot${n === 4 ? " oder dein Video" : ""} in der Challenge-Gruppe. Den Text dazu hat dir dein Agent geschrieben, oder du nimmst diesen:</p>
+    <blockquote><p id="share-text"></p></blockquote>
+    <div class="wa-share"><a class="btn pri" id="wa-btn" target="_blank" rel="noopener">Text in WhatsApp öffnen</a>${FIVE.gruppe ? `<a class="btn" href="${FIVE.gruppe}" target="_blank" rel="noopener">Zur Challenge-Gruppe</a>` : ""}</div>
+    <p class="source">WhatsApp öffnet sich mit dem Text. Wähle die Challenge-Gruppe, häng deinen Screenshot an, fertig.</p>
+  </div>
+  ${d.bonus ? `<div class="bonus-box" style="margin-top:28px"><span class="bonus-badge">Bonus · Advanced · freiwillig</span><h3 style="font-size:clamp(28px,5vw,44px)">Dasselbe im <span class="chrome">Terminal.</span></h3><p>Für alle, die neugierig sind, wie Profis mit Agenten arbeiten: Claude Code und Codex laufen auch im Terminal, ohne Fenster, direkt im Ordner. Das ist komplett optional und nicht nötig, um die Challenge abzuschließen.</p><p>Die Anleitung steht in Flow DNA, <a href="../../flow-dna/?kurs=ki-basics&lektion=8">KI Basics, Lektion 8, Abschnitt „Fortgeschritten“</a>. Öffne dort ein Terminal in <code>flow-workshop</code>, starte <code>claude</code> und schick: <code>Zeig mir, welche Dateien in diesem Ordner liegen, und erklär in fünf Sätzen, was ich diese Woche gebaut habe.</code></p><p><strong>Wichtig:</strong> Zum Terminal gibt es in der Challenge-Gruppe keinen Support. Wer da tiefer einsteigen will, ist im Bootcamp richtig.</p></div>` : ""}
+</div></section>
+${d.bootcamp ? `<section class="sec"><div class="wrap"><div class="bootcamp-teaser"><img src="../bootcamp/ps-race.jpg" alt=""><div><span class="label">Wie es weitergeht</span><h3>30 Tage<br><span class="chrome">Bootcamp.</span></h3><p>Deine Projektseite ist der Start. Im Bootcamp baust du daraus in 30 Tagen dein echtes Projekt: jeden Tag 15 Minuten, eine Aufgabe für genau dein Vorhaben, und ich begleite dich persönlich in der Gruppe.</p><a class="btn pri" href="../bootcamp/" data-bootcamp>Bootcamp ansehen <span class="ar">→</span></a></div></div></div></section>` : ""}
+<section class="final"><div class="wrap">
+  <h2>${esc(d.finale[0])} <span class="chrome">${esc(d.finale[1])}</span></h2>
+  <p>${d.finaleText}</p>
+  ${n < 5 ? `<a class="btn pri" href="#tag-${n + 1}">Weiter zu Tag ${n + 1}</a>` : `<a class="btn pri" href="../bootcamp/">Zum Bootcamp</a>`} <a class="btn" href="./">Zur Übersicht</a>
+</div></section>`;
+  wire(d);
+  cap("five_day_view", {tag: n});
+}
+
+function wire(d) {
+  const n = d.n;
+  const upd = () => {
+    d.prompts.forEach(([id, , fn]) => { const t = document.getElementById("p-" + id); if (t) t.value = fn(); });
+    const s = d.share();
+    document.getElementById("share-text").textContent = s;
+    document.getElementById("wa-btn").href = "https://wa.me/?text=" + encodeURIComponent(s);
+  };
+  document.querySelectorAll("[data-f]").forEach(i => i.addEventListener("input", () => { const f = store.get("f", {}); f[i.dataset.f] = i.value; store.set("f", f); upd(); }));
+  document.querySelectorAll('input[name="tool"]').forEach(r => r.addEventListener("change", () => { store.set("tool", r.value); upd(); }));
+  document.querySelector("[data-share-opt]").addEventListener("change", e => { store.set("share", e.target.checked); upd(); });
+  document.querySelector("[data-example]").addEventListener("click", () => { const f = store.get("f", {}); d.fields.forEach(k => { f[k] = FIELDS[k][1]; }); store.set("f", f); document.querySelectorAll("[data-f]").forEach(i => { i.value = f[i.dataset.f] || ""; }); upd(); });
+  document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", async () => {
+    const t = document.getElementById(b.dataset.copy), st = b.parentElement.querySelector('[role="status"]');
+    try { await navigator.clipboard.writeText(t.value); st.textContent = "Prompt kopiert."; } catch { t.focus(); t.select(); st.textContent = "Markiert. Jetzt manuell kopieren."; }
+    cap("five_day_copy", {tag: n, prompt: b.dataset.copy});
+  }));
+  document.getElementById("wa-btn").addEventListener("click", () => cap("five_day_share", {tag: n}));
+  const list = document.querySelector("[data-day]"), items = [...list.querySelectorAll("input")], cnt = list.querySelector(".checklist-count");
+  const rc = () => {
+    const c = items.filter(i => i.checked).map(i => +i.value); cnt.textContent = c.length + " von " + items.length + " erledigt";
+    store.set("chk-" + n, c); const done = store.get("done", {}); const was = !!done[n]; done[n] = c.length === items.length; store.set("done", done);
+    if (done[n] && !was) cap("five_day_done", {tag: n}); tabs(n);
+  };
+  list.addEventListener("change", rc); cnt.textContent = items.filter(i => i.checked).length + " von " + items.length + " erledigt";
+  upd(); timer();
+}
+
+let ticker;
+function timer() {
+  clearInterval(ticker);
+  const T = 900000, el = document.getElementById("pace-time"), bar = document.querySelector(".pace-track span"), st = document.getElementById("pace-status"), tg = document.getElementById("pace-toggle");
+  let rem = T, dl = 0;
+  const r = () => { if (dl) rem = Math.max(0, dl - Date.now()); const s = Math.ceil(rem / 1000); el.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); bar.style.width = 100 * (1 - rem / T) + "%";
+    if (!rem) { clearInterval(ticker); dl = 0; st.textContent = "15 Minuten sind um. Zeig, was du hast, auch wenn es nicht perfekt ist."; }
+    tg.textContent = dl ? "Pausieren" : rem && rem !== T ? "Fortsetzen" : "Timer starten"; };
+  tg.onclick = () => { if (dl) { rem = Math.max(0, dl - Date.now()); clearInterval(ticker); dl = 0; st.textContent = "Pausiert."; } else { if (!rem) rem = T; dl = Date.now() + rem; ticker = setInterval(r, 250); st.textContent = "Läuft. Eins nach dem anderen."; } r(); };
+  document.getElementById("pace-reset").onclick = () => { clearInterval(ticker); dl = 0; rem = T; st.textContent = "Bereit, wenn du es bist."; r(); };
+  r();
+}
+
+function route() {
+  const m = location.hash.match(/^#tag-([1-5])$/);
+  const n = m ? +m[1] : store.get("last", 1);
+  store.set("last", n);
+  if (!m) history.replaceState(null, "", "#tag-" + n);
+  render(n); window.scrollTo(0, 0);
+}
+addEventListener("hashchange", () => { if (/^#tag-[1-5]$/.test(location.hash)) route(); else { const el = document.getElementById(location.hash.slice(1)); el?.closest("details") && (el.closest("details").open = true); } });
+route();
+</script>
+</body>
+</html>

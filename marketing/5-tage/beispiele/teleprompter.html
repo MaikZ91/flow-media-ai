@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Teleprompter – Beispiel Stadtgarten</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#fff;font:600 clamp(28px,6vw,58px)/1.35 system-ui,-apple-system,Segoe UI,sans-serif;height:100vh;overflow:hidden}
+.bar{position:fixed;top:0;left:0;right:0;z-index:2;display:flex;gap:14px;align-items:center;justify-content:center;padding:12px;background:rgba(0,0,0,.85);font:500 14px system-ui,sans-serif}
+button{font:600 14px system-ui,sans-serif;padding:10px 20px;border-radius:999px;border:0;background:#fff;color:#000;cursor:pointer}
+label{display:flex;gap:8px;align-items:center;color:#aaa}
+.view{position:absolute;inset:0;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 22%,#000 70%,transparent)}
+.txt{max-width:900px;margin:0 auto;padding:55vh 24px 90vh;text-align:center}
+.txt p{margin-bottom:.9em}
+.line{position:fixed;left:0;right:0;top:40%;height:2px;background:rgba(255,255,255,.18);pointer-events:none}
+.tag{position:fixed;bottom:10px;left:0;right:0;text-align:center;font:500 12px system-ui,sans-serif;color:#666}
+</style>
+</head>
+<body>
+<div class="bar"><button id="go">Start</button><label>Tempo <input id="sp" type="range" min="10" max="90" value="34"></label><button id="re" style="background:#333;color:#fff">Von vorn</button></div>
+<div class="view" id="v"><div class="txt">
+<p>Dein Balkon liegt im Schatten, und du denkst, da wächst eh nichts?</p>
+<p>Ich bin Lena aus Münster, und ich baue gerade Stadtgarten.</p>
+<p>Einen Pflanzplan für Leute mit kleinem Balkon, die Gemüse anbauen wollen.</p>
+<p>Salat, Spinat und Minze schaffen das mit drei Stunden Licht.</p>
+<p>Welche Ecke ist bei dir am dunkelsten? Schreib's mir.</p>
+</div></div>
+<div class="line" aria-hidden="true"></div>
+<p class="tag">Beispiel (erfundenes Projekt) · Tag 4 · Leertaste = Start/Pause</p>
+<script>
+const v=document.getElementById("v"),go=document.getElementById("go"),sp=document.getElementById("sp");let run=false,last=0,pos=0;
+function f(t){if(run){pos+=(t-last)*sp.value/1000;v.scrollTop=pos}last=t;requestAnimationFrame(f)}requestAnimationFrame(f);
+function tog(){run=!run;go.textContent=run?"Pause":"Start"}
+go.onclick=tog;document.getElementById("re").onclick=()=>{pos=0;v.scrollTop=0};
+addEventListener("keydown",e=>{if(e.code==="Space"){e.preventDefault();tog()}});
+</script>
+</body>
+</html>

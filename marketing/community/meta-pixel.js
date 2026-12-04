@@ -16,7 +16,7 @@
   }
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href*="chat.whatsapp.com"], a[href*="wa.me"]');
-    if (a && window.fbq) fbq("track", "Lead", { content_name: location.pathname.includes("stammtisch") ? "stammtisch" : "community" });
+    if (a && window.fbq) fbq("track", "Lead", { content_name: location.pathname.includes("5-tage") ? "5-tage" : location.pathname.includes("stammtisch") ? "stammtisch" : "community" });
   }, true);
 
   if (ok === "ja") return load();
