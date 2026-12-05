@@ -33,3 +33,5 @@ Neueste oben. Zahlen nach 24 h / 72 h nachtragen (Views · Reach · Saves · Sha
 - 04.12.2026 16:07 · Challenge Tag 9/31 (Säule Challenge, PAS): R073 „Eigenes Werbe-Dashboard“ (Bildschirmaufnahme Flow Board) gepostet: https://www.instagram.com/reel/Dgh_QHYJtPS/ · zusätzlich als Story
 - 05.12.2026 07:24 · R072e Hologramm-Strecke 5-Tage-KI-Challenge (Anzeigen-Reel, organisch auf Maiks Wunsch; Voice-over Orion, Rennszenen mit KI) gepostet: https://www.instagram.com/reel/DgjoM9SAIPM/ · zusätzlich als Story
 - 05.12.2026 08:19 · R076 Mein kompletter Funnel (Build in public: Anzeige → Landingpage → Check-in-Chat → WhatsApp → Tracking; Higgsfield-Hologramm-Intro, Avatar-Kreis mittig) gepostet: https://www.instagram.com/reel/DgjuiQbM1P5/ · hook = Story („Mein kompletter Funnel.“)
+
+- 05.12.2026 13:03–13:07 · **P028 Raster-Mosaik 5-Tage-Challenge**: 9 Bildposts (k9 → k1, unten rechts zuerst), ergeben zusammen ein großes Bild im Profil (Webseiten-Look, Maik groß in der Mitte unten). Oben links: https://www.instagram.com/p/DgkPc6SDCTr/ · Regel ab jetzt: neue Bildposts nur in Dreierreihen, sonst verrutscht das Mosaik (Reels gehen nicht ins Raster).
