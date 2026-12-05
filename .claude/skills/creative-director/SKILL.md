@@ -167,7 +167,7 @@ Quellen: later.com/blog/instagram-reels-algorithm · socialpilot.co (Reels Algor
 2. Entscheiden: Format, Konzept, Hook, Material, **eine** Test-Variable. Fehlt Material von Maik (Selfie-Video, Freigabe), gezielt danach fragen statt etwas zu erfinden.
 3. Bauen bzw. Skript schreiben: Hook, Szenenfolge mit Sekunden, Text im Bild, Caption, ggf. Musik.
 4. Checkliste (Teil C §5) durchgehen.
-5. Posten: über den Autopiloten (`content/autopilot/ROUTINE.md`, `tools/ig/ig.py`) – 3× täglich, selbst entschieden nach Daten (Maik, 23.11.2026).
+5. Posten: über den Autopiloten (`content/autopilot/ROUTINE.md`, `tools/ig/ig.py`) – 3× täglich, selbst entschieden nach Daten (Maik, 23.11.2026). **Reels nicht ins Hauptraster (Maik, 05.12.2026):** Das Raster ist Maiks Profilseite; Reels gehen standardmäßig nur in den Reels-Tab (`ig.py reel` ohne `--raster`). Ins Raster nur, was Maik ausdrücklich dafür auswählt.
 6. Nach 48 h: Views, Durchsehquote/Skip-Rate, Sends, Saves, Profilaufrufe in `content/learnings.md` (mit Datum, Zahl, Variable, Schluss daraus).
 7. Google Drive spiegeln (siehe `CLAUDE.md` → „Google-Drive-Spiegel“, gesammelt am Ende des Arbeitsblocks): geänderte Pläne, Learnings und Skills aktualisieren – Caption-Docs nicht mehr; Reel-Videos legt Maik selbst in den passenden Themenordner unter `01_Marketing/Content/` (Apps, Personal, Workshops, Automation, Community) – in der Antwort vorschlagen, welcher passt.
 

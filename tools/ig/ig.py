@@ -8,7 +8,8 @@ the environment it is used instead (local runs).
   ig.py insights                 refresh content/autopilot/insights.json, print table
   ig.py today                    posts published today (Europe/Berlin)
   ig.py wait-url URL [secs]      wait until a public URL answers 200 (Pages deploy)
-  ig.py reel VIDEO_URL CAPTION_FILE [COVER_URL]
+  ig.py reel VIDEO_URL CAPTION_FILE [COVER_URL] [--raster]
+                                 Reels nur im Reels-Tab; --raster = auch ins Hauptraster (Maik, 05.12.2026)
   ig.py carousel CAPTION_FILE IMG_URL [IMG_URL ...]   (2-10 JPEG)
   ig.py image CAPTION_FILE IMG_URL
   ig.py story MEDIA_URL          image (jpg) or video (mp4) story
@@ -136,7 +137,10 @@ def main(a):
     elif cmd == "stories": stories()
     elif cmd == "wait-url": wait_url(a[1], int(a[2]) if len(a) > 2 else 600)
     elif cmd == "reel":
-        p = {"media_type": "REELS", "video_url": a[1], "caption": cap(a[2]), "share_to_feed": "true"}
+        raster = "--raster" in a
+        a = [x for x in a if x != "--raster"]
+        # Standard: nicht ins Hauptraster, nur im Reels-Tab (Maik, 05.12.2026)
+        p = {"media_type": "REELS", "video_url": a[1], "caption": cap(a[2]), "share_to_feed": "true" if raster else "false"}
         if len(a) > 3: p["cover_url"] = a[3]
         finish(call(f"{IG}/media", p, post=True)["id"])
     elif cmd == "carousel":

@@ -95,6 +95,7 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
    - Committen und pushen.
    - `ig.py wait-url` aufrufen.
    - `ig.py reel <mp4-url> <caption.txt> <cover-url>` (bzw. `carousel`) aufrufen.
+   - **Hauptraster (Maik, 05.12.2026):** Reels gehen standardmäßig **nicht** ins Hauptraster, nur in den Reels-Tab – das Raster ist Maiks Profilseite. `--raster` nur, wenn Maik es für diesen Post ausdrücklich will. Karussells und Bilder landen immer im Raster (API kann das nicht abschalten) – darum lieber als Reel posten oder vorher fragen.
    - Bei einem Fehler einmal beheben und erneut versuchen, dann aufhören und berichten.
    - Danach:
      - Permalink, Uhrzeit, Säule, Format, Hook, Variable und Hypothese in `log.md` eintragen.
