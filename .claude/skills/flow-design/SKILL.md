@@ -81,6 +81,7 @@ Abgeleitet aus Maiks eigenen Gestaltungen in Google Drive (`Flow Media AI › 01
   | `1D26WtaT-jlC1C1QZRInOfbedtVhG1Y2S` | leicht schräg, Kopf geneigt, Blick in die Kamera | Vorher/Nachher, Einordnung, CTA-Folie |
 
   Die Dateien sind fertige Folien mit Text – zum Wiederverwenden das Porträt freistellen bzw. zuschneiden (Personenbereich rechts) oder Maik nach den Originalen ohne Text fragen. Neue Porträts derselben Serie dazunehmen, wenn Maik sie freigibt; hier eintragen.
+- **Maik im Kreis (Maik, 05.12.2026):** immer `marketing/brand/maik_kreis.jpg` (quadratisch, Gesicht per Gesichtserkennung mittig, ganzer Kopf sichtbar), eingesetzt mit `cover` + `center`. Nie ein Hochformat-Porträt per Position/Zoom in den Kreis schätzen – Details in `creative-director` §4.
 - **Pose wechseln:** nicht zweimal hintereinander dasselbe Porträt als Hauptmotiv; Blick in die Kamera für Hook/CTA, Blick auf den Laptop für Prozess.
 - **Komposition wie im Karussell:** Maik rechts angeschnitten (Kopf im oberen Drittel, Laptop unten), Text links auf dem dunklen Bildteil – so überlappt nichts das Gesicht.
 - Bildschirme/Apps im Foto: nur eigene Tools; keine erfundenen Zahlen (z. B. Gewinne) – wenn Beispielwerte, dann im Bild als „Beispiel“ kennzeichnen.

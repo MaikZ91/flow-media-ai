@@ -15,3 +15,5 @@ Stand: 19.10.2026
 
 ## Offener Punkt vor dem finalen Logo
 Das Wellen-Zeichen (zwei übereinanderliegende, spitz zulaufende Wellen) sieht dem Logo von **Tailwind CSS** sehr ähnlich – einem bekannten Webentwicklungs-Framework, also aus derselben Branche. Vor Druck, Markenanmeldung oder großflächiger Nutzung prüfen lassen bzw. das Zeichen beim Entwickeln des Schriftzugs eigenständiger machen (z. B. Wellenform, Anzahl, Abstand oder Kombination mit dem „F“).
+
+- `maik_kreis.jpg` (05.12.2026): Maik für Kreise/Avatare, 400×400, Gesicht per Gesichtserkennung mittig, ganzer Kopf sichtbar. Für jeden Avatar-Kreis diese Datei nehmen (`cover`, `center`), nie das Hochformat-Porträt zurechtschieben.
