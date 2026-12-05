@@ -105,6 +105,41 @@ footer .more{font-weight:600;color:#fff}
  .bottom{margin-top:4vh}
 }
 @media (prefers-reduced-motion:reduce){.scan,.status::before,.u-txt b::before{animation:none}}
+/* Kurzer Check-in-Chat vor dem Beitritt */
+.hi{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(5,5,5,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hi.open{display:flex}
+.hi-box{width:min(520px,100%);max-height:92svh;display:flex;flex-direction:column;background:rgba(10,14,30,.97);border:1px solid rgba(98,140,255,.5);border-radius:22px 22px 0 0;box-shadow:0 -20px 80px rgba(47,91,255,.3);overflow:hidden;animation:hiUp .35s cubic-bezier(.2,.8,.2,1)}
+@media (min-width:600px){.hi{align-items:center}.hi-box{border-radius:22px}}
+@keyframes hiUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.hi-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--rule)}
+.hi-head img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 28%;box-shadow:0 0 0 2px #fff}
+.hi-head b{display:block;font:700 17px Oswald,sans-serif;text-transform:uppercase}
+.hi-head small{font:600 10px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7CE3A0}
+.hi-x{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer}
+.hi-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:9px}
+.msg{max-width:86%;padding:10px 14px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.09);font:400 15px/1.45 Inter,sans-serif;animation:hiIn .3s ease both}
+.msg.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:var(--blue);white-space:pre-wrap;overflow-wrap:anywhere}
+@keyframes hiIn{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+.typing{display:inline-flex;gap:4px;padding:13px 15px}
+.typing i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.6);animation:hiDot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes hiDot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.hi-opts{display:grid;gap:7px;align-self:stretch;animation:hiIn .3s ease both}
+.hi-opts button{min-height:46px;padding:8px 14px;border-radius:12px;border:1px solid rgba(98,140,255,.55);background:rgba(47,91,255,.14);color:#fff;font:600 15px Inter,sans-serif;text-align:left;cursor:pointer}
+.hi-opts button:hover{background:rgba(47,91,255,.3)}
+.hi-form{padding:12px 14px 14px;border-top:1px solid var(--rule);display:grid;gap:8px}
+.hi-form[hidden]{display:none}
+.hi-form textarea{width:100%;min-height:84px;resize:vertical;padding:11px 13px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05);color:#fff;font:400 16px/1.4 Inter,sans-serif}
+.hi-form textarea:focus{outline:none;border-color:var(--blue)}
+.hi-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hi-skip{border:0;background:none;color:rgba(255,255,255,.65);font:500 14px Inter,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+.hi-send,.hi-go{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 14px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.hi-send:disabled{opacity:.5;cursor:default}
+.hi-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b9b}
+.hi-err:empty{display:none}
+.hi-go{align-self:stretch;margin-top:4px;background:#25D366;color:#06210f;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
+.hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
+@media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
 </style>
 </head>
 <body>
@@ -152,6 +187,17 @@ footer .more{font-weight:600;color:#fff}
     <span id="consent-slot"></span>
   </footer>
 </div>
+<div class="hi" id="hi" hidden role="dialog" aria-modal="true" aria-labelledby="hi-name">
+  <div class="hi-box">
+    <div class="hi-head"><img src="../community/img/maik_avatar_96.jpg" alt="" width="40" height="40"><div><b id="hi-name">Maik</b><small>● Online</small></div><button class="hi-x" id="hi-x" type="button" aria-label="Schließen">×</button></div>
+    <div class="hi-log" id="hi-log" aria-live="polite"></div>
+    <form class="hi-form" id="hi-form" hidden>
+      <textarea id="hi-text" maxlength="1000" placeholder="z. B. eine Website für mein Coaching, eine App-Idee …" aria-label="Deine Idee"></textarea>
+      <p class="hi-err" id="hi-err"></p>
+      <div class="hi-row"><button class="hi-skip" id="hi-skip" type="button">Überspringen</button><button class="hi-send" id="hi-send" type="submit">Senden</button></div>
+    </form>
+  </div>
+</div>
 <script src="config.js"></script>
 <script src="../community/meta-pixel.js"></script>
 <script>
@@ -183,13 +229,93 @@ function tick() {
 tick(); setInterval(tick, 1000);
 
 const fbclid = params.get("fbclid"), landed = Date.now();
+function join(cta) {
+  capture("five_day_join_click", {cta, join_role: role || null}, {send_instantly: true});
+  if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({fbclid, landed, role: "5-tage", url: location.origin + location.pathname, event_id: "lead-" + landed})}).catch(() => {}); } catch {}
+}
 document.querySelectorAll("[data-join]").forEach(a => {
-  a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener";
-  a.addEventListener("click", () => {
-    capture("five_day_join_click", {cta: a.dataset.join}, {send_instantly: true});
-    if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({fbclid, landed, role: "5-tage", url: location.origin + location.pathname, event_id: "lead-" + landed})}).catch(() => {}); } catch {}
-  });
+  a.setAttribute("role", "button");
+  a.addEventListener("click", e => { e.preventDefault(); openHi(a.dataset.join); });
 });
+// Check-in chat before joining: who are you, which idea. Every step is tracked to see where people drop off.
+const SB = "https://ykleosfvtqcmqxqihnod.supabase.co";
+const SBKEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const hi = el("hi"), log = el("hi-log"), form = el("hi-form");
+const wait = ms => new Promise(r => setTimeout(r, calm.matches ? 0 : ms));
+let role = "", step = "zu", started = false;
+async function say(text, pause = 700) {
+  const t = document.createElement("div"); t.className = "msg typing"; t.innerHTML = "<i></i><i></i><i></i>";
+  log.append(t); log.scrollTop = log.scrollHeight; await wait(pause);
+  t.className = "msg"; t.textContent = text; log.scrollTop = log.scrollHeight; await wait(200);
+}
+function mine(text) { const m = document.createElement("div"); m.className = "msg me"; m.textContent = text; log.append(m); log.scrollTop = log.scrollHeight; }
+const ROLES = [["gruendung", "Ich gründe gerade"], ["selbststaendig", "Ich bin selbstständig"], ["angestellt", "Angestellt, mit eigener Idee"], ["ki_interessiert", "Einfach neugierig auf KI"]];
+const REPLY = {
+  gruendung: "Stark, dann ist die Challenge genau richtig für dich.",
+  selbststaendig: "Cool, dann holen wir dir mit KI Zeit zurück.",
+  angestellt: "Perfekt, 15 Minuten am Tag passen auch neben den Job.",
+  ki_interessiert: "Sehr gut, Neugier ist der beste Start."
+};
+async function openHi(cta) {
+  hi.hidden = false; hi.classList.add("open"); document.body.style.overflow = "hidden";
+  capture("five_day_chat_open", {cta, schritt: step}, {send_instantly: true});
+  if (started) return;
+  started = true; step = "rolle";
+  await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450);
+  await say("Kurz vorab, damit ich die Challenge auf dich abstimmen kann: Wer bist du?", 900);
+  const box = document.createElement("div"); box.className = "hi-opts";
+  ROLES.forEach(([key, label]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = label;
+    b.addEventListener("click", () => pickRole(key, label, box));
+    box.append(b);
+  });
+  log.append(box); log.scrollTop = log.scrollHeight;
+}
+async function pickRole(key, label, box) {
+  role = key; box.remove(); mine(label); step = "idee";
+  capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
+  await say(REPLY[key], 600);
+  await say("Und welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht.", 800);
+  form.hidden = false; el("hi-text").focus({preventScroll: true}); log.scrollTop = log.scrollHeight;
+}
+async function finish(text) {
+  form.hidden = true; step = "beitritt";
+  await say(text ? "Klingt richtig gut, daran arbeiten wir!" : "Kein Problem, die Idee finden wir am ersten Tag zusammen.", 650);
+  await say("Am Montag geht's los. Die Aufgaben bekommst du in der WhatsApp-Gruppe der Challenge. Tritt jetzt bei, dann bist du dabei:", 950);
+  const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
+  a.addEventListener("click", () => { step = "drin"; join("chat"); });
+  const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · du kannst jederzeit austreten";
+  log.append(a, f); log.scrollTop = log.scrollHeight; a.focus({preventScroll: true});
+}
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const ta = el("hi-text"), err = el("hi-err"), btn = el("hi-send"), text = ta.value.trim();
+  err.textContent = "";
+  if (text.length < 15) { err.textContent = "Ein paar Worte mehr, bitte. Oder tipp auf „Überspringen“."; return; }
+  btn.disabled = true; btn.textContent = "…";
+  try {
+    const r = await fetch(SB + "/rest/v1/flow_community_intro", {method: "POST", headers: {apikey: SBKEY, Authorization: "Bearer " + SBKEY, "Content-Type": "application/json", Prefer: "return=minimal"},
+      body: JSON.stringify({seite: "5-tage", rolle: role, text, utm_content: (attribution.utm_content || "").slice(0, 80) || null, ueber_anzeige: !!fbclid})});
+    if (!r.ok) throw 0;
+  } catch { err.textContent = "Das hat gerade nicht geklappt. Versuch es noch einmal oder überspring es."; btn.disabled = false; btn.textContent = "Senden"; return; }
+  mine(text);
+  capture("five_day_chat_idea", {join_role: role, uebersprungen: false, laenge: text.length}, {send_instantly: true});
+  finish(text);
+});
+el("hi-skip").addEventListener("click", () => {
+  capture("five_day_chat_idea", {join_role: role, uebersprungen: true}, {send_instantly: true});
+  finish("");
+});
+function closeHi() {
+  if (!hi.classList.contains("open")) return;
+  hi.classList.remove("open"); hi.hidden = true; document.body.style.overflow = "";
+  if (step !== "drin") capture("five_day_chat_close", {schritt: step, join_role: role || null}, {send_instantly: true});
+}
+el("hi-x").addEventListener("click", closeHi);
+hi.addEventListener("click", e => { if (e.target === hi) closeHi(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeHi(); });
+
 capture("five_day_landing_view", {variante: "onepager"});
 </script>
 </body>
