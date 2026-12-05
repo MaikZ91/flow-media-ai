@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:540px;height:960px;background:transparent;overflow:hidden}
+#s{position:relative;width:540px;height:960px;color:#fff;font-family:Oswald,sans-serif}
+.logo{position:absolute;top:34px;left:0;right:0;display:flex;justify-content:center}
+.logo img{height:20px}
+.head{position:absolute;top:70px;left:0;right:0;text-align:center;font:700 13px Montserrat,sans-serif;letter-spacing:.32em;text-shadow:0 2px 12px #000}
+.offer{position:absolute;top:96px;left:20px;right:20px;text-align:center;text-shadow:0 4px 24px #000}
+.offer .o1{font:700 18px Montserrat,sans-serif;letter-spacing:.2em}
+.offer .o2{font:700 54px/1.02 Oswald,sans-serif;text-transform:uppercase;margin-top:6px;white-space:nowrap}
+.offer .o3{display:inline-block;margin-top:14px;font:700 15px Montserrat,sans-serif;letter-spacing:.18em;background:#2F5BFF;padding:9px 16px 8px}
+.num{position:absolute;left:0;right:0;top:300px;text-align:center;font:700 360px/1 Oswald,sans-serif;letter-spacing:-.02em;text-shadow:0 10px 60px rgba(0,0,0,.7)}
+.day{position:absolute;left:0;right:0;top:690px;text-align:center}
+.day small{display:block;font:700 14px Montserrat,sans-serif;letter-spacing:.3em;color:#cfcfd4;margin-bottom:8px}
+.day b{font:700 40px/1.05 Oswald,sans-serif;text-transform:uppercase;text-shadow:0 4px 24px #000}
+.big{position:absolute;left:24px;right:24px;text-align:center;font:700 74px/1.14 Oswald,sans-serif;text-transform:uppercase;text-shadow:0 6px 40px rgba(0,0,0,.8)}
+.big .b{display:inline-block;color:#fff;background:#2F5BFF;padding:6px 16px 4px;margin:22px 0 20px;line-height:1.05}
+.shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(0,0,0,.55),rgba(0,0,0,0) 70%)}
+.end{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.15),rgba(5,5,5,.55) 45%,rgba(5,5,5,.85))}
+.end .t1{position:absolute;top:290px;left:0;right:0;text-align:center;font:700 80px/.95 Oswald,sans-serif;text-transform:uppercase;white-space:nowrap}
+.end .t1 span{font-size:170px;display:block;line-height:.9}
+.end .t2{position:absolute;top:520px;left:0;right:0;text-align:center;font:700 16px Montserrat,sans-serif;letter-spacing:.26em;line-height:2.1}
+.end .cta{position:absolute;top:690px;left:50%;transform:translateX(-50%);background:#fff;color:#0B0B0B;font:700 15px Montserrat,sans-serif;letter-spacing:.2em;padding:16px 28px;border-radius:999px;white-space:nowrap}
+.flash{position:absolute;inset:0;background:#fff}
+.ai{position:absolute;bottom:22px;left:0;right:0;text-align:center;font:600 10px Montserrat,sans-serif;letter-spacing:.2em;color:#9a9a9a}
+</style></head>
+<body><div id="s"></div>
+<script>
+const DAYS = [["TAG 1", "KI einrichten"], ["TAG 2", "Dein Agent kennt dich"], ["TAG 3", "Dein erster Skill"], ["TAG 4", "Dein Video"], ["TAG 5", "Deine Projektseite"]];
+const LOGO = "../../../marketing/challenge/img/logo_flow.png";
+const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+function draw(t) {
+  const s = document.getElementById("s");
+  let h = "";
+  if (t < 5) {
+    const k = Math.min(4, Math.floor(t));
+    const local = t - k;
+    const pop = k === 0 ? 1 : 1 + 0.35 * (1 - ease(local / 0.25));
+    const op = k === 0 ? 1 : ease(local / 0.12);
+    h += `<div class="offer"><div class="o1">KOSTENLOS · START MONTAG</div><div class="o2">5 Tage KI-Challenge</div><div class="o3">FÜR GRÜNDER &amp; SELBSTSTÄNDIGE</div></div>`;
+    h += `<div class="num" style="transform:scale(${pop});opacity:${op}">${5 - k}</div>`;
+    const d = DAYS[k];
+    h += `<div class="day" style="opacity:${op}"><small>${d[0]}</small><b>${d[1]}</b></div>`;
+  } else if (t < 6) {
+    const a = ease((t - 5.05) / 0.2);
+    h += `<div class="shade" style="opacity:${a}"></div><div class="big" style="top:170px;opacity:${a};transform:translateY(${(1 - a) * 24}px)">Lights out.<br>Deine Idee<br>legt los.</div>`;
+    if (t < 5.2) h += `<div class="flash" style="opacity:${1 - (t - 5) / 0.2}"></div>`;
+  } else {
+    const a = ease((t - 6) / 0.3), b = ease((t - 6.4) / 0.3), c = ease((t - 6.8) / 0.3);
+    h += `<div class="end" style="opacity:${a}"><div class="t1" style="opacity:${a};transform:translateY(${(1 - a) * 24}px)"><span>5 Tage</span>KI-Challenge</div>
+      <div class="t2" style="opacity:${b}">KOSTENLOS · 15 MIN. AM TAG<br>FÜR GRÜNDER &amp; SELBSTSTÄNDIGE<br>NÄCHSTER START: MONTAG</div>
+      <div class="cta" style="opacity:${c}">JETZT KOSTENLOS ANMELDEN</div></div>`;
+  }
+  h += `<div class="logo"><img src="${LOGO}"></div>`;
+  h += `<div class="ai">RENNSZENEN MIT KI ERSTELLT</div>`;
+  s.innerHTML = h;
+}
+draw(0);
+</script></body></html>
