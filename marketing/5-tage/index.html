@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>5 Tage KI-Challenge – Flow Media AI</title>
 <meta name="description" content="Kostenlose KI-Challenge für Gründer und Selbstständige: 5 Tage, je 15 Minuten. Am Ende steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.">
 <meta name="theme-color" content="#050505">
@@ -21,7 +21,7 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "ht
 <style>
 :root{color-scheme:dark;--bg:#050505;--text:#fff;--muted:rgba(255,255,255,.74);--rule:#ffffff26;--blue:#2F5BFF;--gutter:clamp(16px,5vw,64px);font-family:Inter,system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
-html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:var(--bg);color:var(--text)}
+html,body{margin:0;height:100%;overflow-x:hidden;overflow-y:auto;overscroll-behavior:none;background:var(--bg);color:var(--text)}
 a{color:inherit}
 :focus-visible{outline:2px solid #fff;outline-offset:4px}
 .scene{position:fixed;inset:0;z-index:0;overflow:hidden;background:#050608 url(strecke.jpg) center 46%/cover no-repeat}
@@ -31,7 +31,7 @@ h1.endcard{margin:0;font:700 min(13vw,7.4vh)/.95 Oswald,sans-serif;text-transfor
 h1.endcard span{background:none;padding:0;margin:0;border-radius:0;display:block;font-size:2.15em;line-height:.9;letter-spacing:-.01em}
 .for{margin:1.6vh 0 0;font:700 min(4.4vw,2.3vh) Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 2px 14px #000}
 .hero .sub{margin:1.4vh auto 0}
-.layout{position:relative;z-index:1;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr);width:min(100%,1260px);height:100vh;height:100dvh;margin:0 auto;overflow:hidden;
+.layout{position:relative;z-index:1;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr);width:min(100%,1260px);height:100vh;height:100dvh;height:var(--app-h,100dvh);margin:0 auto;overflow:hidden;
  padding:max(12px,env(safe-area-inset-top)) var(--gutter) max(6px,env(safe-area-inset-bottom))}
 .brandbar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px}
 .brandbar img{display:block;width:118px;height:auto;max-height:28px;object-fit:contain}
@@ -141,6 +141,8 @@ footer .more{font-weight:600;color:#fff}
 .hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
 @media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
 </style>
+<script>/* echte sichtbare Höhe (Chrome iOS legt dvh teils unter die Werkzeugleiste) */
+(()=>{const r=document.documentElement,v=window.visualViewport,f=()=>r.style.setProperty("--app-h",Math.round(Math.min(v?v.height:innerHeight,innerHeight))+"px");f();(v||window).addEventListener("resize",f);addEventListener("orientationchange",()=>setTimeout(f,300))})();</script>
 </head>
 <body>
 <div class="scene" aria-hidden="true"></div>
