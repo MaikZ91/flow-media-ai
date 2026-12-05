@@ -2,6 +2,8 @@
 
 Festgelegt von Maik am 28.11.2026. Gilt, bis Maik es ändert.
 
+> **Änderung 05.12.2026 (Maik):** Der Funnel ist jetzt die **5-Tage-KI-Challenge** (Reel → https://maikz91.github.io/flow-media-ai/marketing/5-tage/ → WhatsApp-Challenge-Gruppe), nicht mehr die Community. „In der Community merke ich: Was soll ich da machen? Man muss sich für einen Zweck treffen.“ In der Challenge sehen die Leute sofort, wie Maik arbeitet, und bekommen gleich Aufgaben. Messgröße: `five_day_join_click` (echte Besucher). Budget ab 05.12.: Challenge-Kampagne 52569208396965 30 $/Tag, Community-Kampagne 52568293947565 10 $/Tag. Der Rest dieser Datei beschreibt den Stand bis dahin.
+
 ## Das Ziel
 
 Ein beworbenes Reel finden, das genau die Zielgruppe anspricht (Gründer und Selbstständige, siehe CLAUDE.md Abschnitt 3), ihr Problem trifft und Maiks Positionierung zeigt. Wer es sieht, geht auf die Community-Seite (https://maikz91.github.io/flow-media-ai/marketing/community/) und von dort in die WhatsApp-Community.
