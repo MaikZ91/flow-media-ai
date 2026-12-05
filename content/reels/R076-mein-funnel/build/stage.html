@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:540px;height:960px;overflow:hidden;background:#050505;color:#fff;font-family:Inter,sans-serif}
+#st{position:absolute;inset:0;overflow:hidden}
+.lines{position:absolute;inset:0;width:100%;height:100%}
+.lines path{fill:none;stroke-width:1.2}
+.glow{position:absolute;width:560px;height:560px;left:-10px;top:230px;border-radius:50%;background:radial-gradient(circle,rgba(47,91,255,.38),rgba(47,91,255,0) 65%);filter:blur(10px)}
+.grain{position:absolute;inset:-50%;width:200%;height:200%;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");pointer-events:none}
+.L{position:absolute}
+.lab{font:600 11px Montserrat;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.lab b{color:#6f93ff;font-weight:700}
+.h{font:700 46px/.95 Oswald;text-transform:uppercase;letter-spacing:-.005em}
+.sh{background:linear-gradient(100deg,#fff 0%,#fff 38%,#9fb4ff 50%,#fff 62%,#fff 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.blue{color:#2F5BFF}
+.sub{font:500 15px/1.35 Inter;color:rgba(255,255,255,.82)}
+.phone{position:absolute;left:50%;top:196px;width:282px;height:610px;margin-left:-141px;border-radius:42px;padding:8px;background:linear-gradient(145deg,#2a2b30,#0d0d10);box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 90px rgba(0,0,0,.7),0 0 70px rgba(47,91,255,.28)}
+.phone .scr{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#050505;position:relative}
+.phone .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.phone .isl{position:absolute;top:15px;left:50%;width:78px;height:22px;margin-left:-39px;border-radius:12px;background:#000;z-index:3}
+.phone .ref{position:absolute;inset:8px;border-radius:34px;background:linear-gradient(120deg,rgba(255,255,255,.12),rgba(255,255,255,0) 35%);pointer-events:none;z-index:4}
+.tag{position:absolute;z-index:3;left:14px;bottom:56px;padding:4px 9px;border-radius:6px;background:rgba(0,0,0,.55);font:600 9px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:99px;background:rgba(14,20,44,.82);border:1px solid rgba(111,147,255,.55);box-shadow:0 0 26px -6px rgba(47,91,255,.8);backdrop-filter:blur(8px);font:600 12px Montserrat;letter-spacing:.06em;white-space:nowrap}
+.chip i{font-style:normal;color:#3dff8b}
+.circ{border-radius:50%;background:url(maik.jpg) center 22%/150%;filter:grayscale(1) contrast(1.1);box-shadow:0 0 0 2px #fff,0 0 30px rgba(47,91,255,.5)}
+.wa{width:150px;height:150px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(37,211,102,.18),0 0 80px rgba(37,211,102,.55)}
+.wa svg{width:70px;height:70px}
+.row{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px)}
+.row b{font:700 26px/1 Oswald;color:#6f93ff;min-width:34px}
+.row span{font:700 22px/1.05 Oswald;text-transform:uppercase}
+.row small{display:block;font:500 12px Inter;color:rgba(255,255,255,.7);text-transform:none;margin-top:3px}
+.kl{position:absolute;left:24px;top:24px;font:500 9px Inter;color:rgba(255,255,255,.5);letter-spacing:.04em}
+.logo{position:absolute;right:24px;top:22px;height:16px;opacity:.9}
+</style></head><body><div id="st"></div>
+<script>
+const S=document.getElementById('st'),clamp=(a,b,x)=>Math.max(a,Math.min(b,x)),E=t=>1-Math.pow(1-clamp(0,1,t),3),io=(t,a,d=.35)=>E((t-a)/d);
+const N={fA:145,fL:105,fC:152,fD:120};
+const T1=3.2,T2=5.6,T3=9.4,T4=15.4,T5=18.0,T6=22.6,TEND=26.4;
+const pad=n=>String(n).padStart(4,'0');
+const fr=(dir,t0,t)=>`<img src="${dir}/f${pad(clamp(1,N[dir],Math.round((t-t0)*25)+1))}.jpg">`;
+const lines=t=>{let p='';for(let i=0;i<7;i++){const y=120+i*120,a=40+i*8,ph=t*0.9+i*.7;let d=`M -20 ${y}`;for(let x=0;x<=580;x+=20)d+=` L ${x} ${(y+Math.sin(x/90+ph)*a*Math.sin(ph*.5+i)).toFixed(1)}`;p+=`<path d="${d}" stroke="${i===3?'rgba(47,91,255,.75)':'rgba(255,255,255,'+(.07+i%3*.04)+')'}"/>`}return `<svg class="lines" viewBox="0 0 540 960" preserveAspectRatio="none">${p}</svg>`};
+const shim=t=>`background-position:${(100-((t*40)%300))}% 0`;
+// step header: number, title, subline; animates in at a
+const head=(t,a,num,title,sub)=>{const k=io(t,a,.3);return `<div class="L" style="left:30px;right:30px;top:52px;opacity:${k};transform:translateY(${14*(1-k)}px)">
+ <div class="lab"><b>${num}</b> · Mein Funnel</div>
+ <div class="h sh" style="margin-top:8px;${shim(t)}">${title}</div>
+ <div class="sub" style="margin-top:8px">${sub}</div></div>`};
+const phone=(inner,extra='')=>`<div class="phone" style="${extra}"><div class="isl"></div><div class="scr">${inner}</div><div class="ref"></div></div>`;
+const chip=(t,a,txt,x,y)=>{const k=io(t,a,.28);return `<div class="L chip" style="left:${x}px;top:${y}px;opacity:${k};transform:scale(${.8+.2*k})"><i>✓</i>${txt}</div>`};
+const maik=(t)=>`<div class="L circ" style="left:24px;top:742px;width:78px;height:78px"></div>`;
+const WA=`<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>`;
+function draw(t){let h=lines(t)+'<div class="glow"></div>';
+ if(t<T2){ // hook + 01 ad
+  const ph=phone(fr('fA',0,t)+'<div class="tag">Anzeige</div>');
+  h+=ph;
+  if(t<T1){h+=`<div class="L" style="left:30px;right:30px;top:40px">
+    <div class="lab">Build in public · <b>selbst gebaut mit KI</b></div>
+    <div class="h" style="font-size:56px;margin-top:10px">Mein <span class="sh" style="${shim(t)}">kompletter</span><br>Funnel.</div></div>`;}
+  else h+=head(t,T1,'01','Die Anzeige','Reel auf Instagram, Ziel: echte Beitritte');
+  if(t>=T1) h+=chip(t,T1+.5,'Video mit KI-Stimme',330,640);
+  h+=`<div class="kl" style="top:auto;bottom:14px;left:0;right:0;text-align:center">Rennszenen in der Anzeige mit KI erstellt</div>`;
+ } else if(t<T3){ // 02 landing
+  const z=1+.04*E((t-T2)/3);
+  h+=phone(fr('fL',T2,t),`transform:scale(${z})`);
+  h+=head(t,T2,'02','Die Landingpage','Ein Bildschirm, ein Knopf, Countdown bis Montag');
+  h+=chip(t,T2+.9,'Countdown',356,520)+chip(t,T2+1.5,'Ohne Scrollen',20,360);
+ } else if(t<T4){ // 03 chat
+  h+=phone(fr('fC',T3,t));
+  h+=head(t,T3,'03','Der Check-in-Chat','Bevor jemand reinkommt, frage ich kurz nach');
+  h+=chip(t,T3+1.4,'Wer bist du?',18,330)+chip(t,T3+3.0,'Welche Idee?',366,470)+chip(t,T3+4.4,'Zielgruppe passt',14,600);
+ } else if(t<T5){ // 04 whatsapp
+  const k=io(t,T4,.35),k2=io(t,T4+.5,.4);
+  h+=phone(fr('fC',T3,T4-.04),`transform:scale(${1-.12*k}) translateY(${40*k}px);opacity:${1-.65*k}`);
+  h+=head(t,T4,'04','WhatsApp-Gruppe','Die Aufgaben laufen in der Gruppe');
+  const pulse=1+.05*Math.sin((t-T4)*6);
+  h+=`<div class="L" style="left:195px;top:380px;opacity:${k2};transform:scale(${(.6+.4*k2)*pulse})"><div class="wa">${WA}</div></div>`;
+  h+=`<div class="L" style="left:0;right:0;top:560px;text-align:center;opacity:${io(t,T4+.9,.3)}"><div class="h" style="font-size:40px">Kostenlos.</div><div class="sub" style="margin-top:6px">Wer drin ist, ist ein echter Lead.</div></div>`;
+ } else if(t<T6){ // 05 tracking
+  h+=phone(fr('fD',T5,t));
+  h+=head(t,T5,'05','Alles getrackt','Von der Anzeige bis zum WhatsApp-Beitritt, in meiner eigenen Flow-App');
+  h+=chip(t,T5+1.0,'Ausgaben',356,330)+chip(t,T5+1.8,'Klicks',18,450)+chip(t,T5+2.6,'WhatsApp-Klicks',320,590);
+ } else { // end: whole funnel
+  const st=[['01','Anzeige','Reel mit KI-Stimme'],['02','Landingpage','Countdown, ein Knopf'],['03','Check-in-Chat','Wer bist du, welche Idee'],['04','WhatsApp-Gruppe','kostenlos'],['05','Tracking','eigene Flow-App']];
+  h+=`<div class="L" style="left:30px;right:30px;top:52px;opacity:${io(t,T6,.3)}"><div class="lab">Build in public · <b>Flow Media AI</b></div><div class="h" style="font-size:50px;margin-top:10px">Alles selbst<br><span class="sh" style="${shim(t)}">gebaut. Mit KI.</span></div></div>`;
+  const lk=E((t-T6-.3)/1.6);
+  h+=`<div class="L" style="left:52px;top:252px;width:3px;height:${410*lk}px;background:linear-gradient(#2F5BFF,rgba(47,91,255,.2));box-shadow:0 0 14px #2F5BFF"></div>`;
+  st.forEach((s,i)=>{const k=io(t,T6+.3+i*.28,.3);h+=`<div class="L row" style="left:30px;right:30px;top:${236+i*86}px;opacity:${k};transform:translateX(${30*(1-k)}px)"><b>${s[0]}</b><span>${s[1]}<small>${s[2]}</small></span></div>`});
+  const m=io(t,T6+2.0,.35);
+  h+=`<div class="L" style="left:30px;top:690px;display:flex;align-items:center;gap:14px;opacity:${m}"><div class="circ" style="width:70px;height:70px"></div><div><div style="font:700 20px Oswald;text-transform:uppercase">Fragen zum Aufbau?</div><div class="sub" style="font-size:14px">Schreib mir, ich zeig dir, wie's geht.</div></div></div>`;
+ }
+ if(t<T6) h+=maik(t);
+ h+='<img class="logo" src="logo.png"><div class="grain"></div>';
+ S.innerHTML=h;}
+draw(0);
+</script></body></html>
