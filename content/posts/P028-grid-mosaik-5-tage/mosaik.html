@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Großbild für das 3x3-Raster: sichtbarer Bereich 3036x4050 (3x1012 · 3x1350), links/rechts je 34 px Reserve
+   (Feed zeigt 4:5 = 1080 breit, das Profilraster schneidet auf 3:4 = 1012). */
+:root{--blue:#2F5BFF;--ink:#fff;--mute:#aab4d8}
+html,body{margin:0;background:#05070f}
+#m{position:relative;width:3104px;height:4050px;overflow:hidden;background:#05070f;color:#fff;font-family:Inter,sans-serif}
+.bg{position:absolute;inset:0;background:url(img/strecke.jpg) center 62%/cover;filter:saturate(1.15) brightness(.95)}
+.shade{position:absolute;inset:0;background:
+ linear-gradient(180deg,rgba(5,7,15,.92) 0%,rgba(5,7,15,.55) 22%,rgba(5,7,15,.25) 45%,rgba(5,7,15,.55) 75%,rgba(5,7,15,.95) 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(120,150,255,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(120,150,255,.06) 2px,transparent 2px);background-size:120px 120px}
+.c{position:absolute;left:34px;top:0;width:3036px;height:4050px}
+/* Navbar */
+.nav{position:absolute;left:110px;right:110px;top:90px;height:130px;display:flex;align-items:center;justify-content:space-between;padding:0 50px;border:2px solid rgba(160,180,255,.28);border-radius:70px;background:rgba(10,14,30,.6);backdrop-filter:blur(8px)}
+.nav img{height:78px}
+.nav .links{display:flex;gap:70px;font:600 40px Montserrat;letter-spacing:.14em;color:#dfe5ff}
+.nav .btn{font:700 38px Montserrat;letter-spacing:.12em;padding:26px 50px;border-radius:60px;background:var(--blue);box-shadow:0 0 60px rgba(47,91,255,.6)}
+.badge{position:absolute;left:150px;top:330px;font:600 46px Montserrat;letter-spacing:.2em;color:#9db6ff;display:flex;align-items:center;gap:26px}
+.badge i{width:26px;height:26px;border-radius:50%;background:#3dff8b;box-shadow:0 0 24px #3dff8b}
+.h5{position:absolute;left:0;right:0;top:330px;text-align:center;font:700 1120px/1 Oswald;letter-spacing:-.01em;
+ background:linear-gradient(180deg,#fff 30%,#b9c8ff 75%,#6f8dff);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 20px 60px rgba(47,91,255,.45))}
+.hk{position:absolute;left:0;right:0;top:1440px;text-align:center;font:700 470px/1 Oswald;letter-spacing:.005em;color:#fff;text-shadow:0 10px 60px rgba(0,0,0,.6)}
+.hk span{color:var(--blue);text-shadow:0 0 80px rgba(47,91,255,.7)}
+.sub{position:absolute;left:0;right:0;top:2080px;text-align:center;font:600 64px Montserrat;letter-spacing:.42em;color:#dfe5ff}
+/* Maik */
+.maik{position:absolute;left:50%;transform:translateX(-50%);bottom:0;height:1650px}
+.maikglow{position:absolute;left:50%;top:2450px;width:1400px;height:1400px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(47,91,255,.55),rgba(47,91,255,0) 65%)}
+.fadeb{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(5,7,15,0),rgba(5,7,15,.96))}
+/* linke Spalte: Tage */
+.days{position:absolute;left:110px;top:2790px;width:820px;display:flex;flex-direction:column;gap:30px}
+.day{display:flex;align-items:center;gap:36px;padding:26px 40px;border:2px solid rgba(160,180,255,.3);border-radius:34px;background:rgba(12,18,40,.72);backdrop-filter:blur(6px)}
+.day b{font:700 84px/1 Oswald;color:var(--blue);min-width:120px}
+.day span{font:600 50px/1.15 Inter}
+.lbl{font:600 40px Montserrat;letter-spacing:.2em;color:#9db6ff;margin-bottom:6px}
+/* rechte Spalte */
+.side{position:absolute;left:2130px;top:2790px;width:800px;display:flex;flex-direction:column;gap:30px}
+.chk{display:flex;align-items:center;gap:30px;font:700 60px Inter;padding:30px 40px;border-radius:34px;border:2px solid rgba(160,180,255,.3);background:rgba(12,18,40,.72)}
+.chk i{width:70px;height:70px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font:700 44px Inter;font-style:normal}
+.cta{margin-top:20px;text-align:center;font:700 62px Montserrat;letter-spacing:.1em;padding:52px 30px;border-radius:40px;background:var(--blue);box-shadow:0 0 90px rgba(47,91,255,.7)}
+.cta small{display:block;margin-top:14px;font:600 38px Montserrat;letter-spacing:.2em;opacity:.85}
+.name{position:absolute;left:50%;transform:translateX(-50%);bottom:250px;padding:28px 60px;border-radius:60px;border:2px solid rgba(255,255,255,.35);background:rgba(5,7,15,.7);font:600 48px Montserrat;letter-spacing:.2em;white-space:nowrap}
+.foot{position:absolute;left:0;right:0;bottom:90px;text-align:center;font:600 40px Montserrat;letter-spacing:.4em;color:#8b97c2}
+.nav,.days,.side{z-index:3}.name,.foot{z-index:4}
+</style></head><body>
+<div id="m"><div class="bg"></div><div class="grid"></div><div class="shade"></div>
+<div class="c">
+ <div class="nav"><img src="img/logo_flow.png" alt=""><div class="links"><span>KURSE</span><span>SKILLS</span><span>COMMUNITY</span></div><div class="btn">KOSTENLOS MITMACHEN →</div></div>
+ <div class="h5">5 TAGE</div>
+ <div class="hk">KI-<span>CHALLENGE</span></div>
+ <div class="sub">FÜR GRÜNDER &amp; SELBSTSTÄNDIGE</div>
+ <div class="maikglow"></div>
+ <img class="maik" src="img/maik_cut.png" alt="">
+ <div class="fadeb"></div>
+ <div class="days"><div class="lbl">DEINE 5 TAGE</div>
+  <div class="day"><b>01</b><span>KI einrichten</span></div>
+  <div class="day"><b>02</b><span>Dein Agent kennt dich</span></div>
+  <div class="day"><b>03</b><span>Dein erster Skill</span></div>
+  <div class="day"><b>04</b><span>Dein Video</span></div>
+  <div class="day"><b>05</b><span>Deine Projektseite</span></div></div>
+ <div class="side"><div class="lbl">SO LÄUFT'S</div>
+  <div class="chk"><i>✓</i>15 Min. am Tag</div>
+  <div class="chk"><i>✓</i>Ohne Code</div>
+  <div class="chk"><i>✓</i>Kostenlos</div>
+  <div class="chk"><i>✓</i>Start jeden Montag</div>
+  <div class="cta">JETZT MITMACHEN<small>LINK IN DER BIO</small></div></div>
+ <div class="name">MAIK · DEIN KI-PARTNER</div>
+ <div class="foot">FLOW MEDIA AI · WE BUILD YOUR IDEAS.</div>
+</div></div>
+</body></html>
