@@ -44,12 +44,12 @@ function draw(t) {
     h += `<div class="num" style="transform:scale(${pop});opacity:${op}">${5 - k}</div>`;
     const d = DAYS[k];
     h += `<div class="day" style="opacity:${op}"><small>${d[0]}</small><b>${d[1]}</b></div>`;
-  } else if (t < 6) {
+  } else if (t < 7.3) {
     const a = ease((t - 5.05) / 0.2);
     h += `<div class="shade" style="opacity:${a}"></div><div class="big" style="top:170px;opacity:${a};transform:translateY(${(1 - a) * 24}px)">Lights out.<br>Deine Idee<br>legt los.</div>`;
     if (t < 5.2) h += `<div class="flash" style="opacity:${1 - (t - 5) / 0.2}"></div>`;
   } else {
-    const a = ease((t - 6) / 0.3), b = ease((t - 6.4) / 0.3), c = ease((t - 6.8) / 0.3);
+    const a = ease((t - 7.3) / 0.3), b = ease((t - 7.7) / 0.3), c = ease((t - 8.1) / 0.3);
     h += `<div class="end" style="opacity:${a}"><div class="t1" style="opacity:${a};transform:translateY(${(1 - a) * 24}px)"><span>5 Tage</span>KI-Challenge</div>
       <div class="t2" style="opacity:${b}">KOSTENLOS · 15 MIN. AM TAG<br>FÜR GRÜNDER &amp; SELBSTSTÄNDIGE<br>NÄCHSTER START: MONTAG</div>
       <div class="cta" style="opacity:${c}">JETZT KOSTENLOS ANMELDEN</div></div>`;
