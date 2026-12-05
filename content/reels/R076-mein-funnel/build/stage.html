@@ -35,8 +35,8 @@ body{width:540px;height:960px;overflow:hidden;background:#050505;color:#fff;font
 </style></head><body><div id="st"></div>
 <script>
 const S=document.getElementById('st'),clamp=(a,b,x)=>Math.max(a,Math.min(b,x)),E=t=>1-Math.pow(1-clamp(0,1,t),3),io=(t,a,d=.35)=>E((t-a)/d);
-const N={fA:145,fL:105,fC:152,fD:120};
-const T1=3.2,T2=5.6,T3=9.4,T4=15.4,T5=18.0,T6=22.6,TEND=26.4;
+const N={fA:145,fL:105,fC:152,fD:120,fH:75};
+const T0=3.0,T1=3.0,T2=7.0,T3=10.8,T4=16.8,T5=19.4,T6=24.0,TEND=27.8;
 const pad=n=>String(n).padStart(4,'0');
 const fr=(dir,t0,t)=>`<img src="${dir}/f${pad(clamp(1,N[dir],Math.round((t-t0)*25)+1))}.jpg">`;
 const lines=t=>{let p='';for(let i=0;i<7;i++){const y=120+i*120,a=40+i*8,ph=t*0.9+i*.7;let d=`M -20 ${y}`;for(let x=0;x<=580;x+=20)d+=` L ${x} ${(y+Math.sin(x/90+ph)*a*Math.sin(ph*.5+i)).toFixed(1)}`;p+=`<path d="${d}" stroke="${i===3?'rgba(47,91,255,.75)':'rgba(255,255,255,'+(.07+i%3*.04)+')'}"/>`}return `<svg class="lines" viewBox="0 0 540 960" preserveAspectRatio="none">${p}</svg>`};
@@ -51,10 +51,16 @@ const chip=(t,a,txt,x,y)=>{const k=io(t,a,.28);return `<div class="L chip" style
 const maik=(t)=>`<div class="L circ" style="left:24px;top:742px;width:78px;height:78px"></div>`;
 const WA=`<svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>`;
 function draw(t){let h=lines(t)+'<div class="glow"></div>';
- if(t<T2){ // hook + 01 ad
-  const ph=phone(fr('fA',0,t)+'<div class="tag">Anzeige</div>');
+ if(t<T0){ // hook: hologram funnel (Higgsfield)
+  h=`<div class="L" style="inset:0">${fr('fH',0,t).replace('<img','<img style="width:100%;height:100%;object-fit:cover"')}</div><div class="L" style="inset:0;background:linear-gradient(180deg,rgba(5,5,5,.75) 0%,rgba(5,5,5,.1) 32%,rgba(5,5,5,0) 70%,rgba(5,5,5,.5) 100%)"></div>`;
+  h+=`<div class="L" style="left:30px;right:30px;top:40px">
+    <div class="lab">Build in public · <b>selbst gebaut mit KI</b></div>
+    <div class="h" style="font-size:58px;margin-top:10px">Mein <span class="sh" style="${shim(t)}">kompletter</span><br>Funnel.</div></div>`;
+  h+=`<div class="kl" style="top:auto;bottom:14px;left:0;right:0;text-align:center">Hologramm-Clip mit KI erstellt</div>`;
+ } else if(t<T2){ // 01 ad
+  const ph=phone(fr('fA',T1,t)+'<div class="tag">Anzeige</div>');
   h+=ph;
-  if(t<T1){h+=`<div class="L" style="left:30px;right:30px;top:40px">
+  if(false){h+=`<div class="L" style="left:30px;right:30px;top:40px">
     <div class="lab">Build in public · <b>selbst gebaut mit KI</b></div>
     <div class="h" style="font-size:56px;margin-top:10px">Mein <span class="sh" style="${shim(t)}">kompletter</span><br>Funnel.</div></div>`;}
   else h+=head(t,T1,'01','Die Anzeige','Reel auf Instagram, Ziel: echte Beitritte');
@@ -81,6 +87,7 @@ function draw(t){let h=lines(t)+'<div class="glow"></div>';
   h+=head(t,T5,'05','Alles getrackt','Von der Anzeige bis zum WhatsApp-Beitritt, in meiner eigenen Flow-App');
   h+=chip(t,T5+1.0,'Ausgaben',356,330)+chip(t,T5+1.8,'Klicks',18,450)+chip(t,T5+2.6,'WhatsApp-Klicks',320,590);
  } else { // end: whole funnel
+  h=`<div class="L" style="inset:0;opacity:.32"><img src="fH/f0075.jpg" style="width:100%;height:100%;object-fit:cover"></div>`+lines(t);
   const st=[['01','Anzeige','Reel mit KI-Stimme'],['02','Landingpage','Countdown, ein Knopf'],['03','Check-in-Chat','Wer bist du, welche Idee'],['04','WhatsApp-Gruppe','kostenlos'],['05','Tracking','eigene Flow-App']];
   h+=`<div class="L" style="left:30px;right:30px;top:52px;opacity:${io(t,T6,.3)}"><div class="lab">Build in public · <b>Flow Media AI</b></div><div class="h" style="font-size:50px;margin-top:10px">Alles selbst<br><span class="sh" style="${shim(t)}">gebaut. Mit KI.</span></div></div>`;
   const lk=E((t-T6-.3)/1.6);
