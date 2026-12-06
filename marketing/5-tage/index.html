@@ -74,6 +74,10 @@ h1 span{display:inline-block;background:var(--blue);line-height:1.02;padding:.07
 .cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:min(50px,6.2vh);border-radius:10px;border:1px solid #6f93ff;background:var(--blue);color:#fff;text-decoration:none;
  font:700 min(15px,1.95vh) Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 0 26px -6px rgba(47,91,255,.9);transition:filter .15s}
 .cta:hover{filter:brightness(1.12)}
+.pick{display:grid;gap:min(6px,.8vh)}
+.pick-l{margin:0;text-align:center;font:700 min(12px,1.6vh) Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#cfd8ff;text-shadow:0 2px 10px #000}
+.pick-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pick .cta{padding:4px 6px;text-align:center;text-transform:none;letter-spacing:0;font-size:min(15px,2vh);line-height:1.15;hyphens:manual}
 .urgent{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:min(8px,1vh) 10px;border:1px solid rgba(255,125,90,.5);border-radius:12px;
  background:linear-gradient(100deg,rgba(60,14,10,.72),rgba(10,10,14,.78));box-shadow:0 0 28px -10px rgba(255,90,60,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .u-txt{display:grid;gap:2px;min-width:0}
@@ -96,7 +100,7 @@ footer .more{font-weight:600;color:#fff}
 @media (max-width:899px){footer .ai{display:none}}
 @media (max-width:440px){.fm-pending footer a.more{display:none}}
 @media (max-width:899px) and (max-height:600px){.sub{display:none}}
-@media (max-width:899px) and (max-height:700px){.ev-x{display:none}.bottom{gap:.8vh}}
+@media (max-width:899px) and (max-height:700px){.ev-x{display:none}.bottom{gap:.8vh}.join .fine{display:none}}
 @media (max-width:899px) and (max-height:660px){.term-head{display:none}}
 @media (max-width:360px){:root{--gutter:12px}.perks li{font-size:11px;padding-inline:6px}.cta{letter-spacing:.08em}}
 @media (min-width:900px){
@@ -165,7 +169,14 @@ footer .more{font-weight:600;color:#fff}
           <div class="u-txt"><b>Nächster Start</b><span id="start">Montag</span><em class="ev-x">Verpasst? Dann wartest du eine Woche.</em></div>
           <div class="clock"><span><b id="cdD">0</b><i>Tage</i></span><span><b id="cdH">00</b><i>Std</i></span><span><b id="cdM">00</b><i>Min</i></span><span class="sec"><b id="cdS">00</b><i>Sek</i></span></div>
         </div>
-        <a class="cta" data-join="onepager" href="#">Kostenlos mitmachen →</a>
+        <div class="pick">
+          <p class="pick-l">Kostenlos mitmachen · ich bin …</p>
+          <div class="pick-b">
+            <a class="cta" data-join="rolle" data-role="gruendung" href="#">Gründer</a>
+            <a class="cta" data-join="rolle" data-role="selbststaendig" href="#">Selbst&shy;ständig</a>
+            <a class="cta" data-join="rolle" data-role="ki_interessiert" href="#">KI-interessiert</a>
+          </div>
+        </div>
         <section class="join" aria-labelledby="join-title">
           <span class="scan" aria-hidden="true"></span>
           <div class="term-head"><span>Flow · Challenge</span><span class="status">Anmeldung offen</span></div>
@@ -239,7 +250,7 @@ function join(cta) {
 }
 document.querySelectorAll("[data-join]").forEach(a => {
   a.setAttribute("role", "button");
-  a.addEventListener("click", e => { e.preventDefault(); openHi(a.dataset.join); });
+  a.addEventListener("click", e => { e.preventDefault(); openHi(a.dataset.join, a.dataset.role); });
 });
 // Check-in chat before joining: who are you, which idea. Every step is tracked to see where people drop off.
 const SB = "https://ykleosfvtqcmqxqihnod.supabase.co";
@@ -254,18 +265,21 @@ async function say(text, pause = 700) {
   t.className = "msg"; t.textContent = text; log.scrollTop = log.scrollHeight; await wait(200);
 }
 function mine(text) { const m = document.createElement("div"); m.className = "msg me"; m.textContent = text; log.append(m); log.scrollTop = log.scrollHeight; }
-const ROLES = [["gruendung", "Ich gründe gerade"], ["selbststaendig", "Ich bin selbstständig"], ["angestellt", "Angestellt, mit eigener Idee"], ["ki_interessiert", "Einfach neugierig auf KI"]];
+const ROLES = [["gruendung", "Ich bin Gründer"], ["selbststaendig", "Ich bin selbstständig"], ["angestellt", "Angestellt, mit eigener Idee"], ["ki_interessiert", "Ich bin KI-interessiert"]];
 const REPLY = {
   gruendung: "Stark, dann ist die Challenge genau richtig für dich.",
   selbststaendig: "Cool, dann holen wir dir mit KI Zeit zurück.",
   angestellt: "Perfekt, 15 Minuten am Tag passen auch neben den Job.",
   ki_interessiert: "Sehr gut, Neugier ist der beste Start."
 };
-async function openHi(cta) {
+async function openHi(cta, preset) {
   hi.hidden = false; hi.classList.add("open"); document.body.style.overflow = "hidden";
-  capture("five_day_chat_open", {cta, schritt: step}, {send_instantly: true});
+  capture("five_day_chat_open", {cta, schritt: step, join_role: preset || role || null}, {send_instantly: true});
   if (started) return;
   started = true; step = "rolle";
+  // Rolle schon auf der Seite gewählt: direkt weiter zur Idee
+  const pre = ROLES.find(([k]) => k === preset);
+  if (pre) { mine(pre[1]); await wait(250); await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450); return pickRole(pre[0], pre[1], null, true); }
   await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450);
   await say("Kurz vorab, damit ich die Challenge auf dich abstimmen kann: Wer bist du?", 900);
   const box = document.createElement("div"); box.className = "hi-opts";
@@ -276,8 +290,8 @@ async function openHi(cta) {
   });
   log.append(box); log.scrollTop = log.scrollHeight;
 }
-async function pickRole(key, label, box) {
-  role = key; box.remove(); mine(label); step = "idee";
+async function pickRole(key, label, box, shown) {
+  role = key; if (box) box.remove(); if (!shown) mine(label); step = "idee";
   capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
   await say(REPLY[key], 600);
   await say("Und welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht.", 800);
