@@ -1,0 +1,188 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Osw;src:url(Oswald700.ttf)}@font-face{font-family:IB;src:url(InterBlack.otf)}@font-face{font-family:Int;src:url(Inter600.ttf)}@font-face{font-family:Mon;src:url(Montserrat600.ttf)}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#000}
+svg{position:absolute;inset:0}
+text{font-family:IB}
+</style></head><body>
+<svg id="sv" viewBox="0 0 540 960" width="540" height="960"><defs>
+ <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#2a1a08" stop-opacity=".55"/></radialGradient>
+ <mask id="iris"><rect width="540" height="960" fill="#000"/><circle id="irisC" cx="270" cy="480" r="900" fill="#fff"/></mask>
+</defs>
+<g mask="url(#iris)"><g id="world"></g></g>
+<g id="ui"></g>
+<rect width="540" height="960" fill="url(#vig)" pointer-events="none"/>
+</svg>
+<script>
+const TEND=18.0, BEAT=60/110;
+const E=t=>{t=Math.max(0,Math.min(1,t));return 1-Math.pow(1-t,3)}, L=(a,b,t)=>a+(b-a)*t, C=(t)=>Math.max(0,Math.min(1,t));
+const OUT='stroke="#111" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"';
+const CREAM="#f3e3bd",PAPER="#f7ecd2",RED="#d23a2a",BROWN="#6b4528",TAN="#e2b98c",SKIN="#f4cfa8";
+function hose(x1,y1,x2,y2,b,w=11,col="#111"){const mx=(x1+x2)/2,my=(y1+y2)/2,dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy)||1;
+ const cx=mx-dy/l*b,cy=my+dx/l*b;return `<path d="M${x1},${y1} Q${cx},${cy} ${x2},${y2}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`}
+function glove(x,y,r=15,rot=0){return `<g transform="translate(${x} ${y}) rotate(${rot})"><circle cx="0" cy="0" r="${r}" fill="#fff" ${OUT}/>
+ <path d="M${-r*.55},${-r*.2} q${r*.2},${-r*.9} ${r*.5},0 M${-r*.05},${-r*.35} q${r*.2},${-r*.9} ${r*.5},0" fill="#fff" ${OUT}/>
+ <ellipse cx="${-r*.95}" cy="${r*.1}" rx="${r*.38}" ry="${r*.28}" fill="#fff" ${OUT}/></g>`}
+function pie(x,y,w,h,lx=0,ly=0,blink=0){if(blink>.5)return `<path d="M${x-w},${y} q${w},${h*.5} ${2*w},0" fill="none" ${OUT}/>`;
+ const px=x+lx*w*.35,py=y+ly*h*.3;
+ return `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="${h}" fill="#fff" ${OUT}/><ellipse cx="${px}" cy="${py+h*.15}" rx="${w*.55}" ry="${h*.62}" fill="#111"/>
+ <path d="M${px+w*.05},${py+h*.15} L${px+w*.55},${py-h*.25} L${px+w*.55},${py+h*.05} Z" fill="#fff"/>`}
+function banana(x,y,rot=0,s=1){return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M-24,-6 Q0,22 26,-8 Q30,-14 25,-13 Q2,8 -20,-10 Q-26,-12 -24,-6 Z" fill="#ffd43b" ${OUT} stroke-width="3.5"/><path d="M25,-13 l5,-5" ${OUT} stroke-width="4"/></g>`}
+function bubble(x,y,w,h,tx,ty,txt,fs=26,col="#fff"){const lines=txt.split("|");
+ return `<g><path d="M${x+20},${y} h${w-40} q20,0 20,20 v${h-40} q0,20 -20,20 h${-(w-40)*.55} L${tx},${ty} L${x+w*.3},${y+h} h${-(w*.3-20)} q-20,0 -20,-20 v${-(h-40)} q0,-20 20,-20 Z" fill="${col}" ${OUT}/>
+ ${lines.map((l,i)=>`<text x="${x+w/2}" y="${y+h/2+fs*.36+(i-(lines.length-1)/2)*fs*1.15}" text-anchor="middle" font-size="${fs}" fill="#111">${l}</text>`).join("")}</g>`}
+function boot(x,y,sq=0){const sy=1-sq*.18,sx=1+sq*.12;return `<g transform="translate(${x} ${y}) scale(${sx} ${sy})">
+ <path d="M-40,-118 L-40,-30 Q-42,0 -12,0 L62,0 Q84,0 82,-22 Q80,-42 50,-46 L22,-52 L22,-118 Z" fill="${RED}" ${OUT}/>
+ <path d="M-30,-60 q10,8 0,18" fill="none" stroke="#8e2218" stroke-width="4"/>
+ <rect x="-50" y="-140" width="82" height="26" rx="13" fill="#fff" ${OUT}/></g>`}
+// ---------- Figuren ----------
+function maik(x,y,o){ // y = Boden
+ const bob=o.bob||0,sq=o.sq||0,sx=1+sq*.08,sy=1-sq*.08;let s=`<g transform="translate(${x} ${y-bob}) scale(${sx} ${sy})">`;
+ // Beine
+ s+=hose(-16,-120,-26-(o.walk||0),-8,8,12)+hose(16,-120,26+(o.walk||0),-8,-8,12);
+ s+=`<ellipse cx="${-36-(o.walk||0)}" cy="-6" rx="24" ry="12" fill="#111"/><ellipse cx="${36+(o.walk||0)}" cy="-6" rx="24" ry="12" fill="#111"/>`;
+ // Hose
+ s+=`<path d="M-44,-150 Q-48,-112 -30,-110 L30,-110 Q48,-112 44,-150 Z" fill="#3c4f78" ${OUT}/>`;
+ // Arme hinter? links frei, rechts Tasse
+ const la=o.armL||[-70,-170,-10];s+=hose(-40,-215,-40+la[0]*.6,-215+la[1]*.25+60,la[2],11)+glove(-40+la[0]*.6,-215+la[1]*.25+60,15,-20);
+ // Pulli (Birne)
+ s+=`<path d="M-30,-232 Q-62,-226 -60,-180 Q-62,-138 -44,-140 L44,-140 Q62,-138 60,-180 Q62,-226 30,-232 Z" fill="#efe4cc" ${OUT}/>`;
+ s+=`<path d="M-18,-232 Q0,-220 18,-232" fill="none" ${OUT}/>`;
+ const ra=o.armR||[52,-168];s+=hose(40,-215,ra[0],ra[1]+8,-14,11);
+ if(o.mug!==false){const sh=o.mugShake||0;s+=`<g transform="translate(${ra[0]+10+sh} ${ra[1]-18}) rotate(${sh*3})"><rect x="-16" y="-20" width="34" height="40" rx="6" fill="#fff" ${OUT}/><path d="M18,-10 q14,2 0,18" fill="none" ${OUT}/>
+  ${[0,1,2].map(i=>{const k=((o.t||0)*.9+i/3)%1;return `<path d="M${-8+i*8},${-26-k*26} q5,-7 0,-13 q-5,-7 0,-13" fill="none" stroke="#fff" stroke-width="3.5" opacity="${1-k}"/>`}).join("")}</g>`}
+ s+=glove(ra[0],ra[1],15,10);
+ // Kopf
+ const hs=o.headStretch||0;s+=`<g transform="translate(0 -282) scale(${1-hs*.15} ${1+hs*.3}) rotate(${o.tilt||0})">`;
+ s+=`<ellipse cx="-50" cy="6" rx="10" ry="14" fill="${SKIN}" ${OUT}/><ellipse cx="50" cy="6" rx="10" ry="14" fill="${SKIN}" ${OUT}/>`;
+ s+=`<ellipse cx="0" cy="0" rx="50" ry="54" fill="${SKIN}" ${OUT}/>`;
+ s+=`<path d="M-50,-8 Q-56,-58 -8,-60 Q44,-62 52,-24 Q50,-6 46,-4 Q40,-30 14,-34 Q-10,-38 -24,-26 Q-34,-40 -40,-24 Q-46,-14 -50,-8 Z" fill="#7a5230" ${OUT}/>`;
+ s+=`<path d="M-8,-60 Q-30,-52 -24,-26" fill="none" ${OUT} stroke-width="3"/>`;
+ const eb=o.eyesBig||0,ew=10+eb*6,eh=13+eb*10;
+ s+=pie(-20,-4,ew,eh,o.lx||0,o.ly||0,o.blink)+pie(20,-4,ew,eh,o.lx||0,o.ly||0,o.blink);
+ s+=`<circle cx="-20" cy="-4" r="${21+eb*6}" fill="none" stroke="#111" stroke-width="6"/><circle cx="20" cy="-4" r="${21+eb*6}" fill="none" stroke="#111" stroke-width="6"/><path d="M-3,-6 q3,-4 6,0" fill="none" stroke="#111" stroke-width="5"/>`;
+ s+=`<ellipse cx="0" cy="18" rx="7" ry="5" fill="#e8a882" ${OUT} stroke-width="3"/>`;
+ s+=`<path d="M-16,30 Q0,24 16,30" fill="none" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>`;
+ const m=o.mouth||0;s+= m>.05?`<path d="M-14,36 Q0,${36+22*m} 14,36 Z" fill="#5a1410" ${OUT} stroke-width="3"/><ellipse cx="0" cy="${36+12*m}" rx="6" ry="${3*m}" fill="${RED}"/>`:`<path d="M-10,38 q10,6 20,0" fill="none" ${OUT} stroke-width="3.5"/>`;
+ s+=`<path d="M-7,${46+12*m} L0,${60+12*m} L7,${46+12*m} Z" fill="#7a5230"/>`;
+ s+=`</g></g>`;return s}
+function bert(x,y,o){ // sitzt hinter Schreibtisch, y = Tischkante
+ const bob=o.bob||0,sq=o.sq||0;let s=`<g transform="translate(${x} ${y-bob}) scale(${1+sq*.06} ${1-sq*.06})">`;
+ s+=`<circle cx="0" cy="-150" r="70" fill="#1d1d1d" ${OUT}/>`; // Kapuze
+ s+=`<path d="M-62,-104 Q-80,-40 -70,0 L70,0 Q80,-40 62,-104 Q0,-126 -62,-104 Z" fill="#222" ${OUT}/>`;
+ s+=`<path d="M-10,-100 L-12,-40 M10,-100 L12,-40" stroke="#555" stroke-width="3"/>`;
+ // Kopf
+ s+=`<g transform="translate(0 -152) rotate(${o.tilt||0})">`;
+ s+=`<circle cx="-56" cy="0" r="20" fill="${BROWN}" ${OUT}/><circle cx="-56" cy="0" r="10" fill="${TAN}"/><circle cx="56" cy="0" r="20" fill="${BROWN}" ${OUT}/><circle cx="56" cy="0" r="10" fill="${TAN}"/>`;
+ s+=`<circle cx="0" cy="0" r="50" fill="${BROWN}" ${OUT}/>`;
+ s+=`<path d="M-36,-10 Q-26,-30 0,-16 Q26,-30 36,-10 Q44,24 24,40 Q0,52 -24,40 Q-44,24 -36,-10 Z" fill="${TAN}" ${OUT}/>`;
+ s+=`<ellipse cx="0" cy="26" rx="26" ry="18" fill="#efcca2" ${OUT} stroke-width="3.5"/><circle cx="-6" cy="18" r="2.6" fill="#111"/><circle cx="6" cy="18" r="2.6" fill="#111"/>`;
+ const m=o.mouth||0;s+= m>.05?`<path d="M-14,30 Q0,${30+20*m} 14,30 Z" fill="#5a1410" ${OUT} stroke-width="3"/>`:`<path d="M-12,32 q12,${o.smirk?4:6} 24,${o.smirk?-4:0}" fill="none" ${OUT} stroke-width="3.5"/>`;
+ // Augen + Brille
+ const g=o.shades||0;
+ if(g>0)s+=pie(-16,-8,10,13,0,0,o.wink)+pie(16,-8,10,13,0,0,0)+`<path d="M-28,-26 q12,-6 22,0 M6,-26 q12,-6 22,0" fill="none" ${OUT}/>`;
+ s+=`<g transform="translate(0 ${g*24})"><rect x="-38" y="-20" width="34" height="24" rx="8" fill="#111"/><rect x="4" y="-20" width="34" height="24" rx="8" fill="#111"/><rect x="-6" y="-14" width="12" height="5" fill="#111"/>
+   <path d="M-32,-14 l10,0 M10,-14 l10,0" stroke="#fff" stroke-width="3" opacity=".8"/></g>`;
+ // Nikolausmuetze mit Schlappspitze
+ const fl=o.flop||0;s+=`<path d="M-44,-24 Q-30,-84 10,-86 Q50,-86 58,${-46+fl*8} Q70,${-20+fl*14} ${84+fl*6},${-8+fl*16}" fill="${RED}" ${OUT}/><path d="M-44,-24 Q-30,-84 10,-86 Q50,-86 58,${-46+fl*8} L44,-30 Z" fill="${RED}"/>`;
+ s+=`<circle cx="${86+fl*6}" cy="${-6+fl*16}" r="12" fill="#fff" ${OUT}/><rect x="-52" y="-36" width="104" height="22" rx="11" fill="#fff" ${OUT} transform="rotate(-5)"/>`;
+ s+=`</g>`;
+ // Arme
+ const h1=o.h1||[-60,-20],h2=o.h2||[40,-20];
+ s+=hose(-50,-88,h1[0],h1[1],18,11)+hose(50,-88,h2[0],h2[1],-18,11);
+ if(o.smear){s+=`<g opacity=".35">${glove(h1[0]+8,h1[1]-10,14)}${glove(h2[0]-8,h2[1]-10,14)}</g>`}
+ s+=glove(h1[0],h1[1],15,-10)+glove(h2[0],h2[1],15,10);
+ s+=`</g>`;return s}
+function room(t){let s=`<rect width="540" height="960" fill="${CREAM}"/>`;
+ // Tapete Streifen
+ for(let i=0;i<14;i++)s+=`<rect x="${i*40}" y="0" width="20" height="700" fill="#ead6a9"/>`;
+ s+=`<rect y="690" width="540" height="270" fill="#9c6b3c"/>`+`<rect y="690" width="540" height="12" fill="#6e4625"/>`;
+ for(let i=0;i<7;i++)s+=`<path d="M${i*90-20},760 l60,0 M${i*90+20},830 l60,0 M${i*90-40},900 l60,0" stroke="#7d5330" stroke-width="4"/>`;
+ // Fenster
+ s+=`<rect x="34" y="250" width="140" height="170" rx="10" fill="#1b2a4a" ${OUT}/><path d="M104,250 v170 M34,335 h140" ${OUT}/>`;
+ for(let i=0;i<22;i++){const fx=40+((i*53)%128),fy=256+((i*37+t*40*(1+i%3))%158);s+=`<circle cx="${fx+4*Math.sin(t*2+i)}" cy="${fy}" r="${2+i%2}" fill="#fff"/>`}
+ // Bilderrahmen mit Banane
+ s+=`<rect x="380" y="230" width="90" height="70" rx="4" fill="#fff8e6" ${OUT}/>`+banana(425,268,-10,.9);
+ // Lichterkette
+ s+=`<path d="M0,150 Q135,200 270,150 T540,150" fill="none" stroke="#111" stroke-width="3"/>`;
+ const cols=["#ffcf3a","#e8442f","#3aa0e8","#4cc25a"];for(let i=0;i<13;i++){const x=20+i*41,y=150+42*Math.sin(Math.PI*((x%270)/270));const on=(Math.floor(t*4)+i)%3!==0;
+  s+=`<ellipse cx="${x}" cy="${y+10}" rx="7" ry="10" fill="${on?cols[i%4]:"#7b6a55"}" ${OUT} stroke-width="3"/>`;}
+ return s}
+function desk(x,y,shake){return `<g transform="translate(${x+shake} ${y})"><rect x="-120" y="0" width="200" height="20" rx="6" fill="#b5803f" ${OUT}/>
+ <path d="M-104,20 q-6,60 0,120 M64,20 q6,60 0,120" stroke="#111" stroke-width="11" fill="none" stroke-linecap="round"/></g>`}
+function laptop(x,y,shake,glow){return `<g transform="translate(${x+shake} ${y})">${glow?`<ellipse cx="30" cy="-60" rx="80" ry="60" fill="#bfe0ff" opacity="${glow}"/>`:""}
+ <path d="M-60,0 L40,0 L50,-8 L-50,-8 Z" fill="#9a9aa2" ${OUT}/><path d="M-54,-8 L-34,-86 L52,-86 L36,-8 Z" fill="#c9c9cf" ${OUT}/></g>`}
+// Bananen-Flugbahnen vorberechnen
+const NB=16,T0=6.4,DT=.17,pile=[];for(let i=0;i<NB;i++){pile.push(i<7?{tx:258+(i%3)*14-14,ty:558-Math.floor(i/3)*16,r:(i*53)%70-35,boot:1}:{tx:120+((i-7)%5-2)*30+(i%2)*8,ty:640-Math.floor((i-7)/5)*30,r:(i*71)%90-45,boot:0})}
+const BP=[270,700];
+function draw(t){
+ let w="",u="";const beat=Math.abs(Math.sin(Math.PI*t/BEAT)),bob=beat*7;
+ // ---------- Titel ----------
+ if(t<1.6){const a=E(t/.35);w+=`<rect width="540" height="960" fill="${RED}"/>`;
+  w+=`<g transform="translate(270 470) rotate(${t*40})">`;for(let i=0;i<24;i++)w+=`<path d="M0,0 L${900*Math.cos(i*Math.PI/12)},${900*Math.sin(i*Math.PI/12)} L${900*Math.cos((i+.5)*Math.PI/12)},${900*Math.sin((i+.5)*Math.PI/12)} Z" fill="${i%2?"#e8553f":"#c22f20"}"/>`;w+=`</g>`;
+  w+=`<circle cx="270" cy="470" r="${190*a}" fill="${PAPER}" ${OUT} stroke-width="8"/>`;
+  w+=`<g transform="translate(270 ${640-40*(1-a)}) scale(${a*1.25})">`+bert(0,0,{bob:bob*.6,mouth:0,shades:0,smirk:1,h1:[-70,-60],h2:[70,-130],flop:Math.sin(t*6)})+`</g>`;
+  u+=`<g transform="translate(270 200) rotate(-4) scale(${E((t-.15)/.3)})"><rect x="-190" y="-48" width="380" height="96" rx="14" fill="${PAPER}" ${OUT} stroke-width="7"/><text x="0" y="22" text-anchor="middle" font-size="62" fill="#111">BERTRAND</text></g>`;
+  u+=`<g transform="translate(270 760) scale(${E((t-.35)/.3)})"><text x="0" y="0" text-anchor="middle" font-size="26" fill="#fff" stroke="#111" stroke-width="6" paint-order="stroke">in</text><text x="0" y="52" text-anchor="middle" font-size="44" fill="#fff" stroke="#111" stroke-width="8" paint-order="stroke">DIE NIKOLAUSFOLGE</text></g>`;
+ }else if(t<15.0){
+  // ---------- Szene ----------
+  let s=1,cx=270,cy=500;
+  if(t<9.6){s=1.3;cx=262;cy=560}
+  else if(t<11.6){const a=E((t-9.6)/.25);s=L(1.3,1.9,a);cx=L(262,130,a);cy=L(560,420,a)}
+  else{const a=E((t-11.6)/.25);s=L(1.3,1.9,a);cx=L(262,395,a);cy=L(560,410,a)}
+  let sc=room(t);
+  // Maik
+  const inA=E((t-1.6)/.45);const mx=L(-80,130,inA);
+  const talkM=(t>1.9&&t<4.4)||(t>9.75&&t<11.2);const mouthM=talkM?.35+.65*Math.abs(Math.sin(t*16)):0;
+  const shock=t>9.6&&t<11.6;
+  const blink=(t%2.7)<.1?1:0;
+  // Bananen auf Maik -> Haufen
+  let nIn=0,nPile=0;pile.forEach((p,i)=>{const t0=T0+i*DT;if(t>=t0+.42){p.boot?nIn++:nPile++}});
+  const buried=Math.min(1,nPile/9);
+  sc+=maik(mx,690,{t,bob:shock?0:bob,sq:beat*.3,mouth:mouthM,blink:shock?0:blink,eyesBig:shock?E((t-9.7)/.12):0,headStretch:shock&&t<10.0?Math.sin((t-9.6)/.4*Math.PI):0,
+   mugShake:shock?6*Math.sin(t*50):0,walk:inA<1?14*Math.sin(t*20):0,lx:t>4.6&&t<9.6?1:0,ly:0,armL:shock?[-110,-420,30]:[-70,-170,-10],tilt:t<4.4?3*Math.sin(t*5):0});
+  // Bananenhaufen ueber Maik
+  for(let i=0;i<Math.round(buried*26);i++){const ang=(i*137)%180,row=Math.floor(i/7);sc+=banana(mx-70+(i%7)*24+(row%2)*10,690-row*34-6,ang-90,1)}
+  // Tisch, Bertrand, Laptop
+  const typing=t>5.0&&t<9.6,sh=typing?3*Math.sin(t*60):0;
+  const talkB=(t>4.6&&t<5.4)||(t>11.9&&t<13.4);const mouthB=talkB?.35+.65*Math.abs(Math.sin(t*15)):0;
+  let h1=[-60,-20],h2=[40,-20],smear=false;
+  if(t>4.6&&t<5.0){h1=[-14,-70];h2=[14,-70]}
+  if(typing){h1=[-46+6*Math.sin(t*45),-26-10*Math.abs(Math.sin(t*45))];h2=[20-6*Math.sin(t*45),-26-10*Math.abs(Math.cos(t*45))];smear=true}
+  if(t>12.6&&t<14.2){const a=E((t-12.6)/.2);h1=[L(-60,-90,a),L(-20,-110,a)];h2=[L(40,100,a),L(-20,-110,a)]}
+  if(typing)sc+=`<ellipse cx="390" cy="560" rx="70" ry="40" fill="#bfe0ff" opacity="${.25+.15*Math.sin(t*25)}"/>`;
+  sc+=bert(395,600,{bob:typing?0:bob,sq:beat*.3,mouth:mouthB,shades:t>11.8?E((t-11.8)/.3):0,wink:t>14.35&&t<14.7?1:0,smirk:t>13.4,h1,h2,smear,flop:Math.sin(t*5)+(typing?Math.sin(t*30)*.6:0),tilt:t>12.6&&t<14.2?-6:0});
+  sc+=desk(395,600,sh)+laptop(370,600,sh,0);
+  sc+=banana(455,592,-8,1);
+  // Dampfwolken vom Laptop
+  if(typing){for(let i=0;i<3;i++){const k=((t*1.6)+i/3)%1;sc+=`<circle cx="${300-i*16-k*30}" cy="${585-k*90}" r="${10+k*14}" fill="#fff" ${OUT} stroke-width="3" opacity="${1-k}"/>`}}
+  // Stiefel mit Bananen
+  let sq=0;pile.forEach((p,i)=>{const t0=T0+i*DT;if(p.boot&&t>=t0+.42&&t<t0+.6)sq=Math.max(sq,1-(t-t0-.42)/.18)});
+  pile.forEach((p,i)=>{if(p.boot&&t>=T0+i*DT+.42)sc+=banana(p.tx,p.ty,p.r,1)});
+  sc+=boot(BP[0],BP[1],sq);
+  // fliegende Bananen
+  pile.forEach((p,i)=>{const k=(t-(T0+i*DT))/.42;if(k>=0&&k<1){const x=L(345,p.boot?p.tx:p.tx,E(k)*0+k),y=L(510,p.boot?p.ty:p.ty,k)-170*Math.sin(Math.PI*k);sc+=banana(x,y,k*720,1.1)}});
+  w+=`<g transform="translate(270 480) scale(${s}) translate(${-cx} ${-cy})">${sc}</g>`;
+  // ---------- UI ----------
+  if(t<4.4&&t>1.9)u+=bubble(40,90,330,118,150,290,"Bertrand, füll mir den Stiefel!|Mit Ideen fürs Business!",22);
+  if(t>4.6&&t<5.9)u+=bubble(300,150,180,90,400,330,"Läuft.",34);
+  const n=nIn+nPile;if(t>6.6&&t<9.6&&n>0)u+=`<g transform="translate(270 140) rotate(-3) scale(${1+.12*Math.max(0,1-((t-T0)%DT)/DT*3)})"><text x="0" y="0" text-anchor="middle" font-size="64" fill="#ffd43b" stroke="#111" stroke-width="10" paint-order="stroke">${n==1?"1 BANANE":n+" BANANEN"}</text>${t>8.9?`<text x="0" y="52" text-anchor="middle" font-size="30" fill="#fff" stroke="#111" stroke-width="7" paint-order="stroke">IDEEN: 0</text>`:""}</g>`;
+  if(t>9.75&&t<11.6){const a=E((t-9.75)/.15);u+=`<g transform="translate(0 0) scale(1)">${bubble(170,120,330,120,260,300,"ICH MEINTE|IDEEN!!",36)}</g>`;
+   for(let i=0;i<6;i++){const ang=i*Math.PI/3+.3,r=60+8*Math.sin(t*40);u+=`<path d="M${150+Math.cos(ang)*r*2.2},${430+Math.sin(ang)*r*2.2} l${Math.cos(ang)*30},${Math.sin(ang)*30}" stroke="#111" stroke-width="6" stroke-linecap="round" opacity="${a}"/>`}}
+  if(t>11.9&&t<14.2)u+=bubble(40,120,320,110,220,300,"Hast du|nicht gesagt.",34);
+  // Iris
+  const ir=t<14.2?900:(t<14.75?L(900,150,E((t-14.2)/.4)):L(150,0,C((t-14.75)/.25)));const ic=document.getElementById("irisC");ic.setAttribute("r",ir);ic.setAttribute("cx",270);ic.setAttribute("cy",t<14.2?480:545);
+ }else{
+  document.getElementById("irisC").setAttribute("r",900);
+  const a=E((t-15.0)/.3),b=E((t-15.7)/.3),c=E((t-16.3)/.3);
+  w+=`<rect width="540" height="960" fill="#111"/><rect x="30" y="150" width="480" height="560" rx="18" fill="${PAPER}" ${OUT} stroke-width="8" opacity="${a}"/>
+  <rect x="46" y="166" width="448" height="528" rx="12" fill="none" stroke="#111" stroke-width="3" opacity="${a}"/>`;
+  u+=`<g opacity="${a}"><text x="270" y="270" text-anchor="middle" font-size="46" fill="#111">KI LIEFERT,</text><text x="270" y="324" text-anchor="middle" font-size="46" fill="#111">WAS DU FRAGST.</text></g>
+  <g opacity="${b}"><text x="270" y="410" text-anchor="middle" font-size="46" fill="${RED}">NICHT, WAS</text><text x="270" y="464" text-anchor="middle" font-size="46" fill="${RED}">DU MEINST.</text></g>
+  <g opacity="${c}" style="font-family:Int"><text x="270" y="548" text-anchor="middle" font-size="21" fill="#111" style="font-family:Int">Wie du richtig fragst: kostenlose</text><text x="270" y="578" text-anchor="middle" font-size="21" fill="#111" style="font-family:Int">5-Tage-KI-Challenge, ab morgen.</text>
+  <text x="270" y="630" text-anchor="middle" font-size="24" fill="#111">LINK IN DER BIO</text></g>
+  <g opacity="${c}"><text x="270" y="790" text-anchor="middle" font-size="15" fill="#aaa" style="font-family:Mon;letter-spacing:2px">FLOW MEDIA AI · FROHEN NIKOLAUS</text><text x="270" y="816" text-anchor="middle" font-size="13" fill="#777" style="font-family:Int">Animiert mit Code. Bertrand ist erfunden.</text></g>`;
+ }
+ document.getElementById("world").innerHTML=w;document.getElementById("ui").innerHTML=u;
+}
+draw(0);
+</script></body></html>
