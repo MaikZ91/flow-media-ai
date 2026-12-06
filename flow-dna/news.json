@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T18:06+00:00",
+ "stand": "2026-12-06T00:11+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,20 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden",
+   "s": "OpenAI und Anthropic bestätigen in einer gemeinsamen Erklärung erstmals offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung fanden. Beide wollen eigene Systeme bis Mitte …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/",
+   "d": "2026-12-05T19:32:56+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic"
+   ],
+   "n": 4,
+   "r": 49.2
+  },
   {
    "t": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
    "s": "Google, OpenAI und Nvidia unterzeichnen unverbindliche Leitlinien zu Rechenzentren, Widerspruchsrechten und Sicherheit. Kritiker fordern härtere Regulierung.",
@@ -21,7 +35,7 @@
     "Regulierung & AI Act"
    ],
    "n": 3,
-   "r": 47.9
+   "r": 46.9
   },
   {
    "t": "Laut OECD-Umfrage: Unternehmen, die KI nutzen, schaffen häufiger neue Arbeitsplätze als sie abbauen",
@@ -34,7 +48,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 9.9
+   "r": 8.9
   },
   {
    "t": "\"Quelle der Weisheit\": Nordkoreas Chatbot beantwortet nur Fragen zu Wissenschaft und Technik",
@@ -45,7 +59,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.7
+   "r": 6.7
   },
   {
    "t": "Die \"Bitter Lesson\" erreicht die Agenten-Harnesses",
@@ -61,7 +75,7 @@
     "KI-Agenten"
    ],
    "n": 4,
-   "r": 59.6
+   "r": 58.6
   },
   {
    "t": "Soll ein Fitness-Dokument schreiben, baut stattdessen ein Mail-Skript: So entgleiste ein OpenAI-Agent",
@@ -75,7 +89,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 27.6
+   "r": 26.6
   },
   {
    "t": "KI-Hackerangriff auf Doordash betrifft Nutzer in vier Ländern",
@@ -86,7 +100,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.5
   },
   {
    "t": "Dating mit Transkript: Hedgefonds-Manager lässt Claude seine Verabredungen sezieren",
@@ -99,7 +113,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.4
+   "r": 12.3
   },
   {
    "t": "Mehr Geld für menschliche Musiker: YouTube schließt reine KI-Songs von Abo-Auszahlungen aus",
@@ -110,7 +124,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.3
+   "r": 6.3
   },
   {
    "t": "Minimax M4: Neues offenes Frontier-Modell aus China läuft auf Huawei-Chips",
@@ -124,7 +138,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 15.1
+   "r": 14.1
   },
   {
    "t": "MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen",
@@ -137,7 +151,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 11.1
+   "r": 10.1
   },
   {
    "t": "Nach OpenAI teilt auch Anthropic Forschungsmetrik für internen Fortschritt",
@@ -151,7 +165,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 39.0
+   "r": 38.0
   },
   {
    "t": "Wegen KI-Verdacht: Fast neun von zehn Arbeitgeber haben deshalb schon Bewerbungen abgelehnt",
@@ -164,7 +178,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.8
+   "r": 7.8
   },
   {
    "t": "OpenAI widerspricht Gerüchten über einen Durchbruch, der gängige Verschlüsselung bedrohen könnte",
@@ -177,7 +191,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.7
+   "r": 21.7
   },
   {
    "t": "Neuer Tracker zeigt: Diese KI-Modelle halten sich an die Regeln – und diese nicht",
@@ -188,7 +202,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.6
   },
   {
    "t": "Anthropic verweigert britischem Parlament ungeschwärzte Fassung des METR-Sicherheitsberichts",
@@ -201,7 +215,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.6
+   "r": 11.5
   },
   {
    "t": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff?",
@@ -213,8 +227,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 1,
-   "r": 12.5
+   "n": 2,
+   "r": 21.5
   },
   {
    "t": "OpenAIs GPT-6 Astra knackt schwerstes Cyber-Testnetz des britischen AI Security Institute ohne menschliche Hilfe",
@@ -227,7 +241,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 11.5
   },
   {
    "t": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
@@ -238,7 +252,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.5
   },
   {
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -252,7 +266,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 38.5
+   "r": 37.5
   },
   {
    "t": "UBS-Report: 440 \"Moonshot\"-Milliardäre investieren fast 40 Prozent ihres Kapitals in KI",
@@ -265,20 +279,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 6.1
-  },
-  {
-   "t": "Black Forest Labs bringt FLUX 3.1 Image für schnelle und günstige KI-Bildbearbeitung",
-   "s": "Black Forest Labs veröffentlicht FLUX 3.1 Image: Das Modell erstellt und bearbeitet Ein-Megapixel-Bilder in drei Sekunden, Auflösungen bis 16 Megapixel sollen in unter 15 Sekunden fertig sein. Zwei Modi starten ab 0,015 …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/black-forest-labs-bringt-flux-3-1-image-fuer-schnelle-und-guenstige-ki-bildbearbeitung/",
-   "d": "2026-12-04T17:28:52+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 5.9
+   "r": 5.1
   },
   {
    "t": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
@@ -289,7 +290,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.7
+   "r": 2.6
   },
   {
    "t": "Wie findet man das beste lokale KI-Modell? | c't 3003",
@@ -300,7 +301,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.7
+   "r": 2.6
   },
   {
    "t": "Expanding AI access for California’s public servants",
@@ -313,7 +314,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 8.6
   },
   {
    "t": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
@@ -326,7 +327,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 7.4
+   "r": 6.4
   },
   {
    "t": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
@@ -339,7 +340,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 7.3
+   "r": 6.3
   },
   {
    "t": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
@@ -353,7 +354,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 13.2
+   "r": 12.1
   },
   {
    "t": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
@@ -368,7 +369,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 15.0
+   "r": 14.0
   },
   {
    "t": "OpenAI wächst offenbar deutlich langsamer als erwartet",
@@ -381,7 +382,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.7
+   "r": 7.7
   },
   {
    "t": "Bankenverband warnt: KI macht Betrüger schneller",
@@ -392,7 +393,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.0
+   "r": 1.0
   },
   {
    "t": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
@@ -406,7 +407,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 34.0
+   "r": 32.9
   },
   {
    "t": "Sierra completes 3 months of work in 2 days with Codex",
@@ -419,7 +420,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 5.0
+   "r": 4.0
   },
   {
    "t": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
@@ -494,7 +495,7 @@
   },
   {
    "t": "Joint statement on transition to post-quantum cryptography",
-   "s": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "s": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "q": "OpenAI",
    "l": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "d": "2026-12-02T08:00:00+00:00",
@@ -503,11 +504,12 @@
     "OpenAI",
     "Claude / Anthropic",
     "Google Gemini",
+    "Meta / Llama",
     "Microsoft Copilot",
     "Apple"
    ],
    "n": 3,
-   "r": 46.0
+   "r": 50.0
   },
   {
    "t": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -536,13 +538,15 @@
  "videos": [
   {
    "id": "QbkakV9Boo0",
-   "t": "Metas KI-Chef: Superintelligenz ist wie die ATOMBOMBE, und sie kommt jetzt!",
+   "t": "Anthropic-Mitarbeiter sind sich einig: Die Menschheit soll die Kontrolle an die KI ABGEBEN!",
    "q": "Everlast AI Clips",
    "d": "2026-12-05T14:15:19+00:00",
    "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 7.4
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 2,
+   "r": 22.3
   },
   {
    "id": "ECv5mnT9jqQ",
@@ -554,7 +558,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.7
   },
   {
    "id": "v_8JKG3rwQc",
@@ -566,7 +570,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.7
+   "r": 9.7
   },
   {
    "id": "HyOg_PdrvGg",
@@ -576,7 +580,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 4.0
+   "r": 3.0
   },
   {
    "id": "82q_tzFR-BI",
@@ -588,7 +592,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 8.6
   },
   {
    "id": "3fdXzARBH3s",
@@ -600,7 +604,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 7.5
+   "r": 6.4
   },
   {
    "id": "YN35lf3ndhY",
@@ -613,7 +617,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 10.7
+   "r": 9.7
   },
   {
    "id": "la8wDFOcAbM",
@@ -625,7 +629,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 7.1
   },
   {
    "id": "Y0TCFh57s2A",
@@ -637,7 +641,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 7.1
   },
   {
    "id": "XIuZWuY_MB0",
@@ -868,8 +872,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 1,
-   "r": 6.0
+   "n": 2,
+   "r": 16.0
   },
   {
    "id": "FORdPIWOH5k",
@@ -1007,7 +1011,7 @@
  "themen": [
   {
    "name": "Claude / Anthropic",
-   "meldungen": 9,
+   "meldungen": 11,
    "quellen": 6
   },
   {
