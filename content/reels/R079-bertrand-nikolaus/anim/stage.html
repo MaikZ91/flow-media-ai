@@ -1,0 +1,182 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Osw;src:url(Oswald700.ttf)}@font-face{font-family:Int;src:url(Inter600.ttf)}@font-face{font-family:Mon;src:url(Montserrat600.ttf)}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#0b0b0b}
+#st{position:relative;width:540px;height:960px;overflow:hidden}
+svg{position:absolute;inset:0}
+.ov{position:absolute;left:0;right:0;font-family:Int;color:#fff}
+#top{top:38px;left:34px}#top .k{font-family:Mon;font-size:13px;letter-spacing:2px;opacity:.85}
+#top .h{font-family:Osw;font-size:58px;line-height:.98;margin-top:10px}
+#sub{left:34px;top:610px;display:inline-block;right:auto;max-width:470px}
+#sub .tag{display:inline-block;font-family:Mon;font-size:13px;letter-spacing:1px;color:#000;padding:4px 9px;border-radius:6px;margin-left:14px;position:relative;top:11px}
+#sub .box{background:rgba(0,0,0,.82);border-radius:14px;padding:16px 18px 13px;font-size:25px;line-height:1.3}
+#cnt{top:120px;left:34px;font-family:Osw;font-size:64px;color:#ffd200}
+#think{left:48px;top:700px;font-size:15px;color:#ffd200}
+#end{inset:0;background:#0b0b0b;padding:0 34px;box-sizing:border-box}
+#end .h{font-family:Osw;font-size:54px;line-height:1.04;position:absolute;left:34px;top:180px}
+#end .p{position:absolute;left:34px;top:470px;font-size:22px;line-height:1.45;right:34px}
+#end .s{position:absolute;left:34px;top:620px;font-size:16px;color:#8a8a8a}
+.blue{color:#2F5BFF}
+</style></head><body><div id="st">
+<svg viewBox="0 0 540 960" width="540" height="960">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1b26"/><stop offset="1" stop-color="#2a2533"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3322"/><stop offset="1" stop-color="#2c1d13"/></linearGradient>
+ <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".35"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8fb0ff" stop-opacity=".55"/><stop offset="1" stop-color="#8fb0ff" stop-opacity="0"/></radialGradient>
+ <path id="ban" d="M-22,-4 Q0,22 24,-6 Q26,-10 22,-9 Q0,10 -18,-8 Z" fill="#ffd23a" stroke="#c99a12" stroke-width="2"/>
+ <clipPath id="win"><rect x="40" y="250" width="120" height="150" rx="6"/></clipPath>
+</defs>
+<g id="world">
+ <rect width="540" height="960" fill="url(#wall)"/>
+ <rect y="700" width="540" height="260" fill="url(#floor)"/>
+ <g stroke="#3b2819" stroke-width="2" opacity=".6"><line x1="0" y1="760" x2="540" y2="760"/><line x1="0" y1="840" x2="540" y2="840"/></g>
+ <!-- Fenster mit Schnee -->
+ <rect x="34" y="244" width="132" height="162" rx="8" fill="#3a3346"/>
+ <rect x="40" y="250" width="120" height="150" rx="6" fill="#0e1630"/>
+ <g clip-path="url(#win)" id="snow"></g>
+ <line x1="100" y1="250" x2="100" y2="400" stroke="#3a3346" stroke-width="5"/><line x1="40" y1="325" x2="160" y2="325" stroke="#3a3346" stroke-width="5"/>
+ <!-- Lichterkette -->
+ <path d="M0,150 Q135,195 270,150 T540,150" fill="none" stroke="#2b2a33" stroke-width="2"/>
+ <g id="lights"></g>
+ <circle cx="470" cy="240" r="150" fill="url(#lamp)"/>
+ <!-- Stiefel -->
+ <g id="boot" transform="translate(268,700)">
+  <g id="pile"></g>
+  <path d="M-38,-10 L-38,70 Q-38,88 -20,88 L58,88 Q72,88 72,74 Q72,58 50,54 L22,48 L22,-10 Z" fill="#b5281f" stroke="#7a1712" stroke-width="3"/>
+  <rect x="-44" y="-22" width="72" height="20" rx="9" fill="#f4f1ea"/>
+  <circle cx="-8" cy="-12" r="3" fill="#ddd"/>
+ </g>
+ <!-- Maik -->
+ <g id="maik" transform="translate(140,0)">
+  <rect x="-44" y="630" width="38" height="150" rx="10" fill="#36465e"/><rect x="6" y="630" width="38" height="150" rx="10" fill="#36465e"/>
+  <rect x="-50" y="772" width="48" height="18" rx="8" fill="#1a1a1a"/><rect x="2" y="772" width="48" height="18" rx="8" fill="#1a1a1a"/>
+  <path d="M-72,460 Q-74,430 -40,422 L40,422 Q74,430 72,460 L70,650 L-70,650 Z" fill="#e9e1d1"/>
+  <path d="M-70,455 Q-92,540 -80,610" stroke="#e9e1d1" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <circle cx="-80" cy="612" r="14" fill="#f0c6a2"/>
+  <path d="M68,455 Q96,520 60,540" stroke="#e9e1d1" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <g id="mug" transform="translate(70,512)">
+   <rect x="-24" y="-34" width="46" height="56" rx="8" fill="#f7f7f7" stroke="#cfcfcf" stroke-width="2"/>
+   <path d="M22,-22 Q38,-20 36,-4 Q34,8 22,6" fill="none" stroke="#f7f7f7" stroke-width="7"/>
+   <circle cx="-12" cy="8" r="13" fill="#f0c6a2"/>
+   <g id="steam" stroke="#ffffff" stroke-opacity=".5" stroke-width="3" fill="none" stroke-linecap="round"></g>
+  </g>
+  <rect x="-15" y="400" width="30" height="30" fill="#f0c6a2"/>
+  <path d="M-26,424 Q0,440 26,424" fill="none" stroke="#d8cdb9" stroke-width="5"/>
+  <g id="mhead">
+   <ellipse cx="-58" cy="360" rx="10" ry="15" fill="#e8b996"/><ellipse cx="58" cy="360" rx="10" ry="15" fill="#e8b996"/>
+   <ellipse cx="0" cy="355" rx="57" ry="68" fill="#f0c6a2"/>
+   <path d="M-56,340 Q-62,282 -10,276 Q40,270 58,300 Q62,318 56,336 Q50,312 30,304 Q2,296 -24,306 Q-46,314 -56,340 Z" fill="#6e4b2c"/>
+   <path d="M-10,276 Q-2,296 -24,306" stroke="#5a3c22" stroke-width="3" fill="none"/>
+   <g id="meyes"><circle cx="-22" cy="352" r="5" fill="#222"/><circle cx="22" cy="352" r="5" fill="#222"/></g>
+   <circle cx="-22" cy="352" r="18" fill="none" stroke="#111" stroke-width="6"/><circle cx="22" cy="352" r="18" fill="none" stroke="#111" stroke-width="6"/>
+   <path d="M-5,350 Q0,346 5,350" stroke="#111" stroke-width="5" fill="none"/>
+   <path d="M-3,360 Q0,376 6,378" stroke="#d9a07c" stroke-width="3" fill="none"/>
+   <path d="M-18,390 Q0,384 18,390" stroke="#6e4b2c" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <ellipse id="mmouth" cx="0" cy="400" rx="11" ry="3" fill="#7a2f2a"/>
+   <path d="M-10,412 Q0,428 10,412 Z" fill="#6e4b2c"/>
+  </g>
+ </g>
+ <!-- Bertrand -->
+ <g id="bert" transform="translate(400,0)">
+  <rect x="-150" y="600" width="190" height="16" rx="4" fill="#9a6b3f"/>
+  <rect x="-140" y="616" width="14" height="110" fill="#7e5531"/><rect x="18" y="616" width="14" height="110" fill="#7e5531"/>
+  <path d="M-78,470 Q-80,440 -40,432 L60,432 Q96,440 94,480 L96,600 L-74,600 Z" fill="#141414"/>
+  <circle cx="10" cy="392" r="84" fill="#191919"/>
+  <g id="bhead">
+   <circle cx="-56" cy="385" r="19" fill="#5a3b26"/><circle cx="-56" cy="385" r="10" fill="#c98f6c"/>
+   <circle cx="76" cy="385" r="19" fill="#5a3b26"/><circle cx="76" cy="385" r="10" fill="#c98f6c"/>
+   <circle cx="10" cy="385" r="62" fill="#5a3b26"/>
+   <path d="M-40,372 Q10,340 60,372 Q66,420 46,440 Q10,462 -26,440 Q-46,420 -40,372 Z" fill="#d6a37e"/>
+   <ellipse cx="10" cy="422" rx="30" ry="22" fill="#e3b892"/>
+   <circle cx="3" cy="410" r="3" fill="#3a2414"/><circle cx="17" cy="410" r="3" fill="#3a2414"/>
+   <ellipse id="bmouth" cx="10" cy="430" rx="16" ry="3" fill="#5c1f1a"/>
+   <g id="beyes"><ellipse cx="-12" cy="380" rx="9" ry="8" fill="#fff"/><ellipse cx="32" cy="380" rx="9" ry="8" fill="#fff"/>
+    <circle id="bp1" cx="-12" cy="381" r="4" fill="#2a1a0e"/><circle id="bp2" cx="32" cy="381" r="4" fill="#2a1a0e"/>
+    <path id="bbrow" d="M-24,364 Q-12,358 0,364 M20,364 Q32,358 44,364" stroke="#2a1a0e" stroke-width="4" fill="none"/></g>
+   <g id="shades"><rect x="-36" y="366" width="40" height="28" rx="8" fill="#0a0a0a"/><rect x="16" y="366" width="40" height="28" rx="8" fill="#0a0a0a"/>
+    <rect x="2" y="372" width="16" height="5" fill="#0a0a0a"/><path d="M-30,372 L-16,372" stroke="#666" stroke-width="3"/><path d="M22,372 L36,372" stroke="#666" stroke-width="3"/></g>
+   <!-- Nikolausmütze -->
+   <path d="M-46,340 Q-20,250 40,262 Q86,272 96,320 L70,316 Q60,286 30,290 Q-8,296 -20,342 Z" fill="#c62a22"/>
+   <rect x="-52" y="330" width="126" height="22" rx="11" fill="#f4f1ea" transform="rotate(-6 10 340)"/>
+   <circle cx="98" cy="326" r="14" fill="#f4f1ea"/>
+  </g>
+  <circle cx="-60" cy="520" r="110" fill="url(#glow)" id="sglow" opacity="0"/>
+  <!-- Laptop (Rueckseite zum Publikum) -->
+  <path d="M-124,600 L-20,600 L-10,592 L-114,592 Z" fill="#8d8d92"/>
+  <path d="M-118,592 L-96,512 L-8,512 L-28,592 Z" fill="#b9b9be" stroke="#8d8d92" stroke-width="2"/>
+  <g id="hands"><ellipse id="h1" cx="-40" cy="588" rx="16" ry="10" fill="#4a2f1d"/><ellipse id="h2" cx="0" cy="588" rx="16" ry="10" fill="#4a2f1d"/></g>
+  <use href="#ban" x="10" y="590" transform="rotate(-10 10 590)"/>
+ </g>
+ <g id="fly"></g>
+</g>
+</svg>
+<div class="ov" id="top"><div class="k">BERTRAND · DIE NIKOLAUSFOLGE</div><div class="h" id="hook">HEUTE IST<br><span class="blue">NIKOLAUS.</span></div></div>
+<div class="ov" id="cnt"></div>
+<div class="ov" id="think">Bertrand denkt nach…</div>
+<div class="ov" id="sub"><span class="tag" id="tag"></span><div class="box" id="txt"></div></div>
+<div class="ov" id="end"><div class="h">KI LIEFERT,<br>WAS DU FRAGST.<br><span class="blue">NICHT, WAS<br>DU MEINST.</span></div>
+ <div class="p">Wie du richtig fragst: kostenlose<br>5-Tage-KI-Challenge, ab morgen.<br>Link in der Bio.</div>
+ <div class="s">Frohen Nikolaus. · Animierter Sketch, Bertrand ist erfunden.</div></div>
+</div>
+<script>
+const TEND=17.0, NS="http://www.w3.org/2000/svg", $=id=>document.getElementById(id);
+const E=t=>{t=Math.max(0,Math.min(1,t));return 1-Math.pow(1-t,3)}, L=(a,b,t)=>a+(b-a)*t;
+// Schnee + Lichter einmal anlegen
+const flakes=[];for(let i=0;i<34;i++){const c=document.createElementNS(NS,"circle");c.setAttribute("r",1+Math.random()*2);c.setAttribute("fill","#fff");$("snow").appendChild(c);flakes.push([40+Math.random()*120,Math.random()*150,20+Math.random()*30,Math.random()*6])}
+const bulbs=[];const cols=["#ffcf5a","#ff6b5a","#7fd6ff","#9dff8a"];
+for(let i=0;i<13;i++){const x=20+i*41,y=150+45*Math.sin(Math.PI*(x%270)/270)*(x<270?1:1);const c=document.createElementNS(NS,"circle");c.setAttribute("cx",x);c.setAttribute("cy",y+6);c.setAttribute("r",6);c.setAttribute("fill",cols[i%4]);$("lights").appendChild(c);bulbs.push(c)}
+const steam=[];for(let i=0;i<3;i++){const p=document.createElementNS(NS,"path");$("steam").appendChild(p);steam.push(p)}
+const BAN=12, T0=5.4, DT=0.24; const fl=[],pl=[];
+for(let i=0;i<BAN;i++){const u=document.createElementNS(NS,"use");u.setAttribute("href","#ban");$("fly").appendChild(u);fl.push(u);
+ const p=document.createElementNS(NS,"use");p.setAttribute("href","#ban");$("pile").appendChild(p);pl.push(p)}
+const SC=[[0,3.3,"MAIK","Bertrand, füll mir den Stiefel.<br>Mit Ideen für mein Business.","m"],[3.3,5.3,"BERTRAND","Läuft.","b"],
+ [8.9,10.9,"MAIK","Ich meinte IDEEN.","m"],[10.9,13.6,"BERTRAND","Hast du nicht gesagt.","b"]];
+function talk(t,s){return 3+8*Math.abs(Math.sin(t*17+s))}
+function draw(t){
+ // Kamera
+ let s=1.12,cx=270,cy=520;
+ if(t<3.3){s=L(1.12,1.2,t/3.3)}
+ else if(t<5.3){s=1.2}
+ else if(t<8.9){s=1.12}
+ else if(t<10.9){const a=E((t-8.9)/.35);s=L(1.12,1.7,a);cx=L(270,150,a);cy=L(520,420,a)}
+ else if(t<13.6){const a=E((t-10.9)/.35);s=L(1.12,1.8,a);cx=L(270,405,a);cy=L(520,430,a)}
+ $("world").setAttribute("transform",`translate(270 480) scale(${s}) translate(${-cx} ${-cy})`);
+ // Schnee, Lichter, Dampf
+ flakes.forEach((f,i)=>{const y=(f[1]+t*f[2])%150+250,x=f[0]+4*Math.sin(t*1.5+f[3]);$("snow").children[i].setAttribute("cx",x);$("snow").children[i].setAttribute("cy",y)});
+ bulbs.forEach((b,i)=>b.setAttribute("opacity",.45+.55*((Math.floor(t*3)+i)%3===0?1:.4)));
+ steam.forEach((p,i)=>{const o=(t*0.9+i/3)%1;const x=-14+i*10;p.setAttribute("d",`M${x},${-40-o*30} q6,-8 0,-16 q-6,-8 0,-16`);p.setAttribute("opacity",1-o)});
+ // wer spricht
+ let sp=null;for(const c of SC){if(t>=c[0]&&t<c[1])sp=c}
+ const sub=$("sub");if(sp){sub.style.display="inline-block";const a=E((t-sp[0])/.2);sub.style.opacity=a;$("tag").textContent=sp[2];$("tag").style.background=sp[2]=="BERTRAND"?"#ffd200":"#fff";$("txt").innerHTML=sp[3]}else sub.style.display="none";
+ const mT=sp&&sp[4]=="m"&&t<sp[0]+(sp[2]=="MAIK"&&sp[0]==0?2.9:1.4), bT=sp&&sp[4]=="b"&&t<sp[0]+(sp[0]>10?1.6:.7);
+ $("mmouth").setAttribute("ry",mT?talk(t,0):(t>8.9&&t<10.9?9:3));
+ $("mmouth").setAttribute("rx",t>8.9&&t<10.9&&!mT?8:11);
+ $("bmouth").setAttribute("ry",bT?talk(t,1):3);
+ // Maik: Blinzeln, Augen gross bei Schock, Tasse wackelt
+ const blink=(t%3.1)<.12; const shock=t>8.9&&t<10.9;
+ $("meyes").setAttribute("transform",blink?"translate(0 352) scale(1 .15) translate(0 -352)":shock?"translate(0 352) scale(1.6) translate(0 -352)":"");
+ const sh=shock?3*Math.sin(t*50):0; $("mug").setAttribute("transform",`translate(${70+sh},512) rotate(${shock?8*Math.sin(t*30):0})`);
+ $("mhead").setAttribute("transform",`rotate(${t<3.3?2*Math.sin(t*3):shock?-4:0} 0 400)`);
+ // Bertrand: Tippen, Glow, Brille runter
+ const typing=t>3.4&&t<8.9; const hb=typing?6*Math.abs(Math.sin(t*22)):0, hb2=typing?6*Math.abs(Math.cos(t*22)):0;
+ $("h1").setAttribute("cy",588-hb);$("h2").setAttribute("cy",588-hb2);
+ $("sglow").setAttribute("opacity",typing?.6+.4*Math.sin(t*30):0);
+ $("think").style.opacity=(t>3.9&&t<5.3)?1:0;
+ $("think").textContent="Bertrand denkt nach"+".".repeat(1+Math.floor(t*4)%3);
+ const g=t>11.0?E((t-11.0)/.4):0; $("shades").setAttribute("transform",`translate(0 ${g*22})`);
+ $("beyes").setAttribute("opacity",g>0?1:0);
+ $("bbrow").setAttribute("transform",`translate(0 ${-4*E((t-12)/.2)})`);
+ $("bhead").setAttribute("transform",`rotate(${t<3.3?-3:t>10.9?3*Math.sin(Math.min(1,(t-11))*3):0} 10 440)`);
+ // Bananen fliegen in den Stiefel
+ let n=0;fl.forEach((u,i)=>{const t0=T0+i*DT,k=(t-t0)/.45;
+  if(k<0||k>=1){u.setAttribute("opacity",0)}else{const x=L(325,268,k),y=L(595,690-Math.min(i,8)*4,k)-160*Math.sin(Math.PI*k);u.setAttribute("opacity",1);u.setAttribute("transform",`translate(${x} ${y}) rotate(${k*540})`)}
+  if(k>=1)n++});
+ pl.forEach((p,i)=>{if(i<n){const col=i%4,row=Math.floor(i/4);p.setAttribute("opacity",1);p.setAttribute("transform",`translate(${-22+col*16+(row%2)*8} ${-26-row*15}) rotate(${(i*47)%80-40})`)}else p.setAttribute("opacity",0)});
+ const c=$("cnt");if(t>=T0&&t<8.9&&n>0){c.style.opacity=1;c.innerHTML=(n==1?"1 BANANE.":n+" BANANEN.")+(t>8.0?'<div style="font-family:Int;font-size:20px;color:#bbb;margin-top:4px">Ideen: 0</div>':"")}else c.style.opacity=0;
+ $("top").style.opacity=(t<5.4)?1:0; $("hook").style.display=t<3.3?"block":"none";
+ // Ende
+ const e=$("end");if(t>=13.6){e.style.display="block";const a=E((t-13.6)/.3);e.style.opacity=a;
+  e.querySelector(".p").style.opacity=E((t-14.4)/.3);e.querySelector(".s").style.opacity=E((t-14.9)/.3)}else e.style.display="none";
+}
+draw(0);
+</script></body></html>
