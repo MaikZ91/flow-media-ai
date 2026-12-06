@@ -23,7 +23,7 @@
 | [8](#tag-8) | Behind the scenes | Story | — | Sprechstory, max. 1 Minute: was du in Woche 1 gelernt hast | ✓ 30.11. Reel „Angebot als Webseite statt PDF“ (Learning Woche 1, statt Sprechstory) https://www.instagram.com/reel/DgYLkHXOct4/ + Story |
 | [9](#tag-9) | PAS | Talking-Head-Reel | Ein Problem der Zielgruppe aufgreifen, am Ende einen Lösungsimpuls | Foto aus dem Alltag, Frage nach dem größten Problem | ✓ 04.12. Reel R073 „eigenes Werbe-Dashboard“ https://www.instagram.com/reel/Dgh_QHYJtPS/ + Story |
 | [10](#tag-10) | Behind the scenes | Story | — | Win des Tages zeigen, was schwer war oder worauf du stolz bist | ✓ 05.12.2026 Story https://www.instagram.com/stories/flow.media.ai/4045495208313316047 |
-| [11](#tag-11) | PAS | B-Roll-Reel | Anzeichen aufzählen, dass jemand zur Zielgruppe gehört; Auflösung in der Caption | Video: woran du gemerkt hast, dass du etwas ändern musstest | offen |
+| [11](#tag-11) | PAS | B-Roll-Reel | Anzeichen aufzählen, dass jemand zur Zielgruppe gehört; Auflösung in der Caption | Video: woran du gemerkt hast, dass du etwas ändern musstest | ✓ 06.12.2026 · https://www.instagram.com/reel/DgnEgf2SiC3/ |
 | [12](#tag-12) | Behind the scenes | Story | — | Situation aus dem Arbeitsalltag, Abstimmung | offen |
 | [13](#tag-13) | Behind the scenes | B-Roll-Reel | Tag in meinem Leben, Voice-Over mit Untertiteln | Reel als Story, dazu eine Frage | offen |
 | [14](#tag-14) | Testimonial | Story (mehrere Folien) | Feedback teilen, nur mit Erlaubnis oder anonym | Halbzeit-Teaser für morgen | offen |
