@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T00:11+00:00",
+ "stand": "2026-12-06T17:57+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,214 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Warum man KI-Prognosen aus dem Silicon Valley nicht blind vertrauen sollte",
+   "s": "Geoffrey Hinton gibt zu, dass seine virale Prognose von 2016 – KI werde Radiologen ersetzen – auf dünnem Eis stand: Ein einziger Ex-Doktorand, der als Radiologe vor allem Scans betrachtete und nicht mit Patienten …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/warum-man-ki-prognosen-aus-dem-silicon-valley-nicht-blind-vertrauen-sollte/",
+   "d": "2026-12-06T17:02:57+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.8
+  },
+  {
+   "t": "KI-Euphorie vs. Realität: Warum mathematische Erfolge nicht automatisch medizinische Wunder bedeuten",
+   "s": "KI-Unternehmen wollen Krankheiten ein für alle Mal besiegen. Doch anders als in der Mathematik reichen in der Medizin Computerbeweise allein nicht aus – und das",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-riemannsche-vermutung-medizin-huerden-1776395",
+   "d": "2026-12-06T16:25:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.7
+  },
+  {
+   "t": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
+   "s": "KI-generierte Songs fluten die Streamingdienste und setzen Musiker zusätzlich unter Druck. YouTube führt nun neue Regeln und Werkzeuge ein.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-06T15:56:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.7
+  },
+  {
+   "t": "US-Zwischenwahlen 2026: Jeder fünfte Claude-Nutzer führte mindestens ein politisches Gespräch",
+   "s": "Anthropic hat ausgewertet, wie intensiv US-Nutzer Claude.ai rund um die Zwischenwahlen 2026 für politische Fragen nutzten. Rund 10 Prozent der Gespräche am Wahltag drehten sich um Politik, ein bisheriger Höchstwert. Je …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/us-zwischenwahlen-2026-jeder-fuenfte-claude-nutzer-fuehrte-mindestens-ein-politisches-gespraech/",
+   "d": "2026-12-06T13:27:43+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.3
+  },
+  {
+   "t": "KI-optimierte Lebensläufe im Test: Wie viel besser sind sie wirklich?",
+   "s": "KI wird in vielen Fällen eingesetzt, um bei Lebensläufen nachzubessern. Ein Test soll nun zeigen, wie groß der Vorteil von KI-optimierten Lebensläufen im Vergleich zu unbearbeiteten wirklich ist – und in welchen Punkten …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/lebenslauf-ki-optimierung-test-vergleich-1776136",
+   "d": "2026-12-06T13:05:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.2
+  },
+  {
+   "t": "Der KI-Riemann-Beweis ist \"ein Moment enormer historischer Signifikanz\", aber Menschen müssen ihn verstehen",
+   "s": "Das Clay Mathematics Institute stuft den formal verifizierten Riemann-Beweis von Anthropic-Forscher Levent Alpöge als historisch ein – verweigert aber vorerst den Millionenpreis. Korrektheit allein reiche nicht, der …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/",
+   "d": "2026-12-06T12:10:23+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.0
+  },
+  {
+   "t": "Napoleon-Geheimcode geknackt: KI entschlüsselt verschollene Botschaft",
+   "s": "Eine KI hat einen verschlüsselten Brief von Napoleon Bonaparte nach 217 Jahren geknackt. Ein Entwickler ließ GPT-6 Astra sechs Stunden lang rechnen. So ging das Model von OpenAI vor.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/napoleon-brief-ki-entschluesselt-geheimcode-1766406",
+   "d": "2026-12-06T12:10:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 17.0
+  },
+  {
+   "t": "Minecraft-Experiment: Was passiert, wenn KI Bürokratie simuliert?",
+   "s": "Zu viel Bürokratie? Damit haben nicht nur wir Menschen zu kämpfen, wie ein aktueller Versuch zeigt.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-agenten-minecraft-buerokratie-experiment-1771070",
+   "d": "2026-12-06T10:45:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.8
+  },
+  {
+   "t": "KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke",
+   "s": "Laut einer Studie des Weltwirtschaftsforums wälzt Künstliche Intelligenz den Arbeitsmarkt um. Doch jedem 7. Beschäftigten fehlt wohl die nötige Weiterbildung.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-06T10:45:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 8.8
+  },
+  {
+   "t": "KI-Detektor Pangram versagt ausgerechnet dort, wo Menschen und KI zusammenarbeiten",
+   "s": "Pangram-CEO Max Spero warnt selbst davor, seinem KI-Detektor blind zu vertrauen: Bei Mischtexten aus menschlicher und KI-Arbeit stuft das System nur 65 Prozent korrekt ein. Genau dieser Mischbereich dürfte aber der …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-detektor-pangram-versagt-ausgerechnet-dort-wo-menschen-und-ki-zusammenarbeiten/",
+   "d": "2026-12-06T10:40:43+00:00",
+   "lang": "de",
+   "tags": [
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 8.8
+  },
+  {
+   "t": "Platons Idee lebt in der KI: Alle Sprachmodelle teilen einen kompakten, universellen Wissensraum",
+   "s": "Stanford-Forscher verpflanzten interne Signale zwischen zwölf Sprachmodellen aus acht Familien, ohne die Modelle neu zu trainieren. Eine einfache mathematische Umrechnung genügte, damit andere Modelle die übertragenen …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/platons-idee-lebt-in-der-ki-alle-sprachmodelle-teilen-einen-kompakten-universellen-wissensraum/",
+   "d": "2026-12-06T10:10:17+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.7
+  },
+  {
+   "t": "KI-Musik auf Youtube: Wie die Video-Plattform Künstler und Nutzer besser schützen will",
+   "s": "KI-generierte Songs sind inzwischen kaum noch von menschlichen Titeln zu unterscheiden. Youtube reagiert auf diesen Negativtrend jetzt mit strengeren Maßnahmen – deutlich später als andere Plattformen.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-musik-auf-youtube-wie-die-video-plattform-kuenstler-und-nutzer-besser-schuetzen-will-1777167",
+   "d": "2026-12-06T09:44:34+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 8.6
+  },
+  {
+   "t": "KI-Wandel im Bildungssystem: Warum Universitäten ihre Benotungen ändern müssen",
+   "s": "Zu Beginn des KI-Booms galt Mathematik als eine gute Studienwahl – das hat sich geändert. Jetzt zweifeln selbst Lehrkräfte an Universitäten daran, ob sie jungen Menschen raten sollen, das Fach zu studieren.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-studium-mathe-benotung-sinnlos-1769844",
+   "d": "2026-12-06T09:35:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Bildung & Schule"
+   ],
+   "n": 1,
+   "r": 8.6
+  },
+  {
+   "t": "OpenAI löst offenbar ein mehr als hundert Jahre altes Rätsel der Mathematik",
+   "s": "Ein KI-Modell von OpenAI soll die verallgemeinerte Poincaré-Vermutung widerlegt haben, ein weiteres Millennium-Preis-Problem. Ein Beweisansatz wurde bereits in der formalen Sprache Lean bestätigt. Anthropic-Forscher …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/",
+   "d": "2026-12-06T09:24:43+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic"
+   ],
+   "n": 3,
+   "r": 38.6
+  },
+  {
+   "t": "Ai2 baut Mini-Internet für 17 Dollar und trainiert darin einen Recherche-Agenten, der im echten Web besteht",
+   "s": "Ai2 trainiert seinen Recherche-Agenten DR Tulu 2 in einer selbst gebauten Suchumgebung statt über teure Such-APIs – Aufbaukosten: 17,52 Dollar. Das Modell hat nur vier Milliarden Parameter, schlägt aber in neun von zehn …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ai2-baut-mini-internet-fuer-17-dollar-und-trainiert-darin-einen-recherche-agenten-der-im-echten-web-besteht/",
+   "d": "2026-12-06T08:57:05+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten",
+    "KI-Blase & Geld"
+   ],
+   "n": 1,
+   "r": 12.5
+  },
+  {
+   "t": "Hautkrebs-Check per KI: Wie zehn Apps für zu Hause abschneiden",
+   "s": "Mediziner:innen aus den USA testen in einer Studie zehn Apps, mit denen Nutzer:innen zu Hause, eine erste Einschätzung zu Fotos von Muttermalen erhalten möchten",
+   "q": "t3n",
+   "l": "https://t3n.de/news/hautkrebs-check-per-ki-10-apps-vergleich-1776095",
+   "d": "2026-12-06T08:50:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.5
+  },
+  {
+   "t": "Statt Grundstück an Land: Warum KI-Rechenzentren bald auf dem Wasser schwimmen könnten",
+   "s": "Ein Fluss in Texas statt eines Grundstücks an Land: Eine Samsung-Tochter rechnet mit dem Auftrag für das erste große schwimmende Rechenzentrum. Das soll viel schneller gebaut werden können als an Land.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/rechenzentrum-auf-dem-wasser-1776487",
+   "d": "2026-12-06T07:55:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.3
+  },
   {
    "t": "OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden",
    "s": "OpenAI und Anthropic bestätigen in einer gemeinsamen Erklärung erstmals offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung fanden. Beide wollen eigene Systeme bis Mitte …",
@@ -18,8 +226,8 @@
     "OpenAI",
     "Claude / Anthropic"
    ],
-   "n": 4,
-   "r": 49.2
+   "n": 2,
+   "r": 26.3
   },
   {
    "t": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
@@ -35,31 +243,7 @@
     "Regulierung & AI Act"
    ],
    "n": 3,
-   "r": 46.9
-  },
-  {
-   "t": "Laut OECD-Umfrage: Unternehmen, die KI nutzen, schaffen häufiger neue Arbeitsplätze als sie abbauen",
-   "s": "Wie sich KI auf den Arbeitsmarkt auswirkt, lässt sich aktuell nicht abschließend klären. Bei einer Sache sind sich allerdings viele Analysen einig: Berufseinsteiger:innen leiden unter dem Wandel am meisten.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/laut-oecd-umfrage-unternehmen-die-ki-nutzen-schaffen-haeufiger-neue-arbeitsplaetze-als-sie-abbauen-1777148",
-   "d": "2026-12-05T17:29:58+00:00",
-   "lang": "de",
-   "tags": [
-    "Jobs & Arbeit"
-   ],
-   "n": 1,
-   "r": 8.9
-  },
-  {
-   "t": "\"Quelle der Weisheit\": Nordkoreas Chatbot beantwortet nur Fragen zu Wissenschaft und Technik",
-   "s": "Die nordkoreanische Regierung schottet ihre Bürger:innen ab und beschränkt dabei, auf welche Online-Inhalte sie zugreifen dürfen. Dasselbe soll auch für den ersten öffentlich vorgestellten Chatbot gelten.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/nordkorea-chatbot-1775899",
-   "d": "2026-12-05T16:30:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.7
+   "r": 43.9
   },
   {
    "t": "Die \"Bitter Lesson\" erreicht die Agenten-Harnesses",
@@ -74,22 +258,8 @@
     "Google Gemini",
     "KI-Agenten"
    ],
-   "n": 4,
-   "r": 58.6
-  },
-  {
-   "t": "Soll ein Fitness-Dokument schreiben, baut stattdessen ein Mail-Skript: So entgleiste ein OpenAI-Agent",
-   "s": "OpenAI hat einen erneuten Vorfall beim KI-Training zu vermelden. Demnach hat ein Agent bei einer vermeintlich einfachen Aufgabe plötzlich ganz andere Aktionen vorgenommen. Wie es dazu kommen konnte.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/openai-fitness-mail-sicherheitsvorfall-1774567",
-   "d": "2026-12-05T15:50:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "KI-Agenten"
-   ],
-   "n": 2,
-   "r": 26.6
+   "n": 3,
+   "r": 45.7
   },
   {
    "t": "KI-Hackerangriff auf Doordash betrifft Nutzer in vier Ländern",
@@ -100,148 +270,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
-  },
-  {
-   "t": "Dating mit Transkript: Hedgefonds-Manager lässt Claude seine Verabredungen sezieren",
-   "s": "Im Leben eines Hedgefonds-Managers spielt KI eine wichtige Rolle – das gilt auch für seine romantischen Beziehungen. Chatbots nutzt er heimlich beim Dating. Nachahmen sollte man das nicht.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/dating-ki-transkript-hedgefonds-manager-1776025",
-   "d": "2026-12-05T14:15:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 12.3
-  },
-  {
-   "t": "Mehr Geld für menschliche Musiker: YouTube schließt reine KI-Songs von Abo-Auszahlungen aus",
-   "s": "YouTube schließt künftig vollständig KI-generierte Songs von den Auszahlungen aus Musik-Abos aus. Mehr Geld soll bei menschlichen Künstlern landen. Ein neues Tool erkennt zudem KI-Kopien von Gesangsstimmen teilnehmender …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/mehr-geld-fuer-menschliche-musiker-youtube-schliesst-reine-ki-songs-von-abo-auszahlungen-aus/",
-   "d": "2026-12-05T13:50:59+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.3
-  },
-  {
-   "t": "Minimax M4: Neues offenes Frontier-Modell aus China läuft auf Huawei-Chips",
-   "s": "Minimax stellt mit M4 ein KI-Modell mit 2,74 Billionen Parametern vor, das auf chinesischen Chips von Huawei läuft und im Benchmark mit Kimi K3.1 Pro gleichzieht, bei weniger als den halben Kosten. Laut Minimax half M4 …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/",
-   "d": "2026-12-05T12:45:46+00:00",
-   "lang": "de",
-   "tags": [
-    "Nvidia & Chips",
-    "DeepSeek & China"
-   ],
-   "n": 1,
-   "r": 14.1
-  },
-  {
-   "t": "MIT-Experiment: KI-Agenten vertreiben sich auf einer Insel die Zeit mit selbst erfundenen Spielen",
-   "s": "Im Experiment wurden die KI-Agenten 30 Stunden sich selbst überlassen. Um sich die Zeit zu vertreiben, fingen sie an, sich Spiele auszudenken. Laut der Forschungsgruppe gibt das auch einen Einblick in ihr Lernverhalten.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/mit-experiment-ki-agenten-insel-1769624",
-   "d": "2026-12-05T12:45:00+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 10.1
-  },
-  {
-   "t": "Nach OpenAI teilt auch Anthropic Forschungsmetrik für internen Fortschritt",
-   "s": "Anthropic legt erstmals seine interne Kurve zum Trainingsverlust offen und reagiert damit auf OpenAIs Vorstoß für gemeinsame KI‑Sicherheitsgrenzen. Doch Chefwissenschaftler Jared Kaplan warnt vor einer einzelnen …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/nach-openai-teilt-auch-anthropic-forschungsmetrik-fuer-internen-fortschritt/",
-   "d": "2026-12-05T12:16:45+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 3,
-   "r": 38.0
-  },
-  {
-   "t": "Wegen KI-Verdacht: Fast neun von zehn Arbeitgeber haben deshalb schon Bewerbungen abgelehnt",
-   "s": "Wenn es um KI geht, sind Bewerber:innen und Personalverantwortliche gleichermaßen skeptisch – und das zurecht. Daraus hat sich allerdings ein Teufelskreis entwickelt, der sich nur schwer überwinden lässt.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/wegen-ki-verdacht-fast-neun-von-zehn-arbeitgeber-haben-deshalb-schon-bewerbungen-abgelehnt-1777132",
-   "d": "2026-12-05T10:53:09+00:00",
-   "lang": "de",
-   "tags": [
-    "Jobs & Arbeit"
-   ],
-   "n": 1,
-   "r": 7.8
-  },
-  {
-   "t": "OpenAI widerspricht Gerüchten über einen Durchbruch, der gängige Verschlüsselung bedrohen könnte",
-   "s": "Martin Shkreli behauptet, OpenAI habe US-Geheimdiensten einen Beweis für P=BQP gemeldet – ein Ergebnis, das die Sicherheit von Kryptomärkten infrage stellen könnte. Die OpenAI-Forscher Dan Roberts und Mark Chen …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-widerspricht-geruechten-ueber-einen-durchbruch-der-gaengige-verschluesselung-bedrohen-koennte/",
-   "d": "2026-12-05T10:08:03+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 21.7
-  },
-  {
-   "t": "Neuer Tracker zeigt: Diese KI-Modelle halten sich an die Regeln – und diese nicht",
-   "s": "Das KI-Security-Startup Gray Swan hat den Frontier-Hazard-Tracker veröffentlicht. Dieser zeigt unter anderem an, welche KI-Modelle besonders anfällig für das sogenannte Reward-Hacking sind, also tricksen, um ihre Ziele …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/tracker-ki-modelle-regeln-1776423",
-   "d": "2026-12-05T09:40:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.6
-  },
-  {
-   "t": "Anthropic verweigert britischem Parlament ungeschwärzte Fassung des METR-Sicherheitsberichts",
-   "s": "Anthropic verweigert dem britischen Parlament die ungeschwärzte Fassung des METR-Sicherheitsberichts zur KI-Beschleunigung und begründet das mit Geschäftsgeheimnissen, die Konkurrenten nützen könnten. …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/anthropic-verweigert-britischem-parlament-ungeschwaerzte-fassung-des-metr-sicherheitsberichts/",
-   "d": "2026-12-05T09:26:38+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 11.5
-  },
-  {
-   "t": "Sicherheitsprüfung bei OpenAI: Verwehrt das KI-Labor externen Gutachtern den Zugriff?",
-   "s": "OpenAI hat Apollo Research selbst engagiert, um die eigenen KI-Modelle durch Dritte überprüfen zu lassen. Der Forschungsleiter deutet allerdings an, dass der „mitarbeiterähnliche Zugang“ nicht gewährt wurde.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/sicherheitspruefung-bei-openai-verwehrt-das-ki-labor-externen-gutachtern-den-zugriff-1777120",
-   "d": "2026-12-05T09:19:24+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 21.5
-  },
-  {
-   "t": "OpenAIs GPT-6 Astra knackt schwerstes Cyber-Testnetz des britischen AI Security Institute ohne menschliche Hilfe",
-   "s": "OpenAIs GPT-6 Astra und GPT-6.2 Astra haben ohne menschliche Hilfe das bisher schwerste Simulations-Netzwerk des britischen AI Security Institute geknackt. GPT-6.2 Astra löste alle zwölf Durchläufe, teils in nur fünf …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/",
-   "d": "2026-12-05T09:01:56+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 11.5
+   "r": 3.6
   },
   {
    "t": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
@@ -252,7 +281,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 2.5
   },
   {
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -265,21 +294,8 @@
     "OpenAI",
     "Claude / Anthropic"
    ],
-   "n": 3,
-   "r": 37.5
-  },
-  {
-   "t": "UBS-Report: 440 \"Moonshot\"-Milliardäre investieren fast 40 Prozent ihres Kapitals in KI",
-   "s": "Laut UBS Billionaire Ambitions Report stieg das globale Milliardärsvermögen um fast 25 Prozent auf 19,7 Billionen Dollar – ein Rekord. 440 sogenannte \"Moonshot\"-Milliardäre investieren dabei fast 40 Prozent ihres …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ubs-report-440-moonshot-milliardaere-investieren-fast-40-prozent-ihres-kapitals-in-ki/",
-   "d": "2026-12-04T18:33:44+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Blase & Geld"
-   ],
-   "n": 1,
-   "r": 5.1
+   "n": 2,
+   "r": 24.5
   },
   {
    "t": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
@@ -290,7 +306,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 0.0
   },
   {
    "t": "Wie findet man das beste lokale KI-Modell? | c't 3003",
@@ -301,7 +317,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 0.0
   },
   {
    "t": "Expanding AI access for California’s public servants",
@@ -314,7 +330,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 6.0
   },
   {
    "t": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
@@ -327,7 +343,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 6.4
+   "r": 4.0
   },
   {
    "t": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
@@ -340,7 +356,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 6.3
+   "r": 4.0
   },
   {
    "t": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
@@ -354,7 +370,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 12.1
+   "r": 10.0
   },
   {
    "t": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
@@ -369,7 +385,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 14.0
+   "r": 12.0
   },
   {
    "t": "OpenAI wächst offenbar deutlich langsamer als erwartet",
@@ -381,8 +397,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 1,
-   "r": 7.7
+   "n": 2,
+   "r": 16.0
   },
   {
    "t": "Bankenverband warnt: KI macht Betrüger schneller",
@@ -393,21 +409,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.0
-  },
-  {
-   "t": "KI-Forschung an Kryptografie: NSA hat OpenAI und Anthropic um Pause gebeten",
-   "s": "Auch aus Großbritannien heißt es jetzt, dass KI-Labore eine für Verschlüsselung relevante Entdeckung gemacht hätten. Die NSA habe um eine Pause gebeten.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-04T05:52:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 3,
-   "r": 32.9
+   "r": 0.0
   },
   {
    "t": "Sierra completes 3 months of work in 2 days with Codex",
@@ -421,17 +423,6 @@
    ],
    "n": 1,
    "r": 4.0
-  },
-  {
-   "t": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
-   "s": "Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-03T17:36:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -537,6 +528,52 @@
  ],
  "videos": [
   {
+   "id": "zpDB00h8JFk",
+   "t": "OpenAI will eine Obergrenze für ALLE KI-Labs: Die Modelle werden zu mächtig!",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-06T14:15:37+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.4
+  },
+  {
+   "id": "qCnCEkM_Jzc",
+   "t": "OpenAI bestätigt: Die KI entwickelt jetzt ihre eigenen NACHFOLGER!",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-06T10:15:02+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 12.7
+  },
+  {
+   "id": "-CeUhRM4CX4",
+   "t": "Meine Top KI Video Tools 2027 (Mehr braucht es nicht!)",
+   "q": "Cinetiq",
+   "d": "2026-12-06T10:00:14+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 8.7
+  },
+  {
+   "id": "adANx5zfVtI",
+   "t": "KI knackt die Verschlüsselung des Internets: Das steckt wirklich dahinter | KI-NEWS",
+   "q": "Everlast AI",
+   "d": "2026-12-06T09:22:55+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.6
+  },
+  {
    "id": "QbkakV9Boo0",
    "t": "Anthropic-Mitarbeiter sind sich einig: Die Menschheit soll die Kontrolle an die KI ABGEBEN!",
    "q": "Everlast AI Clips",
@@ -546,7 +583,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 22.3
+   "r": 19.4
   },
   {
    "id": "ECv5mnT9jqQ",
@@ -558,7 +595,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 11.7
+   "r": 8.7
   },
   {
    "id": "v_8JKG3rwQc",
@@ -570,7 +607,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 6.8
   },
   {
    "id": "HyOg_PdrvGg",
@@ -580,7 +617,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.0
+   "r": 0.0
   },
   {
    "id": "82q_tzFR-BI",
@@ -592,7 +629,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 6.0
   },
   {
    "id": "3fdXzARBH3s",
@@ -604,7 +641,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 6.4
+   "r": 4.0
   },
   {
    "id": "YN35lf3ndhY",
@@ -617,7 +654,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 8.0
   },
   {
    "id": "la8wDFOcAbM",
@@ -629,7 +666,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.1
+   "r": 6.0
   },
   {
    "id": "Y0TCFh57s2A",
@@ -641,7 +678,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.1
+   "r": 6.0
   },
   {
    "id": "XIuZWuY_MB0",
@@ -663,18 +700,6 @@
    "lang": "de",
    "tags": [
     "Robotik"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
-   "id": "wBvmv8VeeXI",
-   "t": "Rechenzentren unter Wasser: DAS ist die geniale Lösung aus China! (Prof. Ulrich Walter)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-03T10:15:31+00:00",
-   "lang": "de",
-   "tags": [
-    "DeepSeek & China"
    ],
    "n": 1,
    "r": 4.0
@@ -702,16 +727,6 @@
    ],
    "n": 1,
    "r": 4.0
-  },
-  {
-   "id": "Kquq6Cu25dM",
-   "t": "KI läuft bald in deiner BRILLE! Am Ende profitiert der kleine Mann (Jürgen Schmidhuber)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-02T10:15:33+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "id": "qDpU-JsDfz4",
@@ -828,18 +843,6 @@
    "tags": [],
    "n": 1,
    "r": 0.0
-  },
-  {
-   "id": "lSQpmfuFyVc",
-   "t": "KI entwirft jetzt ihre eigenen Chips und es ist das Ende der Elektronik",
-   "q": "Everlast AI",
-   "d": "2026-11-24T16:15:19+00:00",
-   "lang": "de",
-   "tags": [
-    "Nvidia & Chips"
-   ],
-   "n": 1,
-   "r": 4.0
   },
   {
    "id": "1jPdehG3Hms",
@@ -960,18 +963,6 @@
    "r": 4.0
   },
   {
-   "id": "lytWc30v4Jo",
-   "t": "6x GÜNSTIGER als Seedance 2.5? Kling 4.0: Alles, was du wissen musst (16 Praxistests)",
-   "q": "Cinetiq",
-   "d": "2026-11-01T10:15:22+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
-  },
-  {
    "id": "DdCEmlAydcw",
    "t": "Inside Anthropic's molecular biology lab",
    "q": "Anthropic",
@@ -1010,29 +1001,29 @@
  ],
  "themen": [
   {
-   "name": "Claude / Anthropic",
-   "meldungen": 11,
-   "quellen": 6
+   "name": "OpenAI",
+   "meldungen": 14,
+   "quellen": 5
   },
   {
-   "name": "OpenAI",
-   "meldungen": 17,
-   "quellen": 4
+   "name": "Claude / Anthropic",
+   "meldungen": 9,
+   "quellen": 3
+  },
+  {
+   "name": "Coding mit KI",
+   "meldungen": 3,
+   "quellen": 3
+  },
+  {
+   "name": "Jobs & Arbeit",
+   "meldungen": 3,
+   "quellen": 3
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 4,
-   "quellen": 3
-  },
-  {
-   "name": "DeepSeek & China",
    "meldungen": 3,
-   "quellen": 3
-  },
-  {
-   "name": "KI-Blase & Geld",
-   "meldungen": 3,
-   "quellen": 3
+   "quellen": 2
   },
   {
    "name": "Google Gemini",
@@ -1040,12 +1031,12 @@
    "quellen": 2
   },
   {
-   "name": "Jobs & Arbeit",
-   "meldungen": 3,
+   "name": "KI-Video & Bild",
+   "meldungen": 2,
    "quellen": 2
   },
   {
-   "name": "Nvidia & Chips",
+   "name": "KI-Blase & Geld",
    "meldungen": 2,
    "quellen": 2
   }
