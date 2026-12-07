@@ -370,7 +370,6 @@ footer #consent-slot{margin-left:12px}
     <h1><span>Tage.</span><span class="chrome">Deine Idee wird real.</span></h1>
     <p class="lead">Die kostenlose KI-Challenge für Gründer und Selbstständige. Jeden Tag 15 Minuten, eine Aufgabe, ein Ergebnis. Am fünften Tag steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.</p>
     <div class="start"><span class="pill free">Kostenlos</span><span class="pill">15 Min. pro Tag</span><span class="pill" id="start-pill">Start: Montag</span></div>
-    <div class="cd" id="cd" aria-label="Zeit bis zum Start"></div>
     <div class="ctas"><a class="btn pri" href="#" data-join="hero">Kostenlos mitmachen <span class="ar">→</span></a><a class="btn" href="#tage">Die 5 Tage ansehen</a></div>
   </div>
 </header>
@@ -396,7 +395,6 @@ footer #consent-slot{margin-left:12px}
   <div class="sec-head"><span class="label">Was du brauchst</span><h2>Keine Vorkenntnisse.<br><span class="chrome">Kein Code.</span></h2></div>
   <ul class="need">
     <li>Einen Laptop oder Computer (Mac oder Windows)</li>
-    <li>Ein bezahltes Claude-Abo (Pro) oder ChatGPT Plus. Damit arbeitet dein Agent auf deinem Computer.</li>
     <li>Eine Idee, an der du arbeiten willst. Oder ein Business, das du sichtbarer machen willst.</li>
     <li>15 Minuten am Tag, fünf Tage lang</li>
   </ul>
@@ -410,7 +408,7 @@ footer #consent-slot{margin-left:12px}
 </div></section>
 <section class="sec faq"><div class="wrap">
   <div class="sec-head"><span class="label">Fragen</span><h2>Gut zu<br><span class="chrome">wissen.</span></h2></div>
-  <details><summary>Was kostet die Challenge?</summary><p>Nichts. Du brauchst nur dein eigenes Claude- oder ChatGPT-Abo, mit dem dein Agent arbeitet.</p></details>
+  <details><summary>Was kostet die Challenge?</summary><p>Nichts. Die Challenge ist kostenlos.</p></details>
   <details><summary>Muss ich programmieren können?</summary><p>Nein. Du beschreibst, was du willst, dein Agent baut es. Alles läuft in der Desktop-App, ohne Terminal.</p></details>
   <details><summary>Was, wenn ich einen Tag verpasse?</summary><p>Holst du nach. Die Aufgaben bleiben online, und 15 Minuten passen auch mal abends.</p></details>
   <details><summary>Wofür ist die WhatsApp-Gruppe?</summary><p>Für deine Ergebnisse und Feedback. Und für Hilfe, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im Bootcamp.</p></details>
@@ -449,7 +447,7 @@ function tick() {
   const parts = [[Math.floor(s / 86400), "Tage"], [Math.floor(s % 86400 / 3600), "Std."], [Math.floor(s % 3600 / 60), "Min."]];
   cd.innerHTML = parts.map(([n, l]) => `<div><b>${String(n).padStart(2, "0")}</b><span>${l}</span></div>`).join("");
 }
-tick(); setInterval(tick, 30000);
+if (cd) { tick(); setInterval(tick, 30000); }
 
 // Hero countdown 5 -> 1, synced to the cuts of the background video, then "lights out"
 (() => {
