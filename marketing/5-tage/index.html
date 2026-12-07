@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>5 Tage KI-Challenge – Flow Media AI</title>
+<title>5-Tage Community-Challenge – Flow Media AI</title>
 <meta name="description" content="Kostenlose KI-Challenge für Gründer und Selbstständige: 5 Tage, je 15 Minuten. Am Ende steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.">
 <meta name="theme-color" content="#050505">
-<meta property="og:title" content="5 Tage KI-Challenge · kostenlos">
+<meta property="og:title" content="Lost mit KI? 5-Tage Community-Challenge · kostenlos">
 <meta property="og:description" content="Jeden Tag 15 Minuten. Am fünften Tag steht deine Projektseite. Start jeden Montag.">
 <meta property="og:image" content="https://maikz91.github.io/flow-media-ai/marketing/bootcamp/ps-race.jpg">
 <script>if (location.hash.length > 1) location.replace("details.html" + location.search + location.hash);</script>
@@ -16,7 +16,7 @@
 <!-- PostHog (EU, ohne Cookies: persistence "memory", keine Aufzeichnungen) -->
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify alias".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: true, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage", variante: "onepager" }) });
+posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: true, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage", variante: "wueste" }) });
 /* Sofort-Signal beim Seitenaufruf (ohne auf die PostHog-Bibliothek zu warten), damit auch Besucher zählen, die vor deren Laden wieder gehen. Eigenes Event, kein doppelter $pageview. */
 try { const q = new URLSearchParams(location.search); fetch("https://eu.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({ api_key: "phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", event: "lp_hit", distinct_id: "hit-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8), properties: { $process_person_profile: false, $current_url: location.origin + location.pathname, site: "flow-5-tage", utm_content: q.get("utm_content"), utm_source: q.get("utm_source"), from_ad: q.has("fbclid"), insta: /Instagram|FBAN|FBAV/.test(navigator.userAgent) } }) }).catch(() => {}); } catch {}
 </script>
@@ -26,12 +26,14 @@ try { const q = new URLSearchParams(location.search); fetch("https://eu.i.postho
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:var(--bg);color:var(--text)}
 a{color:inherit}
 :focus-visible{outline:2px solid #fff;outline-offset:4px}
-.scene{position:fixed;inset:0;z-index:0;overflow:hidden;background:#050608 url(strecke.jpg) center 46%/cover no-repeat}
+.scene{position:fixed;inset:0;z-index:0;overflow:hidden;background:#050608 url(wueste.jpg) center 40%/cover no-repeat}
 .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.55) 0%,rgba(5,5,5,.15) 30%,rgba(5,5,5,.1) 45%,rgba(5,5,5,.55) 62%,rgba(5,5,5,.92) 82%,#050505 100%)}
 .hero{text-align:center;margin-top:calc(3*var(--vh,1vh))}
 h1.endcard{margin:0;font:700 min(13vw,calc(7.4*var(--vh,1vh)))/.95 Oswald,sans-serif;text-transform:uppercase;letter-spacing:0;text-shadow:0 0 34px rgba(47,91,255,.6),0 6px 30px #000}
 h1.endcard span{background:none;padding:0;margin:0;border-radius:0;display:block;font-size:2.15em;line-height:.9;letter-spacing:-.01em}
 .for{margin:calc(1.6*var(--vh,1vh)) 0 0;font:700 min(4.4vw,calc(2.3*var(--vh,1vh))) Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 2px 14px #000}
+.kicker.lost{color:#fff;margin-bottom:calc(.8*var(--vh,1vh));text-shadow:0 2px 14px #000}
+h1.endcard{font-size:min(10.5vw,calc(6.2*var(--vh,1vh)))}
 .hero .sub{margin:calc(1.4*var(--vh,1vh)) auto 0}
 .layout{position:relative;z-index:1;display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:minmax(0,1fr);width:min(100%,1260px);height:calc(100*var(--vh,1vh));height:100dvh;height:var(--app-h,100dvh);margin:0 auto;overflow:hidden;
  padding:max(12px,env(safe-area-inset-top)) var(--gutter) max(6px,env(safe-area-inset-bottom))}
@@ -157,7 +159,8 @@ footer .more{font-weight:600;color:#fff}
   <main aria-labelledby="title">
     <div>
       <div class="hero">
-      <h1 id="title" class="endcard"><span>5 Tage</span>KI-Challenge</h1>
+      <p class="kicker lost">Lost mit KI? Musst du nicht allein lösen.</p>
+      <h1 id="title" class="endcard"><span>5 Tage</span>Community-Challenge</h1>
       <p class="for">Für Gründer &amp; Selbstständige</p>
       <p class="sub">Jeden Tag <strong>15 Minuten</strong>. Am fünften Tag steht deine <strong>Projektseite</strong>, gebaut mit deinem eigenen KI-Agenten.</p>
       </div>
@@ -195,7 +198,7 @@ footer .more{font-weight:600;color:#fff}
     <a class="more" href="details.html">Alle Details &amp; FAQ</a>
     <a href="../landing-page/impressum.html">Impressum</a>
     <a href="../landing-page/datenschutz.html">Datenschutz</a>
-    <span class="ai">Rennszenen mit KI erstellt</span>
+    <span class="ai">Wüstenszene mit KI erstellt</span>
     <span id="consent-slot"></span>
   </footer>
 </div>
