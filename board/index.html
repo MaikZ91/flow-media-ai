@@ -1789,7 +1789,7 @@ function igNachfassDm(c) {
 }
 function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
 const igKommOffen = c => c.kommentar && c.kommentar.text && !c.kommentiertAm ? 1 : 0;
-const KOMM_CAP = 15, igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
+const KOMM_CAP = 30, igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
 const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !(c.nachfassAm && c.kommentiertAm) && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
 function igKommFocus() {
   const n = igKommToday(), pct = Math.min(100, n / KOMM_CAP * 100);
