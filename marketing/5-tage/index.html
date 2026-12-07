@@ -100,6 +100,13 @@ footer .more{font-weight:600;color:#fff}
 #consent-slot{margin-left:auto}
 .ai{opacity:.8}
 
+/* minimal: three big choices, nothing else */
+.pick-b{grid-template-columns:minmax(0,1fr);gap:min(10px,calc(1.3*var(--vh,1vh)))}
+.pick .cta{min-height:min(62px,calc(7.6*var(--vh,1vh)));font-size:min(19px,calc(2.5*var(--vh,1vh)));border-radius:14px}
+.pick .cta::after{content:"→";margin-left:4px}
+.pick-l{font-size:min(14px,calc(1.9*var(--vh,1vh)))}
+.pick .fine{margin:0;text-align:center;font-size:min(12px,calc(1.6*var(--vh,1vh)));line-height:1.35;color:var(--muted);text-shadow:0 2px 10px #000}
+
 @media (max-width:899px){footer .ai{display:none}}
 @media (max-width:440px){.fm-pending footer a.more{display:none}}
 @media (max-width:360px){:root{--gutter:12px}.perks li{font-size:11px;padding-inline:6px}.cta{letter-spacing:.08em}}
@@ -160,34 +167,19 @@ footer .more{font-weight:600;color:#fff}
   <main aria-labelledby="title">
     <div>
       <div class="hero">
-      <p class="kicker lost">Lost mit KI? Musst du nicht allein lösen.</p>
       <h1 id="title" class="endcard"><span>5 Tage</span>Community-Challenge</h1>
-      <p class="for">Für Gründer &amp; Selbstständige</p>
       <p class="sub">Jeden Tag <strong>15 Minuten</strong>. Am fünften Tag steht deine <strong>Projektseite</strong>, gebaut mit deinem eigenen KI-Agenten.</p>
       </div>
       <div class="bottom">
         <div class="pick">
-          <p class="pick-l">Kostenlos mitmachen · ich bin …</p>
+          <p class="pick-l">Kostenlos mitmachen. Ich bin …</p>
           <div class="pick-b">
             <a class="cta" data-join="rolle" data-role="gruendung" href="#">Gründer</a>
             <a class="cta" data-join="rolle" data-role="selbststaendig" href="#">Selbst&shy;ständig</a>
             <a class="cta" data-join="rolle" data-role="ki_interessiert" href="#">KI-interessiert</a>
           </div>
+          <p class="fine">Kostenlos · ohne Code · Feedback von Maik</p>
         </div>
-        <section class="join" aria-labelledby="join-title">
-          <span class="scan" aria-hidden="true"></span>
-          <div class="term-head"><span>Flow · Challenge</span><span class="status">Anmeldung offen</span></div>
-          <h2 id="join-title">Deine 5 Tage</h2>
-          <ol class="days">
-            <li><b>01</b><span>KI einrichten</span></li>
-            <li><b>02</b><span>Agent kennt dich</span></li>
-            <li><b>03</b><span>Erster Skill</span></li>
-            <li><b>04</b><span>Dein Video</span></li>
-            <li><b>05</b><span>Projekt&shy;seite</span></li>
-          </ol>
-          <ul class="perks"><li>Kostenlos</li><li>Ohne Code</li><li class="maik"><img src="../community/img/maik_avatar_96.jpg" alt="" width="18" height="18">Feedback von Maik</li></ul>
-          <p class="fine">Du brauchst: Laptop + Claude Pro oder ChatGPT Plus</p>
-        </section>
       </div>
     </div>
   </main>
