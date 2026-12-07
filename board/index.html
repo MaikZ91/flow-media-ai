@@ -1790,23 +1790,23 @@ function igNachfassDm(c) {
 function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
 const igKommOffen = c => c.kommentar && c.kommentar.text && !c.kommentiertAm ? 1 : 0;
 const KOMM_CAP = 15, igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
-const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !c.nachfassAm && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
+const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !(c.nachfassAm && c.kommentiertAm) && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
 function igKommFocus() {
   const n = igKommToday(), pct = Math.min(100, n / KOMM_CAP * 100);
-  const head = `<div class="top"><h3>Nachfassen: Kommentar + Challenge-DM</h3><span class="cnt ${n >= KOMM_CAP ? "full" : ""}">heute ${n}/${KOMM_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
+  const head = `<div class="top"><h3>Nachfassen: DM + Kommentar</h3><span class="cnt ${n >= KOMM_CAP ? "full" : ""}">heute ${n}/${KOMM_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
   if (n >= KOMM_CAP) return `<div class="igf">${head}<p style="margin:0"><b>${KOMM_CAP} Kommentare für heute geschafft.</b> Morgen weiter – so wirkt es echt und nicht wie ein Bot.</p></div>`;
-  const c = crm.find(x => x.id === igF.id && !x.nachfassAm) || igKommList()[0];
+  const c = crm.find(x => x.id === igF.id && !(x.nachfassAm && x.kommentiertAm)) || igKommList()[0];
   if (!c) return `<div class="igf">${head}<p style="margin:0">Keine offenen Kommentare mehr.</p></div>`;
   igF.id = c.id; const h = igHandle(c);
   return `<div class="igf">${head}
     <div class="lead"><b><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></b><span>@${esc(h)} · DM geschickt am ${esc(c.dmAm)}</span></div>
-    ${c.kommentiertAm ? `<p class="hint komm-done">✓ Beitrag kommentiert am ${esc(c.kommentiertAm)} – jetzt die DM zur Challenge.</p>` : `<div class="komm"><b>Schritt 1 · Kommentar</b><span>Neuester Beitrag vom ${esc(String(c.kommentar.vom || "").split("-").reverse().join("."))} · <a href="${esc(c.kommentar.post)}" target="_blank" rel="noopener">ansehen</a></span>
-    <textarea id="igf-komm" aria-label="Kommentar">${esc(c.kommentar.text)}</textarea>
-    <div class="row"><button type="button" class="igbtn" data-igf-komm>Kommentar kopieren &amp; Beitrag öffnen</button><button type="button" class="igbtn ghost" data-igf-kommdone>Kommentiert ✓</button></div></div>`}
-    <div class="komm"><b>Schritt 2 · DM zur 5-Tage-Challenge</b>
+    ${c.nachfassAm ? `<p class="hint komm-done">✓ DM zur Challenge gesendet am ${esc(c.nachfassAm)} – jetzt kommentieren.</p>` : `<div class="komm"><b>Schritt 1 · DM zur 5-Tage-Challenge</b>
     <textarea id="igf-text" aria-label="Nachfass-DM">${esc(igNachfassDm(c))}</textarea>
-    <div class="row"><button type="button" class="igbtn" data-igf-open>DM kopieren &amp; Chat öffnen</button><button type="button" class="igbtn ghost" data-igk-done>DM gesendet → nächster</button><button type="button" class="igbtn ghost" data-igf-skip>Überspringen</button></div></div>
-    <p class="hint">Erst den Beitrag kommentieren (kein Link, kein Angebot – nur echt), dann direkt die DM: Sie sieht deinen Kommentar und hat den Link zur Challenge im Chat.</p></div>`;
+    <div class="row"><button type="button" class="igbtn" data-igf-open>DM kopieren &amp; Chat öffnen</button><button type="button" class="igbtn ghost" data-igk-done>DM gesendet ✓</button></div></div>`}
+    <div class="komm"><b>Schritt 2 · Kommentar</b><span>Neuester Beitrag vom ${esc(String(c.kommentar.vom || "").split("-").reverse().join("."))} · <a href="${esc(c.kommentar.post)}" target="_blank" rel="noopener">ansehen</a></span>
+    <textarea id="igf-komm" aria-label="Kommentar">${esc(c.kommentar.text)}</textarea>
+    <div class="row"><button type="button" class="igbtn" data-igf-komm>Kommentar kopieren &amp; Beitrag öffnen</button><button type="button" class="igbtn ghost" data-igf-kommdone>Kommentiert → nächster</button><button type="button" class="igbtn ghost" data-igf-skip>Überspringen</button></div></div>
+    <p class="hint">Erst die DM mit dem Challenge-Link, dann der Kommentar: Er verweist auf deine Nachricht, damit sie sie in den Nachrichtenanfragen findet.</p></div>`;
 }
 function igFocus() {
   if (igF.mode === "komm") return igKommFocus();
@@ -1837,9 +1837,9 @@ document.addEventListener("click", e => {
     igF.id = null; return }
   if (t.closest("[data-igf-komm]")) { const ok = copyText($("#igf-komm")?.value || c.kommentar.text); window.open(c.kommentar.post, "_blank", "noopener"); toast(ok ? "Kommentar kopiert – unter dem Beitrag einfügen und posten" : "Kopieren ging nicht – Text bitte markieren"); return }
   if (t.closest("[data-igf-kommdone]")) { const txt = $("#igf-komm")?.value; const day = todayDe();
-    if (igF.mode !== "komm") igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: c.dmAm ? "Antwort abwarten (DM am " + c.dmAm + ", kommentiert am " + day + ")" : "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
+    igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: c.nachfassAm ? "Antwort abwarten (Challenge-DM am " + c.nachfassAm + ", kommentiert am " + day + ")" : c.dmAm ? "Antwort abwarten (DM am " + c.dmAm + ", kommentiert am " + day + ")" : "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
   if (t.closest("[data-igk-done]")) { const txt = ($("#igf-text")?.value || "").trim(); const day = todayDe();
-    igF.id = null; saveCrm({ ...c, nachfassAm: day, kommentiertAm: c.kommentiertAm || day, next: "Antwort abwarten (Challenge-DM am " + day + ")", notes: (c.notes || "") + "\n\nNachfass-DM (5-Tage-Challenge) geschickt am " + day + ":\n" + txt }); return }
+    saveCrm({ ...c, nachfassAm: day, next: "Antwort abwarten (Challenge-DM am " + day + ")", notes: (c.notes || "") + "\n\nNachfass-DM (5-Tage-Challenge) geschickt am " + day + ":\n" + txt }); return }
   if (t.closest("[data-igf-skip]")) { igF.skip.add(c.id); igF.id = null; render(); return }
 });
 function igList() {
