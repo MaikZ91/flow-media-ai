@@ -1784,7 +1784,7 @@ function igNachfassDm(c) {
   const schonChallenge = /5-tage/i.test(String(c.notes || "")), mo = igNextMonday();
   return (schonChallenge
     ? "Hey 👋\n\nkurz noch hinterher: Am Montag, " + mo + " startet die nächste Runde meiner kostenlosen 5-Tage-KI-Challenge. Falls es beim letzten Mal zeitlich nicht gepasst hat, kannst du einfach jetzt einsteigen – 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite."
-    : "Hey 👋\n\nkurz noch hinterher zu meiner letzten Nachricht: Ich hab inzwischen etwas ganz Konkretes gebaut – die kostenlose 5-Tage-KI-Challenge für Gründer und Selbstständige. 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite. Die nächste Runde startet am Montag, " + mo + ")
+    : "Hey 👋\n\nkurz noch hinterher zu meiner letzten Nachricht: Ich hab inzwischen etwas ganz Konkretes gebaut – die kostenlose 5-Tage-KI-Challenge für Gründer und Selbstständige. 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite. Die nächste Runde startet am Montag, " + mo)
     + "\n\nHast du eine Idee, die du schon länger umsetzen willst? Dann mach gern mit, es kostet nichts.\n\nHier geht's zur Challenge:\n" + CHALLENGE_URL + "\n\nLiebe Grüße\nMaik | Flow Media AI";
 }
 function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
