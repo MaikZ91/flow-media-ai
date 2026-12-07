@@ -1789,12 +1789,11 @@ function igNachfassDm(c) {
 }
 function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
 const igKommOffen = c => c.kommentar && c.kommentar.text && !c.kommentiertAm ? 1 : 0;
-const KOMM_CAP = 30, igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
+const igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
 const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !(c.nachfassAm && c.kommentiertAm) && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
 function igKommFocus() {
-  const n = igKommToday(), pct = Math.min(100, n / KOMM_CAP * 100);
-  const head = `<div class="top"><h3>Nachfassen: DM + Kommentar</h3><span class="cnt ${n >= KOMM_CAP ? "full" : ""}">heute ${n}/${KOMM_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
-  if (n >= KOMM_CAP) return `<div class="igf">${head}<p style="margin:0"><b>${KOMM_CAP} Kommentare für heute geschafft.</b> Morgen weiter – so wirkt es echt und nicht wie ein Bot.</p></div>`;
+  const n = igKommToday(), rest = igKommList().length, pct = n + rest ? n / (n + rest) * 100 : 100;
+  const head = `<div class="top"><h3>Nachfassen: DM + Kommentar</h3><span class="cnt">heute ${n} · noch ${rest}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
   const c = crm.find(x => x.id === igF.id && !(x.nachfassAm && x.kommentiertAm)) || igKommList()[0];
   if (!c) return `<div class="igf">${head}<p style="margin:0">Keine offenen Kommentare mehr.</p></div>`;
   igF.id = c.id; const h = igHandle(c);
