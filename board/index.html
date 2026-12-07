@@ -221,6 +221,7 @@ span.enl { display: inline-block; color: #fff; border-radius: 4px; padding: 0 5p
 .igf textarea { width: 100%; min-height: 230px; font: inherit; font-size: 14px; line-height: 1.45; padding: 12px; border-radius: 12px; border: 1px solid rgba(0,0,0,.18); background: var(--card, #fff); color: inherit; resize: vertical }
 .igf .row { display: flex; gap: 8px; flex-wrap: wrap }
 .igf .hint { font-size: 12.5px; opacity: .65; margin: 0 }
+.igf .komm { display: grid; gap: 8px; padding: 12px; border-radius: 12px; border: 1px dashed rgba(225,48,108,.5) } .igf .komm span { font-size: 13px; opacity: .75 } .igf .komm a { color: inherit } .igf #igf-komm { min-height: 80px }
 .crm-ig { grid-column: 1 / -1; display: grid; gap: 10px; padding: 14px; border-radius: 14px; background: linear-gradient(135deg, rgba(131,58,180,.12), rgba(253,29,29,.08) 55%, rgba(252,176,69,.1)); border: 1px solid rgba(225,48,108,.35) }
 .crm-ig .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
 .crm-ig .igbtn, .igf .igbtn, .igl .igbtn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 16px; border-radius: 999px; border: 0; cursor: pointer; font: inherit; font-weight: 600; color: #fff; background: linear-gradient(45deg, #833ab4, #e1306c 55%, #fcb045); text-decoration: none }
@@ -1777,7 +1778,8 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && ig
 const IG_CAP = 30, igF = { on: false, skip: new Set(), id: null };
 const todayDe = () => new Date().toLocaleDateString("de-DE");
 const igSentToday = () => crm.filter(c => c.dmAm === todayDe()).length;
-function igFocusNext() { return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && !igF.skip.has(c.id)).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))[0] }
+function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
+const igKommOffen = c => c.kommentar && c.kommentar.text && !c.kommentiertAm ? 1 : 0;
 function igFocus() {
   const n = igSentToday(), pct = Math.min(100, n / IG_CAP * 100);
   const head = `<div class="top"><h3>Leads abarbeiten</h3><span class="cnt ${n >= IG_CAP ? "full" : ""}">heute ${n}/${IG_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
@@ -1787,6 +1789,9 @@ function igFocus() {
   igF.id = c.id; const h = igHandle(c);
   return `<div class="igf">${head}
     <div class="lead"><b><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></b><span>@${esc(h)} · ${esc(c.kurz || "")}</span></div>
+    ${c.kommentar && c.kommentar.text ? (c.kommentiertAm ? `<p class="hint komm-done">✓ Neuesten Beitrag kommentiert am ${esc(c.kommentiertAm)} – jetzt die DM.</p>` : `<div class="komm"><b>Zuerst kommentieren</b><span>Neuester Beitrag vom ${esc(String(c.kommentar.vom || "").split("-").reverse().join("."))} · <a href="${esc(c.kommentar.post)}" target="_blank" rel="noopener">ansehen</a></span>
+    <textarea id="igf-komm" aria-label="Kommentar">${esc(c.kommentar.text)}</textarea>
+    <div class="row"><button type="button" class="igbtn" data-igf-komm>1 · Kommentar kopieren &amp; Beitrag öffnen</button><button type="button" class="igbtn ghost" data-igf-kommdone>2 · Kommentiert → DM morgen</button></div></div>`) : ""}
     <textarea id="igf-text" aria-label="Nachricht">${esc(igDm(c))}</textarea>
     <div class="row"><button type="button" class="igbtn" data-igf-open>1 · Kopieren &amp; Chat öffnen</button><button type="button" class="igbtn ghost" data-igf-done>2 · Gesendet → nächster</button><button type="button" class="igbtn ghost" data-igf-skip>Überspringen</button></div>
     <p class="hint">Profil kurz ansehen, Lob im Text anpassen, im Chat einfügen und selbst auf Senden tippen. Erst dann „Gesendet“.</p></div>`;
@@ -1800,6 +1805,9 @@ document.addEventListener("click", e => {
   if (t.closest("[data-igf-done]")) { const txt = $("#igf-text")?.value; const day = todayDe();
     saveCrm({ ...c, dmAm: day, next: "Antwort abwarten (DM am " + day + " geschickt)", notes: (c.notes || "") + "\n\nDM per Instagram geschickt am " + day + "." + (txt && txt.trim() !== igDm(c) ? "\nGesendeter Text:\n" + txt.trim() : "") });
     igF.id = null; return }
+  if (t.closest("[data-igf-komm]")) { const ok = copyText($("#igf-komm")?.value || c.kommentar.text); window.open(c.kommentar.post, "_blank", "noopener"); toast(ok ? "Kommentar kopiert – unter dem Beitrag einfügen und posten" : "Kopieren ging nicht – Text bitte markieren"); return }
+  if (t.closest("[data-igf-kommdone]")) { const txt = $("#igf-komm")?.value; const day = todayDe();
+    igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
   if (t.closest("[data-igf-skip]")) { igF.skip.add(c.id); igF.id = null; render(); return }
 });
 function igList() {
