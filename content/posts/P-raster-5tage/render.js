@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:3240,height:4320}});await p.goto('file://'+process.cwd()+'/raster.html');await p.waitForTimeout(2500);await p.screenshot({path:'raster.png'});await b.close()})()
