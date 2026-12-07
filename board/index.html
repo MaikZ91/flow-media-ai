@@ -1777,24 +1777,36 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && ig
 // Work mode "Leads abarbeiten": one lead at a time, Maik sends every DM himself, daily cap 30
 const IG_CAP = 30, igF = { on: false, skip: new Set(), id: null };
 const todayDe = () => new Date().toLocaleDateString("de-DE");
-const igSentToday = () => crm.filter(c => c.dmAm === todayDe()).length;
+const igSentToday = () => crm.filter(c => c.dmAm === todayDe() || c.nachfassAm === todayDe()).length;
+const CHALLENGE_URL = "https://maikz91.github.io/flow-media-ai/marketing/5-tage/?utm_source=instagram&utm_medium=dm&utm_campaign=5_tage&utm_content=nachfass";
+function igNextMonday() { const d = new Date(); d.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7)); return d.toLocaleDateString("de-DE", { day: "numeric", month: "numeric" }) }
+function igNachfassDm(c) {
+  const schonChallenge = /5-tage/i.test(String(c.notes || "")), mo = igNextMonday();
+  return (schonChallenge
+    ? "Hey 👋\n\nkurz noch hinterher: Am Montag, " + mo + " startet die nächste Runde meiner kostenlosen 5-Tage-KI-Challenge. Falls es beim letzten Mal zeitlich nicht gepasst hat, kannst du einfach jetzt einsteigen – 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite."
+    : "Hey 👋\n\nkurz noch hinterher zu meiner letzten Nachricht: Ich hab inzwischen etwas ganz Konkretes gebaut – die kostenlose 5-Tage-KI-Challenge für Gründer und Selbstständige. 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite. Die nächste Runde startet am Montag, " + mo + ")
+    + "\n\nHast du eine Idee, die du schon länger umsetzen willst? Dann mach gern mit, es kostet nichts.\n\nHier geht's zur Challenge:\n" + CHALLENGE_URL + "\n\nLiebe Grüße\nMaik | Flow Media AI";
+}
 function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
 const igKommOffen = c => c.kommentar && c.kommentar.text && !c.kommentiertAm ? 1 : 0;
 const KOMM_CAP = 15, igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
-const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !c.kommentiertAm && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
+const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !c.nachfassAm && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
 function igKommFocus() {
   const n = igKommToday(), pct = Math.min(100, n / KOMM_CAP * 100);
-  const head = `<div class="top"><h3>Nachfassen per Kommentar</h3><span class="cnt ${n >= KOMM_CAP ? "full" : ""}">heute ${n}/${KOMM_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
+  const head = `<div class="top"><h3>Nachfassen: Kommentar + Challenge-DM</h3><span class="cnt ${n >= KOMM_CAP ? "full" : ""}">heute ${n}/${KOMM_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
   if (n >= KOMM_CAP) return `<div class="igf">${head}<p style="margin:0"><b>${KOMM_CAP} Kommentare für heute geschafft.</b> Morgen weiter – so wirkt es echt und nicht wie ein Bot.</p></div>`;
-  const c = crm.find(x => x.id === igF.id && !x.kommentiertAm) || igKommList()[0];
+  const c = crm.find(x => x.id === igF.id && !x.nachfassAm) || igKommList()[0];
   if (!c) return `<div class="igf">${head}<p style="margin:0">Keine offenen Kommentare mehr.</p></div>`;
   igF.id = c.id; const h = igHandle(c);
   return `<div class="igf">${head}
     <div class="lead"><b><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></b><span>@${esc(h)} · DM geschickt am ${esc(c.dmAm)}</span></div>
-    <div class="komm"><span>Neuester Beitrag vom ${esc(String(c.kommentar.vom || "").split("-").reverse().join("."))} · <a href="${esc(c.kommentar.post)}" target="_blank" rel="noopener">ansehen</a></span>
+    ${c.kommentiertAm ? `<p class="hint komm-done">✓ Beitrag kommentiert am ${esc(c.kommentiertAm)} – jetzt die DM zur Challenge.</p>` : `<div class="komm"><b>Schritt 1 · Kommentar</b><span>Neuester Beitrag vom ${esc(String(c.kommentar.vom || "").split("-").reverse().join("."))} · <a href="${esc(c.kommentar.post)}" target="_blank" rel="noopener">ansehen</a></span>
     <textarea id="igf-komm" aria-label="Kommentar">${esc(c.kommentar.text)}</textarea>
-    <div class="row"><button type="button" class="igbtn" data-igf-komm>1 · Kommentar kopieren &amp; Beitrag öffnen</button><button type="button" class="igbtn ghost" data-igf-kommdone>2 · Kommentiert → nächster</button><button type="button" class="igbtn ghost" data-igf-skip>Überspringen</button></div></div>
-    <p class="hint">Beitrag kurz ansehen, Kommentar bei Bedarf anpassen, einfügen und selbst posten. Keine Links, kein Angebot – nur ein echter Kommentar.</p></div>`;
+    <div class="row"><button type="button" class="igbtn" data-igf-komm>Kommentar kopieren &amp; Beitrag öffnen</button><button type="button" class="igbtn ghost" data-igf-kommdone>Kommentiert ✓</button></div></div>`}
+    <div class="komm"><b>Schritt 2 · DM zur 5-Tage-Challenge</b>
+    <textarea id="igf-text" aria-label="Nachfass-DM">${esc(igNachfassDm(c))}</textarea>
+    <div class="row"><button type="button" class="igbtn" data-igf-open>DM kopieren &amp; Chat öffnen</button><button type="button" class="igbtn ghost" data-igk-done>DM gesendet → nächster</button><button type="button" class="igbtn ghost" data-igf-skip>Überspringen</button></div></div>
+    <p class="hint">Erst den Beitrag kommentieren (kein Link, kein Angebot – nur echt), dann direkt die DM: Sie sieht deinen Kommentar und hat den Link zur Challenge im Chat.</p></div>`;
 }
 function igFocus() {
   if (igF.mode === "komm") return igKommFocus();
@@ -1825,7 +1837,9 @@ document.addEventListener("click", e => {
     igF.id = null; return }
   if (t.closest("[data-igf-komm]")) { const ok = copyText($("#igf-komm")?.value || c.kommentar.text); window.open(c.kommentar.post, "_blank", "noopener"); toast(ok ? "Kommentar kopiert – unter dem Beitrag einfügen und posten" : "Kopieren ging nicht – Text bitte markieren"); return }
   if (t.closest("[data-igf-kommdone]")) { const txt = $("#igf-komm")?.value; const day = todayDe();
-    igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: c.dmAm ? "Antwort abwarten (DM am " + c.dmAm + ", kommentiert am " + day + ")" : "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
+    if (igF.mode !== "komm") igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: c.dmAm ? "Antwort abwarten (DM am " + c.dmAm + ", kommentiert am " + day + ")" : "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
+  if (t.closest("[data-igk-done]")) { const txt = ($("#igf-text")?.value || "").trim(); const day = todayDe();
+    igF.id = null; saveCrm({ ...c, nachfassAm: day, kommentiertAm: c.kommentiertAm || day, next: "Antwort abwarten (Challenge-DM am " + day + ")", notes: (c.notes || "") + "\n\nNachfass-DM (5-Tage-Challenge) geschickt am " + day + ":\n" + txt }); return }
   if (t.closest("[data-igf-skip]")) { igF.skip.add(c.id); igF.id = null; render(); return }
 });
 function igList() {
