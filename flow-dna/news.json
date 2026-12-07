@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T17:57+00:00",
+ "stand": "2026-12-07T00:20+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,19 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Sabotage und kognitive Kriegsführung: MI6-Chefin warnt vor „potenziell katastrophalen Risiken“ durch KI",
+   "s": "Blaise Metreweli ist die Leiterin des britischen Auslandsgeheimdienstes. In einer Rede zeichnete sie das Bild einer „Welt des Unfriedens“, die durch russische Desinformationen und Vertrauensverlust genährt werde.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/sabotage-und-kognitive-kriegsfuehrung-mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-durch-ki-1777187",
+   "d": "2026-12-06T18:03:42+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 9.0
+  },
   {
    "t": "Warum man KI-Prognosen aus dem Silicon Valley nicht blind vertrauen sollte",
    "s": "Geoffrey Hinton gibt zu, dass seine virale Prognose von 2016 – KI werde Radiologen ersetzen – auf dünnem Eis stand: Ein einziger Ex-Doktorand, der als Radiologe vor allem Scans betrachtete und nicht mit Patienten …",
@@ -16,7 +29,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.8
+   "r": 6.8
   },
   {
    "t": "KI-Euphorie vs. Realität: Warum mathematische Erfolge nicht automatisch medizinische Wunder bedeuten",
@@ -27,7 +40,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.7
+   "r": 6.7
   },
   {
    "t": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
@@ -38,7 +51,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.7
+   "r": 6.6
   },
   {
    "t": "US-Zwischenwahlen 2026: Jeder fünfte Claude-Nutzer führte mindestens ein politisches Gespräch",
@@ -51,7 +64,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.3
+   "r": 12.2
   },
   {
    "t": "KI-optimierte Lebensläufe im Test: Wie viel besser sind sie wirklich?",
@@ -62,7 +75,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "t": "Der KI-Riemann-Beweis ist \"ein Moment enormer historischer Signifikanz\", aber Menschen müssen ihn verstehen",
@@ -75,7 +88,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.0
+   "r": 12.0
   },
   {
    "t": "Napoleon-Geheimcode geknackt: KI entschlüsselt verschollene Botschaft",
@@ -89,7 +102,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 17.0
+   "r": 16.0
   },
   {
    "t": "Minecraft-Experiment: Was passiert, wenn KI Bürokratie simuliert?",
@@ -100,7 +113,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.7
   },
   {
    "t": "KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke",
@@ -113,7 +126,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.8
+   "r": 7.7
   },
   {
    "t": "KI-Detektor Pangram versagt ausgerechnet dort, wo Menschen und KI zusammenarbeiten",
@@ -126,7 +139,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.8
+   "r": 7.7
   },
   {
    "t": "Platons Idee lebt in der KI: Alle Sprachmodelle teilen einen kompakten, universellen Wissensraum",
@@ -137,7 +150,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.6
   },
   {
    "t": "KI-Musik auf Youtube: Wie die Video-Plattform Künstler und Nutzer besser schützen will",
@@ -150,7 +163,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 7.6
   },
   {
    "t": "KI-Wandel im Bildungssystem: Warum Universitäten ihre Benotungen ändern müssen",
@@ -163,7 +176,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 7.5
   },
   {
    "t": "OpenAI löst offenbar ein mehr als hundert Jahre altes Rätsel der Mathematik",
@@ -177,7 +190,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 38.6
+   "r": 37.5
   },
   {
    "t": "Ai2 baut Mini-Internet für 17 Dollar und trainiert darin einen Recherche-Agenten, der im echten Web besteht",
@@ -191,7 +204,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 11.4
   },
   {
    "t": "Hautkrebs-Check per KI: Wie zehn Apps für zu Hause abschneiden",
@@ -202,18 +215,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
-  },
-  {
-   "t": "Statt Grundstück an Land: Warum KI-Rechenzentren bald auf dem Wasser schwimmen könnten",
-   "s": "Ein Fluss in Texas statt eines Grundstücks an Land: Eine Samsung-Tochter rechnet mit dem Auftrag für das erste große schwimmende Rechenzentrum. Das soll viel schneller gebaut werden können als an Land.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/rechenzentrum-auf-dem-wasser-1776487",
-   "d": "2026-12-06T07:55:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.3
+   "r": 5.4
   },
   {
    "t": "OpenAI und Anthropic bestätigen offiziell ihre Rolle bei KI-Kryptografie-Funden",
@@ -227,7 +229,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 26.3
+   "r": 25.2
   },
   {
    "t": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
@@ -243,7 +245,7 @@
     "Regulierung & AI Act"
    ],
    "n": 3,
-   "r": 43.9
+   "r": 42.9
   },
   {
    "t": "Die \"Bitter Lesson\" erreicht die Agenten-Harnesses",
@@ -259,7 +261,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 45.7
+   "r": 44.6
   },
   {
    "t": "KI-Hackerangriff auf Doordash betrifft Nutzer in vier Ländern",
@@ -270,7 +272,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.6
+   "r": 2.5
   },
   {
    "t": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
@@ -281,7 +283,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.5
+   "r": 1.4
   },
   {
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -295,13 +297,13 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 24.5
+   "r": 23.4
   },
   {
-   "t": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-   "s": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+   "t": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+   "s": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
    "q": "heise",
-   "l": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "l": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "d": "2026-12-04T16:00:00+00:00",
    "lang": "de",
    "tags": [],
@@ -309,10 +311,10 @@
    "r": 0.0
   },
   {
-   "t": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-   "s": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+   "t": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+   "s": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
    "q": "heise",
-   "l": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "l": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
    "d": "2026-12-04T16:00:00+00:00",
    "lang": "de",
    "tags": [],
@@ -537,7 +539,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.4
+   "r": 12.3
   },
   {
    "id": "qCnCEkM_Jzc",
@@ -549,7 +551,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.7
   },
   {
    "id": "-CeUhRM4CX4",
@@ -561,7 +563,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.7
+   "r": 7.6
   },
   {
    "id": "adANx5zfVtI",
@@ -571,7 +573,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.5
   },
   {
    "id": "QbkakV9Boo0",
@@ -583,7 +585,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 19.4
+   "r": 18.3
   },
   {
    "id": "ECv5mnT9jqQ",
@@ -595,7 +597,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 8.7
+   "r": 7.7
   },
   {
    "id": "v_8JKG3rwQc",
@@ -607,7 +609,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.8
+   "r": 6.0
   },
   {
    "id": "HyOg_PdrvGg",
@@ -1011,14 +1013,9 @@
    "quellen": 3
   },
   {
-   "name": "Coding mit KI",
+   "name": "KI-Video & Bild",
    "meldungen": 3,
-   "quellen": 3
-  },
-  {
-   "name": "Jobs & Arbeit",
-   "meldungen": 3,
-   "quellen": 3
+   "quellen": 2
   },
   {
    "name": "KI-Agenten",
@@ -1031,7 +1028,12 @@
    "quellen": 2
   },
   {
-   "name": "KI-Video & Bild",
+   "name": "Coding mit KI",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "Jobs & Arbeit",
    "meldungen": 2,
    "quellen": 2
   },
