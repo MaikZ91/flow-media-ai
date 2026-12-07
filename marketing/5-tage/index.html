@@ -27,6 +27,7 @@ html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;backgrou
 a{color:inherit}
 :focus-visible{outline:2px solid #fff;outline-offset:4px}
 .scene{position:fixed;inset:0;z-index:0;overflow:hidden;background:#050608 url(wueste.jpg) center 40%/cover no-repeat}
+.scene video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;opacity:0;transition:opacity .8s ease}.scene video.on{opacity:1}
 .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.55) 0%,rgba(5,5,5,.15) 30%,rgba(5,5,5,.1) 45%,rgba(5,5,5,.55) 62%,rgba(5,5,5,.92) 82%,#050505 100%)}
 .hero{text-align:center;margin-top:calc(3*var(--vh,1vh))}
 h1.endcard{margin:0;font:700 min(13vw,calc(7.4*var(--vh,1vh)))/.95 Oswald,sans-serif;text-transform:uppercase;letter-spacing:0;text-shadow:0 0 34px rgba(47,91,255,.6),0 6px 30px #000}
@@ -150,7 +151,7 @@ footer .more{font-weight:600;color:#fff}
 (()=>{const r=document.documentElement,v=window.visualViewport,f=()=>{const h=Math.round(Math.min(v?v.height:innerHeight,innerHeight));r.style.setProperty("--app-h",h+"px");r.style.setProperty("--vh",h/100+"px");window.fitPage&&fitPage()};f();(v||window).addEventListener("resize",f);addEventListener("orientationchange",()=>setTimeout(f,300))})();</script>
 </head>
 <body>
-<div class="scene" aria-hidden="true"></div>
+<div class="scene" aria-hidden="true"><video id="bgv" muted loop playsinline preload="none" disablepictureinpicture></video></div>
 <div class="layout">
   <header class="brandbar">
     <img src="../challenge/img/logo_flow.png" width="118" height="32" alt="Flow Media AI">
@@ -343,6 +344,16 @@ function fitPage(){const r=document.documentElement,m=document.querySelector("ma
  let k=1;r.style.setProperty("--vh",h/100+"px");
  while(m.scrollHeight>m.clientHeight+1&&k>.4){k-=.03;r.style.setProperty("--vh",h*k/100+"px");}}
 addEventListener("load",fitPage);document.fonts&&document.fonts.ready.then(fitPage);
+</script>
+<script>
+// Hintergrundvideo erst nach dem vollständigen Laden der Seite holen: das Standbild (wueste.jpg) steht sofort,
+// das Video blendet erst ein, wenn es läuft. Kein Video bei „Bewegung reduzieren“ oder Datensparmodus.
+(function(){var v=document.getElementById("bgv");if(!v)return;
+var c=navigator.connection||{};if(matchMedia("(prefers-reduced-motion: reduce)").matches||c.saveData||/2g/.test(c.effectiveType||""))return;
+function go(){v.src="wueste.mp4";v.addEventListener("playing",function(){v.classList.add("on")},{once:true});var p=v.play();p&&p.catch(function(){})}
+function later(){setTimeout(go,400)}
+document.readyState==="complete"?later():addEventListener("load",later,{once:true});
+document.addEventListener("visibilitychange",function(){if(!v.src)return;document.hidden?v.pause():v.play().catch(function(){})});})();
 </script>
 </body>
 </html>
