@@ -1780,7 +1780,24 @@ const todayDe = () => new Date().toLocaleDateString("de-DE");
 const igSentToday = () => crm.filter(c => c.dmAm === todayDe()).length;
 function igFocusNext() { const day = todayDe(); return crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead" && !c.dmAm && c.kommentiertAm !== day && !igF.skip.has(c.id)).sort((a, b) => igKommOffen(b) - igKommOffen(a) || (b.createdAt || 0) - (a.createdAt || 0))[0] }
 const igKommOffen = c => c.kommentar && c.kommentar.text && !c.kommentiertAm ? 1 : 0;
+const KOMM_CAP = 15, igKommToday = () => crm.filter(c => c.kommentiertAm === todayDe()).length;
+const igKommList = () => crm.filter(c => igHandle(c) && c.dmAm && c.kommentar && c.kommentar.text && !c.kommentiertAm && !igF.skip.has(c.id)).sort((a, b) => String(b.kommentar.vom || "").localeCompare(String(a.kommentar.vom || "")));
+function igKommFocus() {
+  const n = igKommToday(), pct = Math.min(100, n / KOMM_CAP * 100);
+  const head = `<div class="top"><h3>Nachfassen per Kommentar</h3><span class="cnt ${n >= KOMM_CAP ? "full" : ""}">heute ${n}/${KOMM_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
+  if (n >= KOMM_CAP) return `<div class="igf">${head}<p style="margin:0"><b>${KOMM_CAP} Kommentare für heute geschafft.</b> Morgen weiter – so wirkt es echt und nicht wie ein Bot.</p></div>`;
+  const c = crm.find(x => x.id === igF.id && !x.kommentiertAm) || igKommList()[0];
+  if (!c) return `<div class="igf">${head}<p style="margin:0">Keine offenen Kommentare mehr.</p></div>`;
+  igF.id = c.id; const h = igHandle(c);
+  return `<div class="igf">${head}
+    <div class="lead"><b><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></b><span>@${esc(h)} · DM geschickt am ${esc(c.dmAm)}</span></div>
+    <div class="komm"><span>Neuester Beitrag vom ${esc(String(c.kommentar.vom || "").split("-").reverse().join("."))} · <a href="${esc(c.kommentar.post)}" target="_blank" rel="noopener">ansehen</a></span>
+    <textarea id="igf-komm" aria-label="Kommentar">${esc(c.kommentar.text)}</textarea>
+    <div class="row"><button type="button" class="igbtn" data-igf-komm>1 · Kommentar kopieren &amp; Beitrag öffnen</button><button type="button" class="igbtn ghost" data-igf-kommdone>2 · Kommentiert → nächster</button><button type="button" class="igbtn ghost" data-igf-skip>Überspringen</button></div></div>
+    <p class="hint">Beitrag kurz ansehen, Kommentar bei Bedarf anpassen, einfügen und selbst posten. Keine Links, kein Angebot – nur ein echter Kommentar.</p></div>`;
+}
 function igFocus() {
+  if (igF.mode === "komm") return igKommFocus();
   const n = igSentToday(), pct = Math.min(100, n / IG_CAP * 100);
   const head = `<div class="top"><h3>Leads abarbeiten</h3><span class="cnt ${n >= IG_CAP ? "full" : ""}">heute ${n}/${IG_CAP}</span><button type="button" class="mini" data-igf-close>Beenden</button></div><div class="bar"><i style="width:${pct}%"></i></div>`;
   if (n >= IG_CAP) return `<div class="igf">${head}<p style="margin:0"><b>30 für heute geschafft.</b> Morgen weiter – so bleibt dein Konto sicher.</p></div>`;
@@ -1798,7 +1815,8 @@ function igFocus() {
 }
 document.addEventListener("click", e => {
   if (view !== "crm") return; const t = e.target;
-  if (t.closest("[data-igf-start]")) { igF.on = true; igF.id = null; render(); return }
+  if (t.closest("[data-igf-start]")) { igF.on = true; igF.mode = "dm"; igF.id = null; render(); return }
+  if (t.closest("[data-igk-start]")) { igF.on = true; igF.mode = "komm"; igF.id = null; render(); return }
   if (t.closest("[data-igf-close]")) { igF.on = false; render(); return }
   const c = crm.find(x => x.id === igF.id); if (!c) return;
   if (t.closest("[data-igf-open]")) { const ok = copyText($("#igf-text")?.value || igDm(c)); window.open("https://ig.me/m/" + encodeURIComponent(igHandle(c)), "_blank", "noopener"); toast(ok ? "Kopiert – im Chat einfügen und senden" : "Kopieren ging nicht – Text bitte markieren"); return }
@@ -1807,14 +1825,14 @@ document.addEventListener("click", e => {
     igF.id = null; return }
   if (t.closest("[data-igf-komm]")) { const ok = copyText($("#igf-komm")?.value || c.kommentar.text); window.open(c.kommentar.post, "_blank", "noopener"); toast(ok ? "Kommentar kopiert – unter dem Beitrag einfügen und posten" : "Kopieren ging nicht – Text bitte markieren"); return }
   if (t.closest("[data-igf-kommdone]")) { const txt = $("#igf-komm")?.value; const day = todayDe();
-    igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
+    igF.id = null; saveCrm({ ...c, kommentiertAm: day, next: c.dmAm ? "Antwort abwarten (DM am " + c.dmAm + ", kommentiert am " + day + ")" : "DM schicken (kommentiert am " + day + ")", notes: (c.notes || "") + "\n\nBeitrag kommentiert am " + day + ": " + (txt || c.kommentar.text).trim() }); return }
   if (t.closest("[data-igf-skip]")) { igF.skip.add(c.id); igF.id = null; render(); return }
 });
 function igList() {
   const L = crm.filter(c => igHandle(c) && igDm(c) && (c.stage || "lead") === "lead").sort((a, b) => (a.dmAm ? 1 : 0) - (b.dmAm ? 1 : 0) || (b.createdAt || 0) - (a.createdAt || 0));
   if (!L.length) return "";
   const offen = L.filter(c => !c.dmAm).length, nextId = (L.find(c => !c.dmAm) || {}).id;
-  return `<div class="igl"><h3>Instagram-Leads <span>${offen} offen · ${L.length - offen} geschickt · heute ${igSentToday()}/${IG_CAP}</span>${readOnly || !offen ? "" : `<button type="button" class="igbtn" style="margin-left:auto" data-igf-start>▶ Leads abarbeiten</button>`}</h3><ul>${L.map(c => { const h = igHandle(c);
+  return `<div class="igl"><h3>Instagram-Leads <span>${offen} offen · ${L.length - offen} geschickt · heute ${igSentToday()}/${IG_CAP}</span>${readOnly || !offen ? "" : `<button type="button" class="igbtn" style="margin-left:auto" data-igf-start>▶ Leads abarbeiten</button>`}${readOnly || !igKommList().length ? "" : `<button type="button" class="igbtn ghost" ${offen ? "" : 'style="margin-left:auto"'} data-igk-start>💬 Nachfassen (${igKommList().length})</button>`}</h3><ul>${L.map(c => { const h = igHandle(c);
     return `<li class="${c.dmAm ? "done" : ""}${c.id === nextId ? " next" : ""}" ${c.id === nextId ? 'id="ig-next"' : ""}>${c.id === nextId ? '<span class="nx">Als Nächstes</span>' : ""}<span class="who"><a href="https://www.instagram.com/${encodeURIComponent(h)}/" target="_blank" rel="noopener">${esc(c.name)}</a></span><span class="st ${c.dmAm ? "s" : ""}">${c.dmAm ? "geschickt " + esc(String(c.dmAm).slice(0, 6)) : "offen"}</span><button type="button" class="go" data-crm-dm="${c.id}">DM</button>${readOnly ? "" : `<button type="button" class="ok ${c.dmAm ? "on" : ""}" data-crm-sent="${c.id}" title="Als gesendet markieren">✓</button>`}</li>` }).join("")}</ul></div>`;
 }
 function renderCrm() {
