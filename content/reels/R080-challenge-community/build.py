@@ -52,8 +52,7 @@ def build():
     fc = (f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p,split[a][b];"
           f"[a]trim={s}:{s+T1},setpts=PTS-STARTPTS[v1];[b]trim={S2}:{S2+T2},setpts=PTS-STARTPTS[v2];"
           f"[v1][1:v]overlay=0:0[w1];[v2][2:v]overlay=0:0[w2];"
-          f"[3:v]loop=-1:1,trim=0:{T3},setpts=PTS-STARTPTS,fps=30,format=yuv420p,"
-          f"zoompan=z='1+0.0005*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[w3];"
+          f"[3:v]loop=-1:1,trim=0:{T3},setpts=PTS-STARTPTS,fps=30,format=yuv420p[w3];"
           f"[w1][w2][w3]concat=n=3:v=1:a=0,format=yuv420p[v];"
           f"[0:a]atrim={s}:{s+T1+T2},asetpts=PTS-STARTPTS,volume={0.3 if VO else 0.55},apad,atrim=0:{total}[amb];"
           f"[4:a]atrim=0:{total},volume={0.32 if VO else 0.8},afade=t=out:st={total-0.8}:d=0.8[mus];")

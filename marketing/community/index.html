@@ -386,7 +386,7 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
       capture("community_intro_sent", { join_role: role, laenge: text.length }, { send_instantly: true });
       await say("Danke dir! Ich freu mich, dich kennenzulernen.", 700);
       await say("Übrigens: Jeden Montag startet meine kostenlose 5-Tage-KI-Challenge. 15 Minuten am Tag, und am fünften Tag steht deine eigene Projektseite.", 1100);
-      await say("Hast du eine Idee, die du schon länger umsetzen willst? Dann mach gern mit, es kostet nichts. Oder du kommst erst mal in die Community.", 1000);
+      await say("Hast du eine Idee, die du schon länger umsetzen willst? Dann mach mit, es kostet nichts. Alles läuft in der WhatsApp-Gruppe der Challenge.", 1000);
       const LEAD = role === "gruendung" || role === "selbststaendig";
       const way = (href, text, ziel, cls) => {
         const a = document.createElement("a"); a.className = "hi-go" + (cls ? " " + cls : ""); a.href = href; a.textContent = text;
@@ -397,8 +397,7 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", {
         });
         log.append(a); return a;
       };
-      const first = way((window.FIVE && FIVE.gruppe) || "../5-tage/", "Zur 5-Tage-Challenge →", "challenge");
-      way(WA, "In die Community →", "community", "alt");
+      const first = way((window.FIVE && FIVE.gruppe) || "../5-tage/", "Jetzt der Challenge-Gruppe beitreten →", "challenge");
       const more = document.createElement("a"); more.className = "hi-more"; more.href = "../5-tage/"; more.textContent = "Erst mal ansehen, wie die Challenge läuft";
       more.addEventListener("click", () => capture("community_challenge_info", { join_role: role }));
       log.append(more); log.scrollTop = log.scrollHeight; first.focus({ preventScroll: true });
