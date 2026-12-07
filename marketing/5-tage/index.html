@@ -166,10 +166,6 @@ footer .more{font-weight:600;color:#fff}
       <p class="sub">Jeden Tag <strong>15 Minuten</strong>. Am fünften Tag steht deine <strong>Projektseite</strong>, gebaut mit deinem eigenen KI-Agenten.</p>
       </div>
       <div class="bottom">
-        <div class="urgent" role="timer" aria-live="off">
-          <div class="u-txt"><b>Nächster Start</b><span id="start">Montag</span><em class="ev-x">Verpasst? Dann wartest du eine Woche.</em></div>
-          <div class="clock"><span><b id="cdD">0</b><i>Tage</i></span><span><b id="cdH">00</b><i>Std</i></span><span><b id="cdM">00</b><i>Min</i></span><span class="sec"><b id="cdS">00</b><i>Sek</i></span></div>
-        </div>
         <div class="pick">
           <p class="pick-l">Kostenlos mitmachen · ich bin …</p>
           <div class="pick-b">
@@ -224,26 +220,8 @@ const capture = (e, p, o) => { try { posthog.capture(e, {...attribution, ...p}, 
 // Keep campaign parameters on the details link
 document.querySelector("a.more").search = location.search;
 
-// Next start: the coming Monday
-function nextStart() {
-  const d = new Date();
-  const add = (8 - d.getDay()) % 7 || 7;
-  d.setDate(d.getDate() + add); d.setHours(0, 0, 0, 0);
-  return d;
-}
-const start = nextStart();
-document.getElementById("start").textContent = start.toLocaleDateString("de-DE", {weekday: "long", day: "numeric", month: "numeric"});
-const pad = n => String(n).padStart(2, "0"), el = id => document.getElementById(id);
-function tick() {
-  const s = Math.max(0, Math.floor((start - Date.now()) / 1000));
-  const d = Math.floor(s / 86400);
-  el("cdD").textContent = d; el("cdD").nextElementSibling.textContent = d === 1 ? "Tag" : "Tage";
-  el("cdH").textContent = pad(Math.floor(s % 86400 / 3600));
-  el("cdM").textContent = pad(Math.floor(s % 3600 / 60));
-  el("cdS").textContent = pad(s % 60);
-}
-tick(); setInterval(tick, 1000);
 
+const el = id => document.getElementById(id);
 const fbclid = params.get("fbclid"), landed = Date.now();
 function join(cta) {
   capture("five_day_join_click", {cta, join_role: role || null}, {send_instantly: true});
