@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>5 Tage KI-Challenge · Die Tage</title>
-<meta name="description" content="Die 5 Tage der kostenlosen KI-Challenge von Flow Media AI: jeden Tag 15 Minuten, ein Ergebnis.">
+<title>5 Tage Focus-Challenge · Die Tage</title>
+<meta name="description" content="Die 5 Tage der kostenlosen Focus-Challenge von Flow Media AI: jeden Tag 15 Minuten, ein Ergebnis.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F4F3EF">
-<meta property="og:title" content="5 Tage KI-Challenge · Die Tage">
+<meta property="og:title" content="5 Tage Focus-Challenge · Die Tage">
 <meta property="og:description" content="Jeden Tag 15 Minuten. Am Ende steht deine Projektseite.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -387,7 +387,7 @@ function home() {
   const D = DAYS.filter(d => dayDone(d.n)).length;
   const nx = DAYS.find(d => !dayDone(d.n)), lockedNx = nx && !isOpen(nx.n), start = D === 0 && dayPct(0) < 1 ? 0 : nx ? nx.n : -1;
   document.getElementById("home").innerHTML = `
-  <div class="k6h"><div class="k6r" style="--p:${D / 5}" data-t="${D}/5"></div><div class="tx"><div class="meta" style="margin:0">Kostenlos · je 15 Minuten</div><h2>5 Tage KI-<span style="color:#2F5BFF">Challenge</span></h2></div></div>
+  <div class="k6h"><div class="k6r" style="--p:${D / 5}" data-t="${D}/5"></div><div class="tx"><div class="meta" style="margin:0">Kostenlos · je 15 Minuten</div><h2>5 Tage Focus-<span style="color:#2F5BFF">Challenge</span></h2></div></div>
   <p class="sub">Du baust mit Claude oder Codex jeden Tag ein Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><div class="meta">5 Tage · 15 Min. pro Tag · ohne Code</div>
   ${lockedNx && dayPct(0) >= 1 ? `<div class="k6c" style="cursor:default"><small>Tag ${nx.n} öffnet ${opensOn(nx.n)}</small><b>${esc(nx.short)}</b><span>🔒 Ab ${WD[nx.n]}</span></div>` : start < 0 ? `<button type="button" class="k6c" data-ks="5"><small>Alle 5 Tage geschafft</small><b>Tag 5 ansehen</b><span>▶ Öffnen</span></button>` : `<button type="button" class="k6c" data-ks="${start}"><small>${start === 0 ? "Starte hier" : "Weiter mit Tag " + start}</small><b>${esc(start === 0 ? "Intro: " + INTRO.short : DAYS[start - 1].short)}</b><span>▶ ${dayPct(start) === 0 ? "Starten" : "Fortsetzen"}</span></button>`}
   <button type="button" class="k6l" data-ks="0"><i>00</i><span>Intro: ${INTRO.short}</span><span class="rg${dayPct(0) >= 1 ? " ok" : ""}" style="--p:${dayPct(0)}"></span></button>

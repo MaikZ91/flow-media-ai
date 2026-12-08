@@ -154,7 +154,7 @@ Pro Post in `content/learnings.md`: Säule, Hook, gespeichert/geteilt, Kommentar
 
 **Warum:** Die meisten Rückmeldungen auf Maiks persönliche Nachrichten zur Challenge (Dezember 2026) lauten sinngemäß: keine Zeit, kein Fokus, zu viel los. Zeit und Fokus sind damit das größte Problem der Zielgruppe in der Selbstständigkeit, nicht die Technik. Säule `zeit` (und `allein`) läuft deshalb vorerst **in jedem zweiten Beitrag**.
 
-**Formel:** Frage nach der verlorenen Zeit → das Gefühl dahinter → Maiks eigenes System als Lösung (echte Bildschirmaufnahme) → CTA zur 5-Tage-Challenge („In 15 Minuten am Tag lernst du, so etwas selbst zu bauen“).
+**Formel:** Frage nach der verlorenen Zeit → das Gefühl dahinter → Maiks eigenes System als Lösung (echte Bildschirmaufnahme) → CTA zur 5-Tage Focus-Challenge („In 15 Minuten am Tag lernst du, so etwas selbst zu bauen“).
 
 | Problem (Hook als Frage) | Maiks echtes System als Lösung | vorhandenes Material |
 |---|---|---|
@@ -169,4 +169,10 @@ Pro Post in `content/learnings.md`: Säule, Hook, gespeichert/geteilt, Kommentar
 - Die Lösung ist immer Maiks eigenes, laufendes System, gezeigt am Bildschirm, kein Tool-Tipp ohne Beleg.
 - Fokus nicht als Druck („Hustle“), sondern als Entlastung erzählen: weniger Kleinkram, mehr Zeit für das Eigentliche.
 - CTA zeigt auf die kostenlose 5-Tage-Challenge (Funnel), nicht auf die Community.
+
+**Maiks eigene Zahlen (Maik, 08.12.2026):**
+- **Leads:** Mit seinem Lead-System kommen mindestens 100 Leads in 30 Minuten zusammen. Diese Zahl darf in Hooks stehen („100 Leads in 30 Minuten“).
+- **Content:** Ein Post kostet ohne System mehrere Schritte: Text schreiben, hochladen, Caption schreiben, zur besten Uhrzeit posten und danach die Zahlen auswerten. Das Content-System übernimmt diese Schritte. Eine gemessene Zeit pro Post fehlt noch. Bis Maik sie nennt, bleibt der Hook eine Frage, und das Reel zeigt die Schritte statt einer Minutenzahl.
+
+**Name und Claim der Challenge (Maik, 08.12.2026):** Sie heißt **„5-Tage Focus-Challenge“**, nicht mehr „Community-Challenge“. Der Claim lautet: **„Lerne das Wesentliche, um mit KI Zeit zu sparen.“** Die Botschaft dahinter: KI gezielt einsetzen, damit sie dir Zeit und Geld spart, statt dass du selbst dafür arbeiten musst. Neue Reels, Stories und Anzeigen tragen diesen Namen. Die Inhalte der fünf Tage bleiben gleich, am Ende steht weiter die Projektseite.
 
