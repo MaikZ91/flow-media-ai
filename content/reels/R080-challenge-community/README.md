@@ -4,7 +4,7 @@
 
 - 0–1,9 s: „Gründer & Selbstständige · LOST MIT KI?“ · Stimme „Lost mit KI?“
 - 1,9–4,95 s: Camp · „Keine Zeit? Fokus. · Lerne das Wesentliche. … um mit KI Zeit zu sparen.“ · Stimme „Lerne das Wesentliche, um mit KI Zeit zu sparen.“
-- 4,95–8,15 s: Endkarte · „5 Tage · Kostenlos · 5-Tage Focus-Challenge. · Start jeden Montag · 15 Min. am Tag · Lerne das Wesentliche, um mit KI Zeit zu sparen · Link unten ↓“ · Stimme „Die Fünf-Tage-Fokus-Challenge. Kostenlos.“
+- 4,95–8,15 s: Endkarte · „5 Tage · Kostenlos · 5-Tage Focus-Challenge. · Starte jetzt · 15 Min. am Tag · Lerne das Wesentliche, um mit KI Zeit zu sparen · Link unten ↓“ · Stimme „Die Fünf-Tage-Fokus-Challenge. Kostenlos.“
 
 Stimme: Orion (Erzähler, nicht Maik), ElevenLabs über Higgsfield. Bild: KI-Version von Maik aus dem Wüsten-Reel (MAGI-2), in der Anzeige als KI-Szene gekennzeichnet.
 Bauen: `VO=stimmen/vo_fokus.mp3 SEG="0.0,0.92;1.75,4.7;5.45,8.38" python3 build.py`

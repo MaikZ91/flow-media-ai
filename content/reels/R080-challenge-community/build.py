@@ -30,7 +30,7 @@ O2 = HEAD + """<div style="position:absolute;inset:0;background:linear-gradient(
 O3 = HEAD.replace("html,body{background:transparent}", "html,body{background:#0A0A0A}") + """
 <img class="logo" src="logo_flow.png" style="top:250px"><div class="c" style="top:520px"><div class="k" style="color:#9A9A9A">5 Tage · Kostenlos</div>
 <h1 style="font-size:130px">5-Tage <span>Focus-Challenge.</span></h1>
-<p style="margin-top:50px"><span style="background:#fff;color:#0A0A0A;padding:6px 18px;border-radius:6px">Start jeden Montag</span></p>
+<p style="margin-top:50px"><span style="background:#fff;color:#0A0A0A;padding:6px 18px;border-radius:6px">Starte jetzt</span></p>
 <p style="font-size:42px;color:rgba(255,255,255,.8);margin-top:20px">15 Min. am Tag · Lerne das Wesentliche, um mit KI Zeit zu sparen</p>
 <p style="font:700 72px Oswald;text-transform:uppercase;margin-top:60px">Link unten ↓</p></div></body></html>"""
 
