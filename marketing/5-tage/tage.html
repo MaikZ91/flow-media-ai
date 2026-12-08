@@ -189,7 +189,7 @@ Prüfe zum Schluss, ob projektkarte.html im Projektordner liegt, und nenne mir d
    share: () => `Tag 1 geschafft: meine Projektkarte für ${v("name")}. ${v("idea")}`,
    finale: ["Deine Projektkarte", "steht."], finaleText: "Morgen wird aus der Karte das Handbuch, das dein Agent bei jedem Start liest. Dann musst du dich nie wieder erklären."
  },
- { n: 2, short: "Dein Agent kennt dich", img: "maik_front.jpg",
+ { n: 2, short: "Dein Agent kennt dich", hallo: ["tag2", "Maik erklärt Tag 2 (24 Sek., mit Ton)"], img: "maik_front.jpg",
    h1: ["Dein Agent", "kennt dich."],
    lead: "Jede neue Sitzung fängt bei null an. Ab heute nicht mehr: Deine CLAUDE.md liest dein Agent bei jedem Start zuerst. Er weiß dann, wer du bist, woran du arbeitest und wie er klingen soll.",
    facts: [["15 Min.", "Aufgabe"], ["CLAUDE.md", "bei Codex: AGENTS.md"]],
@@ -350,6 +350,7 @@ function introSteps() {
 function daySteps(n) {
   if (n === 0) return introSteps();
   const d = DAYS[n - 1], S = [];
+  if (d.hallo) S.push({ id: "hallo", kurz: "Hallo", t: "Kurz von Maik", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/${d.hallo[0]}.jpg" src="media/${d.hallo[0]}.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: ${esc(d.hallo[1])}.</p>` });
   if (d.video) S.push({ id: "video", kurz: "Video", t: "Schau das Video", h: `<video controls playsinline preload="metadata" poster="${V}${d.video[0]}.jpg" src="${V}${d.video[0]}.mp4"></video><p class="vt">${esc(d.video[1])}</p><div class="ln"><a href="${d.video[2]}" target="_blank" rel="noopener"><b>Textanleitung in Flow DNA ↗</b><span>Dieselbe Lektion zum Nachlesen</span></a></div>` });
   S.push({ id: "satz", kurz: "Verstehen", t: "Das Wichtigste", h: `<p class="st1">${d.lead}</p><p>${d.theory}</p>` });
   S.push({ id: "ziel", kurz: "Ziel", t: d.build.join(" "), h: `<p>${d.buildText}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe><div class="ln"><a href="${d.example}" target="_blank" rel="noopener"><b>Beispiel öffnen ↗</b><span>Beispielprojekt „Stadtgarten“</span></a></div>` });
