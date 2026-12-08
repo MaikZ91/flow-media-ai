@@ -149,3 +149,24 @@ In der Community läuft parallel: Montag die Frage der Woche, Donnerstag das Erg
 ## 10. Messen
 
 Pro Post in `content/learnings.md`: Säule, Hook, gespeichert/geteilt, Kommentare, Profilaufrufe, Community-Beitritte danach. Nach vier Wochen: Welche Säule bringt Gespräche, welche Beitritte? Danach die Rotation anpassen.
+
+## 11. Schwerpunkt Zeit & Fokus: „Wie viel Zeit verlierst du mit …?“ (Maik, 08.12.2026)
+
+**Warum:** Die meisten Rückmeldungen auf Maiks persönliche Nachrichten zur Challenge (Dezember 2026) lauten sinngemäß: keine Zeit, kein Fokus, zu viel los. Zeit und Fokus sind damit das größte Problem der Zielgruppe in der Selbstständigkeit, nicht die Technik. Säule `zeit` (und `allein`) läuft deshalb vorerst **in jedem zweiten Beitrag**.
+
+**Formel:** Frage nach der verlorenen Zeit → das Gefühl dahinter → Maiks eigenes System als Lösung (echte Bildschirmaufnahme) → CTA zur 5-Tage-Challenge („In 15 Minuten am Tag lernst du, so etwas selbst zu bauen“).
+
+| Problem (Hook als Frage) | Maiks echtes System als Lösung | vorhandenes Material |
+|---|---|---|
+| „Wie viel Zeit verlierst du am Tag, um neue Kunden zu finden?“ | Lead-System: Leads finden, Kommentar + persönliche DM vorbereitet, Lead-Liste im Flow Board | R049, R059, R017, Flow Board (Nachfassen) |
+| „Wie viel Zeit kostet dich jeder einzelne Post?“ | Content-System: Autopilot plant und postet, Video Cutter schneidet aus Rohvideos | R054, R055, Video Cutter |
+| „Wie lange sitzt du an einem Angebot?“ | Angebot als Webseite statt PDF | R070 |
+| „Wie oft schaust du in den Werbeanzeigenmanager und verstehst nichts?“ | eigenes Werbe-Dashboard | R073 |
+| „Wann hast du zuletzt einen Tag ohne Ablenkung gearbeitet?“ | 15-Minuten-Prinzip: ein Ergebnis pro Tag (5-Tage-Challenge) | Challenge-App, Tages-Videos |
+
+**Regeln:**
+- Zeitangaben nur, wenn Maik sie selbst gemessen oder genannt hat. Sonst bleibt es eine Frage („Wie viel Zeit …?“), keine erfundene Ersparnis („spart 10 Stunden“).
+- Die Lösung ist immer Maiks eigenes, laufendes System, gezeigt am Bildschirm, kein Tool-Tipp ohne Beleg.
+- Fokus nicht als Druck („Hustle“), sondern als Entlastung erzählen: weniger Kleinkram, mehr Zeit für das Eigentliche.
+- CTA zeigt auf die kostenlose 5-Tage-Challenge (Funnel), nicht auf die Community.
+
