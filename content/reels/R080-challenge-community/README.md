@@ -1,10 +1,11 @@
-# R080 · 5-Tage Community-Challenge (Challenge-Fassung von R061b)
+# R080c · 5-Tage Focus-Challenge (Focus-Fassung von R080)
 
-6,8 s · 07.12.2026 · Für die Challenge-Kampagne 52569208396965 (soll R072e ersetzen, nach Freigabe durch Maik).
-Grund (Maik, 07.12.): Reel-KPIs von R061b und R072e im gleichen Zeitraum etwa gleichwertig, das Community-Reel zahlt aber auf die Personal Brand ein (Maik im Bild).
+8,2 s · 08.12.2026 · Anzeige 52569871767565 in der Challenge-Kampagne 52569208396965. Ersetzt die Community-Fassung R080 vom 07.12. vollständig (Maik, 08.12.: „Hauptpunkt ist nicht Community, sondern Fokus.“). Anzeigentext wie R080b, utm_content=reel_r080c.
 
-- 0–1,9 s: wie R061b · „Gründer & Selbstständige · LOST MIT KI?“ · Stimme „Lost mit KI?“
-- 1,9–3,9 s: Camp · „Musst du nicht allein lösen. Mach mit bei der 5-Tage-Challenge.“ · Stimme gleichlautend
-- 3,9–6,8 s: Endkarte · „5-Tage Community-Challenge · 5 Tage. Kostenlos. · Start jeden Montag · 15 Min. am Tag · für Gründer & Selbstständige · in WhatsApp · Link unten“ · Stimme „Kostenlos. Start jeden Montag.“
+- 0–1,9 s: „Gründer & Selbstständige · LOST MIT KI?“ · Stimme „Lost mit KI?“
+- 1,9–4,95 s: Camp · „Keine Zeit? Fokus. · Lerne das Wesentliche. … um mit KI Zeit zu sparen.“ · Stimme „Lerne das Wesentliche, um mit KI Zeit zu sparen.“
+- 4,95–8,15 s: Endkarte · „5 Tage · Kostenlos · 5-Tage Focus-Challenge. · Start jeden Montag · 15 Min. am Tag · Lerne das Wesentliche, um mit KI Zeit zu sparen · Link unten ↓“ · Stimme „Die Fünf-Tage-Fokus-Challenge. Kostenlos.“
 
-Stimme: Orion (Erzähler, nicht Maik), neue Zeilen per ElevenLabs über Higgsfield (0,15 Credits). Bild: KI-Version von Maik aus dem Wüsten-Reel (MAGI-2). Bauen: `VO=stimmen/vo.mp3 SEG="1.08,1.98;2.2,4.05;4.95,7.6" python3 build.py`
+Stimme: Orion (Erzähler, nicht Maik), ElevenLabs über Higgsfield. Bild: KI-Version von Maik aus dem Wüsten-Reel (MAGI-2), in der Anzeige als KI-Szene gekennzeichnet.
+Bauen: `VO=stimmen/vo_fokus.mp3 SEG="0.0,0.92;1.75,4.7;5.45,8.38" python3 build.py`
+Alte Community-Fassung: Commit vor c3c6ff1 (`stimmen/vo.mp3`, Szenenlängen 1,9/2,0/2,9).
