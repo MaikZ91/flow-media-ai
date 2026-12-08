@@ -2,14 +2,14 @@
 
 0–3,0 s   MAGI-2-Clip: Maik ratlos mit Karte, die Karte wird zum blauen KI-Hologramm → Hook oben
 3,0–6,1 s MAGI-2-Clip: futuristisches Camp (Hologramm-Feuer, KI-Screens), er geht hin → Lösung oben
-6,1–8,7 s Endkarte im Flow-Look: Community + Stammtisch + Link unten (Schnitt zurück in die Wüste = Loop)
+Focus-Fassung 08.12.2026: 0–1,9 Hook · 1,9–4,95 Fokus-Satz · 4,95–8,15 Endkarte 5-Tage Focus-Challenge + Link unten (Schnitt zurück in die Wüste = Loop)
 Ton: MAGI-Umgebungston (Wind, Feuer) + freie Musik mit Einsatz auf Frame 0.
 """
 import subprocess, pathlib, sys
 D = pathlib.Path(__file__).parent
 CLIP = D / (sys.argv[1] if len(sys.argv) > 1 else "magi_raw.mp4")
 MUSIK = D / "../../musik/frei/driving-ambition.mp3"
-T1, T2, T3 = 1.9, 2.0, 2.9
+T1, T2, T3 = 1.9, 3.05, 3.2  # Focus-Fassung (08.12.2026): längere Szenen für die neue Sprecherzeile
 S2 = 3.0  # Szene 2 ab Clip-Sekunde 3.0 (Umdrehen, Camp)
 import os
 VO = os.environ.get("VO")            # z. B. stimmen/orion.mp3
@@ -26,12 +26,12 @@ p{font:600 50px/1.3 Inter;margin-top:26px}.c{position:absolute;left:70px;right:7
 O1 = HEAD + """<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.95) 0%,rgba(10,10,10,.55) 20%,rgba(10,10,10,0) 34%)"></div>
 <img class="logo" src="logo_flow.png" style="top:170px"><div class="c" style="top:260px"><div class="k">Gründer &amp; Selbstständige</div><h1>Lost mit <span>KI?</span></h1></div></body></html>"""
 O2 = HEAD + """<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.9) 0%,rgba(10,10,10,.45) 22%,rgba(10,10,10,0) 36%)"></div>
-<img class="logo" src="logo_flow.png" style="top:170px"><div class="c" style="top:260px"><div class="k">Musst du nicht allein lösen.</div><h1 style="font-size:112px">Mach mit bei der <span>5-Tage-Challenge.</span></h1></div></body></html>"""
+<img class="logo" src="logo_flow.png" style="top:170px"><div class="c" style="top:260px"><div class="k">Keine Zeit? Fokus.</div><h1 style="font-size:128px">Lerne das <span>Wesentliche.</span></h1><p style="text-shadow:0 2px 14px rgba(0,0,0,.8)">… um mit KI Zeit zu sparen.</p></div></body></html>"""
 O3 = HEAD.replace("html,body{background:transparent}", "html,body{background:#0A0A0A}") + """
-<img class="logo" src="logo_flow.png" style="top:250px"><div class="c" style="top:520px"><div class="k" style="color:#9A9A9A">5-Tage Community-Challenge</div>
-<h1 style="font-size:140px">5 Tage. <span>Kostenlos.</span></h1>
+<img class="logo" src="logo_flow.png" style="top:250px"><div class="c" style="top:520px"><div class="k" style="color:#9A9A9A">5 Tage · Kostenlos</div>
+<h1 style="font-size:130px">5-Tage <span>Focus-Challenge.</span></h1>
 <p style="margin-top:50px"><span style="background:#fff;color:#0A0A0A;padding:6px 18px;border-radius:6px">Start jeden Montag</span></p>
-<p style="font-size:42px;color:rgba(255,255,255,.8);margin-top:20px">15 Min. am Tag · für Gründer &amp; Selbstständige · in WhatsApp</p>
+<p style="font-size:42px;color:rgba(255,255,255,.8);margin-top:20px">15 Min. am Tag · Lerne das Wesentliche, um mit KI Zeit zu sparen</p>
 <p style="font:700 72px Oswald;text-transform:uppercase;margin-top:60px">Link unten ↓</p></div></body></html>"""
 
 
