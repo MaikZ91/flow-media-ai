@@ -7,7 +7,7 @@
 <meta name="description" content="Kostenlose Focus-Challenge für Gründer und Selbstständige: In 5 Tagen à 15 Minuten lernst du das Wesentliche, um mit KI Zeit zu sparen. Am Ende steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.">
 <meta name="theme-color" content="#050505">
 <meta property="og:title" content="Lost mit KI? 5-Tage Focus-Challenge · kostenlos">
-<meta property="og:description" content="Lerne das Wesentliche, um mit KI Zeit zu sparen. Jeden Tag 15 Minuten. Start jeden Montag.">
+<meta property="og:description" content="Lerne das Wesentliche, um mit KI Zeit zu sparen. Jeden Tag 15 Minuten. Start jederzeit.">
 <meta property="og:image" content="https://maikz91.github.io/flow-media-ai/marketing/bootcamp/ps-race.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -356,7 +356,7 @@ footer #consent-slot{margin-left:12px}
 <body>
 <nav aria-label="Navigation" id="nav"><div class="wrap">
   <a href="#top"><img src="../challenge/img/logo_flow.png" alt="Flow Media AI"></a>
-  <span class="dt" id="nav-start">Start jeden Montag</span>
+  <span class="dt" id="nav-start">Start jederzeit</span>
   <a class="btn" href="#mitmachen" data-join="nav">Mitmachen</a>
 </div></nav>
 <main id="top">
@@ -369,7 +369,7 @@ footer #consent-slot{margin-left:12px}
     <div class="cdrow" aria-hidden="true"><p class="big5" id="big">5</p><div class="daylbl" id="dl"><small>Tag 1</small><b>KI einrichten</b><span class="bar"><i id="bar"></i></span></div></div>
     <h1><span>Tage.</span><span class="chrome">Deine Idee wird real.</span></h1>
     <p class="lead">Die kostenlose Focus-Challenge für Gründer und Selbstständige: Du lernst das Wesentliche, um mit KI Zeit zu sparen. Jeden Tag 15 Minuten, eine Aufgabe, ein Ergebnis. Am fünften Tag steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.</p>
-    <div class="start"><span class="pill free">Kostenlos</span><span class="pill">15 Min. pro Tag</span><span class="pill" id="start-pill">Start: Montag</span></div>
+    <div class="start"><span class="pill free">Kostenlos</span><span class="pill">15 Min. pro Tag</span><span class="pill" id="start-pill">Start: jederzeit</span></div>
     <div class="ctas"><a class="btn pri" href="#" data-join="hero">Kostenlos mitmachen <span class="ar">→</span></a><a class="btn" href="#tage">Die 5 Tage ansehen</a></div>
   </div>
 </header>
@@ -386,7 +386,7 @@ footer #consent-slot{margin-left:12px}
 <section class="sec"><div class="wrap">
   <div class="sec-head"><span class="label">So läuft es</span><h2>Wenig Aufwand.<br><span class="chrome">Echte Begleitung.</span></h2></div>
   <div class="how3">
-    <div><b>1 · Beitreten</b><p>Du trittst der Challenge-Gruppe in WhatsApp bei. Jeden Montag startet eine neue Runde.</p></div>
+    <div><b>1 · Beitreten</b><p>Du trittst der Challenge-Gruppe in WhatsApp bei und startest, wann du willst. Tag 1 öffnet sofort, danach jeden Tag der nächste.</p></div>
     <div><b>2 · 15 Minuten</b><p>Jeden Morgen kommt der Link zur Tagesaufgabe. Prompt kopieren, Agent arbeiten lassen, Ergebnis prüfen.</p></div>
     <div><b>3 · Zeigen</b><p>Du postest dein Ergebnis in der Gruppe und bekommst Feedback von mir. Hängst du technisch, helfe ich dir weiter.</p></div>
   </div>
@@ -412,7 +412,7 @@ footer #consent-slot{margin-left:12px}
   <details><summary>Muss ich programmieren können?</summary><p>Nein. Du beschreibst, was du willst, dein Agent baut es. Alles läuft in der Desktop-App, ohne Terminal.</p></details>
   <details><summary>Was, wenn ich einen Tag verpasse?</summary><p>Holst du nach. Die Aufgaben bleiben online, und 15 Minuten passen auch mal abends.</p></details>
   <details><summary>Wofür ist die WhatsApp-Gruppe?</summary><p>Für deine Ergebnisse und Feedback. Und für Hilfe, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im Bootcamp.</p></details>
-  <details><summary>Wann geht es los?</summary><p>Jeden Montag startet eine neue Runde. Tritt der Gruppe bei, dann bist du beim nächsten Start dabei.</p></details>
+  <details><summary>Wann geht es los?</summary><p>Sofort, an jedem Wochentag. Tritt der Gruppe bei und öffne Tag 1, wann es dir passt. Danach öffnet jeden Tag der nächste.</p></details>
 </div></section>
 <section class="final" id="mitmachen"><div class="wrap">
   <h2>Fünf Tage. <span class="chrome">Dein Start.</span></h2>
@@ -429,25 +429,6 @@ const FIVE = window.FIVE || {};
 const params = new URLSearchParams(location.search);
 const attribution = Object.fromEntries(["utm_source","utm_medium","utm_campaign","utm_content"].map(k => [k, params.get(k)]).filter(([, x]) => x));
 const capture = (e, p, o) => { try { posthog.capture(e, {...attribution, ...p}, o); } catch {} };
-
-// Next start: the coming Monday 00:00 Berlin time (today if it is Monday before 9:00)
-function nextStart() {
-  const now = new Date(), d = new Date(now);
-  const add = (8 - d.getDay()) % 7 || 7;
-  d.setDate(d.getDate() + add); d.setHours(0, 0, 0, 0);
-  return d;
-}
-const start = nextStart();
-const fmt = start.toLocaleDateString("de-DE", {weekday: "long", day: "numeric", month: "long"});
-document.getElementById("start-pill").textContent = "Start: " + fmt;
-document.getElementById("nav-start").textContent = "Nächster Start: " + start.toLocaleDateString("de-DE", {weekday: "short", day: "2-digit", month: "2-digit"});
-const cd = document.getElementById("cd");
-function tick() {
-  let s = Math.max(0, Math.floor((start - Date.now()) / 1000));
-  const parts = [[Math.floor(s / 86400), "Tage"], [Math.floor(s % 86400 / 3600), "Std."], [Math.floor(s % 3600 / 60), "Min."]];
-  cd.innerHTML = parts.map(([n, l]) => `<div><b>${String(n).padStart(2, "0")}</b><span>${l}</span></div>`).join("");
-}
-if (cd) { tick(); setInterval(tick, 30000); }
 
 // Hero countdown 5 -> 1, synced to the cuts of the background video, then "lights out"
 (() => {

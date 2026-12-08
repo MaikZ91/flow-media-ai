@@ -7,7 +7,7 @@
 <meta name="description" content="Kostenlose Focus-Challenge für Gründer und Selbstständige: In 5 Tagen à 15 Minuten lernst du das Wesentliche, um mit KI Zeit zu sparen. Am Ende steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.">
 <meta name="theme-color" content="#050505">
 <meta property="og:title" content="Lost mit KI? 5-Tage Focus-Challenge · kostenlos">
-<meta property="og:description" content="Lerne das Wesentliche, um mit KI Zeit zu sparen. Jeden Tag 15 Minuten. Start jeden Montag.">
+<meta property="og:description" content="Lerne das Wesentliche, um mit KI Zeit zu sparen. Jeden Tag 15 Minuten. Start jederzeit.">
 <meta property="og:image" content="https://maikz91.github.io/flow-media-ai/marketing/bootcamp/ps-race.jpg">
 <script>if (location.hash.length > 1) location.replace("details.html" + location.search + location.hash);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -136,7 +136,7 @@ h1 .line>span.flow-word{background:linear-gradient(90deg,#2F5BFF 0%,#8aa4ff 40%,
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .pick-l{margin:0;text-align:left;text-shadow:none;font:500 min(12px,calc(1.6*var(--vh,1vh)))/1.5 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 .pick-b{display:grid;grid-template-columns:minmax(0,1fr);gap:min(8px,calc(1.1*var(--vh,1vh)))}
-.pick .cta{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:min(56px,calc(7*var(--vh,1vh)));padding:0 22px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.04);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;text-decoration:none;box-shadow:none;
+.pick .cta{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:min(56px,calc(7*var(--vh,1vh)));padding:0 22px;border-radius:999px;border:1px solid var(--line2);background:rgba(47,91,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;text-decoration:none;box-shadow:none;border-color:rgba(98,140,255,.55);
  font:500 min(16px,calc(2.2*var(--vh,1vh)))/1 Inter,sans-serif;letter-spacing:0;text-transform:none;text-align:left;transition:transform .3s var(--ease),background .3s,border-color .3s,box-shadow .3s}
 .pick .cta::after{content:"→";color:var(--blue);font-size:1.1em;transition:transform .3s var(--ease)}
 .pick .cta:hover,.pick .cta:focus-visible{background:var(--blue);border-color:var(--blue);box-shadow:0 10px 40px -10px rgba(47,91,255,.45);filter:none}
@@ -224,7 +224,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
       <h1 id="title" class="display"><span class="line"><span>Lost</span></span><span class="line"><span class="flow-word">mit KI?</span></span></h1>
       <p class="lead" id="lead">Kein Plan, wo du anfangen sollst? In der *5-Tage* *Focus-Challenge* lernst du das Wesentliche, um mit KI *Zeit* *zu* *sparen.* 15 Minuten am Tag.</p>
       <div class="pick">
-        <p class="pick-l">Kostenlos mitmachen · ich bin</p>
+        <p class="pick-l">Kostenlos · Start jederzeit · ich bin</p>
         <div class="pick-b">
           <a class="cta" data-join="rolle" data-role="gruendung" href="#">Gründer</a>
           <a class="cta" data-join="rolle" data-role="selbststaendig" href="#">Selbstständig</a>
@@ -253,6 +253,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
       <textarea id="hi-text" maxlength="1000" placeholder="z. B. eine Website für mein Coaching, eine App-Idee …" aria-label="Deine Idee"></textarea>
       <p class="hi-err" id="hi-err"></p>
       <div class="hi-row"><button class="hi-skip" id="hi-skip" type="button">Überspringen</button><button class="hi-send" id="hi-send" type="submit">Senden</button></div>
+      <a class="hi-go" id="hi-direct" href="#" target="_blank" rel="noopener">Ohne Idee direkt beitreten →</a>
     </form>
   </div>
 </div>
@@ -326,7 +327,7 @@ async function pickRole(key, label, box, shown) {
 async function finish(text) {
   form.hidden = true; step = "beitritt";
   await say(text ? "Klingt richtig gut, daran arbeiten wir!" : "Kein Problem, die Idee finden wir am ersten Tag zusammen.", 650);
-  await say("Am Montag geht's los. Die Aufgaben bekommst du in der WhatsApp-Gruppe der Challenge. Tritt jetzt bei, dann bist du dabei:", 950);
+  await say("Du kannst sofort starten. Tag 1 und alle Aufgaben bekommst du in der WhatsApp-Gruppe der Challenge. Tritt jetzt bei:", 950);
   const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
   a.addEventListener("click", () => { step = "drin"; join("chat"); });
   const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · du kannst jederzeit austreten";
@@ -336,7 +337,7 @@ form.addEventListener("submit", async e => {
   e.preventDefault();
   const ta = el("hi-text"), err = el("hi-err"), btn = el("hi-send"), text = ta.value.trim();
   err.textContent = "";
-  if (text.length < 15) { err.textContent = "Ein paar Worte mehr, bitte. Oder tipp auf „Überspringen“."; return; }
+  if (text.length < 15) { err.textContent = "Ein paar Worte mehr, bitte. Oder tritt direkt bei."; return; }
   btn.disabled = true; btn.textContent = "…";
   try {
     const r = await fetch(SB + "/rest/v1/flow_community_intro", {method: "POST", headers: {apikey: SBKEY, Authorization: "Bearer " + SBKEY, "Content-Type": "application/json", Prefer: "return=minimal"},
@@ -346,6 +347,13 @@ form.addEventListener("submit", async e => {
   mine(text);
   capture("five_day_chat_idea", {join_role: role, uebersprungen: false, laenge: text.length}, {send_instantly: true});
   finish(text);
+});
+// Join straight from the idea question, without writing anything
+const direct = el("hi-direct"); direct.href = FIVE.gruppe || "#";
+direct.addEventListener("click", () => {
+  capture("five_day_chat_idea", {join_role: role, uebersprungen: true, direkt: true}, {send_instantly: true});
+  step = "drin"; join("chat_direkt");
+  form.hidden = true; say("Super, bis gleich in der Gruppe!", 300);
 });
 el("hi-skip").addEventListener("click", () => {
   capture("five_day_chat_idea", {join_role: role, uebersprungen: true}, {send_instantly: true});

@@ -373,14 +373,21 @@ function setStep(n, id) {
   if (n > 0 && daySteps(n).filter(x => !x.opt).every(x => s.includes(x.id))) { const D = store.get("done", {}); if (!D[n]) { D[n] = true; store.set("done", D); cap("five_day_done", { tag: n }); } }
 }
 const title = n => n === 0 ? INTRO.short : DAYS[n - 1].short;
-/* Timed unlock (Berlin time): Mon = day 1 ... Fri = day 5. Sat/Sun everything is open to catch up.
-   ?alle=1 unlocks all days on this device (for testing). */
+/* Personal unlock (Berlin dates): day 1 opens right away, the day you open it is your start,
+   then one more day opens each calendar day. ?alle=1 unlocks all days on this device (for testing). */
 const WD = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
 if (/[?&]alle=1/.test(location.search)) store.set("alle", true);
 if (/[?&]alle=0/.test(location.search)) store.set("alle", false);
-const berlinDay = () => ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(new Date().toLocaleDateString("en-US", { timeZone: "Europe/Berlin", weekday: "short" }));
-const isOpen = n => { if (n === 0 || store.get("alle", false)) return true; const w = berlinDay(); return w === 0 || w === 6 || n <= w; };
-const opensOn = n => (n === berlinDay() + 1 ? "morgen" : "am " + WD[n]);
+const berlinDate = (t = new Date()) => t.toLocaleDateString("en-CA", { timeZone: "Europe/Berlin" });
+const dayNo = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5);
+// Devices that started under the old Monday schedule keep that week as their start
+if (!store.get("start", null) && (dayDone(1) || stepsDone(1).length)) {
+  const t = new Date(); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); store.set("start", berlinDate(t));
+}
+const sinceStart = () => { const s = store.get("start", null); return s ? dayNo(berlinDate()) - dayNo(s) : null; };
+const isOpen = n => { if (n <= 1 || store.get("alle", false)) return true; const d = sinceStart(); return d !== null && n <= d + 1; };
+const opensOn = n => { const d = sinceStart(); if (d === null) return n === 2 ? "Einen Tag nach Tag 1" : `${n - 1} Tage nach Tag 1`; const left = n - 1 - d; if (left <= 1) return "morgen"; const t = new Date(); t.setDate(t.getDate() + left); return "am " + WD[t.getDay()]; };
+const opensLbl = n => { const o = opensOn(n); return o.startsWith("am ") ? "Ab " + o.slice(3) : o === "morgen" ? "Ab morgen" : o; };
 
 /* ---------- home: like the Flow DNA course page ---------- */
 function home() {
@@ -389,10 +396,10 @@ function home() {
   document.getElementById("home").innerHTML = `
   <div class="k6h"><div class="k6r" style="--p:${D / 5}" data-t="${D}/5"></div><div class="tx"><div class="meta" style="margin:0">Kostenlos · je 15 Minuten</div><h2>5 Tage Focus-<span style="color:#2F5BFF">Challenge</span></h2></div></div>
   <p class="sub">Du baust mit Claude oder Codex jeden Tag ein Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><div class="meta">5 Tage · 15 Min. pro Tag · ohne Code</div>
-  ${lockedNx && dayPct(0) >= 1 ? `<div class="k6c" style="cursor:default"><small>Tag ${nx.n} öffnet ${opensOn(nx.n)}</small><b>${esc(nx.short)}</b><span>🔒 Ab ${WD[nx.n]}</span></div>` : start < 0 ? `<button type="button" class="k6c" data-ks="5"><small>Alle 5 Tage geschafft</small><b>Tag 5 ansehen</b><span>▶ Öffnen</span></button>` : `<button type="button" class="k6c" data-ks="${start}"><small>${start === 0 ? "Starte hier" : "Weiter mit Tag " + start}</small><b>${esc(start === 0 ? "Intro: " + INTRO.short : DAYS[start - 1].short)}</b><span>▶ ${dayPct(start) === 0 ? "Starten" : "Fortsetzen"}</span></button>`}
+  ${lockedNx && dayPct(0) >= 1 ? `<div class="k6c" style="cursor:default"><small>Tag ${nx.n} öffnet ${opensOn(nx.n)}</small><b>${esc(nx.short)}</b><span>🔒 ${opensLbl(nx.n)}</span></div>` : start < 0 ? `<button type="button" class="k6c" data-ks="5"><small>Alle 5 Tage geschafft</small><b>Tag 5 ansehen</b><span>▶ Öffnen</span></button>` : `<button type="button" class="k6c" data-ks="${start}"><small>${start === 0 ? "Starte hier" : "Weiter mit Tag " + start}</small><b>${esc(start === 0 ? "Intro: " + INTRO.short : DAYS[start - 1].short)}</b><span>▶ ${dayPct(start) === 0 ? "Starten" : "Fortsetzen"}</span></button>`}
   <button type="button" class="k6l" data-ks="0"><i>00</i><span>Intro: ${INTRO.short}</span><span class="rg${dayPct(0) >= 1 ? " ok" : ""}" style="--p:${dayPct(0)}"></span></button>
   <div class="k6g">Die 5 Tage</div>
-  ${DAYS.map(d => { const p = dayPct(d.n); if (!isOpen(d.n)) return `<div class="k6l" style="cursor:default;opacity:.55"><i>0${d.n}</i><span><small>Ab ${WD[d.n]}</small>${esc(d.short)}</span><span class="lk">🔒</span></div>`; return `<button type="button" class="k6l" data-ks="${d.n}"><i>0${d.n}</i><span><small>${esc(d.build.join(" "))}</small>${esc(d.short)}</span><span class="rg${p >= 1 ? " ok" : ""}" style="--p:${p}"></span></button>`; }).join("")}
+  ${DAYS.map(d => { const p = dayPct(d.n); if (!isOpen(d.n)) return `<div class="k6l" style="cursor:default;opacity:.55"><i>0${d.n}</i><span><small>${opensLbl(d.n)}</small>${esc(d.short)}</span><span class="lk">🔒</span></div>`; return `<button type="button" class="k6l" data-ks="${d.n}"><i>0${d.n}</i><span><small>${esc(d.build.join(" "))}</small>${esc(d.short)}</span><span class="rg${p >= 1 ? " ok" : ""}" style="--p:${p}"></span></button>`; }).join("")}
   <h3>Hilfe</h3>
   <div class="tk"><small>Festgehangen?</small>Technische Fragen stellst du in der Challenge-Gruppe. Poste dort auch jedes Ergebnis, dafür ist sie da.${FIVE.gruppe ? `<br><a class="btnx b" href="${FIVE.gruppe}" target="_blank" rel="noopener">Zur Challenge-Gruppe</a>` : ""}</div>
   <div class="end"><span class="tag">${D === 5 ? "✓ Challenge geschafft" : "Nach der Challenge"}</span><h4>30 Tage <span>Bootcamp.</span></h4><p>Deine Projektseite ist der Start. Im Bootcamp baust du daraus in 30 Tagen dein echtes Projekt: jeden Tag 15 Minuten, eine Aufgabe für genau dein Vorhaben, und ich begleite dich persönlich in der Gruppe.</p><a class="btnx" href="../bootcamp/" data-bootcamp>Bootcamp ansehen</a></div>`;
@@ -403,6 +410,7 @@ const theme = () => { try { const t = localStorage.getItem("dna-theme"); return 
 let kS = { n: 0, s: 0, S: [] };
 function story(n, at) {
   if (!isOpen(n)) { kClose(); return; }
+  if (n === 1 && !store.get("start", null)) { store.set("start", berlinDate()); cap("five_day_start", {}); }
   const S = daySteps(n), d = stepsDone(n);
   let s = typeof at === "string" ? S.findIndex(x => x.id === at) : S.findIndex(x => !d.includes(x.id) && !x.opt);
   if (s < 0 || (n > 0 && dayDone(n) && typeof at !== "string")) s = 0;
