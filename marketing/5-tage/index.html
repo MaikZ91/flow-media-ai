@@ -143,6 +143,7 @@ h1 .line>span.flow-word{background:linear-gradient(90deg,#2F5BFF 0%,#8aa4ff 40%,
 .pick .cta:hover::after,.pick .cta:focus-visible::after{color:#fff;transform:translateX(4px)}
 .pick .fine{margin:0;font:400 min(12px,calc(1.6*var(--vh,1vh)))/1.4 Inter,sans-serif;color:var(--muted)}
 footer{border-top-color:rgba(255,255,255,.1)}
+.pick .next{margin:0;font:600 min(13px,calc(1.7*var(--vh,1vh)))/1.4 Inter,sans-serif;color:#fff}
 .info-row{display:flex;align-items:center;justify-content:flex-start;gap:10px 16px;flex-wrap:wrap;margin-top:min(4px,calc(.5*var(--vh,1vh)))}
 .ablauf{display:inline-flex;align-items:center;gap:8px;padding:min(8px,calc(1*var(--vh,1vh))) 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(255,255,255,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
  font:500 min(13px,calc(1.8*var(--vh,1vh)))/1 Inter,sans-serif;color:#fff;text-decoration:none;transition:border-color .3s,background .3s}
@@ -198,6 +199,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
 .hi-form[hidden]{display:none}
 .hi-form textarea{width:100%;min-height:84px;resize:vertical;padding:11px 13px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05);color:#fff;font:400 16px/1.4 Inter,sans-serif}
 .hi-form textarea:focus{outline:none;border-color:var(--blue)}
+.hi-opt{font:500 13px Inter,sans-serif;color:rgba(255,255,255,.55)}
 .hi-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .hi-skip{border:0;background:none;color:rgba(255,255,255,.65);font:500 14px Inter,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
 .hi-send,.hi-go{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 14px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -230,9 +232,10 @@ footer{border-top-color:rgba(255,255,255,.1)}
           <a class="cta" data-join="rolle" data-role="selbststaendig" href="#">Selbstständig</a>
           <a class="cta" data-join="rolle" data-role="ki_interessiert" href="#">KI-interessiert</a>
         </div>
+        <p class="next">Tippen → in 1 Minute in der WhatsApp-Gruppe. Tag 1 startet sofort.</p>
         <div class="info-row">
           <a class="ablauf" href="details.html#tage" data-cta="ablauf"><i></i>So laufen die 5 Tage ab <span>→</span></a>
-          <p class="fine">Ohne Code · mit Feedback von Maik</p>
+          <p class="fine">Ohne Code · Feedback von Maik · kein Spam · jederzeit austreten</p>
         </div>
       </div>
     </div>
@@ -252,8 +255,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
     <form class="hi-form" id="hi-form" hidden>
       <textarea id="hi-text" maxlength="1000" placeholder="z. B. eine Website für mein Coaching, eine App-Idee …" aria-label="Deine Idee"></textarea>
       <p class="hi-err" id="hi-err"></p>
-      <div class="hi-row"><button class="hi-skip" id="hi-skip" type="button">Überspringen</button><button class="hi-send" id="hi-send" type="submit">Senden</button></div>
-      <a class="hi-go" id="hi-direct" href="#" target="_blank" rel="noopener">Ohne Idee direkt beitreten →</a>
+      <div class="hi-row"><span class="hi-opt">Freiwillig</span><button class="hi-send" id="hi-send" type="submit">Senden</button></div>
     </form>
   </div>
 </div>
@@ -318,20 +320,25 @@ async function openHi(cta, preset) {
   log.append(box); log.scrollTop = log.scrollHeight;
 }
 async function pickRole(key, label, box, shown) {
-  role = key; if (box) box.remove(); if (!shown) mine(label); step = "idee";
+  role = key; if (box) box.remove(); if (!shown) mine(label); step = "beitritt";
   capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
   await say(REPLY[key], 600);
-  await say("Und welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht.", 800);
-  form.hidden = false; el("hi-text").focus({preventScroll: true}); log.scrollTop = log.scrollHeight;
+  await say("Du kannst sofort starten. Tag 1 und alle Aufgaben bekommst du in der WhatsApp-Gruppe der Challenge:", 850);
+  joinButton();
+  await wait(700);
+  if (step === "drin") return;
+  await say("Wenn du magst: Welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht, dann kann ich dich gezielt unterstützen.", 700);
+  form.hidden = false; log.scrollTop = log.scrollHeight;
 }
-async function finish(text) {
-  form.hidden = true; step = "beitritt";
-  await say(text ? "Klingt richtig gut, daran arbeiten wir!" : "Kein Problem, die Idee finden wir am ersten Tag zusammen.", 650);
-  await say("Du kannst sofort starten. Tag 1 und alle Aufgaben bekommst du in der WhatsApp-Gruppe der Challenge. Tritt jetzt bei:", 950);
+// Join button right after the role; the idea question below it is optional
+function joinButton() {
   const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
-  a.addEventListener("click", () => { step = "drin"; join("chat"); });
-  const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · du kannst jederzeit austreten";
-  log.append(a, f); log.scrollTop = log.scrollHeight; a.focus({preventScroll: true});
+  a.addEventListener("click", () => {
+    if (step !== "drin" && !form.hidden && !el("hi-text").value.trim()) capture("five_day_chat_idea", {join_role: role, uebersprungen: true, direkt: true}, {send_instantly: true});
+    step = "drin"; form.hidden = true; join("chat");
+  });
+  const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · kein Spam · du kannst jederzeit austreten";
+  log.append(a, f); log.scrollTop = log.scrollHeight;
 }
 form.addEventListener("submit", async e => {
   e.preventDefault();
@@ -344,20 +351,10 @@ form.addEventListener("submit", async e => {
       body: JSON.stringify({seite: "5-tage", rolle: role, text, utm_content: (attribution.utm_content || "").slice(0, 80) || null, ueber_anzeige: !!fbclid})});
     if (!r.ok) throw 0;
   } catch { err.textContent = "Das hat gerade nicht geklappt. Versuch es noch einmal oder überspring es."; btn.disabled = false; btn.textContent = "Senden"; return; }
-  mine(text);
+  mine(text); form.hidden = true;
   capture("five_day_chat_idea", {join_role: role, uebersprungen: false, laenge: text.length}, {send_instantly: true});
-  finish(text);
-});
-// Join straight from the idea question, without writing anything
-const direct = el("hi-direct"); direct.href = FIVE.gruppe || "#";
-direct.addEventListener("click", () => {
-  capture("five_day_chat_idea", {join_role: role, uebersprungen: true, direkt: true}, {send_instantly: true});
-  step = "drin"; join("chat_direkt");
-  form.hidden = true; say("Super, bis gleich in der Gruppe!", 300);
-});
-el("hi-skip").addEventListener("click", () => {
-  capture("five_day_chat_idea", {join_role: role, uebersprungen: true}, {send_instantly: true});
-  finish("");
+  await say("Klingt richtig gut, daran arbeiten wir!", 650);
+  if (step !== "drin") joinButton();
 });
 function closeHi() {
   if (!hi.classList.contains("open")) return;
