@@ -46,6 +46,24 @@ Weitere Säulen nur nach Maiks OK ergänzen.
 
 Verbrauchte Ideen im Verlauf (§6) markieren; neue Ideen hier anhängen.
 
+
+## Priorität seit 09.12.2026 · Mein KI-Team im Business
+
+Maiks bevorzugte Richtung anhand der zwei geteilten Caroline-Preuss-Karussells. Detailregeln und Beleganforderungen im Creative Director unter „Bevorzugte Content-Richtung“.
+
+Nächste Ideen für die Säulen social, agentic, prozess und weg:
+- **KI-Content-Planer:** gespeicherten Kontext, Posting-Plan und einen echten Entwurf zeigen.
+- **KI-Cutter:** eigenes Rohmaterial, Untertitel, Musikauswahl und fertiges Reel mit Maiks Qualitätsprüfung.
+- **KI-Analyst:** eigenes Werbe-Dashboard, konkrete Frage an die Daten und die anschließende Entscheidung.
+- **Recherche und Trends:** einen tatsächlichen Recherchelauf bis zu einer belegten Themenidee dokumentieren.
+- **Eigene Posts auswerten:** einen echten Beitrag vergleichen und daraus einen neuen Hook oder ein Recycling-Konzept ableiten.
+- **Freigabe und Einplanung:** den bestehenden Statuswechsel eines eigenen Beitrags zeigen.
+- **Mein erster KI-Job:** eine wiederkehrende Aufgabe definieren, Kontext hinterlegen und das Ergebnis prüfen.
+- **KI-Team als Ablauf:** mehrere Rollen anhand ihrer Übergaben erklären. Neue Rollen und Zeitpläne als Entwurf kennzeichnen, bis sie implementiert und geprüft sind.
+
+Die Referenz dient als Inspiration für Struktur und visuelle Belege. Veröffentlichte Kosten, Teamgrößen, Zeiteinsparungen und Automatisierungsangaben müssen aus Maiks eigenen Projekten stammen.
+
+
 ## 3. Rotation
 - Nie dieselbe Säule zwei Tage hintereinander; jede Säule mindestens alle 10 Tage einmal.
 - Gewichtung am Anfang (bis Learnings etwas anderes zeigen): `social`, `tools`, `web` je ca. 20 %, Rest verteilt. `kreativ` und `engineering` sind Themenpools, aus denen der Creative Director bei passender Gelegenheit schöpft – keine feste Quote.

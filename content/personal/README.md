@@ -12,7 +12,6 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 | `draussen-pulli.jpg` | draußen, dunkler Pulli | ruhig, Business, Über mich |
 | `cafe-weinglas.jpg` | Café-Terrasse, Weinglas | locker, Feierabend, Real Talk |
 | `restaurant-lachen.jpg` | Restaurant, lacht (Partyhut) | Humor, „Einblick in mein Leben“ |
-| `selfie-nah.jpg` | Selfie nah, Brille | Humor, Hook, direkte Ansprache |
 | `restaurant-essen.jpg` | Restaurant, Essen | Alltag, „Tag in meinem Leben“ |
 
 ## Nicht übernommen (Absicht)
@@ -25,3 +24,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 - Fotos sind echt, nicht KI-erzeugt. Wird ein Foto bearbeitet (z. B. S/W, Farbe, Ausschnitt), ist das ok. KI-Bearbeitung wird gekennzeichnet.
 - Hintergrundpersonen: vor dem Posten prüfen, ob Gesichter erkennbar sind. Im Zweifel anderes Foto.
 - Nicht in jedem Post ein Porträt. Siehe `content/autopilot/ROUTINE.md`: höchstens ein Porträt-Post pro Tag, bevorzugt mit Bewegung (Ken Burns, Zoom, Schnitt auf Beat) und im Reel-Format.
+
+## Bildfreigaben vom 09.12.2026
+
+Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und aus dem aktiven Fotopool entfernt. Für neue Inhalte gesperrt. Als Titelmotiv bevorzugt Maik das Foto vor der Brücke (Drive „1 (1).JPG“, Datei 17Fgnr7AHVZlUS3qnInTqZKz9VJLBk19_).

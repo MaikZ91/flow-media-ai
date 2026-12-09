@@ -65,6 +65,41 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - Keine Tokens, Passwörter, Mailadressen oder fremden Daten in Bildschirmaufnahmen – vorher prüfen.
 - Automatisches Posten läuft seit 23.11.2026 über den eigenen Zugang (Systemnutzer „Flow“, Network Secret) – Ablauf und Regeln in `content/autopilot/ROUTINE.md`. Nie den Zugang von Tribe oder Dating verwenden.
 
+
+## Bildauswahl · Maik, 09.12.2026
+
+Das abgelehnte Nah-Selfie mit direktem Kamerablick (bisher content/personal/selfie-nah.jpg) ist für neue Inhalte gesperrt und wird aus dem aktiven Fotopool entfernt. Bevorzugtes Titelmotiv ist Maik vor der Brücke, in Google Drive „1 (1).JPG“, Datei 17Fgnr7AHVZlUS3qnInTqZKz9VJLBk19_. Diese Vorgabe gilt auch für Hintergründe und neue Varianten.
+
+## Bevorzugte Content-Richtung · Maik, 09.12.2026
+
+Maik hat zwei Karussells von Caroline Preuss als Referenz geteilt und ausdrücklich beauftragt, diese Richtung zu priorisieren. Die Screenshots zeigen ein persönliches KI-Team für Content und Marketing sowie eine nachvollziehbare Abfolge von Recherche, Analyse, Ideen, Schnitt und Einplanung.
+
+**Redaktioneller Schwerpunkt:** Zeigen, wie Maik konkrete Aufgaben in seinem eigenen Business mit KI erledigt. Jede Rolle erhält einen klaren Job, eine Eingabe, ein sichtbares Ergebnis und einen menschlichen Prüf- oder Freigabeschritt. Beispiele aus Maiks vorhandenen Projekten sind Posting-Plan, Video-Cutter und eigenes Werbe-Dashboard.
+
+**Aufbau für Karussells und Reels:**
+1. Persönlicher Hook mit einem greifbaren Nutzen oder einer konkreten Aufgabe.
+2. Ausgangssituation aus Maiks Alltag, mit eigenen Fotos oder Aufnahmen.
+3. Pro Folie oder Szene ein KI-Job mit einem echten Beleg, beispielsweise Rohmaterial und fertiges Reel, Projektdateien oder Dashboard.
+4. Eine zusammenhängende Geschichte zeigen, etwa Recherche → Auswertung → Themenideen → Freigabe → Produktion → Einplanung. Termine und automatische Ausführung anhand des tatsächlichen Systems belegen.
+5. Maiks Rolle sichtbar machen, mit Kontext, Auswahl, Qualitätsprüfung, Motivation und Entscheidung.
+6. Den Abschluss zur aktuellen kostenlosen 5-Tage Focus-Challenge führen. Den aktuellen Funnel vor jeder Produktion prüfen.
+
+**Darstellung:** Große gut lesbare Hooks, eigenes Foto als Hauptmotiv, kurze Absätze, hervorgehobene Schlüsselwörter und konkrete Screenshots. Telefon-Mockups und Ablaufkarten können die Arbeitsschritte verdeutlichen. Fließtext und Bilder erhalten ausreichend Abstand. Für Maik im Flow-Look gestalten.
+
+**Belege und Status:** Jede veröffentlichte Aussage über Kosten, Zeitersparnis, Mitarbeiter, Stückzahlen, Uhrzeiten oder Automatisierung benötigt einen Beleg aus Maiks eigenem System. Die Angaben aus den Referenzposts gehören zur Referenzautorin. Neue Workflow-Ideen zunächst als geplanten Ablauf oder Experiment kennzeichnen. Kommentare und Nachrichten benötigen weiterhin die im Auftrag geltende Autorisierung.
+
+**Priorisierte Serienideen:**
+- Drei Aufgaben, bei denen mir mein KI-Team im Marketing hilft.
+- So entsteht aus meinem Posting-Plan ein Content-Entwurf.
+- Vom Rohmaterial zum Reel, mit meinem Feedback zum Schnitt.
+- Welche Zahlen ich mir in meinem Werbe-Dashboard anschaue.
+- Mein KI-Team braucht Kontext, so gebe ich ihn mit.
+- Von der Recherche bis zum fertigen Beitrag, die Arbeitsschritte meines Systems.
+- Einen guten Post mit neuem Hook weiterentwickeln, anhand eines eigenen Beispiels.
+- Was ich selbst entscheide, bevor ein Beitrag veröffentlicht wird.
+- So würde ich meinen ersten KI-Job für ein kleines Business einrichten.
+
+
 # Teil B – Themen & Formate
 
 ## Themen = echte eigene Projekte
