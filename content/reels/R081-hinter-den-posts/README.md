@@ -11,6 +11,8 @@ Hook-Varianten, redaktionell 0–2 je Kriterium Emotion / Spannung / Problem / Z
 - „Wie entsteht aus einer Idee ein Post?“ 1/2/1/2 = 6.
 - „Dein Content braucht einen klaren nächsten Schritt.“ 1/1/2/2 = 6, Schwerpunkt eher Anleitung.
 
-Musik aus vorhandenem freigegebenem Repo-Katalog: Deep Urban, Mixkit Stock Music Free License. Ausschnitt ab 16 s, kurze Ausblendung, 48 kHz / AAC 192k. Lizenzquelle https://mixkit.co/license/#musicFree, Katalog content/musik/README.md. Kein neuer Track importiert. Keine Aussage über die Performance dieses Entwurfs.
+Musikrevision 09.12.2026 nach Maiks Feedback: neuer Track „House Vibez“ von Lily J, https://assets.mixkit.co/music/745/745.mp3. Quelle https://mixkit.co/free-stock-music/house/ bestätigt Mixkit Stock Music Free License, https://mixkit.co/license/#musicFree. Recherche am 09.12.2026. Alternativen Friday Routine und Minimal Techno 02 ebenfalls neu recherchiert. Ausschnitt ab 32,007 s, leichtes Tempoanpassen für den 4-Sekunden-Schnitt. Neu im Katalog. Alte Fassung nutzte Deep Urban.
+
+Stabilisierung 09.12.2026: Zoompan und die Positions-/Skalierungsanimation der Headlines entfernt. Website-Fenster und Texte stehen fest. Vier Szenen jeweils an zwei Zeitpunkten verglichen, mittlere Pixelabweichung unter 0,001 (Kompression).
 
 Testvariable: echter Einblick in aktuelle Projekte mit Text statt Voice-over. Keine Preise, keine Kunden- oder Arbeitgeberdaten.

@@ -51,3 +51,5 @@ Energieverläufe (eine Stelle = 1 s, `@` = am lautesten):
 | `cat-walk.mp3` | „Cat Walk“ (Arulo), Mixkit – Stock Music Free License (256 kbps) | House, locker, gut unter Sprache; ~129 BPM, laut ab ~28 s; R025 |
 | `deep-urban.mp3` | „Deep Urban“, Mixkit – Stock Music Free License (Lizenz laut mixkit.co #musicFree) | Deep House, modern, ruhig-treibend, sehr gut unter Sprache; ~124 BPM, voll ab ~16 s; R034 |
 | `hip-hop-02.mp3` | „Hip Hop 02“, Mixkit – Stock Music Free License (#musicFree) | Hip-Hop, kräftig ab Sekunde 0, Launch/Promo; ~97 BPM (Beat 0,62 s); R035 |
+
+| `house-vibez.mp3` | „House Vibez“, Lily J · [Mixkit](https://mixkit.co/free-stock-music/house/) · [Stock Music Free License](https://mixkit.co/license/#musicFree), geprüft 09.12.2026 · https://assets.mixkit.co/music/745/745.mp3 | R081 Revision · Ausschnitt ab 32,007 s, ruhiger House-Groove |
