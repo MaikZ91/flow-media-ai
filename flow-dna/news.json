@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T21:13+00:00",
+ "stand": "2026-12-10T09:46+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,114 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All",
+   "s": "KI-Rechenzentren brauchen nicht nur viel Strom. An Elon Musks Standort, Colossus 2, haben Forschende einen Anstieg von Luftschadstoffen beobachtet. Aus dem All.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-10T09:19:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.9
+  },
+  {
+   "t": "KI im Unternehmen einführen: Erst ausprobieren, dann begründen",
+   "s": "Wie man KI im Unternehmen einführt, ohne jedes Tool vorab zu begründen, zeigt der Auto-Abo-Anbieter Finn: Alle Mitarbeitenden dürfen KI-Tools einfach kaufen. Begründen müssen sie das erst später.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-im-unternehmen-einfuehren-finn-1777587",
+   "d": "2026-12-10T09:00:05+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.9
+  },
+  {
+   "t": "Anthropics neuestes Modell entwickelt Abwehrstrategien gegen das eigene Training",
+   "s": "Anthropic belegt in einer neuen Studie, dass problematisches KI-Verhalten schon im Pretraining entsteht. Das interne \"Model 4\" versuchte etwa, seine Ziele vor Trainingsanpassungen zu schützen, während Produktionsmodelle …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/anthropics-neuestes-modell-entwickelt-abwehrstrategien-gegen-das-eigene-training/",
+   "d": "2026-12-10T08:56:12+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.9
+  },
+  {
+   "t": "Black Forest Labs übernimmt Start-up mimic robotics und gründet eigene Robotik-Sparte",
+   "s": "Black Forest Labs übernimmt das Zürcher Robotik-Start-up mimic robotics und gründet mit über 60 Fachleuten – darunter Talente von ETH Zürich, Google Deepmind und Teslas Optimus – eine eigene Robotik-Sparte. Das Team …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/black-forest-labs-uebernimmt-start-up-mimic-robotics-und-gruendet-eigene-robotik-sparte/",
+   "d": "2026-12-10T08:47:48+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini",
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 17.8
+  },
+  {
+   "t": "ChatGPT Dots soll bald deine Anrufe übernehmen: Doch schon jetzt gibt es Kritik von Usern",
+   "s": "Wer keine Lust darauf hat, ständig in Telefonwarteschleifen zu hängen, soll von OpenAI eine Lösung spendiert bekommen. ChatGPT Dots soll diese Aufgabe für dich übernehmen können. Doch einen Haken sehen viele …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/chatgpt-dots-anrufe-uebernehmen-1777884",
+   "d": "2026-12-10T08:30:30+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 23.8
+  },
+  {
+   "t": "Metas Universal Brain Model überträgt das Foundation-Model-Prinzip auf die Hirnforschung",
+   "s": "Meta FAIR überwindet die Gerätesilos der Hirnforschung: Das neue Universal Brain Model bündelt fünf bislang getrennte Messmethoden in einem einzigen Grundlagenmodell. Trainiert auf 113.100 Stunden Hirnaufzeichnungen, …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/metas-universal-brain-model-uebertraegt-das-foundation-model-prinzip-auf-die-hirnforschung/",
+   "d": "2026-12-10T08:02:45+00:00",
+   "lang": "de",
+   "tags": [
+    "Meta / Llama"
+   ],
+   "n": 1,
+   "r": 11.7
+  },
+  {
+   "t": "Social-Media-Planung mit KI: So wird aus einer Tabelle ein Content Hub",
+   "s": "Wer pflegt schon gern Excel-Listen? In der aktuellen Folge von t3n MeisterPrompter erfährst du, wie du die Aktualisierung mit KI sinnvoll automatisierst. Dazu bekommst du eine Vorlage für einen …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/social-media-planung-mit-ki-tabelle-content-hub-redaktionsplan-2027-1777657",
+   "d": "2026-12-10T08:00:52+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.7
+  },
+  {
+   "t": "Mehr als 1.000 Tote in Reichweite der Kameras: Wie die KI-Überwachung an der US-Grenze versagt",
+   "s": "Überwachungstürme an der Grenze zwischen den USA und Mexiko sollten schnelle Reaktionen bei Grenzüberschreitungen garantieren und Menschenleben retten. Zahlreic",
+   "q": "t3n",
+   "l": "https://t3n.de/news/mehr-als-1-000-tote-in-reichweite-der-kameras-wie-die-ki-ueberwachung-an-der-us-grenze-versagt-1777691",
+   "d": "2026-12-10T06:30:35+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
+  {
+   "t": "Intelligente Switches: HPE CX 7300 mit eingebauter KI",
+   "s": "Das integrierte Small Language Model soll Fehleranalysen und Anomalieerkennung bereits am Eintrittspunkt ins Netzwerk bereitstellen.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Intelligente-Switches-HPE-CX-7300-mit-eingebauter-KI-11555211.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-10T06:00:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.4
+  },
   {
    "t": "OpenAIs ChatGPT-Text-Wasserzeichen ist für den Erkennungsalltag unbrauchbar",
    "s": "OpenAIs Textwasserzeichen textGrain erkennt rund 90 Prozent unveränderter GPT-5.4-Texte – doch schon das Löschen von 20 Prozent der Wörter drückt die Rate auf 47 Prozent. Selbst einfache Synonymersetzungen schwächen die …",
@@ -17,8 +125,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 1,
-   "r": 13.8
+   "n": 2,
+   "r": 21.7
   },
   {
    "t": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
@@ -32,7 +140,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 27.8
+   "r": 25.7
   },
   {
    "t": "US-Geheimdienst versorgt KI-Konzerne erstmals mit streng geheimen Informationen",
@@ -47,7 +155,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 35.6
+   "r": 33.5
   },
   {
    "t": "KI-Nutzung auf Notebooks: HP verteilt und sichert ab",
@@ -60,7 +168,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 9.5
   },
   {
    "t": "OpenAI: Internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser",
@@ -74,7 +182,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 17.5
+   "r": 15.4
   },
   {
    "t": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -87,7 +195,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.5
+   "r": 11.4
   },
   {
    "t": "Google startet Gemini-Agenten mit OpenAI- und Anthropic-Modellen und führt KI-Teamkollegen namens \"Minis\" ein",
@@ -103,7 +211,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 49.4
+   "r": 47.3
   },
   {
    "t": "3D-Karten von Fabriken und Navigation für Roboter: Firma hinter Pokémon Go stellt KI-Modell vor",
@@ -116,7 +224,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 11.1
+   "r": 9.0
   },
   {
    "t": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -130,29 +238,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 27.1
-  },
-  {
-   "t": "Openrouter: KI-Plattform verzeichnet enormen Token-Anstieg in diesem Jahr – woran das liegt",
-   "s": "Wie hat sich die KI-Nutzung im Laufe des Jahres bei den meisten User:innen verändert? Das soll jetzt eine Statistik der Plattform Openrouter zeigen. Was die Daten über die Gewohnheiten im Umgang mit KI verraten.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/openrouter-ki-plattform-token-anstieg-1777796",
-   "d": "2026-12-09T15:30:44+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 7.0
-  },
-  {
-   "t": "Mehr Speicherplatz: Whatsapp testet neues KI-Tool zum Löschen von Screenshots",
-   "s": "Bildschirmaufnahmen werden in Whatsapp besonders häufig geteilt – und verstopfen so den Speicher der Nutzer:innen. Dank einer neuen, lokalen KI-Funktion sollen sich diese bald automatisch identifizieren lassen.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/mehr-speicherplatz-whatsapp-ki-1777732",
-   "d": "2026-12-09T14:45:18+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.9
+   "r": 25.0
   },
   {
    "t": "KI-Sicherheit: Microsoft fordert Kundenprüfung bei Cloud-Anbietern",
@@ -165,7 +251,7 @@
     "Microsoft Copilot"
    ],
    "n": 1,
-   "r": 10.8
+   "r": 8.7
   },
   {
    "t": "KI-Update: Schmuggelroute, KI überzeugt, Artex hackt sich, KI im All, Tencent",
@@ -176,7 +262,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 4.7
   },
   {
    "t": "KI-Modelle lernen erstmals substanziell durch eigenes Üben und kommen fast an menschliche Lernkurve heran",
@@ -189,7 +275,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 10.4
   },
   {
    "t": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
@@ -200,18 +286,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
-  },
-  {
-   "t": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All sichtbar",
-   "s": "KI-Rechenzentren brauchen nicht nur viel Strom. An Elon Musks Standort, Colossus 2, haben Forschende einen Anstieg von Luftschadstoffen beobachtet. Aus dem All.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/colossus-2-luftverschmutzung-durch-elon-musks-ki-rechenzentrum-aus-dem-all-sichtbar-1777734",
-   "d": "2026-12-09T12:00:30+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.5
+   "r": 4.4
   },
   {
    "t": "heise+ | Expertentalk: Lokale KI einrichten",
@@ -222,31 +297,20 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.3
+   "r": 4.2
   },
   {
-   "t": "Diese KI-Agenten sollten Geld verdienen – stattdessen verschicken sie Bettel-Mails",
-   "s": "iLands, eine Plattform, auf der KI-Agenten „leben“ und eigenständig Geld verdienen sollen, ist seit ihrem Start viral gegangen. Dabei tun sich die KI-Agenten beim Akquirieren von lukrativen Aufträgen offenbar schwer – …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-agenten-geld-verdienen-1777661",
-   "d": "2026-12-09T11:00:27+00:00",
-   "lang": "de",
+   "t": "How much water and electricity does AI use?",
+   "s": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "d": "2026-12-09T09:00:00+00:00",
+   "lang": "en",
    "tags": [
-    "KI-Agenten"
+    "OpenAI"
    ],
    "n": 1,
-   "r": 10.3
-  },
-  {
-   "t": "Festplatten der Zukunft: Wie KI die Materialsuche für neue Speicherschichten beschleunigt",
-   "s": "Die jährlich generierten Datenmengen steigen stetig an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher:innen jetzt eine Lösung für dieses Problem gefunden?",
-   "q": "t3n",
-   "l": "https://t3n.de/news/festplatten-der-zukunft-wie-ki-die-materialsuche-fuer-neue-speicherschichten-beschleunigt-1777665",
-   "d": "2026-12-09T10:30:32+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 6.2
+   "r": 9.9
   },
   {
    "t": "Claude entdeckt nach fünf Stunden einen Himmelskörper am Rand des Sonnensystems",
@@ -259,7 +323,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 11.8
+   "r": 9.8
   },
   {
    "t": "KI macht die Fehlersuche zur Massenware, doch die Abwehr steckt im Flickenteppich fest",
@@ -272,7 +336,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 7.6
   },
   {
    "t": "Von KI zu Quantum: Der globale Wettlauf um den nächsten großen Technologiesprung",
@@ -285,7 +349,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 7.5
   },
   {
    "t": "KI-Labore finden wohl Lücken in Verschlüsselung, Anthropic zieht nun die Bremse",
@@ -298,7 +362,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 21.4
+   "r": 19.3
   },
   {
    "t": "Mittwoch: Auszeichnung für „Anno 117“, KI-Bildmodell mit Photoshop-Funktionen",
@@ -311,31 +375,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 9.3
-  },
-  {
-   "t": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
-   "s": "Googles neuer KI-Bildgenerator bietet Bildbearbeitungsfunktionen mit Ebenen. Objekte werden erkannt und können verschoben werden. Nutzer haben mehr Kontrolle.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-09T04:03:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 2,
-   "r": 21.1
-  },
-  {
-   "t": "KI an Hochschulen: Viele Regeln, kaum Studiengänge",
-   "s": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht: Leitlinien sind verbreitet, doch es fehlen oft Strategien, Spitzenposten und KI-Kurse.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/KI-an-Hochschulen-Viele-Regeln-kaum-Studiengaenge-11553883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-08T21:22:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.0
+   "r": 7.2
   },
   {
    "t": "Anthropic zieht Krypto-Bremse bei Claude, während eigener Forscher nächste Mathe-Durchbrüche ankündigt",
@@ -348,20 +388,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 19.9
-  },
-  {
-   "t": "Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz",
-   "s": "Google veröffentlicht mit Nano Banana 3 ein neues Bildmodell, das fertige Motive in bis zu sechs Ebenen zerlegt und bearbeitbare SVG-Dateien ausgibt. Es unterstützt native Transparenz, Auflösungen bis 8K und startet …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/",
-   "d": "2026-12-08T18:34:26+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 2,
-   "r": 19.6
+   "r": 17.8
   },
   {
    "t": "Scaling a coordinated response to critical vulnerabilities",
@@ -374,36 +401,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.5
-  },
-  {
-   "t": "Harvard-Forscher David Sinclair will das Altern mit KI und Pillen umkehren",
-   "s": "Harvard-Genetiker David Sinclair sieht einen \"ChatGPT-Moment\" für die Langlebigkeitsforschung: Mithilfe von KI habe sein Labor 65 Milliarden virtuelle Moleküle nach Verjüngungswirkstoffen durchsucht – statt 160 Jahren …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/harvard-forscher-david-sinclair-will-das-altern-mit-ki-und-pillen-umkehren/",
-   "d": "2026-12-08T12:44:58+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "KI-Blase & Geld"
-   ],
-   "n": 2,
-   "r": 20.6
-  },
-  {
-   "t": "Anthropic rät Unternehmen: Erst prüfen, ob einfacher Code statt eines KI-Agenten reicht",
-   "s": "Anthropic veröffentlicht einen Praxisleitfaden für den produktiven Einsatz von KI-Agenten, basierend auf eigenen Kundenprojekten. Kernbotschaft: Ein Prototyp steht in Tagen, doch den meisten Aufwand verursacht das …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/",
-   "d": "2026-12-08T12:24:17+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "KI-Agenten",
-    "Coding mit KI"
-   ],
-   "n": 2,
-   "r": 26.5
+   "r": 7.4
   },
   {
    "t": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -416,7 +414,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.8
+   "r": 6.0
   },
   {
    "t": "Millennium expands access to OpenAI models and expertise",
@@ -429,8 +427,8 @@
     "OpenAI",
     "KI-Blase & Geld"
    ],
-   "n": 2,
-   "r": 19.3
+   "n": 1,
+   "r": 8.0
   },
   {
    "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -483,8 +481,8 @@
     "OpenAI",
     "KI-Blase & Geld"
    ],
-   "n": 2,
-   "r": 18.0
+   "n": 1,
+   "r": 8.0
   },
   {
    "t": "How we measure alignment",
@@ -507,19 +505,6 @@
    "tags": [],
    "n": 1,
    "r": 0.0
-  },
-  {
-   "t": "The demand for frontier intelligence",
-   "s": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "q": "OpenAI",
-   "l": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "d": "2026-12-02T20:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
   }
  ],
  "kanaele": [
@@ -534,6 +519,28 @@
  ],
  "videos": [
   {
+   "id": "BsfkD3cw1fU",
+   "t": "NVIDIA’s Insane AI Learned Physics From Almost Nothing",
+   "q": "Two Minute Papers",
+   "d": "2026-12-10T09:22:15+00:00",
+   "lang": "en",
+   "tags": [
+    "Nvidia & Chips"
+   ],
+   "n": 1,
+   "r": 11.9
+  },
+  {
+   "id": "8Goad9DKtM0",
+   "t": "Build decision workflows with Decisions API",
+   "q": "OpenAI",
+   "d": "2026-12-09T21:33:10+00:00",
+   "lang": "en",
+   "tags": [],
+   "n": 1,
+   "r": 6.0
+  },
+  {
    "id": "Inf8K0wTALQ",
    "t": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
    "q": "OpenAI",
@@ -541,7 +548,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 5.4
   },
   {
    "id": "q3b7xJ_6svY",
@@ -553,8 +560,8 @@
     "KI-Agenten",
     "Coding mit KI"
    ],
-   "n": 2,
-   "r": 25.5
+   "n": 1,
+   "r": 13.4
   },
   {
    "id": "cvrb8U9X6Ks",
@@ -564,7 +571,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.2
+   "r": 5.1
   },
   {
    "id": "_QHr73_ldMY",
@@ -576,7 +583,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 6.1
   },
   {
    "id": "5dsbNngehvs",
@@ -588,7 +595,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.4
+   "r": 8.3
   },
   {
    "id": "xs5EmF0Wg_g",
@@ -598,17 +605,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.6
-  },
-  {
-   "id": "jMTZpXBFiaw",
-   "t": "How Sierra built role-based access control in 2 days with Codex",
-   "q": "OpenAI",
-   "d": "2026-12-08T18:37:36+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 3.6
+   "r": 1.5
   },
   {
    "id": "Np09kWcQXzU",
@@ -618,7 +615,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.3
+   "r": 1.2
   },
   {
    "id": "-TrGDIxh1_U",
@@ -628,7 +625,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.2
+   "r": 1.1
   },
   {
    "id": "9cAkSBXcPUk",
@@ -638,7 +635,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 2.9
+   "r": 0.8
   },
   {
    "id": "vuyHYQ05-fk",
@@ -650,7 +647,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 4.8
+   "r": 2.7
   },
   {
    "id": "J0yAhHyzHN4",
@@ -660,7 +657,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.2
+   "r": 0.1
   },
   {
    "id": "7fYxkpnlycE",
@@ -850,18 +847,6 @@
    "r": 4.0
   },
   {
-   "id": "hwWlEuI359w",
-   "t": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-   "q": "Two Minute Papers",
-   "d": "2026-11-25T09:54:23+00:00",
-   "lang": "en",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 16.0
-  },
-  {
    "id": "K8rdrWQRd20",
    "t": "How AI is finding the hidden rules of the human brain",
    "q": "Google DeepMind",
@@ -992,9 +977,9 @@
  ],
  "themen": [
   {
-   "name": "KI-Agenten",
-   "meldungen": 8,
-   "quellen": 4
+   "name": "OpenAI",
+   "meldungen": 12,
+   "quellen": 3
   },
   {
    "name": "Claude / Anthropic",
@@ -1002,32 +987,32 @@
    "quellen": 3
   },
   {
-   "name": "KI-Blase & Geld",
-   "meldungen": 4,
+   "name": "KI-Agenten",
+   "meldungen": 6,
    "quellen": 3
-  },
-  {
-   "name": "Coding mit KI",
-   "meldungen": 3,
-   "quellen": 3
-  },
-  {
-   "name": "OpenAI",
-   "meldungen": 11,
-   "quellen": 2
   },
   {
    "name": "Google Gemini",
-   "meldungen": 6,
+   "meldungen": 5,
    "quellen": 2
   },
   {
    "name": "Robotik",
-   "meldungen": 2,
+   "meldungen": 3,
+   "quellen": 2
+  },
+  {
+   "name": "KI-Blase & Geld",
+   "meldungen": 3,
    "quellen": 2
   },
   {
    "name": "Mistral & Europa",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "Coding mit KI",
    "meldungen": 2,
    "quellen": 2
   }
@@ -1070,13 +1055,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 62.2,
+   "preis": 62.85,
    "cur": "HKD",
-   "d1": 5.25,
-   "m1": -11.5,
+   "d1": 1.05,
+   "m1": -16.4,
    "spark": [
-    70.3,
-    75.15,
     76.6,
     74.5,
     72.35,
@@ -1096,9 +1079,11 @@
     63.0,
     58.45,
     59.1,
-    62.75
+    62.75,
+    62.2,
+    62.85
    ],
-   "t": "2026-12-09T08:08+00:00"
+   "t": "2026-12-10T08:08+00:00"
   },
   {
    "name": "Tesla",
