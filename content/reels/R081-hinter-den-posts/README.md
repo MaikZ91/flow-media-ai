@@ -1,6 +1,6 @@
 # R081 · Tag 13/31 · Hinter den Posts
 
-Entwurf erstellt am 09.12.2026 nach dem ersten offenen Tag in content/autopilot/challenge31.md. Noch nicht auf Instagram veröffentlicht. Der Posting-Plan bleibt offen, bis die Veröffentlichung bestätigt ist.
+Entwurf erstellt am 09.12.2026 nach dem ersten offenen Tag in content/autopilot/challenge31.md. Veröffentlicht am 10.12.2026: https://www.instagram.com/reel/DgxWzGyRIQz/ (nur Reels-Tab), dazu als Story.
 
 16 Sekunden, 1080 × 1920, H.264 / AAC, 48 kHz. Reel auch als Story verwendbar. Die abschließende A/B-Frage erfüllt die Story-Frage aus dem Plan.
 
