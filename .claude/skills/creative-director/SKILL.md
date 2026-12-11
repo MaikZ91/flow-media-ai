@@ -117,6 +117,29 @@ Maik hat zwei Karussells von Caroline Preuss als Referenz geteilt und ausdrückl
 - **Karussell:** für Schritt-für-Schritt-Anleitungen (Saves); erste Folie = Ergebnis, letzte = Frage.
 - **3D-Animation (Maik, 25.10.2026 – „der Ton ist gut, das Reel auch“):** realistische 3D-/CAD-Animation (three.js mit PBR-Licht und Schatten, gerendert per Playwright/SwiftShader) + Text-Story in nummerierten Schritten (01 … 05) + freie Musik in voller Qualität im Takt. Für alles ohne echtes Filmmaterial: Maker-Builds, Automatisierungen als „Maschine“, Tools, die sich zusammenbauen. Bauteile in Flow-Blau als einziger Akzent, sonst dunkel/neutral; kein Markenlogo an Geräten; Maik als Kreis unten links. Ehrlich kennzeichnen („Die Animation zeigt das Prinzip“), nie als echte Aufnahme ausgeben. Vorlage: R015 (`robot.html`, `render.js`). Arbeitsthemen nur als allgemeine Maker-Version, ohne Firma, Produkt oder Ablauf aus dem Job.
 
+## Ideen aus der Meta Ad Library (Maik, 11.12.2026)
+Quelle: aktive Anzeigen in DE zu KI-Coaching, KI-Mentoring, ChatGPT für Selbstständige und KI-Workshops (Details und Beispiele: `content/strategie/ad-library-ideen.md`). Zu „KI-Begleitung, Idee umsetzen“ lief keine einzige Anzeige – die Nische ist frei. Die Ad Library zeigt nur Seite, Überschrift und Startdatum, keine Texte oder Zahlen; „funktioniert“ heißt hier: viele Varianten oder lange Laufzeit. Neu prüfen mit `mcp__Meta__ads_library_search` (z. B. monatlich).
+
+**Muster der anderen (übernehmen, wo es zu Maik passt):**
+- **Ein Angebot, viele Problem-Überschriften** (Marc Torke: „Keine Zeit? Ein Tag.“ · „Das Büro nervt? Gib's ab.“ · „KI – und jetzt? Fang hier an.“; Alessandro Minneci: dieselbe Leistung aus 6 Blickwinkeln – Kosten, Zeit, Menge, Agentur ersetzen).
+- **Formel „X rein. Y raus.“** (Albert Schulz: „Drei Antworten rein. Eine Woche raus.“) – sofort klar, was man bekommt.
+- **Erst etwas Kostenloses, dann das Angebot** („Erst eure KI, dann vielleicht wir“) bzw. Anzeige direkt ins kostenlose Erstgespräch.
+- **Challenge als Einstieg** (7-Tage-Challenges) – bestätigt unseren Funnel.
+- **Geschichte einer Person** („Sebastians erstes Jahr“) – bei uns nur Maiks eigene Geschichte.
+- **Großes Misstrauen gegen Coachings** (Anzeigen für Vertragsprüfung und Rückerstattung) → Vertrauen zeigen, nichts versprechen.
+- Nicht übernehmen: Ersparnis-Versprechen („Kosten um 90 % senken“) und Warn-Hooks („⚠️ Achtung Selbstständige“), solange keine echten Zahlen dahinterstehen bzw. es nach Angst-Marketing klingt.
+
+**Ideen-Pool für Flow (je nur mit echtem Material umsetzen, Verlauf in `content-themen` notieren):**
+1. **„Deine Idee rein. Dein Prototyp raus.“** – Reel: Maik tippt eine Idee in Claude Code, Zeitraffer, am Ende läuft die Seite. Nur echte Aufnahme.
+2. **Ein Angebot, vier Blickwinkel** – Anzeigentest für die 1:1-Begleitung: Tool-Dschungel · keine Zeit im Alltag · Idee liegt seit Monaten · Agentur zu teuer/zu weit weg. Gleiche Seite, je eigene Überschrift und Hook; Budget nur mit Maiks Freigabe.
+3. **„Keine Zeit? Eine Stunde pro Woche.“** – was in 60 Minuten 1:1 entsteht, an Maiks eigenem Projekt (Kundensitzung nur mit Einverständnis).
+4. **„Erst die Challenge, dann vielleicht ich.“** – 5-Tage-Challenge oder ein Free-Skill als erster Schritt, Erstgespräch als zweiter.
+5. **Erstgespräch-Anzeige mit Maiks Ausblick-Video** (`marketing/5-tage/media/ausblick.mp4`) → Calendly `1-kennenlernen`.
+6. **Vertrauen statt Versprechen** – „Kein Jahresvertrag, kein Videoportal. Du arbeitest direkt mit mir.“ (6 oder 12 Wochen; Preise nur auf der Seite).
+7. **„Mein erstes Jahr mit Flow Media AI“** – Serie mit echten Zahlen (erster Kanal 59 Follower, 0 Anfragen …), statt erfundener Kundengeschichte.
+8. **„KI – und jetzt?“-Karussell** – drei erste Schritte für Selbstständige, Ende: Challenge oder Erstgespräch.
+9. **Karussell-Serie zur 1:1-Begleitung** im Stil von P030 (Paper-Look, Problem → Dschungel → „Kein Tutorial mehr“ → FLOW-Methode → Erstgespräch), je Folge ein anderes Problem aus der Liste in Idee 2.
+
 ## Nebencharakter „Bertrand“ (Maik, 30.10.2026)
 - **Wer:** Bertrand ist ein Schimpanse mit Sonnenbrille und schwarzem Hoodie, KI-generiert (Storyboard in ChatGPT, Video in Seedance 2.5 bzw. Kling/CapCut). Er **verkörpert die KI**: Alle denken „Affen sind doof“, aber Bertrand ist schlauer als gedacht und erledigt für Maik die KI-Arbeit – mit Pointe (z. B. die „fertige App“ ist eine Bananen-Einkaufsliste).
 - **Botschaft:** „KI ist so einfach, dass sogar ein Affe sie bedienen kann“ → Switch: Der Affe ist die KI, und die ist schlauer, als man denkt. Claim aus dem Material: „KI für alle. Auch ohne Affen.“
