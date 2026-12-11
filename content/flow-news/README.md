@@ -29,6 +29,14 @@ Unterordner: `01_Agenten` · `02_Referenzen` · `03_Episoden` (Skript + QA je Fo
 | FN001 | Wohnzimmer, Sofa + Holztischchen |
 | FN002 | Wohnzimmer (Fehler: FN001 als Video-Referenz) |
 
+## Lacher wie in der Sitcom (Maik, 11.12.2026)
+„Integrieren wir da auch so Lacher rein? Wie bei der Sitcom.“ Ersetzt im HUMOR_GUIDE „keine Lachspur als Default“.
+- **Publikumslacher nach jeder Pointe**, 2–3 pro Folge: kurz (1–2 s) nach kleinen Pointen, beim Schlussgag länger mit Applaus (3–4 s, darf über das Ende laufen).
+- **Nie über Dialog:** Lacher erst, wenn der Satz zu Ende ist; die Figuren warten (im Skript nach jeder Pointe 1 s Pause einplanen, im MAGI-Prompt „pauses for audience laughter“). Läuft ein Lacher in den nächsten Satz, Lautstärke darunter absenken (sidechain/ducking).
+- **Quelle:** Higgsfield `search_sound_effects` (Epidemic Sound), z. B. „Crowds, Laughter, Audience, Large, Studio“ oder „Crowds, Laughter, Applause, Large Audience, Short“. Lizenz gilt **je Video**: für jede Folge neu mit `download_sound_effect` holen, nie eine alte Datei wiederverwenden, nicht ins Repo legen.
+- Mischung mit ffmpeg: Lacher ca. −12 dB unter der Sprache, 0,2 s Fade-in, 0,5 s Fade-out.
+- Lacher nur dort, wo wirklich eine Pointe ist – nicht nach der News-Erklärung.
+
 ## Was die Zahlen sagen (Reels-Insights, 11.12.2026)
 | Reel | Aufrufe | Weggewischt | Ø geschaut |
 |---|---|---|---|
