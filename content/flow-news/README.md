@@ -13,9 +13,26 @@ Unterordner: `01_Agenten` · `02_Referenzen` · `03_Episoden` (Skript + QA je Fo
 
 ## Ablauf jeden Mittwoch
 - Geplante Aufgabe **„FLOW NEWS Mittwoch“**, mittwochs 08:41 Uhr (Berlin): recherchiert die wichtigste belegte KI-News der Woche, schreibt das Skript, rendert, prüft, legt das Paket ab und fragt Maik, ob gepostet wird.
-- Video: Higgsfield `magi_2`, 9:16, 15–20 s, Ton an, FN001-Job `42321f78-996d-43ab-9ec1-2863e0910eb9` als Video-Referenz für gleiche Figuren. Kosten 2,5 Credits/s, also **~45–50 Credits pro Folge** – Guthaben muss jede Woche reichen.
+- Video: Higgsfield `magi_2`, 9:16, 12–15 s (siehe Zahlen unten), Ton an, FN001-Job `42321f78-996d-43ab-9ec1-2863e0910eb9` als Video-Referenz für gleiche Figuren. Kosten 2,5 Credits/s, also **~30–40 Credits pro Folge** – Guthaben muss jede Woche reichen.
 - **Nie automatisch posten.** Gepostet wird erst nach Maiks Okay.
 - Caption immer mit „KI-generierte Sitcom. Quelle: <Quelle>, <Datum>.“ und `#FlowNews #KINews #FlowMediaAI`.
+
+## Was die Zahlen sagen (Reels-Insights, 11.12.2026)
+| Reel | Aufrufe | Weggewischt | Ø geschaut |
+|---|---|---|---|
+| FN001 Nano Banana 3 (20 s) | 137 | **45,7 %** | 7,0 s (35 %) |
+| Bertrand Nikolausfolge (06.12.) | 125 | 89,6 % | 2,2 s |
+| MAGI-2-Reel (28.11.) | 144 | 93,1 % | 3,0 s |
+| Seedance-2.5-News (15.11.) | 233 | 53,4 % | 4,8 s |
+| Wüste (19.11., Bestwert Reichweite) | 967 | 44,8 % | 5,5 s |
+| Dezember-Durchschnitt ohne FN001 | ~15 | ~80 % | ~7 s |
+
+Folgerungen (gelten ab FN002):
+1. **Konkreter News-Name als Titel ab Frame 0** („NANO BANANA 3“) + Maiks Gesicht im ersten Bild. Das unterscheidet FN001 (45,7 % weggewischt) von der Nikolausfolge ohne News-Aufhänger (89,6 %). News-Reels haben generell die niedrigste Wischquote (FN001, Seedance).
+2. **Kürzer: 12–15 s.** Im Schnitt wird nur 7 s geschaut; die Pointe muss spätestens bei Sekunde 10 kommen, nicht am Ende von 20 s.
+3. **Untertitel immer** (85 % schauen ohne Ton), unten mittig, dazu oben klein „FLOW NEWS / 00X“.
+4. **Kein Fremd-Wasserzeichen:** FN001 trägt oben links „CapCut Ai“ – künftig ohne (selbst schneiden mit ffmpeg).
+5. Gesendet/gespeichert wurde FN001 noch nicht (0/0): am Ende eine Frage, die zum Weiterschicken einlädt.
 
 ## Folgen
 | Nr. | Thema | Quelle | Status |
