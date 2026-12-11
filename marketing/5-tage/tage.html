@@ -46,7 +46,7 @@ a{color:inherit}
 .end{background:#0B0B0B;color:#fff;padding:22px 18px;margin-top:26px}
 .end h4{font:700 34px/1 Oswald;text-transform:uppercase;margin:6px 0 10px}.end h4 span{color:#2F5BFF}
 .end p{font-size:14px;line-height:1.5;color:#ddd;margin:0 0 14px}.end .tag{font:700 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#9a9a95}
-.end .btnx{color:#0B0B0B}
+.end .btnx{color:#0B0B0B}.end .btnx.b{color:#fff;margin-right:6px}
 footer{max-width:680px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:#6B6B66}footer a{color:#6B6B66}
 
 /* story player */
@@ -325,12 +325,12 @@ Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde
    result: "Öffne <code>projektseite/index.html</code> im Browser. Das ist dein Projekt, gebaut in fünf Tagen à 15 Minuten. Poste eine Bildschirmaufnahme in der Gruppe.",
    check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe das Ziel eingetragen und den Prompt abgeschickt.", "<code>projektseite/index.html</code> ist offen, mein Video ist drauf.", "Ich habe die Seite einmal angepasst, bis sie mir gefällt.", "Ich habe meine Projektseite in der Gruppe gezeigt."],
    share: () => `Tag 5: Meine Projektseite für ${v("name")} steht, mit Video. Fünf Tage, je 15 Minuten.`,
-   bonus: true, bootcamp: true,
-   finale: ["Du hast", "gebaut."], finaleText: "Fünf Tage, je 15 Minuten: Projektkarte, Handbuch, Skill, Video, Projektseite. Das ist der Anfang. Im Bootcamp machst du daraus in 30 Tagen ein echtes Projekt."
+   bonus: true,
+   finale: ["Du hast", "gebaut."], finaleText: "Fünf Tage, je 15 Minuten: Projektkarte, Handbuch, Skill, Video, Projektseite. Das ist der Anfang. Jetzt geht es von deiner Idee in die Umsetzung: In meiner 1:1-Begleitung nach der FLOW-Methode bauen wir daraus gemeinsam dein echtes Projekt."
  }
 ];
 
-const GROUP_RULE = `<div class="rule"><span class="ic" aria-hidden="true">!</span><p><strong>So nutzt du die Gruppe:</strong> Poste dein Ergebnis und hol dir Feedback, das ist der wichtigste Teil. Fragen stellst du nur, wenn du <strong>technisch festhängst</strong> und nicht weiterkommst. Neue Projektideen und allgemeine KI-Fragen klären wir im Bootcamp.</p></div>`;
+const GROUP_RULE = `<div class="rule"><span class="ic" aria-hidden="true">!</span><p><strong>So nutzt du die Gruppe:</strong> Poste dein Ergebnis und hol dir Feedback, das ist der wichtigste Teil. Fragen stellst du nur, wenn du <strong>technisch festhängst</strong> und nicht weiterkommst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</p></div>`;
 
 
 /* ---------- steps per day (lesson-player format: one screen per step) ---------- */
@@ -343,7 +343,7 @@ function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/begruessung.jpg" src="media/begruessung.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (23 Sek., mit Ton).</p>` },
     { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte.</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Skill im Einsatz</b>Dein 30-Sekunden-Video.</li><li><b>Tag 5 · Dein Projekt</b>Deine Projektseite mit Video.</li></ol>` },
-    { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im Bootcamp.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
+    { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ];
 }
 
@@ -402,7 +402,7 @@ function home() {
   ${DAYS.map(d => { const p = dayPct(d.n); if (!isOpen(d.n)) return `<div class="k6l" style="cursor:default;opacity:.55"><i>0${d.n}</i><span><small>${opensLbl(d.n)}</small>${esc(d.short)}</span><span class="lk">🔒</span></div>`; return `<button type="button" class="k6l" data-ks="${d.n}"><i>0${d.n}</i><span><small>${esc(d.build.join(" "))}</small>${esc(d.short)}</span><span class="rg${p >= 1 ? " ok" : ""}" style="--p:${p}"></span></button>`; }).join("")}
   <h3>Hilfe</h3>
   <div class="tk"><small>Festgehangen?</small>Technische Fragen stellst du in der Challenge-Gruppe. Poste dort auch jedes Ergebnis, dafür ist sie da.${FIVE.gruppe ? `<br><a class="btnx b" href="${FIVE.gruppe}" target="_blank" rel="noopener">Zur Challenge-Gruppe</a>` : ""}</div>
-  <div class="end"><span class="tag">${D === 5 ? "✓ Challenge geschafft" : "Nach der Challenge"}</span><h4>30 Tage <span>Bootcamp.</span></h4><p>Deine Projektseite ist der Start. Im Bootcamp baust du daraus in 30 Tagen dein echtes Projekt: jeden Tag 15 Minuten, eine Aufgabe für genau dein Vorhaben, und ich begleite dich persönlich in der Gruppe.</p><a class="btnx" href="../bootcamp/" data-bootcamp>Bootcamp ansehen</a></div>`;
+  <div class="end"><span class="tag">${D === 5 ? "✓ Challenge geschafft" : "Nach der Challenge"}</span><h4>Von deiner Idee <span>in die Umsetzung.</span></h4><p>Deine Projektseite ist der Start. In meiner 1:1-Begleitung nach der FLOW-Methode – Fokussieren, Losbauen, Optimieren, Wachsen – bringen wir genau dein Vorhaben gemeinsam ins Ziel: jede Woche persönlich mit mir, dazwischen Support per WhatsApp.</p><a class="btnx b" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech>Kostenloses Erstgespräch buchen</a> <a class="btnx" href="../landing-page/programm/" data-programm>1:1-Begleitung ansehen</a></div>`;
 }
 
 /* ---------- story player ---------- */
@@ -429,7 +429,7 @@ function show() {
   el.querySelector("[data-sth]").textContent = el.dataset.th === "dark" ? "☀" : "☾";
   const d5 = n > 0 ? DAYS[n - 1] : null;
   el.querySelector(".bd").innerHTML = fin
-    ? `<div class="fin"><div class="ca">${n === 0 ? "Intro" : "Tag " + n}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${n === 0 ? "Los geht's mit Tag 1." : esc(d5.finale.join(" ")) + " " + d5.finaleText}</p>${n === 5 ? `<div class="ln" style="text-align:left;margin-top:22px"><a class="pri" href="../bootcamp/" data-bootcamp><b>30 Tage Bootcamp ↗</b><span>Aus deiner Projektseite wird dein echtes Projekt</span></a></div>` : ""}</div>`
+    ? `<div class="fin"><div class="ca">${n === 0 ? "Intro" : "Tag " + n}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${n === 0 ? "Los geht's mit Tag 1." : esc(d5.finale.join(" ")) + " " + d5.finaleText}</p>${n === 5 ? `<div class="ln" style="text-align:left;margin-top:22px"><a class="pri" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech><b>Kostenloses Erstgespräch ↗</b><span>Von deiner Idee in die Umsetzung – 1:1 mit Maik</span></a><a href="../landing-page/programm/" data-programm><b>1:1-Begleitung nach der FLOW-Methode ↗</b><span>So läuft die persönliche Begleitung</span></a></div>` : ""}</div>`
     : `<div><div class="ca">${esc(S[s].kurz)}${S[s].opt ? " · optional" : ""}</div><h2>${esc(S[s].t)}</h2><div class="c">${S[s].h}</div></div>`;
   el.querySelector(".bd").scrollTop = 0;
   el.querySelector("[data-sbk]").style.visibility = s > 0 ? "visible" : "hidden";
@@ -457,7 +457,8 @@ function tmToggle() { if (dl) { rem = Math.max(0, dl - Date.now()); clearInterva
 /* ---------- events ---------- */
 document.addEventListener("click", async e => {
   const ks = e.target.closest("[data-ks]"); if (ks) return story(+ks.dataset.ks);
-  if (e.target.closest("[data-bootcamp]")) cap("five_day_bootcamp_click", {});
+  if (e.target.closest("[data-erstgespraech]")) cap("five_day_erstgespraech_click", {});
+  if (e.target.closest("[data-programm]")) cap("five_day_programm_click", {});
   const el = document.getElementById("kst"); if (!el.classList.contains("on")) return;
   if (e.target.closest("[data-sx]")) return kClose();
   if (e.target.closest("[data-tm]") || e.target.closest("[data-tmgo]")) { if (e.target.closest("[data-tmgo]") && dl) return; return tmToggle(); }
