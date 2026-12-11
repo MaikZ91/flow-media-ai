@@ -1,4 +1,5 @@
-// Supabase Edge Function "flow-meta-capi" – meldet einen Community-Beitritt server-seitig an Meta (Conversions API).
+// Supabase Edge Function "flow-meta-capi" – meldet einen Beitritt (Lead) oder einen Seitenaufruf aus einer Anzeige (PageView)
+// server-seitig an Meta (Conversions API). event = "PageView" | "Lead" (Standard: Lead).
 // Datensparsam: nur die Klick-Kennung aus dem Anzeigen-Link (fbclid → fbc) und der Browser-Typ (User-Agent).
 // Keine Cookies, keine IP-Adresse, keine Namen oder Telefonnummern. Ohne fbclid wird nichts gesendet.
 // Secret META_CAPI_TOKEN (Meta Events Manager → Pixel → Einstellungen → Conversions API → Zugriffsschlüssel generieren).
@@ -21,10 +22,11 @@ Deno.serve(async (req) => {
   const url = String(body.url || "").slice(0, 500);
   if (!fbclid || !/^https:\/\/maikz91\.github\.io\//.test(url)) return new Response(null, { status: 204, headers: cors(origin) });
   if (!token) return new Response(null, { status: 204, headers: cors(origin) });
+  const kind = body.event === "PageView" ? "PageView" : "Lead";
   const now = Math.floor(Date.now() / 1000);
   const landed = Number(body.landed) || now * 1000;
   const event = {
-    event_name: "Lead",
+    event_name: kind,
     event_time: now,
     event_id: String(body.event_id || crypto.randomUUID()).slice(0, 100),
     action_source: "website",
