@@ -286,12 +286,12 @@ document.querySelector("a.ablauf").addEventListener("click", () => capture("five
 
 const el = id => document.getElementById(id);
 const fbclid = params.get("fbclid"), landed = Date.now();
-const capi = (event, id) => { if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({event, fbclid, landed, role: "5-tage", url: location.origin + location.pathname, event_id: id + landed})}).catch(() => {}); } catch {} };
+const capi = (event, id, rolle) => { if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({event, fbclid, landed, role: rolle || "5-tage", url: location.origin + location.pathname, event_id: id + landed})}).catch(() => {}); } catch {} };
 // Ad visit without cookie consent: report the page view server-side so Meta can count landing page views (see Datenschutz 6b)
 capi("PageView", "pv-");
 function join(cta) {
   capture("five_day_join_click", {cta, join_role: role || null}, {send_instantly: true});
-  capi("Lead", "lead-");
+  capi("Lead", "lead-", role); // group goes to Meta as content_category (gruendung / selbststaendig / ki_interessiert)
 }
 document.querySelectorAll("[data-join]").forEach(a => {
   a.setAttribute("role", "button");
