@@ -2,6 +2,11 @@
 
 Neueste Einträge oben. Format: Datum · Post · Variable/Wert · Zahlen (nach 48 h) · Schluss.
 
+## 11.12.2026 – P030 Karussell „1:1-Begleitung“ (10 Folien, Paper-Look)
+- Link: https://www.instagram.com/p/DgzkvcJjrEs/ (gepostet 11.12.2026, 12:01)
+- Variable: `format = problem-karussell-angebot` (erstes Karussell, das die 1:1-Begleitung direkt verkauft; Aufbau nach einem Mentoring-Karussell als Vorbild: Problem → Dschungel → „kein Tutorial mehr“ → eigene Geschichte → FLOW-Methode → kostenloses Erstgespräch). Maik auf Folie 1, 7 und 10, kein Preis.
+- Zahlen: offen (nach 2–3 Tagen Reichweite, Saves, Sends, Klicks aufs Erstgespräch nachtragen).
+
 ## 23.11.2026 – Erste echte Zahlen über die Instagram-API (Stand 22.11. abends)
 - R048 Community („Viele Ideen – aber niemand zum Austauschen?“): 87 Aufrufe, 63 Reichweite – bester Wert der Woche.
 - R052 Challenge („2026 ist bald vorbei…“): 68 Aufrufe, 53 Reichweite, 1 Interaktion.
