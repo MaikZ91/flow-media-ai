@@ -38,4 +38,4 @@ Folgerungen (gelten ab FN002):
 | Nr. | Thema | Quelle | Status |
 |---|---|---|---|
 | FN001 | Nano Banana 3 | Google | gepostet 10.12.2026 |
-| FN002 | Gemini „Minis“ – KI-Kollegen mit eigenem Konto | Google-Blog, 09.12.2026 | gerendert 11.12.2026, wartet auf Freigabe |
+| FN002 | Gemini „Minis“ – KI-Kollegen mit eigenem Konto | Google-Blog, 09.12.2026 | gepostet 11.12.2026 |
