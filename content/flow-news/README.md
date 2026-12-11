@@ -13,9 +13,21 @@ Unterordner: `01_Agenten` · `02_Referenzen` · `03_Episoden` (Skript + QA je Fo
 
 ## Ablauf jeden Mittwoch
 - Geplante Aufgabe **„FLOW NEWS Mittwoch“**, mittwochs 08:41 Uhr (Berlin): recherchiert die wichtigste belegte KI-News der Woche, schreibt das Skript, rendert, prüft, legt das Paket ab und fragt Maik, ob gepostet wird.
-- Video: Higgsfield `magi_2`, 9:16, 12–15 s (siehe Zahlen unten), Ton an, FN001-Job `42321f78-996d-43ab-9ec1-2863e0910eb9` als Video-Referenz für gleiche Figuren. Kosten 2,5 Credits/s, also **~30–40 Credits pro Folge** – Guthaben muss jede Woche reichen.
+- Video: Higgsfield `magi_2`, 9:16, 12–15 s (siehe Zahlen unten), Ton an. Figuren über **Bild**-Referenzen aus Drive `02_Referenzen` (`REF_MAIK.jpeg`, `REF_BERTRAND_FRAME.jpg`, `REF_BERTRAND_SCREENSHOT.jpeg`) als `image_references` – **nie** eine alte Folge als `video_reference`: dann kopiert das Modell die ganze Szene (FN002 hat so das Wohnzimmer aus FN001 samt CapCut-Wasserzeichen übernommen). Kosten 2,5 Credits/s, also **~30–40 Credits pro Folge** – Guthaben muss jede Woche reichen.
 - **Nie automatisch posten.** Gepostet wird erst nach Maiks Okay.
 - Caption immer mit „KI-generierte Sitcom. Quelle: <Quelle>, <Datum>.“ und `#FlowNews #KINews #FlowMediaAI`.
+
+## Jede Folge ein neues Setting (Maik, 11.12.2026)
+„Du sollst ganz neue Szenen kreieren, nicht immer die gleichen. Andere Settings. Werd kreativ. Einzige Vorgabe: es soll viral sein.“
+- Gilt **vor** CHARACTER_BIBLE §5 („primär warmer Innenraum“): Das Wohnzimmer ist kein Standard mehr. Gleich bleiben nur die Figuren (Gesicht, Brille, Hoodie, Sonnenbrille), alles andere wechselt.
+- Setting aus der News ableiten und überraschend machen, z. B. KI-Kollegen → Großraumbüro, Bertrand mit Namensschild am Empfang; Bildmodell → Fotostudio/Museum; Sprachmodell → Callcenter, Fernsehstudio, Bahnsteig-Durchsage; Agent → Supermarktkasse, Auto, Baustelle, Raumschiff, Fitnessstudio, Kochshow.
+- Pro Folge 2–3 Einstellungen mit Bewegung (Gehen, Kamerafahrt), nicht nur Sitzen am Laptop. Bananen/Laptop nur, wenn sie zur Pointe gehören.
+- Nie ein Setting aus den letzten 4 Folgen wiederholen (Tabelle unten).
+
+| Folge | Setting |
+|---|---|
+| FN001 | Wohnzimmer, Sofa + Holztischchen |
+| FN002 | Wohnzimmer (Fehler: FN001 als Video-Referenz) |
 
 ## Was die Zahlen sagen (Reels-Insights, 11.12.2026)
 | Reel | Aufrufe | Weggewischt | Ø geschaut |
