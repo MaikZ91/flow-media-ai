@@ -26,7 +26,7 @@
 | [11](#tag-11) | PAS | B-Roll-Reel | Anzeichen aufzählen, dass jemand zur Zielgruppe gehört; Auflösung in der Caption | Video: woran du gemerkt hast, dass du etwas ändern musstest | ✓ 06.12.2026 · https://www.instagram.com/reel/DgnEgf2SiC3/ |
 | [12](#tag-12) | Behind the scenes | Story | — | Situation aus dem Arbeitsalltag, Abstimmung | ✓ 07.12.2026 Story „Seite A oder B“ (Challenge-Seite vorher/nachher, Abstimmung als Text) https://www.instagram.com/stories/flow.media.ai/4046945201520385803 |
 | [13](#tag-13) | Behind the scenes | B-Roll-Reel | Tag in meinem Leben, Voice-Over mit Untertiteln | Reel als Story, dazu eine Frage | ✓ 10.12.2026 https://www.instagram.com/reel/DgxWzGyRIQz/ |
-| [14](#tag-14) | Testimonial | Story (mehrere Folien) | Feedback teilen, nur mit Erlaubnis oder anonym | Halbzeit-Teaser für morgen | offen |
+| [14](#tag-14) | Testimonial | Story (mehrere Folien) | Feedback teilen, nur mit Erlaubnis oder anonym | Halbzeit-Teaser für morgen | verschoben ans Ende (Maik, 12.12.2026: wartet auf echtes Feedback aus der 5-Tage-Challenge ab 14.12.) |
 | [15](#tag-15) | Behind the scenes | Einzelbild | Emotionale Learnings nach zwei Wochen | Update, wo du gerade stehst | offen |
 | [16](#tag-16) | PAS | Story | Real Talk: typische Situation der Zielgruppe, was geholfen hat | Frage: „Kennst du das?“ | offen |
 | [17](#tag-17) | Founder Story | B-Roll-Reel | „Ich bin übrigens der/die, der/die …“ mit einem echten Fakt über dich | Frage, womit die Follower gerade am meisten kämpfen | offen |
@@ -218,3 +218,5 @@ Optional, wenn der Tag mehr Aufwand verträgt. Beispiel-Links aus der Vorlage bl
 Geplante Aufgabe: „Flow Autopilot: 31-Tage-Challenge (Slot 4, ~16 Uhr)“ · Trigger-ID `trig_01UwyRN4habzxykcA2o7nMSe` · täglich 15:17 Berlin.
 
 Nach jedem Post: Status auf „✓ <Datum>“ plus Permalink setzen und den Eintrag in `log.md` mit Säule „Challenge“ anlegen.
+
+**Verschobene Tage (Maik, 12.12.2026):** Steht in der Status-Spalte „verschoben ans Ende“, wird der Tag übersprungen und erst nach Tag 31 nachgeholt, sobald die Bedingung erfüllt ist. Tag 14 (Testimonial) wartet auf echtes, freigegebenes Feedback, z. B. aus der 5-Tage-Challenge ab 14.12. Ohne echtes Feedback kein Tag 14, nichts erfinden. Die Caption behält „Tag 14/31“.
