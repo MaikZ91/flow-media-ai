@@ -361,7 +361,7 @@ function umfSend() {
 const chips = (k, multi) => { const a = umf(), on = multi ? (a[k] || []) : [a[k]]; return `<div class="chs" data-uk="${k}"${multi ? " data-multi" : ""}>${UMF[k].map(o => `<button type="button" data-uo="${esc(o)}" class="${on.includes(o) ? "on" : ""}">${esc(o)}</button>`).join("")}</div>`; };
 const ta = (k, phd) => `<textarea data-ut="${k}" maxlength="600" placeholder="${esc(phd)}">${esc(umf()[k] || "")}</textarea>`;
 /* Check-in as a chat with Maik: one question at a time, answers stored in umf, state replayed on reopen. */
-const AV = "../community/img/maik_avatar_96.jpg";
+const AV = "media/maik-bruecke.jpg";
 const ROLE_REPLY = { "Selbstständig": "Cool, dann holen wir dir mit KI Zeit zurück.", "Gründer:in oder in Gründung": "Stark, dann ist die Challenge genau richtig für dich.", "Angestellt, mit eigener Idee": "Perfekt, 15 Minuten am Tag passen auch neben den Job.", "Einfach KI-interessiert": "Sehr gut, Neugier ist der beste Start." };
 const CHAT = [
   { k: "rolle", q: ["Hey, schön, dass du dabei bist! Ich bin Maik. 👋", "Bevor es Montag losgeht, ein paar kurze Fragen, damit ich die Challenge auf dich zuschneiden kann.", "Was passt am ehesten zu dir?"], type: "one", re: a => ROLE_REPLY[a.rolle] || "Danke dir!" },
