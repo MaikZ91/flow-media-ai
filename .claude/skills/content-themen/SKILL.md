@@ -67,7 +67,7 @@ Die Referenz dient als Inspiration für Struktur und visuelle Belege. Veröffent
 ## 3. Rotation
 - Nie dieselbe Säule zwei Tage hintereinander; jede Säule mindestens alle 10 Tage einmal.
 - Gewichtung am Anfang (bis Learnings etwas anderes zeigen): `social`, `tools`, `web` je ca. 20 %, Rest verteilt. `kreativ` und `engineering` sind Themenpools, aus denen der Creative Director bei passender Gelegenheit schöpft – keine feste Quote.
-- Format wechseln: Reel, Karussell, Einzelpost – nicht dreimal dasselbe Format am Stück.
+- Format: immer Reel 9:16, nur Reels-Tab (Maik, 12.12.2026 – keine Karussells, Einzelbilder oder Flyer mehr, sie stören das Profilraster). Abwechslung über Gestaltung und Material, nicht dreimal dieselbe Gestaltung am Stück.
 - Learnings schlagen Plan: Wenn eine Säule nach 48 h deutlich besser läuft (`content/learnings.md`), öfter wählen.
 - Fehlt für eine Idee echtes Material (Bildschirmaufnahme, Zahl, Freigabe), Idee zurückstellen statt erfinden – oder als Frage an Maik in die Tagesausgabe.
 

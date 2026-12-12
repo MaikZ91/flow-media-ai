@@ -114,7 +114,7 @@ Maik hat zwei Karussells von Caroline Preuss als Referenz geteilt und ausdrückl
 - **Selfie-Hook + Bildschirmaufnahme:** Maik sagt den Hook in die Kamera (≤ 2 s), dann das Ergebnis am Bildschirm, am Ende Maik mit einem Satz Einordnung.
 - **Vorher/Nachher-Schnitt:** Ausgangslage → Ergebnis, mit Zeitangabe nur, wenn sie stimmt.
 - **Ehrliche Zahl:** eine echte Zahl groß als Hook, dann was dahintersteckt.
-- **Karussell:** für Schritt-für-Schritt-Anleitungen (Saves); erste Folie = Ergebnis, letzte = Frage.
+- **Anleitung als Reel (statt Karussell, Maik 12.12.2026):** Schritt für Schritt als Szenen im Reel; erste Szene = Ergebnis, letzte = Frage.
 - **3D-Animation (Maik, 25.10.2026 – „der Ton ist gut, das Reel auch“):** realistische 3D-/CAD-Animation (three.js mit PBR-Licht und Schatten, gerendert per Playwright/SwiftShader) + Text-Story in nummerierten Schritten (01 … 05) + freie Musik in voller Qualität im Takt. Für alles ohne echtes Filmmaterial: Maker-Builds, Automatisierungen als „Maschine“, Tools, die sich zusammenbauen. Bauteile in Flow-Blau als einziger Akzent, sonst dunkel/neutral; kein Markenlogo an Geräten; Maik als Kreis unten links. Ehrlich kennzeichnen („Die Animation zeigt das Prinzip“), nie als echte Aufnahme ausgeben. Vorlage: R015 (`robot.html`, `render.js`). Arbeitsthemen nur als allgemeine Maker-Version, ohne Firma, Produkt oder Ablauf aus dem Job.
 
 ## Ideen aus der Meta Ad Library (Maik, 11.12.2026)
@@ -227,7 +227,7 @@ Quellen: later.com/blog/instagram-reels-algorithm · socialpilot.co (Reels Algor
 2. Entscheiden: Format, Konzept, Hook, Material, **eine** Test-Variable. Fehlt Material von Maik (Selfie-Video, Freigabe), gezielt danach fragen statt etwas zu erfinden.
 3. Bauen bzw. Skript schreiben: Hook, Szenenfolge mit Sekunden, Text im Bild, Caption, ggf. Musik.
 4. Checkliste (Teil C §5) durchgehen.
-5. Posten: über den Autopiloten (`content/autopilot/ROUTINE.md`, `tools/ig/ig.py`) – 3× täglich, selbst entschieden nach Daten (Maik, 23.11.2026). **Reels nicht ins Hauptraster (Maik, 05.12.2026):** Das Raster ist Maiks Profilseite; Reels gehen standardmäßig nur in den Reels-Tab (`ig.py reel` ohne `--raster`). Ins Raster nur, was Maik ausdrücklich dafür auswählt.
+5. Posten: über den Autopiloten (`content/autopilot/ROUTINE.md`, `tools/ig/ig.py`) – 3× täglich, selbst entschieden nach Daten (Maik, 23.11.2026). **Reels nicht ins Hauptraster (Maik, 05.12.2026):** Das Raster ist Maiks Profilseite; Reels gehen standardmäßig nur in den Reels-Tab (`ig.py reel` ohne `--raster`). Ins Raster nur, was Maik ausdrücklich dafür auswählt. **Nur noch Reels (Maik, 12.12.2026):** Für @flow.media.ai wird **jeder** Feed-Post als Reel gepostet (`ig.py reel` ohne `--raster`, also nur Reels-Tab) – auch reine Bild- oder Text-Posts. Keine Einzelbilder, keine Karussells, keine Flyer mehr, weil die im Hauptraster landen und Maiks Profilraster (Werbung/Website-Plakat) zerstören. Ein Bild-Motiv wird als 9:16-Reel (1080×1920) mit Bewegung (Zoom/Einblenden, Text Schritt für Schritt) und freier Musik gebaut, 6–12 s. `ig.py image` und `ig.py carousel` nicht mehr benutzen. Stories bleiben erlaubt.
 6. Nach 48 h: Views, Durchsehquote/Skip-Rate, Sends, Saves, Profilaufrufe in `content/learnings.md` (mit Datum, Zahl, Variable, Schluss daraus).
 7. Google Drive spiegeln (siehe `CLAUDE.md` → „Google-Drive-Spiegel“, gesammelt am Ende des Arbeitsblocks): geänderte Pläne, Learnings und Skills aktualisieren – Caption-Docs nicht mehr; Reel-Videos legt Maik selbst in den passenden Themenordner unter `01_Marketing/Content/` (Apps, Personal, Workshops, Automation, Community) – in der Antwort vorschlagen, welcher passt.
 
@@ -239,7 +239,7 @@ Ziel: **jeden Tag ein fertiger Post** für @flow.media.ai, den Maik von Hand hoc
 
 1. `git pull`; `CLAUDE.md`, diesen Skill, `flow-design`, `content-themen` und `content/learnings.md` lesen.
 2. **Thema:** zuerst `content-themen` §5 „Eingeplant“ prüfen – steht dort etwas für heute, gilt das. Sonst aus `content-themen` wählen (Rotation §3, Verlauf §6). Hat Maik für heute ein Thema genannt, gilt seins.
-3. **Format** wählen: Reel, Karussell oder Einzelpost (Wechsel laut `content-themen` §3). Maik ist in jedem Motiv (Personal Brand, `flow-design` §4).
+3. **Format:** immer Reel 9:16 (Maik, 12.12.2026, siehe Punkt 5). Abwechslung entsteht über Gestaltung und Material (Selfie-Video, Bildschirmaufnahme, animiertes Foto, Text-Reel), nicht über Karussell/Einzelbild. Maik ist in jedem Motiv (Personal Brand, `flow-design` §4).
 4. **Bauen** im `flow-design`-Look mit HTML + Playwright (Vorgehen wie R004/R005):
    - Reel: 1080×1920 MP4, Text im Bild, Musik aus `content/musik/` – eigene MZ.9-Tracks **und** freie Musik gleichwertig, Hauptsache der Ton klingt gut (die eigenen Tracks stammen aus Instagram und sind nur ~70 kbps; Originale bei Maik anfragen) – Schnitt auf den Beat, läuft auch ohne Ton. Dazu ein **Sprechtext** (15–30 s), falls Maik selbst einsprechen will (Sprachmemo oder HeyGen mit eigener Stimme) – dann wird neu geschnitten.
    - Karussell: 3–7 PNG-Folien 1080×1350. Einzelpost: 1 PNG 1080×1350.

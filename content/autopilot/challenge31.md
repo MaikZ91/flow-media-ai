@@ -219,4 +219,6 @@ Geplante Aufgabe: „Flow Autopilot: 31-Tage-Challenge (Slot 4, ~16 Uhr)“ · T
 
 Nach jedem Post: Status auf „✓ <Datum>“ plus Permalink setzen und den Eintrag in `log.md` mit Säule „Challenge“ anlegen.
 
+**Format für alle Tage: nur noch Reels (Maik, 12.12.2026):** Für @flow.media.ai wird **jeder** Feed-Post als Reel gepostet (`ig.py reel` ohne `--raster`, also nur Reels-Tab) – auch reine Bild- oder Text-Posts. Keine Einzelbilder, keine Karussells, keine Flyer mehr, weil die im Hauptraster landen und Maiks Profilraster (Werbung/Website-Plakat) zerstören. Ein Bild-Motiv wird als 9:16-Reel (1080×1920) mit Bewegung (Zoom/Einblenden, Text Schritt für Schritt) und freier Musik gebaut, 6–12 s. `ig.py image` und `ig.py carousel` nicht mehr benutzen. Stories bleiben erlaubt. Steht in der Tabelle „Einzelbild“ oder „Karussell“, wird daraus ein Reel.
+
 **Verschobene Tage (Maik, 12.12.2026):** Steht in der Status-Spalte „verschoben ans Ende“, wird der Tag übersprungen und erst nach Tag 31 nachgeholt, sobald die Bedingung erfüllt ist. Tag 14 (Testimonial) wartet auf echtes, freigegebenes Feedback, z. B. aus der 5-Tage-Challenge ab 14.12. Ohne echtes Feedback kein Tag 14, nichts erfinden. Die Caption behält „Tag 14/31“.

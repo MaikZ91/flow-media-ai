@@ -45,7 +45,7 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
      - Dieselbe Säule nie dreimal hintereinander.
    - **Format:**
      - Reels sind Standard: Bisher waren alle Top-Posts Reels.
-     - Karussell oder Einzelbild nur gezielt als Test für Saves (z. B. Anleitung, Liste, Prompt-Sammlung), höchstens 1 pro Tag.
+     - Keine Karussells und keine Einzelbilder mehr (Maik, 12.12.2026) – Listen, Anleitungen und Bild-Motive werden als Reel gebaut.
      - Stories gehören zu jedem Lauf dazu (siehe Schritt 7b), sie zählen nicht zu den 3 Feed-Posts.
    - **Eine Test-Variable** je Post, z. B. Hook-Art, Länge, Musik, Uhrzeit, mit/ohne Gesicht im ersten Bild. Ins Log `variable` und `variante` schreiben.
 5. **Bauen:**
@@ -95,6 +95,7 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
    - Committen und pushen.
    - `ig.py wait-url` aufrufen.
    - `ig.py reel <mp4-url> <caption.txt> <cover-url>` (bzw. `carousel`) aufrufen.
+   - **Nur noch Reels (Maik, 12.12.2026):** Für @flow.media.ai wird **jeder** Feed-Post als Reel gepostet (`ig.py reel` ohne `--raster`, also nur Reels-Tab) – auch reine Bild- oder Text-Posts. Keine Einzelbilder, keine Karussells, keine Flyer mehr, weil die im Hauptraster landen und Maiks Profilraster (Werbung/Website-Plakat) zerstören. Ein Bild-Motiv wird als 9:16-Reel (1080×1920) mit Bewegung (Zoom/Einblenden, Text Schritt für Schritt) und freier Musik gebaut, 6–12 s. `ig.py image` und `ig.py carousel` nicht mehr benutzen. Stories bleiben erlaubt.
    - **Hauptraster (Maik, 05.12.2026):** Reels gehen standardmäßig **nicht** ins Hauptraster, nur in den Reels-Tab – das Raster ist Maiks Profilseite. `--raster` nur, wenn Maik es für diesen Post ausdrücklich will. Karussells und Bilder landen immer im Raster (API kann das nicht abschalten) – darum lieber als Reel posten oder vorher fragen.
    - Bei einem Fehler einmal beheben und erneut versuchen, dann aufhören und berichten.
    - Danach:
