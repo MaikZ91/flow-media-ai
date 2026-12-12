@@ -89,7 +89,7 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:#6
 #kst .stp{counter-reset:s;list-style:none;padding:0!important}#kst .stp li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 #kst .stp li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 14px Oswald;display:grid;place-items:center}
 #kst .stp b{display:block}#kst .stp .how{display:grid;gap:8px;margin-top:10px}#kst .stp .how div{font-size:14px;padding:10px 12px;border-radius:12px;background:var(--bg)}#kst .stp .how b{font-size:13px}
-#kst .fl{display:grid;gap:12px;margin:6px 0 12px}#kst .chs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}#kst .chs button{padding:10px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);font:500 14px Inter;color:var(--ink);text-align:left}#kst .chs button.on{background:var(--acc);border-color:var(--acc);color:#fff}#kst .uq{font:600 15px/1.4 Inter;margin:18px 0 2px}#kst .uq small{font-weight:400;color:var(--mut)}#kst textarea{width:100%;min-height:84px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 15px/1.45 Inter;resize:vertical;box-sizing:border-box}#kst .fl label{display:grid;gap:6px;font:600 14px Inter}
+#kst .fl{display:grid;gap:12px;margin:6px 0 12px}#kst .chs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}#kst .chs button{padding:10px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);font:500 14px Inter;color:var(--ink);text-align:left}#kst .chs button.on{background:var(--acc);border-color:var(--acc);color:#fff}#kst .chat{display:flex;flex-direction:column;gap:9px;padding-bottom:8px}#kst .cm{display:flex;gap:8px;align-items:flex-end;max-width:90%;animation:cIn .3s ease both}#kst .cm img{flex:0 0 32px;width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:center 28%}#kst .cm p{margin:0;padding:10px 14px;border-radius:18px 18px 18px 6px;background:var(--card);border:1px solid var(--line);font:400 15px/1.45 Inter}#kst .cm.ty p{display:flex;gap:4px;padding:14px}#kst .cm.ty i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:cDot 1s infinite}#kst .cm.ty i:nth-child(2){animation-delay:.15s}#kst .cm.ty i:nth-child(3){animation-delay:.3s}#kst .cm.ty.nob img{visibility:hidden}#kst .cm.nob img{visibility:hidden}#kst .me{align-self:flex-end;max-width:86%;padding:10px 14px;border-radius:18px 18px 6px 18px;background:var(--acc);color:#fff;font:400 15px/1.45 Inter;white-space:pre-wrap;overflow-wrap:anywhere;animation:cIn .3s ease both}#kst .ci{display:grid;gap:8px;animation:cIn .3s ease both}#kst .ci .chs{margin:0}#kst .ci .row{display:flex;justify-content:space-between;align-items:center;gap:10px}#kst .ci .skip{font:500 14px Inter;color:var(--mut);text-decoration:underline;text-underline-offset:3px;min-height:44px}#kst .ci .go{min-height:44px;padding:0 20px;border-radius:99px;background:var(--acc);color:#fff;font:700 13px Montserrat;letter-spacing:.06em;text-transform:uppercase}#kst .ci .go:disabled{opacity:.45}@keyframes cIn{from{opacity:0;transform:translateY(6px)}}@keyframes cDot{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){#kst .cm,#kst .me,#kst .ci{animation:none}}#kst .uq{font:600 15px/1.4 Inter;margin:18px 0 2px}#kst .uq small{font-weight:400;color:var(--mut)}#kst textarea{width:100%;min-height:84px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 15px/1.45 Inter;resize:vertical;box-sizing:border-box}#kst .fl label{display:grid;gap:6px;font:600 14px Inter}
 #kst input[type=text]{width:100%;font:16px Inter;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
 #kst input[type=text]:focus{outline:2px solid var(--acc);border-color:transparent}
 #kst .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}#kst .seg button{padding:12px 8px;border:1px solid var(--line);border-radius:14px;background:var(--card);font:600 13px Inter}#kst .seg button.on{border-color:var(--acc);background:rgba(47,91,255,.12)}
@@ -360,13 +360,69 @@ function umfSend() {
 }
 const chips = (k, multi) => { const a = umf(), on = multi ? (a[k] || []) : [a[k]]; return `<div class="chs" data-uk="${k}"${multi ? " data-multi" : ""}>${UMF[k].map(o => `<button type="button" data-uo="${esc(o)}" class="${on.includes(o) ? "on" : ""}">${esc(o)}</button>`).join("")}</div>`; };
 const ta = (k, phd) => `<textarea data-ut="${k}" maxlength="600" placeholder="${esc(phd)}">${esc(umf()[k] || "")}</textarea>`;
+/* Check-in as a chat with Maik: one question at a time, answers stored in umf, state replayed on reopen. */
+const AV = "../community/img/maik_avatar_96.jpg";
+const ROLE_REPLY = { "Selbstständig": "Cool, dann holen wir dir mit KI Zeit zurück.", "Gründer:in oder in Gründung": "Stark, dann ist die Challenge genau richtig für dich.", "Angestellt, mit eigener Idee": "Perfekt, 15 Minuten am Tag passen auch neben den Job.", "Einfach KI-interessiert": "Sehr gut, Neugier ist der beste Start." };
+const CHAT = [
+  { k: "rolle", q: ["Hey, schön, dass du dabei bist! Ich bin Maik. 👋", "Bevor es Montag losgeht, ein paar kurze Fragen, damit ich die Challenge auf dich zuschneiden kann.", "Was passt am ehesten zu dir?"], type: "one", re: a => ROLE_REPLY[a.rolle] || "Danke dir!" },
+  { k: "pain", q: ["Was bremst dich gerade am meisten, im Business und beim Thema KI?", "Tipp alles an, was passt."], type: "multi", re: a => (a.pain || []).length || (a.pain_text || "").trim() ? "Kenn ich gut. Genau da setzen wir in den fünf Tagen an." : "Alles klar." },
+  { k: "idee", q: ["Hast du schon eine Idee oder ein Projekt, an dem du arbeiten willst? Ein Satz reicht."], type: "text", ph: "z. B. eine Website für mein Coaching, ein Tool für meine Praxis …", skip: "Noch keine Idee", re: a => (a.idee || "").trim() ? "Klingt gut, daran arbeiten wir!" : "Kein Problem, die findest du in der Challenge." },
+  { k: "learning", q: ["Und was willst du nach den fünf Tagen unbedingt gelernt haben?"], type: "text", ph: "z. B. wie ich KI jeden Tag sinnvoll nutze …", skip: "Überspringen", re: () => "Notiert. 📝" },
+  { k: "name", q: ["Letzte Frage: Wie darf ich dich nennen?"], type: "text", ph: "Vorname", skip: "Lieber nicht", short: true, re: null }
+];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cWait = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
+let chatRun = 0;
+function cBot(box, text, first) { const m = document.createElement("div"); m.className = "cm" + (first ? "" : " nob"); m.innerHTML = `<img src="${AV}" alt=""><p></p>`; m.querySelector("p").textContent = text; box.append(m); return m; }
+function cMe(box, text) { const m = document.createElement("div"); m.className = "me"; m.textContent = text; box.append(m); }
+const cScroll = () => { const bd = document.querySelector("#kst .bd"); bd.scrollTop = bd.scrollHeight; };
+async function cSay(box, lines, run, instant) {
+  for (let i = 0; i < lines.length; i++) {
+    if (run !== chatRun) return false;
+    if (!instant) { const t = cBot(box, "", i === 0); t.classList.add("ty"); t.querySelector("p").innerHTML = "<i></i><i></i><i></i>"; cScroll(); await cWait(Math.min(1100, 380 + lines[i].length * 12)); if (run !== chatRun) return false; t.remove(); }
+    cBot(box, lines[i], i === 0); cScroll();
+  }
+  return true;
+}
+const meText = (c, a) => c.type === "one" ? a.rolle : c.type === "multi" ? [...(a.pain || []), (a.pain_text || "").trim()].filter(Boolean).join(" · ") || "Weiß ich gerade nicht" : (a[c.k] || "").trim() || c.skip;
+function cAsk(box, c, run) {
+  return new Promise(res => {
+    const w = document.createElement("div"); w.className = "ci";
+    if (c.type === "one" || c.type === "multi") {
+      w.innerHTML = chips(c.k, c.type === "multi") + (c.type === "multi" ? `<input type="text" data-ut="pain_text" maxlength="300" placeholder="Oder in deinen Worten …" style="width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 15px Inter;box-sizing:border-box"><div class="row"><span></span><button type="button" class="go">Fertig</button></div>` : "");
+      if (c.type === "one") w.addEventListener("click", e => { if (e.target.closest("[data-uo]")) setTimeout(() => { if (umf().rolle) { w.remove(); res(); } }, 120); });
+      else w.querySelector(".go").addEventListener("click", () => { w.remove(); res(); });
+    } else {
+      w.innerHTML = c.short ? `<input type="text" data-ut="${c.k}" maxlength="60" placeholder="${esc(c.ph)}" value="${esc(umf()[c.k] || "")}" style="width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 16px Inter;box-sizing:border-box">` : ta(c.k, c.ph);
+      w.innerHTML += `<div class="row"><button type="button" class="skip">${esc(c.skip)}</button><button type="button" class="go">Senden</button></div>`;
+      const inp = w.querySelector("[data-ut]");
+      w.querySelector(".skip").addEventListener("click", () => { const a = umf(); a[c.k] = ""; store.set("umf", a); w.remove(); res(); });
+      w.querySelector(".go").addEventListener("click", () => { if (!inp.value.trim()) return inp.focus(); w.remove(); res(); });
+      if (c.short) inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); w.querySelector(".go").click(); } });
+    }
+    box.append(w); cScroll();
+  });
+}
+async function chatMount(box) {
+  const run = ++chatRun; let at = store.get("umf-at", 0);
+  for (let i = 0; i < CHAT.length; i++) {
+    const c = CHAT[i], old = i < at, a = umf();
+    if (!(await cSay(box, c.q, run, old))) return;
+    if (!old) { await cAsk(box, c, run); if (run !== chatRun) return; store.set("umf-at", i + 1); }
+    cMe(box, meText(c, umf())); cScroll();
+    if (c.re && !(await cSay(box, [c.re(umf())], run, old))) return;
+  }
+  const n = (umf().name || "").trim();
+  await cSay(box, [`Danke${n ? ", " + n : ""}! Ich schau mir alles an.`, isOpen(1) ? "Tag 1 ist offen, tipp unten auf „Weiter“." : `Am ${startLbl()}, geht's los. Bis dahin sehen wir uns in der Gruppe!`], run, at >= CHAT.length && store.get("umf-done", false));
+  store.set("umf-done", true); umfSend();
+}
 const startLbl = () => { if (!FIVE.kohorte) return ""; const [y, m, d] = FIVE.kohorte.split("-"); return WD[new Date(+y, +m - 1, +d).getDay()] + ", " + d + "." + m + "."; };
 
 function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
     { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte.</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Skill im Einsatz</b>Dein 30-Sekunden-Video.</li><li><b>Tag 5 · Dein Projekt</b>Deine Projektseite mit Video.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<div class="box acc"><b>Gemeinsamer Start: ${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</div>` : ""}` },
-    { id: "umfrage", kurz: "Umfrage", t: "Wer bist du?", h: `<p>Zwei Minuten, damit ich die Challenge auf dich zuschneiden kann. Alles freiwillig, deine Antworten sieht nur Maik.</p><p class="uq">Was passt am ehesten?</p>${chips("rolle")}<p class="uq">Was bremst dich gerade am meisten, im Business und beim Thema KI? <small>(mehrere möglich)</small></p>${chips("pain", true)}${ta("pain_text", "Oder in deinen Worten …")}<p class="uq">Hast du schon eine Idee oder ein Projekt, an dem du arbeiten willst?</p>${ta("idee", "z. B. eine Website für mein Coaching, ein Tool für meine Praxis …")}<p class="uq">Was willst du nach den fünf Tagen unbedingt gelernt haben?</p>${ta("learning", "z. B. wie ich KI jeden Tag sinnvoll nutze …")}<p class="uq">Dein Vorname <small>(optional)</small></p><div class="fl"><input type="text" data-ut="name" maxlength="60" placeholder="Vorname" value="${esc(umf().name || "")}"></div><p class="vt">Wird beim Tippen auf „Weiter“ gesendet.</p>` },
+    { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ];
 }
@@ -457,6 +513,7 @@ function show() {
     ? `<div class="fin"><div class="ca">${n === 0 ? "Intro" : "Tag " + n}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${n === 0 ? (isOpen(1) ? "Los geht's mit Tag 1." : "Danke! Tag 1 öffnet " + opensOn(1) + " Bis dahin sehen wir uns in der Gruppe.") : esc(d5.finale.join(" ")) + " " + d5.finaleText}</p>${n === 5 ? `<div class="ln" style="text-align:left;margin-top:22px"><a class="pri" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech><b>Kostenloses Erstgespräch ↗</b><span>Von deiner Idee in die Umsetzung – 1:1 mit Maik</span></a><a href="../landing-page/programm/" data-programm><b>1:1-Begleitung nach der FLOW-Methode ↗</b><span>So läuft die persönliche Begleitung</span></a></div>` : ""}</div>`
     : `<div><div class="ca">${esc(S[s].kurz)}${S[s].opt ? " · optional" : ""}</div><h2>${esc(S[s].t)}</h2><div class="c">${S[s].h}</div></div>`;
   el.querySelector(".bd").scrollTop = 0;
+  chatRun++; const cb = !fin && el.querySelector("[data-chat]"); if (cb) chatMount(cb);
   el.querySelector("[data-sbk]").style.visibility = s > 0 ? "visible" : "hidden";
   el.querySelector("[data-sfw]").textContent = fin ? (n < 5 ? (isOpen(n + 1) ? `Weiter: Tag ${n + 1} →` : `Tag ${n + 1} öffnet ${opensOn(n + 1)}`) : "Zur Übersicht") : s === S.length - 1 ? (n === 0 ? "Los geht's" : "Tag abschließen") : S[s].opt ? "Überspringen" : "Weiter";
 }
@@ -509,7 +566,7 @@ document.addEventListener("input", e => { const u = e.target.closest("[data-ut]"
 document.addEventListener("change", e => { if (e.target.matches("[data-share-opt]")) { store.set("share", e.target.checked); refreshPrompts(); } });
 { let x0 = null; const bd = document.querySelector("#kst .bd");
   bd.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
-  bd.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) < 70 || e.target.closest("video,.pm,iframe,input,label,textarea,.chs")) return; document.querySelector(dx < 0 ? "[data-sfw]" : "[data-sbk]").click(); }); }
+  bd.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) < 70 || e.target.closest("video,.pm,iframe,input,label,textarea,.chs,.chat")) return; document.querySelector(dx < 0 ? "[data-sfw]" : "[data-sbk]").click(); }); }
 
 home(); tmDraw();
 { const m = location.hash.match(/^#tag-([0-5])$/); if (m) story(+m[1]); }
