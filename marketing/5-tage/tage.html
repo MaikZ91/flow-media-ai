@@ -412,8 +412,9 @@ async function chatMount(box) {
     cMe(box, meText(c, umf())); cScroll();
     if (c.re && !(await cSay(box, [c.re(umf())], run, old))) return;
   }
-  const n = (umf().name || "").trim();
-  await cSay(box, [`Danke${n ? ", " + n : ""}! Ich schau mir alles an.`, isOpen(1) ? "Tag 1 ist offen, tipp unten auf „Weiter“." : `Am ${startLbl()}, geht's los. Bis dahin sehen wir uns in der Gruppe!`], run, at >= CHAT.length && store.get("umf-done", false));
+  const u = umf(), n = (u.name || "").trim(), idee = (u.idee || "").trim();
+  if (idee) { const f = store.get("f", {}); if (!(f.idea || "").trim()) { f.idea = idee; store.set("f", f); } }
+  await cSay(box, [`${n ? "Hey " + n + ", schön" : "Schön"}, dass du dabei bist! 🙌`, "Die App ist jetzt auf dich eingestellt." + (idee ? ` Deine Idee „${idee}“ ist ab Tag 1 dein Projekt, sie steht schon in den Prompts.` : " Deine Idee findest du an Tag 1, dafür ist die Challenge da."), isOpen(1) ? "Tag 1 ist offen, tipp unten auf „Weiter“." : `Am ${startLbl()}, geht's los. Bis dahin sehen wir uns in der Gruppe!`], run, at >= CHAT.length && store.get("umf-done", false));
   store.set("umf-done", true); umfSend();
 }
 const startLbl = () => { if (!FIVE.kohorte) return ""; const [y, m, d] = FIVE.kohorte.split("-"); return WD[new Date(+y, +m - 1, +d).getDay()] + ", " + d + "." + m + "."; };
@@ -471,12 +472,19 @@ const opensOn = n => { const d = sinceStart(); if (FIVE.kohorte && n - 1 - d > 1
 const opensLbl = n => { const o = opensOn(n); return o.startsWith("am ") ? "Ab " + o.slice(3).replace(/, .*$/, "") : o === "morgen" ? "Ab morgen" : o; };
 
 /* ---------- home: like the Flow DNA course page ---------- */
+const hiName = () => store.get("umf-done", false) ? (umf().name || "").trim() : "";
+function meCard() {
+  if (!store.get("umf-done", false)) return "";
+  const u = umf(), idee = (val("idea") || u.idee || "").trim(), lern = (u.learning || "").trim(), pains = (u.pain || []).slice(0, 3);
+  const row = (k, v) => v ? `<div style="margin-top:8px"><small>${k}</small>${esc(v)}</div>` : "";
+  return `<div class="tk"><small>Auf dich eingestellt</small>${esc(u.rolle || "Deine Challenge")}${row("Dein Projekt", idee || "Findest du an Tag 1")}${row("Daran arbeiten wir", pains.join(" · "))}${row("Dein Ziel nach 5 Tagen", lern)}</div>`;
+}
 function home() {
   const D = DAYS.filter(d => dayDone(d.n)).length;
   const nx = DAYS.find(d => !dayDone(d.n)), lockedNx = nx && !isOpen(nx.n), start = D === 0 && dayPct(0) < 1 ? 0 : nx ? nx.n : -1;
   document.getElementById("home").innerHTML = `
   <div class="k6h"><div class="k6r" style="--p:${D / 5}" data-t="${D}/5"></div><div class="tx"><div class="meta" style="margin:0">Kostenlos · je 15 Minuten</div><h2>5 Tage Focus-<span style="color:#2F5BFF">Challenge</span></h2></div></div>
-  <p class="sub">Du baust mit Claude oder Codex jeden Tag ein Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><div class="meta">5 Tage · 15 Min. pro Tag · ohne Code</div>
+  ${hiName() ? `<p class="sub" style="margin-bottom:4px"><b>Hallo ${esc(hiName())} 👋</b></p>` : ""}<p class="sub">Du baust mit Claude oder Codex jeden Tag ein Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p>${meCard()}<div class="meta">5 Tage · 15 Min. pro Tag · ohne Code</div>
   ${lockedNx && dayPct(0) >= 1 ? `<div class="k6c" style="cursor:default"><small>Tag ${nx.n} öffnet ${opensOn(nx.n)}</small><b>${esc(nx.short)}</b><span>🔒 ${opensLbl(nx.n)}</span></div>` : start < 0 ? `<button type="button" class="k6c" data-ks="5"><small>Alle 5 Tage geschafft</small><b>Tag 5 ansehen</b><span>▶ Öffnen</span></button>` : `<button type="button" class="k6c" data-ks="${start}"><small>${start === 0 ? "Starte hier" : "Weiter mit Tag " + start}</small><b>${esc(start === 0 ? "Intro: " + INTRO.short : DAYS[start - 1].short)}</b><span>▶ ${dayPct(start) === 0 ? "Starten" : "Fortsetzen"}</span></button>`}
   <button type="button" class="k6l" data-ks="0"><i>00</i><span>Intro: ${INTRO.short}</span><span class="rg${dayPct(0) >= 1 ? " ok" : ""}" style="--p:${dayPct(0)}"></span></button>
   <div class="k6g">Die 5 Tage</div>
