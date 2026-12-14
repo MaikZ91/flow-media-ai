@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tag 1 am Handy · Test</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F4F3EF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="config.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#F4F3EF;color:#0B0B0B;font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;min-height:100svh;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:#F4F3EF;padding:calc(10px + env(safe-area-inset-top)) 16px 10px}
+.bars{display:flex;gap:6px}
+.bars i{flex:1;height:4px;border-radius:2px;background:rgba(11,11,11,.14);overflow:hidden}
+.bars i.on{background:#0B0B0B}.bars i.now{background:#2F5BFF}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#6B6B66}
+.hd b{color:#0B0B0B}
+main{flex:1;max-width:560px;width:100%;margin:0 auto;padding:6px 16px 120px}
+.s{display:none}.s.on{display:block;animation:in .28s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.k{font:600 12px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#6B6B66;margin:14px 0 8px}
+h1{font:700 clamp(40px,12vw,58px)/.95 Oswald;text-transform:uppercase;letter-spacing:-.005em}
+h1 span,h2 span{color:#2F5BFF}
+h2{font:700 34px/1 Oswald;text-transform:uppercase;margin-bottom:12px}
+p{margin:10px 0}
+.lead{font-size:18px;line-height:1.5}
+.hero{margin:0 -16px 14px;position:relative}
+.hero img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;filter:grayscale(1) contrast(1.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chips span{font:600 12px Montserrat;letter-spacing:.06em;border:1.5px solid #0B0B0B;padding:7px 11px;background:#fff}
+label{display:block;font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 6px}
+input,textarea{width:100%;font:500 17px Inter;padding:14px;border:2px solid #0B0B0B;background:#fff;border-radius:0;color:#0B0B0B}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus{outline:3px solid #2F5BFF;outline-offset:1px}
+.hint{font-size:14px;color:#6B6B66}
+.box{background:#fff;border:1.5px solid rgba(11,11,11,.14);padding:14px 16px;margin:14px 0;font-size:15px}
+.box b{display:block;font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.prompt{background:#0B0B0B;color:#F4F3EF;font:400 14px/1.5 ui-monospace,Menlo,monospace;padding:14px;white-space:pre-wrap;max-height:220px;overflow:auto;margin:12px 0}
+.big{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;font:700 16px Montserrat;letter-spacing:.04em;padding:17px 18px;border:2px solid #0B0B0B;background:#fff;text-decoration:none;margin-top:10px}
+.big.pri{background:#0B0B0B;color:#fff}
+.big.blue{background:#2F5BFF;border-color:#2F5BFF;color:#fff}
+.big small{font:500 12px Inter;opacity:.75}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two .big{margin-top:0;flex-direction:column;gap:2px}
+ol.st{list-style:none;counter-reset:n;margin:12px 0}
+ol.st li{counter-increment:n;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid rgba(11,11,11,.14)}
+ol.st li::before{content:counter(n,decimal-leading-zero);position:absolute;left:0;top:10px;font:700 22px Oswald;color:#9a9a95}
+ol.st li b{display:block}
+.tabs{display:flex;border:2px solid #0B0B0B;margin:14px 0 4px}
+.tabs button{flex:1;padding:11px;font:600 13px Montserrat;letter-spacing:.06em}
+.tabs button.on{background:#0B0B0B;color:#fff}
+blockquote{border-left:4px solid #2F5BFF;background:#fff;padding:12px 14px;margin:12px 0;font-size:15px}
+.done{text-align:center;padding-top:20px}
+.done .ring{width:120px;height:120px;border-radius:50%;background:#2F5BFF;color:#fff;display:grid;place-items:center;font:700 54px Oswald;margin:20px auto}
+.foot{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(244,243,239,0),#F4F3EF 30%);padding:18px 16px calc(14px + env(safe-area-inset-bottom))}
+.foot .in{max-width:560px;margin:0 auto;display:flex;gap:10px}
+.foot .back{flex:0 0 56px;border:2px solid #0B0B0B;background:#fff;font:700 20px Montserrat}
+.foot .next{flex:1;background:#0B0B0B;color:#fff;font:700 16px Montserrat;letter-spacing:.04em;padding:17px}
+.foot .next[disabled]{opacity:.35}
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:#0B0B0B;color:#fff;font:600 14px Montserrat;padding:10px 16px;opacity:0;transition:.2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.test{font:600 10px Montserrat;letter-spacing:.14em;text-transform:uppercase;background:#2F5BFF;color:#fff;padding:3px 7px}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="bars" id="bars"></div>
+  <div class="hd"><span><b>Tag 1</b> · Handy-Version</span><span class="test">Testseite</span></div>
+</div>
+
+<main>
+  <!-- 0 Start -->
+  <section class="s" data-s="0">
+    <div class="hero"><img src="media/maik-bruecke.jpg" alt="Maik"></div>
+    <div class="k">Tag 1 · Get AI Ready</div>
+    <h1>Deine erste <span>Projekt&shy;karte.</span></h1>
+    <p class="lead">In 5 Minuten, direkt hier am Handy. Du beschreibst deine Idee, die KI baut daraus eine kleine Karte, du postest den Screenshot.</p>
+    <div class="chips"><span>5 Minuten</span><span>Am Handy</span><span>Kostenlos</span><span>Ohne Computer</span></div>
+  </section>
+
+  <!-- 1 Angaben -->
+  <section class="s" data-s="1">
+    <div class="k">Schritt 1 von 4</div>
+    <h2>Deine <span>Idee.</span></h2>
+    <p>Drei kurze Angaben reichen. Halbfertig ist völlig okay.</p>
+    <label for="f-name">Name deines Projekts</label>
+    <input id="f-name" data-f="name" placeholder="z. B. Lisas Physio-Tipps" autocomplete="off">
+    <label for="f-idea">Deine Idee in einem Satz</label>
+    <textarea id="f-idea" data-f="idea" placeholder="z. B. kurze Übungen für den Alltag, die meine Patienten zu Hause machen können"></textarea>
+    <label for="f-who">Für wen ist sie?</label>
+    <input id="f-who" data-f="who" placeholder="z. B. Menschen mit Rückenschmerzen" autocomplete="off">
+    <p class="hint">Bleibt nur auf deinem Handy gespeichert.</p>
+  </section>
+
+  <!-- 2 Prompt -->
+  <section class="s" data-s="2">
+    <div class="k">Schritt 2 von 4</div>
+    <h2>Ab an die <span>KI.</span></h2>
+    <p>Tippe auf eine App. Dein Auftrag ist schon eingetragen, du musst ihn nur noch abschicken.</p>
+    <div class="two">
+      <a class="big pri" id="go-claude" target="_blank" rel="noopener" data-ai="claude">Claude<small>öffnen</small></a>
+      <a class="big pri" id="go-gpt" target="_blank" rel="noopener" data-ai="chatgpt">ChatGPT<small>öffnen</small></a>
+    </div>
+    <div class="box"><b>Noch kein Konto?</b>Beide sind kostenlos. Anmelden mit Google oder Apple dauert eine Minute. Ein Abo brauchst du heute nicht.</div>
+    <p class="hint">Steht dein Auftrag nicht im Eingabefeld? Dann kopieren und selbst einfügen:</p>
+    <div class="prompt" id="prompt"></div>
+    <button class="big" id="copy" type="button">Auftrag kopieren</button>
+  </section>
+
+  <!-- 3 Ansehen -->
+  <section class="s" data-s="3">
+    <div class="k">Schritt 3 von 4</div>
+    <h2>Karte <span>ansehen.</span></h2>
+    <div class="tabs" role="tablist"><button type="button" class="on" data-tab="claude">Claude</button><button type="button" data-tab="chatgpt">ChatGPT</button></div>
+    <ol class="st" data-pane="claude">
+      <li><b>Kachel antippen</b>Unter der Antwort erscheint eine Kachel mit deiner Projektkarte. Tippen, dann öffnet sie sich als Vorschau.</li>
+      <li><b>Prüfen</b>Stimmen Name, Idee und Zielgruppe? Wenn nicht: sag es der KI in einem Satz, z. B. „Mach die Überschrift kürzer.“</li>
+      <li><b>Screenshot</b>Von der fertigen Karte einen Screenshot machen.</li>
+    </ol>
+    <ol class="st" data-pane="chatgpt" hidden>
+      <li><b>Vorschau öffnen</b>ChatGPT zeigt den Code. Tippe oben auf „Vorschau“ oder „Preview“, dann siehst du die Karte.</li>
+      <li><b>Prüfen</b>Stimmen Name, Idee und Zielgruppe? Wenn nicht: sag es der KI in einem Satz, z. B. „Mach die Überschrift kürzer.“</li>
+      <li><b>Screenshot</b>Von der fertigen Karte einen Screenshot machen.</li>
+    </ol>
+    <div class="box"><b>Klappt die Vorschau nicht?</b>Dann mach einfach einen Screenshot von der Antwort. Für heute zählt, dass deine Idee zum ersten Mal sichtbar ist.</div>
+  </section>
+
+  <!-- 4 Teilen -->
+  <section class="s" data-s="4">
+    <div class="k">Schritt 4 von 4</div>
+    <h2>Zeig sie <span>der Gruppe.</span></h2>
+    <p>Poste den Screenshot mit einem Satz in der Challenge-Gruppe. Den Text kannst du so nehmen:</p>
+    <blockquote id="share"></blockquote>
+    <button class="big" id="copy-share" type="button">Text kopieren</button>
+    <a class="big blue" id="group" target="_blank" rel="noopener">Zur WhatsApp-Gruppe</a>
+  </section>
+
+  <!-- 5 Fertig -->
+  <section class="s done" data-s="5">
+    <div class="ring">1/5</div>
+    <h2>Tag 1 <span>geschafft.</span></h2>
+    <p class="lead">Deine Idee ist zum ersten Mal sichtbar. Genau darum ging es heute.</p>
+    <p class="hint">Morgen richtest du dir am Computer deinen eigenen Projektordner ein. Dann arbeitet die KI direkt in deinen Dateien.</p>
+  </section>
+</main>
+
+<div class="foot"><div class="in">
+  <button class="back" id="back" type="button" aria-label="Zurück">←</button>
+  <button class="next" id="next" type="button">Los geht's</button>
+</div></div>
+<div class="toast" id="toast">Kopiert</div>
+
+<script>
+(() => {
+  const N = 6, LBL = ["Los geht's", "Weiter", "Erledigt, weiter", "Screenshot gemacht", "Gepostet", "Nochmal ansehen"];
+  const store = { get(k, d) { try { const v = localStorage.getItem("t1h-" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+                  set(k, v) { try { localStorage.setItem("t1h-" + k, JSON.stringify(v)); } catch (e) {} } };
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  let cur = 0;
+  const f = store.get("f", {});
+  $$("[data-f]").forEach(el => { el.value = f[el.dataset.f] || ""; el.addEventListener("input", () => { f[el.dataset.f] = el.value; store.set("f", f); upd(); }); });
+  const val = k => (f[k] || "").trim();
+  const prompt = () => `Baue mir eine kleine Projektkarte als Webseite: eine einzelne HTML-Datei mit CSS, ohne externe Bibliotheken. Zeig sie mir direkt als Vorschau (in Claude als Artifact, in ChatGPT im Canvas mit Vorschau).
+
+Auf die Karte gehören:
+- groß der Projektname: ${val("name") || "[Projektname]"}
+- ein Satz zur Idee: ${val("idea") || "[Idee]"}
+- für wen sie ist: ${val("who") || "[Zielgruppe]"}
+- ein kleiner, konkreter nächster Schritt, den du mir vorschlägst, gut sichtbar hervorgehoben
+
+Modernes, ruhiges Design, gut lesbar auf dem Handy. Antworte nur kurz und zeig mir die Karte.`;
+  const share = () => `Tag 1 geschafft: meine Projektkarte für ${val("name") || "mein Projekt"}. ${val("idea")}`.trim();
+  function track(ev, p) { try { window.posthog && posthog.capture(ev, p || {}); } catch (e) {} }
+
+  function upd() {
+    $("#prompt").textContent = prompt();
+    const q = encodeURIComponent(prompt());
+    $("#go-claude").href = "https://claude.ai/new?q=" + q;
+    $("#go-gpt").href = "https://chatgpt.com/?q=" + q;
+    $("#share").textContent = share();
+    $("#group").href = (window.FIVE && FIVE.gruppe) || "#";
+    if (cur === 1) $("#next").disabled = !(val("name") && val("idea") && val("who"));
+  }
+  function show(i) {
+    cur = Math.max(0, Math.min(N - 1, i));
+    $$(".s").forEach(s => s.classList.toggle("on", +s.dataset.s === cur));
+    $("#bars").innerHTML = Array.from({ length: N - 1 }, (_, j) => `<i class="${j < cur ? "on" : j === cur ? "now" : ""}"></i>`).join("");
+    $("#next").textContent = LBL[cur]; $("#next").disabled = false;
+    $("#back").style.visibility = cur ? "visible" : "hidden";
+    upd(); scrollTo(0, 0); store.set("at", cur); track("t1h_step", { step: cur });
+  }
+  $("#next").onclick = () => show(cur === N - 1 ? 0 : cur + 1);
+  $("#back").onclick = () => show(cur - 1);
+  const toast = t => { const e = $("#toast"); e.textContent = t; e.classList.add("on"); setTimeout(() => e.classList.remove("on"), 1400); };
+  const copy = (t, what) => { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Kopiert"), () => toast("Bitte lange drücken und kopieren")); track("t1h_copy", { what }); };
+  $("#copy").onclick = () => copy(prompt(), "prompt");
+  $("#copy-share").onclick = () => copy(share(), "share");
+  $$("[data-ai]").forEach(a => a.addEventListener("click", () => track("t1h_open_ai", { ai: a.dataset.ai })));
+  $("#group").addEventListener("click", () => track("t1h_group"));
+  $$("[data-tab]").forEach(b => b.onclick = () => { $$("[data-tab]").forEach(x => x.classList.toggle("on", x === b)); $$("[data-pane]").forEach(p => p.hidden = p.dataset.pane !== b.dataset.tab); });
+  show(store.get("at", 0));
+})();
+</script>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: true, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage-t1-handy" }) });
+</script>
+</body>
+</html>
