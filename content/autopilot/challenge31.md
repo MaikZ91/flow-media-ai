@@ -29,7 +29,7 @@
 | [14](#tag-14) | Testimonial | Story (mehrere Folien) | Feedback teilen, nur mit Erlaubnis oder anonym | Halbzeit-Teaser für morgen | verschoben ans Ende (Maik, 12.12.2026: wartet auf echtes Feedback aus der 5-Tage-Challenge ab 14.12.) |
 | [15](#tag-15) | Behind the scenes | Einzelbild | Emotionale Learnings nach zwei Wochen | Update, wo du gerade stehst | ✓ 12.12.2026 Einzelbild „Dranbleiben schlägt perfekt.“ (Brückenfoto) <https://www.instagram.com/p/Dg2hAzOnWqd/> + Story |
 | [16](#tag-16) | PAS | Story | Real Talk: typische Situation der Zielgruppe, was geholfen hat | Frage: „Kennst du das?“ | ✓ 13.12.2026 Story „20 KI-Tools offen. Nichts fertig.“ (Brückenfoto) <https://www.instagram.com/stories/flow.media.ai/4051292529400198117> |
-| [17](#tag-17) | Founder Story | B-Roll-Reel | „Ich bin übrigens der/die, der/die …“ mit einem echten Fakt über dich | Frage, womit die Follower gerade am meisten kämpfen | offen |
+| [17](#tag-17) | Founder Story | B-Roll-Reel | „Ich bin übrigens der/die, der/die …“ mit einem echten Fakt über dich | Frage, womit die Follower gerade am meisten kämpfen | ✓ 14.12.2026 Reel R086 „Ich bin übrigens der, der sein Instagram von KI posten lässt.“ (Brückenfoto, nur Reels-Tab) https://www.instagram.com/reel/Dg7quKjOD8I/ · Story-Frage A–D aus Umfrage-Antworten https://www.instagram.com/stories/flow.media.ai/4052020913665778860 |
 | [18](#tag-18) | Behind the scenes | Story | — | Kleiner Alltags-Win, Emoji-Schieberegler (als Text) | offen |
 | [19](#tag-19) | PAS | Karussell | Alte Glaubenssätze gegen neue Wahrheiten | Foto + Frage, welchen Glaubenssatz man loslassen will | offen |
 | [20](#tag-20) | PAS | Story | — | Antworten von gestern mit Reframing-Impuls | offen |
