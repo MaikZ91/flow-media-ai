@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;background:#0B0B0B;color:#fff}
+.ph{position:absolute;left:-60px;top:620px;width:1200px;height:1424px;background:url(bg.jpg) 0 0/1200px 1424px;filter:grayscale(1) contrast(1.12) brightness(.85);transform-origin:50% 40%}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,#0B0B0B 0,#0B0B0B 36%,rgba(11,11,11,.4) 44%,rgba(11,11,11,0) 52%,rgba(11,11,11,0) 64%,rgba(11,11,11,.85) 74%,#0B0B0B 82%)}
+.top{position:absolute;left:80px;right:80px;top:130px}
+.k{font:600 26px Montserrat;letter-spacing:.32em;text-transform:uppercase;color:#9A9A9A}
+h1{font:700 86px/1.14 Oswald;text-transform:uppercase;margin-top:26px}
+h1 span{display:block}
+h1 b{color:#2F5BFF}
+.sit{font:500 38px/1.45 Inter;margin-top:30px;opacity:.95}
+.bot{position:absolute;left:80px;right:80px;top:1420px}
+.lab{font:600 24px Montserrat;letter-spacing:.3em;text-transform:uppercase;color:#9A9A9A}
+.q{display:inline-block;margin-top:24px;font:700 38px Montserrat;border:3px solid #fff;border-radius:999px;padding:18px 44px}
+.wm{position:absolute;left:80px;top:1840px;font:600 18px Montserrat;letter-spacing:.4em;opacity:.6}
+.f{opacity:0;transform:translateY(24px)}
+</style></head><body><div class="ph" id="ph"></div><div class="shade"></div>
+<div class="top"><div class="k">Tag 17/31 · Random Fact</div>
+<h1><span>Ich bin übrigens der,</span><span class="f" id="l2">der sein Instagram</span><span class="f" id="l3">von <b>KI</b> posten lässt.</span></h1>
+<div class="sit f" id="s1">Auch diesen Post. Der Plan kommt von mir, Bild, Text und Upload macht mein Autopilot.</div></div>
+<div class="bot f" id="b1"><div class="lab">Neugierig?</div>
+<div class="q">Frag mich, wie das geht.</div></div>
+<div class="wm">FLOW MEDIA AI</div>
+<script>
+const ease=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+function show(id,t,t0){const e=document.getElementById(id),a=ease((t-t0)/0.35);e.style.opacity=a;e.style.transform=`translateY(${(1-a)*24}px)`}
+window.setT=t=>{document.getElementById('ph').style.transform=`scale(${1+0.06*t/9.5})`;
+show('l2',t,0.93);show('l3',t,1.86);show('s1',t,3.72);show('b1',t,6.05)};
+setT(0);
+</script></body></html>
