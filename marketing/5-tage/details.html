@@ -379,8 +379,8 @@ footer #consent-slot{margin-left:12px}
     <div class="dcard"><span class="num">1</span><h3>Get AI Ready</h3><p>Du richtest Claude oder Codex in der Desktop-App ein und lässt deinen ersten Agenten eine Projektkarte für deine Idee bauen.</p><span class="res">Deine Projektkarte</span></div>
     <div class="dcard"><span class="num">2</span><h3>Dein Agent kennt dich</h3><p>Eine Datei, die er bei jedem Start liest. Ab da musst du dich nie wieder erklären.</p><span class="res">Dein Agenten-Ausweis</span></div>
     <div class="dcard"><span class="num">3</span><h3>Dein erster Skill</h3><p>Du bringst deinem Agenten bei, wie du eine Aufgabe erledigst, zum Beispiel Posts in deinem Stil.</p><span class="res">Deine Skill-Karte</span></div>
-    <div class="dcard"><span class="num">4</span><h3>Zeig dich</h3><p>Dein Agent schreibt dir ein 30-Sekunden-Video in deinem Ton und baut dir einen Teleprompter. Du sprichst nur noch ab.</p><span class="res">Dein Vorstellungsvideo</span></div>
-    <div class="dcard last"><span class="num">5</span><h3>Von der Idee zum Projekt</h3><p>Alles zusammen: Dein Agent baut eine Projektseite für deine Idee, mit deinem Video drauf. Für Neugierige gibt es den Terminal-Bonus.</p><span class="res">Deine Projektseite</span></div>
+    <div class="dcard"><span class="num">4</span><h3>Skill im Einsatz</h3><p>Du wählst deinen Weg: Dein Skill erledigt eine echte Aufgabe aus deinem Job, dein Agent baut eine erste Version deines Tools, oder er schreibt dir ein 30-Sekunden-Video mit Teleprompter.</p><span class="res">Job, Tool oder Video</span></div>
+    <div class="dcard last"><span class="num">5</span><h3>Von der Idee zum Projekt</h3><p>Alles zusammen: Dein Agent baut eine Projektseite für deine Idee, mit allem von dieser Woche. Für Neugierige gibt es den Terminal-Bonus.</p><span class="res">Deine Projektseite</span></div>
   </div>
 </div></section>
 <section class="sec"><div class="wrap">
@@ -435,7 +435,7 @@ const capture = (e, p, o) => { try { posthog.capture(e, {...attribution, ...p}, 
   const hero = document.querySelector(".lhero"), v = document.getElementById("hv"), big = document.getElementById("big"),
     dl = document.getElementById("dl"), bar = document.getElementById("bar"), flash = document.getElementById("flash");
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); return; }
-  const DAYS = ["KI einrichten", "Dein Agent kennt dich", "Dein erster Skill", "Dein Video", "Deine Projektseite"];
+  const DAYS = ["KI einrichten", "Dein Agent kennt dich", "Dein erster Skill", "Skill im Einsatz", "Deine Projektseite"];
   hero.classList.add("run");
   let t0 = null, shown = -1, over = false;
   const now = () => (!v.paused && v.currentTime > 0 && v.currentTime < 6) ? v.currentTime : (performance.now() - t0) / 1000;

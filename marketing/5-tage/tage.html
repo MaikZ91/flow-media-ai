@@ -95,6 +95,7 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:#6
 #kst input[type=text]{width:100%;font:16px Inter;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
 #kst input[type=text]:focus{outline:2px solid var(--acc);border-color:transparent}
 #kst .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}#kst .seg button{padding:12px 8px;border:1px solid var(--line);border-radius:14px;background:var(--card);font:600 13px Inter}#kst .seg button.on{border-color:var(--acc);background:rgba(47,91,255,.12)}
+#kst .wg{display:grid;gap:10px;margin:8px 0 12px}#kst .wg button{text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}#kst .wg button.on{border:2px solid var(--acc);padding:13px 15px}#kst .wg b{display:block;font:700 20px/1.1 Oswald;text-transform:uppercase;margin-bottom:4px}#kst .wg button.on b{color:var(--acc)}#kst .wg span{font-size:14px;line-height:1.4;color:var(--mut)}
 #kst .pill{display:inline-block;padding:11px 16px;border:1px solid var(--line);border-radius:99px;font:600 12px Montserrat;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 12px}
 #kst .opt{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut);margin-top:4px}#kst .opt input{margin-top:4px;width:18px;height:18px;accent-color:#2F5BFF}
 #kst .box{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 12px}
@@ -141,7 +142,9 @@ const FIELDS = {
   good:     ["Was macht ein gutes Ergebnis aus?", "Per Du, ein Tipp mit Licht- und Platzbedarf, keine Werbesprache"],
   avoid:    ["Was soll nie passieren?", "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten"],
   topic:    ["Worum geht es in deinem 30-Sekunden-Video?", "Wer ich bin und warum ich Stadtgarten baue"],
-  cta:      ["Was sollen Besucher am Ende tun?", "Sich für die Warteliste eintragen"]
+  cta:      ["Was sollen Besucher am Ende tun?", "Sich für die Warteliste eintragen"],
+  input:    ["Dein Material: Stichpunkte zur Aufgabe (ohne vertrauliche Daten)", "Treffen Gemeinschaftsbeet Montag: Gießplan bis Freitag, Erde fehlt, nächstes Treffen 20.12."],
+  feature:  ["Was soll dein Tool als Erstes können? (ein Satz)", "Zeigen, welche Pflanze auf meinem Balkon heute gegossen werden muss."]
 };
 const val = k => (store.get("f", {})[k] || "").trim();
 const ph = k => "[" + FIELDS[k][0].replace(/\?.*$/, "").replace(/ \(.*\)$/, "") + "]";
@@ -161,6 +164,116 @@ const NEW_SESSION = `<div class="how">
   <div><b>Codex-App</b>Einen neuen Thread im selben Projektordner starten.</div>
 </div>`;
 
+/* Day 4 has three paths. The intro survey (rolle) suggests one; days 3 and 4 let the participant switch. */
+const WEGE = {
+  job:   ["Für den Job", "Dein Skill erledigt eine echte Aufgabe aus deinem Alltag. Du siehst Vorher und Nachher."],
+  tool:  ["Mein Tool", "Dein Agent baut eine erste Mini-Version deiner Idee, die du im Browser ausprobierst."],
+  sicht: ["Sichtbarkeit", "Dein Agent schreibt dir ein 30-Sekunden-Video über dich und dein Projekt, mit Teleprompter."]
+};
+const WEG_AUTO = { "Selbstständig": "sicht", "Gründer:in oder in Gründung": "sicht", "Angestellt, mit eigener Idee": "tool", "Einfach KI-interessiert": "job" };
+const weg = () => { const w = store.get("weg", null); return WEGE[w] ? w : WEG_AUTO[(store.get("umf", {}) || {}).rolle] || "job"; };
+const wegPick = n => { const r = (store.get("umf", {}) || {}).rolle, w = weg();
+  return `<p>${n === 3 ? "Morgen setzt du deinen Skill ein. Wofür, entscheidest du. Danach richtet sich auch, welche Aufgabe du heute für den Skill nimmst." : "Heute setzt du deinen Skill ein."}${r && !store.get("weg", null) ? ` Vorgeschlagen nach deiner Antwort im Check-in („${esc(r)}“).` : ""} Du kannst jederzeit wechseln.</p><div class="wg" role="radiogroup" aria-label="Dein Weg">${Object.entries(WEGE).map(([k, [t, x]]) => `<button type="button" data-weg="${k}" class="${k === w ? "on" : ""}" aria-pressed="${k === w}"><b>${esc(t)}</b><span>${esc(x)}</span></button>`).join("")}</div>`; };
+const D4 = {
+  sicht: {
+   h1: ["Zeig dich.", "30 Sekunden."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich, er hat deinen Skill, und er schreibt dir ein Skript für ein kurzes Video über dich und dein Projekt. Dazu baut er dir einen Teleprompter. Du sprichst nur noch ab.",
+   facts: [["15 Min.", "inklusive Aufnahme"], ["Handy + Laptop", "kein Studio nötig"]],
+   build: ["Dein", "30-Sekunden-Video."], buildText: "Ein Skript in deinem Ton, ein Teleprompter im Browser und ein kurzes Video, das du in der Gruppe zeigst. Morgen kommt es auf deine Projektseite.",
+   example: "beispiele/teleprompter.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute siehst du, wie CLAUDE.md und Skill zusammenspielen: Du sagst einen Satz, der Agent kennt Projekt, Zielgruppe und Ton und liefert ein Skript, das nach dir klingt. 30 Sekunden sind etwa 70 gesprochene Wörter.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Thema eintragen", "Ein Satz reicht. Den Rest weiß dein Agent aus deiner CLAUDE.md."],
+     ["Skript + Teleprompter", "Prompt abschicken. Lies das Skript einmal laut. Klingt etwas nicht nach dir? Sag es dem Agenten in einem Satz."],
+     ["Aufnehmen", "Öffne <code>teleprompter.html</code> am Laptop, stell das Handy hochkant direkt davor (Frontkamera, Augenhöhe, Fenster vor dir) und drück Start. Ein Versuch, höchstens zwei. Perfekt muss es nicht sein."],
+     ["Speichern", "Schick dir das Video vom Handy auf den Laptop und leg es als <code>vorstellung.mp4</code> in <code>flow-workshop</code>. Das brauchst du morgen."]
+   ],
+   fields: ["topic"], toolSwitch: true,
+   prompts: [["main", "Prompt · Skript und Teleprompter", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Schreib mir ein Skript für ein 30-Sekunden-Video, das ich hochkant in die Handykamera spreche. Thema: ${v("topic")}.
+
+Aufbau:
+1. Hook: ein Satz, der in den ersten 3 Sekunden hält.
+2. Wer ich bin und was ich mache, für wen.
+3. Ein konkretes Beispiel oder Bild.
+4. Ein Satz zum Schluss, der zum Mitmachen oder Nachfragen einlädt.
+
+Höchstens 75 Wörter, gesprochene Sprache, kurze Sätze, in meinem Ton aus ${file()}. Passt einer meiner Skills, nutze ihn und sag mir, welchen. Erfinde keine Zahlen oder Erfolge.
+
+Speichere das Skript in video-skript.md. Bau dann eine eigenständige HTML-Datei namens teleprompter.html: das Skript in sehr großer Schrift, weiß auf schwarz, mittig, oben ein Start/Pause-Knopf und ein Regler für die Geschwindigkeit, der Text scrollt langsam nach oben. Leertaste startet und pausiert. CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("mein 30-Sekunden-Video")]],
+   alt: ["Kamerascheu?", "Kein Problem. Lass dir statt des Videos einen Profiltext schreiben: „Schreib mir aus meiner CLAUDE.md eine Instagram-Bio (höchstens 150 Zeichen) und einen Vorstellungs-Post, nutze meinen Skill.“ Dazu ein Selfie bei Tageslicht vor ruhigem Hintergrund. Bio, Post und Foto zeigst du in der Gruppe."],
+   result: "Du hast <code>video-skript.md</code>, <code>teleprompter.html</code> und dein Video. Poste das Video in der Gruppe. Wir geben dir Feedback zu Hook und Ausstrahlung, nicht zur Technik.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Skript und Teleprompter sind fertig, das Skript klingt nach mir.", "Ich habe das Video aufgenommen (oder Bio + Foto gemacht).", "<code>vorstellung.mp4</code> liegt im Ordner.", "Ich habe das Video in der Gruppe gepostet und um Feedback gebeten."],
+   share: () => `Tag 4: Mein 30-Sekunden-Video, Skript von meinem Agenten. Wie wirkt der Einstieg auf euch?`,
+   finale: ["Du bist", "sichtbar."], finaleText: "Morgen baust du aus allem eine Projektseite für deine Idee. Mit deinem Video drauf."
+ },
+  job: {
+   h1: ["Einmal erklärt.", "Jetzt erledigt."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich, er hat deinen Skill, und er erledigt damit eine echte Aufgabe aus deinem Alltag. Du gibst nur das Material, er liefert das Ergebnis in deinem Stil.",
+   facts: [["15 Min.", "Aufgabe"], ["Vorher / Nachher", "auf einer Karte"]],
+   build: ["Dein", "Vorher und Nachher."], buildText: "Du gibst deinem Agenten Stichpunkte zu einer Aufgabe, die gerade ansteht. Er erledigt sie mit deinem Skill und stellt dein Material und sein Ergebnis auf einer Karte gegenüber. Morgen kommt die Karte auf deine Projektseite.",
+   example: "beispiele/vorher-nachher.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute siehst du, wie CLAUDE.md und Skill zusammenspielen: Du gibst rohe Stichpunkte, der Agent kennt deinen Ablauf und liefert ein Ergebnis, das nach dir klingt. <strong>Wichtig im Job:</strong> keine vertraulichen Daten, keine echten Namen von Kunden oder Kolleg:innen. Ersetze sie durch Platzhalter.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Material eintragen", "Ein paar Stichpunkte zu einer Aufgabe, die gerade ansteht. Ohne vertrauliche Daten."],
+     ["Erledigen lassen", "Prompt abschicken. Passt etwas nicht, sag es dem Agenten in einem Satz. Ein guter Moment, auch deinen Skill nachzuschärfen."],
+     ["Karte ansehen", "Öffne <code>vorher-nachher.html</code> im Browser und mach einen Screenshot."]
+   ],
+   fields: ["task", "input"], toolSwitch: true,
+   prompts: [["main", "Prompt · Aufgabe erledigen", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Erledige mit dem passenden Skill diese Aufgabe: ${v("task")}.
+Mein Material dazu (Stichpunkte): ${v("input")}
+
+Sag mir, welchen Skill du benutzt hast. Erfinde nichts, was nicht in meinem Material steht. Fehlt etwas, setz einen Platzhalter in eckigen Klammern.
+
+Bau dann eine eigenständige HTML-Datei namens vorher-nachher.html: oben „Vorher“ mit meinen Stichpunkten, darunter „Nachher“ mit deinem Ergebnis, ganz unten eine Zeile, welcher Skill genutzt wurde. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("eine echte Aufgabe mit meinem Skill erledigt")]],
+   alt: ["Gerade keine Aufgabe zur Hand?", "Nimm eine, die letzte Woche dran war, oder eine typische: eine Absage, eine Terminbestätigung, eine Zusammenfassung. Hauptsache, sie kommt wieder."],
+   result: "Öffne <code>vorher-nachher.html</code> im Browser. Klingt das Nachher nach dir, und stimmt jeder Fakt mit deinem Vorher überein? Dann arbeitet dein Skill. Poste einen Screenshot in der Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe Stichpunkte ohne vertrauliche Daten eingetragen.", "Der Agent hat meinen Skill genutzt, das Ergebnis klingt nach mir.", "<code>vorher-nachher.html</code> ist offen.", "Ich habe die Karte in der Gruppe gepostet."],
+   share: () => `Tag 4: Mein Skill hat „${v("task")}“ für mich erledigt. Vorher Stichpunkte, nachher fertig.`,
+   finale: ["Dein Skill", "arbeitet."], finaleText: "Morgen baust du aus allem eine Seite, die zeigt, was du mit KI jetzt kannst. Mit deinem Vorher und Nachher."
+  },
+  tool: {
+   h1: ["Von der Idee", "zum ersten Klick."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich und deine Idee, er hat deinen Skill, und er baut dir daraus eine erste Mini-Version deines Tools. Keine fertige App, aber etwas, das du anklicken und ausprobieren kannst.",
+   facts: [["15 Min.", "Aufgabe"], ["Eine Datei", "läuft im Browser"]],
+   build: ["Dein", "Mini-Tool."], buildText: "Eine einzige HTML-Datei, die die wichtigste Funktion deiner Idee zeigt. Sie läuft im Browser, auch auf dem Handy, und speichert auf deinem Gerät. Morgen kommt sie auf deine Projektseite.",
+   example: "beispiele/mini-tool.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute baut dein Agent aus deiner CLAUDE.md und deinem Skill die erste Version deiner Idee. Der Trick: nur eine Funktion. Eine Sache, die wirklich klappt, zeigt mehr als zehn halbe.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Eine Funktion wählen", "Was soll dein Tool als Erstes können? Ein Satz reicht."],
+     ["Bauen lassen", "Prompt abschicken. Probier das Tool aus und sag dem Agenten in einem Satz, was fehlt."],
+     ["Ausprobieren", "Öffne <code>werkzeug/index.html</code> im Browser, trag etwas ein und mach einen Screenshot."]
+   ],
+   fields: ["feature"], toolSwitch: true,
+   prompts: [["main", "Prompt · Mini-Tool bauen", () => `Lies ${file()}, projektkarte.html und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Bau mir eine erste Mini-Version meiner Idee als eine Datei werkzeug/index.html. Sie soll genau eine Sache können: ${v("feature")}
+
+Regeln:
+1. Eine Funktion, die wirklich funktioniert, statt vieler halber.
+2. Eingaben bleiben auf dem Gerät gespeichert (localStorage), kein Login, kein Server.
+3. Oben der Projektname und ein Satz, wofür das Tool da ist. Texte in meinem Ton; nutze meinen Skill, wenn er passt, und sag mir, welchen.
+4. Mobile first, CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.
+5. Erfinde keine Daten. Beispielinhalte kennzeichnest du als Beispiel.
+
+Erklär mir zum Schluss in drei Sätzen, wie ich das Tool benutze und was du als Nächstes einbauen würdest.` + shareLine("die erste Version meines Tools")]],
+   alt: ["Zu groß für 15 Minuten?", "Dann lass dir nur den Startbildschirm bauen: Name, ein Satz, ein Eingabefeld und ein Knopf, der ein Ergebnis zeigt. Das zählt. Die nächste Funktion kommt im Gespräch mit deinem Agenten dazu."],
+   result: "Öffne <code>werkzeug/index.html</code> im Browser und probier es aus. Macht es die eine Sache? Dann hast du gerade deine Idee angefasst. Poste einen Screenshot in der Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe eine Funktion eingetragen und den Prompt abgeschickt.", "<code>werkzeug/index.html</code> läuft im Browser.", "Ich habe es ausprobiert und einmal nachgebessert.", "Ich habe einen Screenshot in der Gruppe gepostet."],
+   share: () => `Tag 4: Die erste Version von ${v("name")} läuft. Sie kann: ${v("feature")}`,
+   finale: ["Deine Idee", "lässt sich anklicken."], finaleText: "Morgen baust du aus allem eine Projektseite für deine Idee. Mit deinem Tool zum Ausprobieren."
+  }
+};
+const D4P = new Proxy({ n: 4, short: "Skill im Einsatz", img: "maik_front.jpg" }, {
+  get: (t, k) => k in t ? t[k] : D4[weg()][k],
+  has: (t, k) => k in t || k in D4[weg()]
+});
 const DAYS = [
  { n: 1, short: "Get AI Ready", hallo: ["begruessung", "Maik begrüßt dich zu Tag 1 (23 Sek., mit Ton)"], img: "maik_laptop.jpg",
    h1: ["Get AI", "Ready."],
@@ -234,16 +347,16 @@ Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`
    h1: ["Einmal erklären.", "Immer können."],
    lead: "Gestern hat dein Agent gelernt, wer du bist. Heute lernt er, wie du eine Aufgabe erledigst. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
    facts: [["15 Min.", "Aufgabe"], ["SKILL.md", "eine Anleitung pro Aufgabe"]],
-   build: ["Deine", "Skill-Karte."], buildText: "Du baust einen Skill für eine Aufgabe, die du oft machst, zum Beispiel Posts in deinem Stil. Dann testest du in einer neuen Sitzung, ob er ihn von selbst nutzt. Morgen setzt du ihn für dein Video ein.",
+   build: ["Deine", "Skill-Karte."], get buildText() { return "Du baust einen Skill für eine Aufgabe, die du oft machst, zum Beispiel eine Mail, ein Protokoll oder Posts in deinem Stil. Dann testest du in einer neuen Sitzung, ob er ihn von selbst nutzt. " + { job: "Morgen erledigst du damit eine echte Aufgabe aus deinem Alltag.", tool: "Morgen baut dein Agent damit die erste Version deines Tools.", sicht: "Morgen setzt du ihn für dein Video ein." }[weg()]; },
    example: "../challenge/tag-3/skill-karte.html",
    video: ["L13", "Skills: eigene KI-Fähigkeiten", "../../flow-dna/?kurs=ki-basics&lektion=13"],
    theory: "Ein Skill ist ein Ordner mit einer Datei <code>SKILL.md</code>. Oben steht eine kurze Beschreibung, daran erkennt dein Agent, wann der Skill dran ist. Die CLAUDE.md sagt, <strong>wer du bist</strong>. Ein Skill sagt, <strong>wie du eine Aufgabe erledigst</strong>.",
-   steps: [
+   get steps() { return [
      ["Ordner öffnen", "Wieder <code>flow-workshop</code>. Darin liegen Projektkarte und CLAUDE.md." + OPEN_FOLDER],
-     ["Aufgabe beschreiben", "Welche Aufgabe machst du oft, wie gehst du vor, was ist gut, was soll nie passieren. Tipp: Nimm Texte für Social Media, die brauchst du morgen."],
+     ["Aufgabe beschreiben", "Welche Aufgabe machst du oft, wie gehst du vor, was ist gut, was soll nie passieren. " + { job: "Tipp: Nimm etwas aus deinem Arbeitsalltag, das jede Woche wiederkommt: Mails beantworten, Notizen zu einem Protokoll machen, einen Wochenplan schreiben. Genau dafür setzt du ihn morgen ein.", tool: "Tipp: Nimm die Aufgabe, die dein Tool später erledigen soll, bei einem Zeitplaner zum Beispiel „Aufgaben nach Wichtigkeit sortieren“. Morgen baut dein Agent damit die erste Version.", sicht: "Tipp: Nimm Texte für Social Media, die brauchst du morgen." }[weg()]],
      ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."],
      ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]
-   ],
+   ]; },
    fields: ["task", "steps", "good", "avoid"], toolSwitch: true,
    prompts: [["main", "Prompt 1 · Skill bauen", () => `Bau mit mir einen Skill für diese wiederkehrende Aufgabe: ${v("task")}.
 
@@ -264,47 +377,14 @@ Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine
    result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter ein Ergebnis in deinem Stil? Dann hat dein Agent ihn von selbst geladen.",
    check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, die SKILL.md liegt im Skill-Ordner.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "<code>skill-karte.html</code> ist offen.", "Ich habe die Skill-Karte in der Gruppe gepostet."],
    share: () => `Tag 3: Mein erster Skill. Ab jetzt erledigt mein Agent „${v("task")}“ nach meinem Ablauf.`,
-   finale: ["Dein Skill", "steht."], finaleText: "Morgen setzt du ihn ein: Dein Agent schreibt dir ein 30-Sekunden-Video, und du nimmst es auf."
+   finale: ["Dein Skill", "steht."], get finaleText() { return { job: "Morgen setzt du ihn ein: Dein Agent erledigt eine echte Aufgabe aus deinem Alltag, und du siehst Vorher und Nachher.", tool: "Morgen setzt du ihn ein: Dein Agent baut die erste Version deines Tools.", sicht: "Morgen setzt du ihn ein: Dein Agent schreibt dir ein 30-Sekunden-Video, und du nimmst es auf." }[weg()]; }
  },
- { n: 4, short: "Skill im Einsatz", img: "maik_front.jpg",
-   h1: ["Zeig dich.", "30 Sekunden."],
-   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich, er hat deinen Skill, und er schreibt dir ein Skript für ein kurzes Video über dich und dein Projekt. Dazu baut er dir einen Teleprompter. Du sprichst nur noch ab.",
-   facts: [["15 Min.", "inklusive Aufnahme"], ["Handy + Laptop", "kein Studio nötig"]],
-   build: ["Dein", "30-Sekunden-Video."], buildText: "Ein Skript in deinem Ton, ein Teleprompter im Browser und ein kurzes Video, das du in der Gruppe zeigst. Morgen kommt es auf deine Projektseite.",
-   example: "beispiele/teleprompter.html",
-   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute siehst du, wie CLAUDE.md und Skill zusammenspielen: Du sagst einen Satz, der Agent kennt Projekt, Zielgruppe und Ton und liefert ein Skript, das nach dir klingt. 30 Sekunden sind etwa 70 gesprochene Wörter.",
-   steps: [
-     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
-     ["Thema eintragen", "Ein Satz reicht. Den Rest weiß dein Agent aus deiner CLAUDE.md."],
-     ["Skript + Teleprompter", "Prompt abschicken. Lies das Skript einmal laut. Klingt etwas nicht nach dir? Sag es dem Agenten in einem Satz."],
-     ["Aufnehmen", "Öffne <code>teleprompter.html</code> am Laptop, stell das Handy hochkant direkt davor (Frontkamera, Augenhöhe, Fenster vor dir) und drück Start. Ein Versuch, höchstens zwei. Perfekt muss es nicht sein."],
-     ["Speichern", "Schick dir das Video vom Handy auf den Laptop und leg es als <code>vorstellung.mp4</code> in <code>flow-workshop</code>. Das brauchst du morgen."]
-   ],
-   fields: ["topic"], toolSwitch: true,
-   prompts: [["main", "Prompt · Skript und Teleprompter", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner.
-
-Schreib mir ein Skript für ein 30-Sekunden-Video, das ich hochkant in die Handykamera spreche. Thema: ${v("topic")}.
-
-Aufbau:
-1. Hook: ein Satz, der in den ersten 3 Sekunden hält.
-2. Wer ich bin und was ich mache, für wen.
-3. Ein konkretes Beispiel oder Bild.
-4. Ein Satz zum Schluss, der zum Mitmachen oder Nachfragen einlädt.
-
-Höchstens 75 Wörter, gesprochene Sprache, kurze Sätze, in meinem Ton aus ${file()}. Passt einer meiner Skills, nutze ihn und sag mir, welchen. Erfinde keine Zahlen oder Erfolge.
-
-Speichere das Skript in video-skript.md. Bau dann eine eigenständige HTML-Datei namens teleprompter.html: das Skript in sehr großer Schrift, weiß auf schwarz, mittig, oben ein Start/Pause-Knopf und ein Regler für die Geschwindigkeit, der Text scrollt langsam nach oben. Leertaste startet und pausiert. CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("mein 30-Sekunden-Video")]],
-   alt: ["Kamerascheu?", "Kein Problem. Lass dir statt des Videos einen Profiltext schreiben: „Schreib mir aus meiner CLAUDE.md eine Instagram-Bio (höchstens 150 Zeichen) und einen Vorstellungs-Post, nutze meinen Skill.“ Dazu ein Selfie bei Tageslicht vor ruhigem Hintergrund. Bio, Post und Foto zeigst du in der Gruppe."],
-   result: "Du hast <code>video-skript.md</code>, <code>teleprompter.html</code> und dein Video. Poste das Video in der Gruppe. Wir geben dir Feedback zu Hook und Ausstrahlung, nicht zur Technik.",
-   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Skript und Teleprompter sind fertig, das Skript klingt nach mir.", "Ich habe das Video aufgenommen (oder Bio + Foto gemacht).", "<code>vorstellung.mp4</code> liegt im Ordner.", "Ich habe das Video in der Gruppe gepostet und um Feedback gebeten."],
-   share: () => `Tag 4: Mein 30-Sekunden-Video, Skript von meinem Agenten. Wie wirkt der Einstieg auf euch?`,
-   finale: ["Du bist", "sichtbar."], finaleText: "Morgen baust du aus allem eine Projektseite für deine Idee. Mit deinem Video drauf."
- },
+ D4P,
  { n: 5, short: "Dein Projekt", img: "maik_laptop.jpg",
    h1: ["Von der Idee", "zum Projekt."],
-   lead: "Projektkarte, Handbuch, Skill, Video: Heute setzt dein Agent alles zu einer Projektseite für deine Idee zusammen. In 15 Minuten. Das ist der Moment, an dem aus einer Idee etwas wird, das du zeigen kannst.",
-   facts: [["15 Min.", "Aufgabe"], ["Eine Seite", "mit deinem Video"]],
-   build: ["Deine", "Projektseite."], buildText: "Eine echte Landingpage für deine Idee: wofür, für wen, was es löst, dein Video und ein klarer nächster Schritt für Besucher.",
+   get lead() { return "Projektkarte, Handbuch, Skill, " + { job: "Vorher und Nachher", tool: "Mini-Tool", sicht: "Video" }[weg()] + ": Heute setzt dein Agent alles zu einer Projektseite für deine Idee zusammen. In 15 Minuten. Das ist der Moment, an dem aus einer Idee etwas wird, das du zeigen kannst."; },
+   get facts() { return [["15 Min.", "Aufgabe"], ["Eine Seite", { job: "mit deinem Vorher und Nachher", tool: "mit deinem Tool", sicht: "mit deinem Video" }[weg()]]]; },
+   build: ["Deine", "Projektseite."], get buildText() { return "Eine echte Landingpage für deine Idee: wofür, für wen, was es löst, " + { job: "dein Vorher und Nachher", tool: "dein Tool zum Ausprobieren", sicht: "dein Video" }[weg()] + " und ein klarer nächster Schritt für Besucher."; },
    example: "beispiele/projektseite.html",
    theory: "Das ist der Kern von allem, was du diese Woche gelernt hast: Der Agent arbeitet nicht mehr bei null. Er nimmt deine CLAUDE.md für Inhalt und Ton, deinen Skill für die Texte und deine Dateien als Material. Du gibst nur noch die Richtung vor.",
    steps: [
@@ -320,13 +400,13 @@ Bau mir eine Landingpage für mein Projekt im Ordner projektseite/ als eine Date
 1. Oben: Projektname und ein Satz, was es für wen löst.
 2. Das Problem meiner Zielgruppe in zwei, drei Sätzen.
 3. Meine Lösung in drei kurzen Punkten.
-4. Liegt vorstellung.mp4 im Projektordner, kopiere sie nach projektseite/ und binde sie als Video im Hochformat ein (controls, playsinline). Sonst ein Platzhalter „Video folgt“.
+${{ job: "4. Liegt vorher-nachher.html im Projektordner, übernimm daraus Vorher und Nachher als Abschnitt „So arbeite ich jetzt mit KI“. Keine vertraulichen Daten übernehmen.", tool: "4. Liegt werkzeug/ im Projektordner, kopiere den Ordner nach projektseite/werkzeug/ und verlinke ihn mit einem großen Knopf „Ausprobieren“. Zeig daneben in einem Satz, was das Tool schon kann.", sicht: "4. Liegt vorstellung.mp4 im Projektordner, kopiere sie nach projektseite/ und binde sie als Video im Hochformat ein (controls, playsinline). Sonst ein Platzhalter „Video folgt“." }[weg()]}
 5. Kurz über mich, aus ${file()}.
 6. Am Ende ein großer Knopf: ${v("cta")}.
 
 Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde keine Kunden, Zahlen oder Bewertungen. Stil: ${val("style") || "passend zu meiner Projektkarte"}. Mobile first, CSS direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("meine Projektseite")]],
    result: "Öffne <code>projektseite/index.html</code> im Browser. Das ist dein Projekt, gebaut in fünf Tagen à 15 Minuten. Poste eine Bildschirmaufnahme in der Gruppe.",
-   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe das Ziel eingetragen und den Prompt abgeschickt.", "<code>projektseite/index.html</code> ist offen, mein Video ist drauf.", "Ich habe die Seite einmal angepasst, bis sie mir gefällt.", "Ich habe meine Projektseite in der Gruppe gezeigt."],
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe das Ziel eingetragen und den Prompt abgeschickt.", "<code>projektseite/index.html</code> ist offen, " + { job: "mein Vorher und Nachher ist drauf.", tool: "mein Tool ist verlinkt.", sicht: "mein Video ist drauf." }[weg()], "Ich habe die Seite einmal angepasst, bis sie mir gefällt.", "Ich habe meine Projektseite in der Gruppe gezeigt."],
    share: () => `Tag 5: Meine Projektseite für ${v("name")} steht, mit Video. Fünf Tage, je 15 Minuten.`,
    bonus: true,
    finale: ["Du hast", "gebaut."], finaleText: "Fünf Tage, je 15 Minuten: Projektkarte, Handbuch, Skill, Video, Projektseite. Das ist der Anfang. Jetzt geht es von deiner Idee in die Umsetzung: In meiner 1:1-Begleitung nach der FLOW-Methode bauen wir daraus gemeinsam dein echtes Projekt."
@@ -424,7 +504,7 @@ const startLbl = () => { if (!FIVE.kohorte) return ""; const [y, m, d] = FIVE.ko
 function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
-    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte.</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Skill im Einsatz</b>Dein 30-Sekunden-Video.</li><li><b>Tag 5 · Dein Projekt</b>Deine Projektseite mit Video.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<div class="box acc"><b>Gemeinsamer Start: ${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</div>` : ""}` },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht deine Projektseite.</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte.</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Skill im Einsatz</b>Für deinen Job, dein eigenes Tool oder ein 30-Sekunden-Video.</li><li><b>Tag 5 · Dein Projekt</b>Deine Projektseite mit allem von dieser Woche.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<div class="box acc"><b>Gemeinsamer Start: ${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</div>` : ""}` },
     { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ];
@@ -435,6 +515,7 @@ function daySteps(n) {
   const d = DAYS[n - 1], S = [];
   if (d.hallo) S.push({ id: "hallo", kurz: "Hallo", t: "Kurz von Maik", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/${d.hallo[0]}.jpg" src="media/${d.hallo[0]}.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: ${esc(d.hallo[1])}.</p>` });
   if (d.video) S.push({ id: "video", kurz: "Video", t: "Schau das Video", h: `<video controls playsinline preload="metadata" poster="${V}${d.video[0]}.jpg" src="${V}${d.video[0]}.mp4"></video><p class="vt">${esc(d.video[1])}</p><div class="ln"><a href="${d.video[2]}" target="_blank" rel="noopener"><b>Textanleitung in Flow DNA ↗</b><span>Dieselbe Lektion zum Nachlesen</span></a></div>` });
+  if (n === 3 || n === 4) S.push({ id: "wahl", kurz: "Dein Weg", t: n === 3 ? "Wofür willst du deinen Skill nutzen?" : "Dein Weg für heute", h: wegPick(n) });
   S.push({ id: "satz", kurz: "Verstehen", t: "Das Wichtigste", h: `<p class="st1">${d.lead}</p><p>${d.theory}</p>` });
   S.push({ id: "ziel", kurz: "Ziel", t: d.build.join(" "), h: `<p>${d.buildText}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe><div class="ln"><a href="${d.example}" target="_blank" rel="noopener"><b>Beispiel öffnen ↗</b><span>Beispielprojekt „Stadtgarten“</span></a></div>` });
   S.push({ id: "weg", kurz: "Plan", t: "So gehst du vor", h: `<ol class="stp">${d.steps.map(s => `<li><b>${esc(s[0])}</b>${s[1]}</li>`).join("")}</ol><button type="button" class="pill" data-tmgo>⏱ 15-Minuten-Timer starten</button>` });
@@ -445,7 +526,7 @@ function daySteps(n) {
   const on = store.get("chk-" + n, []);
   S.push({ id: "liste", kurz: "Abhaken", t: "Checkliste", h: `<p class="vt">${on.length} von ${d.check.length} abgehakt</p>${d.check.map((c, j) => `<button type="button" class="kcl${on.includes(j) ? " on" : ""}" data-kcl="${j}"><i>✓</i><span>${c}</span></button>`).join("")}<p class="vt" style="margin-top:14px">Alles abgehakt? Dann hast du Tag ${n} wirklich umgesetzt.</p>` });
   const s = d.share();
-  S.push({ id: "teilen", kurz: "Teilen", t: "Zeig, was du gebaut hast", h: `<p>Poste deinen Screenshot${n === 4 ? " oder dein Video" : ""} in der Challenge-Gruppe. Den Text hat dir dein Agent geschrieben, oder du nimmst diesen:</p><blockquote>${esc(s)}</blockquote><div class="ln"><a class="pri" href="https://wa.me/?text=${encodeURIComponent(s)}" target="_blank" rel="noopener" data-wa><b>Text in WhatsApp öffnen ↗</b><span>Gruppe wählen, Screenshot anhängen, fertig</span></a>${FIVE.gruppe ? `<a href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp</span></a>` : ""}</div>` });
+  S.push({ id: "teilen", kurz: "Teilen", t: "Zeig, was du gebaut hast", h: `<p>Poste deinen Screenshot${n === 4 && weg() === "sicht" ? " oder dein Video" : ""} in der Challenge-Gruppe. Den Text hat dir dein Agent geschrieben, oder du nimmst diesen:</p><blockquote>${esc(s)}</blockquote><div class="ln"><a class="pri" href="https://wa.me/?text=${encodeURIComponent(s)}" target="_blank" rel="noopener" data-wa><b>Text in WhatsApp öffnen ↗</b><span>Gruppe wählen, Screenshot anhängen, fertig</span></a>${FIVE.gruppe ? `<a href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp</span></a>` : ""}</div>` });
   if (d.bonus) S.push({ id: "bonus", kurz: "Bonus", opt: true, t: "Dasselbe im Terminal", h: `<p>Claude Code und Codex laufen auch im Terminal, direkt im Ordner. Komplett freiwillig.</p><p>Die Anleitung steht in <a href="../../flow-dna/?kurs=ki-basics&lektion=8">KI Basics, Lektion 8, „Fortgeschritten“</a>. Öffne ein Terminal in <code>flow-workshop</code>, starte <code>claude</code> und schick:</p><div class="pm"><code>Zeig mir, welche Dateien in diesem Ordner liegen, und erklär in fünf Sätzen, was ich diese Woche gebaut habe.</code></div><div class="box"><b>Wichtig:</b> Zum Terminal gibt es in der Challenge-Gruppe keinen Support.</div>` });
   if (n === 5) S.push({ id: "ausblick", kurz: "Ausblick", opt: true, t: "Wie geht es weiter?", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/ausblick.jpg" src="media/ausblick.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik zu deinem nächsten Schritt (38 Sek., mit Ton).</p><p>Wo setzt du KI gerade ein, und welche Idee willst du umsetzen? Im kostenlosen Erstgespräch schauen wir sie uns gemeinsam an.</p><div class="ln"><a class="pri" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech><b>Kostenloses Erstgespräch ↗</b><span>Von deiner Idee in die Umsetzung – 1:1 mit Maik</span></a><a href="../landing-page/programm/" data-programm><b>1:1-Begleitung nach der FLOW-Methode ↗</b><span>So läuft die persönliche Begleitung</span></a></div>` });
   return S;
@@ -562,6 +643,7 @@ document.addEventListener("click", async e => {
   if (cl) { const n = kS.n, j = +cl.dataset.kcl, a = store.get("chk-" + n, []).filter(x => x !== j); if (!cl.classList.contains("on")) a.push(j); store.set("chk-" + n, a); cl.classList.toggle("on"); const v = el.querySelector("#kst .c .vt"); if (v) v.textContent = a.length + " von " + DAYS[n - 1].check.length + " abgehakt"; kS.S = daySteps(n); return; }
   const uo = e.target.closest("[data-uo]");
   if (uo) { const box = uo.parentElement, k = box.dataset.uk, a = umf(); if (box.hasAttribute("data-multi")) { const l = (a[k] || []).filter(x => x !== uo.dataset.uo); if (!uo.classList.contains("on")) l.push(uo.dataset.uo); a[k] = l; uo.classList.toggle("on"); } else { a[k] = uo.classList.contains("on") ? "" : uo.dataset.uo; box.querySelectorAll("button").forEach(b => b.classList.toggle("on", b === uo && !!a[k])); } store.set("umf", a); kS.S = daySteps(kS.n); return; }
+  const wg = e.target.closest("[data-weg]"); if (wg) { store.set("weg", wg.dataset.weg); cap("five_day_weg", { tag: kS.n, weg: wg.dataset.weg }); kS.S = daySteps(kS.n); show(); return; }
   const tl = e.target.closest("[data-tool]"); if (tl) { store.set("tool", tl.dataset.tool); el.querySelectorAll("[data-tool]").forEach(b => b.classList.toggle("on", b === tl)); refreshPrompts(); return; }
   if (e.target.closest("[data-example]")) { const d = DAYS[kS.n - 1], f = store.get("f", {}); d.fields.forEach(k => { f[k] = FIELDS[k][1]; }); store.set("f", f); el.querySelectorAll("[data-f]").forEach(i => { i.value = f[i.dataset.f] || ""; }); refreshPrompts(); return; }
   const cp = e.target.closest("[data-copy]");
