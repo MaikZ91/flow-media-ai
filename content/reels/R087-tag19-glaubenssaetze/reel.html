@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;background:#F4F4F1;color:#0B0B0B}
+.top{position:absolute;left:80px;right:80px;top:140px}
+.k{font:600 26px Montserrat;letter-spacing:.32em;text-transform:uppercase;color:#6B6B66}
+.k b{color:#0B0B0B}
+h1{font:700 104px/1.04 Oswald;text-transform:uppercase;margin-top:26px;border-bottom:4px solid #0B0B0B;padding-bottom:34px}
+.ava{position:absolute;right:80px;top:118px;width:132px;height:132px;border-radius:50%;background:url(avatar.jpg) center/cover;border:3px solid #0B0B0B}
+.pairs{position:absolute;left:80px;right:80px;top:620px}
+.p{padding:40px 0 46px;border-bottom:1.5px solid rgba(11,11,11,.14);opacity:0}
+.n{font:700 30px Oswald;color:#B5B5AE;letter-spacing:.06em}
+.alt{position:relative;display:inline-block;font:500 46px/1.3 Inter;color:#6B6B66;margin-top:10px}
+.alt i{position:absolute;left:-4px;top:54%;height:5px;background:#0B0B0B;width:0}
+.neu{font:700 70px/1.1 Oswald;text-transform:uppercase;margin-top:14px;opacity:0}
+.neu b{color:#2F5BFF}
+.end{position:absolute;left:0;right:0;top:600px;text-align:center;opacity:0}
+.big{width:560px;height:560px;border-radius:50%;margin:0 auto;background:url(avatar.jpg) center/cover;border:4px solid #0B0B0B}
+.q{font:700 92px/1.04 Oswald;text-transform:uppercase;margin-top:56px}
+.q b{color:#2F5BFF}
+.c{font:500 36px Inter;color:#3a3a36;margin-top:26px}
+.wm{position:absolute;left:80px;top:1840px;font:600 18px Montserrat;letter-spacing:.4em;opacity:.55}
+</style></head><body>
+<div class="top" id="top"><div class="k">Tag 19/31 · <b>Alt gegen neu</b></div>
+<h1>3 Sätze,<br>die dich ausbremsen.</h1></div>
+<div class="ava" id="ava"></div>
+<div class="pairs" id="pairs">
+ <div class="p" id="p1"><div class="n">01</div><div class="alt">„Ich muss erst alles über KI verstehen.“<i id="s1"></i></div><div class="neu" id="n1">Du lernst, <b>während</b> du baust.</div></div>
+ <div class="p" id="p2"><div class="n">02</div><div class="alt">„Ich bin nicht technisch genug.“<i id="s2"></i></div><div class="neu" id="n2">Du musst nur sagen, <b>was</b> du willst.</div></div>
+ <div class="p" id="p3"><div class="n">03</div><div class="alt">„Erst wenn's perfekt ist, zeig ich's.“<i id="s3"></i></div><div class="neu" id="n3"><b>Fertig</b> schlägt perfekt.</div></div>
+</div>
+<div class="end" id="end"><div class="big"></div><div class="q">Welchen Satz<br>lässt du <b>los?</b></div><div class="c">Schreib ihn in die Kommentare.</div></div>
+<div class="wm">FLOW MEDIA AI</div>
+<script>
+const E=x=>{x=Math.max(0,Math.min(1,x));return 1-Math.pow(1-x,3)};
+const $=id=>document.getElementById(id);
+function fade(id,t,t0,d=.35,dy=26){const a=E((t-t0)/d);$(id).style.opacity=a;$(id).style.transform=`translateY(${(1-a)*dy}px)`}
+window.setT=t=>{
+ // hook: headline is readable from frame 0, first pair already moving in
+ [['p1','s1','n1',0.0],['p2','s2','n2',2.4],['p3','s3','n3',4.8]].forEach(([p,s,n,t0])=>{
+   fade(p,t,t0,.3);const w=$(s).previousSibling?null:null;
+   const alt=$(s).parentNode;$(s).style.width=(E((t-t0-0.55)/.35)*(alt.offsetWidth+8))+'px';
+   fade(n,t,t0+0.95,.3,18);});
+ const out=E((t-8.0)/.45);
+ ['pairs','top','ava'].forEach(id=>{$(id).style.opacity=1-out;$(id).style.transform=`translateY(${-out*60}px)`});
+ const ein=E((t-8.3)/.5);$('end').style.opacity=ein;$('end').style.transform=`scale(${.94+.06*ein})`;
+ $('end').querySelector('.big').style.transform=`scale(${1+0.04*Math.max(0,t-8.3)/3.7})`;
+};
+setT(0);
+</script></body></html>
