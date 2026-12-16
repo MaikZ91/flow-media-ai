@@ -154,6 +154,12 @@ const EX_WEG = {
   sicht: { task: "Kurze Texte über Stadtgarten für Social Media schreiben", steps: "Thema klären, ein konkreter Tipp, höchstens vier Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir, keine Werbesprache", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten" }
 };
 const ex = k => (EX_WEG[weg()] || {})[k] || FIELDS[k][1];
+/* Fields still holding an untouched example (old Instagram default or another path's) follow the current path. */
+const syncEx = () => { const f = store.get("f", {}); let ch = false;
+  ["task", "steps", "good", "avoid"].forEach(k => { const cur = (f[k] || "").trim(); if (!cur) return;
+    const known = [FIELDS[k][1], "Instagram-Posts für Stadtgarten schreiben"].concat(Object.values(EX_WEG).map(e => e[k]));
+    if (known.includes(cur) && cur !== ex(k)) { f[k] = ex(k); ch = true; } });
+  if (ch) store.set("f", f); };
 const ph = k => "[" + FIELDS[k][0].replace(/\?.*$/, "").replace(/ \(.*\)$/, "") + "]";
 const v = k => val(k) || ph(k);
 const tool = () => store.get("tool", "claude");
@@ -526,6 +532,7 @@ function daySteps(n) {
   S.push({ id: "satz", kurz: "Verstehen", t: "Das Wichtigste", h: `<p class="st1">${d.lead}</p><p>${d.theory}</p>` });
   S.push({ id: "ziel", kurz: "Ziel", t: d.build.join(" "), h: `<p>${d.buildText}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe><div class="ln"><a href="${d.example}" target="_blank" rel="noopener"><b>Beispiel öffnen ↗</b><span>Beispielprojekt „Stadtgarten“</span></a></div>` });
   S.push({ id: "weg", kurz: "Plan", t: "So gehst du vor", h: `<ol class="stp">${d.steps.map(s => `<li><b>${esc(s[0])}</b>${s[1]}</li>`).join("")}</ol><button type="button" class="pill" data-tmgo>⏱ 15-Minuten-Timer starten</button>` });
+  if (n === 3) syncEx();
   S.push({ id: "angaben", kurz: "Deine Angaben", t: "Deine Angaben", h: `<p>Was du hier einträgst, landet direkt im Prompt und bleibt für die nächsten Tage gespeichert.</p>${d.toolSwitch ? `<div class="seg" role="radiogroup" aria-label="Dein Tool"><button type="button" data-tool="claude" class="${tool() === "claude" ? "on" : ""}">Claude → CLAUDE.md</button><button type="button" data-tool="codex" class="${tool() === "codex" ? "on" : ""}">Codex → AGENTS.md</button></div>` : ""}<div class="fl">${d.fields.map(k => `<label>${esc(FIELDS[k][0])}<input type="text" data-f="${k}" maxlength="300" placeholder="${esc(ex(k))}" value="${esc(val(k))}"></label>`).join("")}</div><button type="button" class="pill" data-example>Beispiel „Stadtgarten“ laden</button><label class="opt"><input type="checkbox" data-share-opt ${SHARE_ON() ? "checked" : ""}><span>Am Ende soll mir der Agent gleich einen kurzen Text für die Gruppe schreiben</span></label>` });
   d.prompts.forEach(([id, label, fn]) => S.push({ id: "p-" + id, kurz: "Prompt", t: id === "test" ? "Neue Sitzung, dann:" : "Prompt kopieren", h: `${id === "test" ? `<p class="st1">Starte erst eine neue Sitzung. Erst dann zeigt sich, ob dein Agent sich erinnert.</p>` : `<p>Kopier den Prompt, füg ihn in Claude oder Codex ein und schick ihn ab.</p>`}<p class="vt">${esc(label)}</p><div class="pm"><code>${esc(fn())}</code><button type="button" data-copy="${id}">Kopieren</button></div>` }));
   if (d.alt) S.push({ id: "alt", kurz: "Alternative", t: d.alt[0], opt: true, h: `<p>${esc(d.alt[1])}</p>` });
