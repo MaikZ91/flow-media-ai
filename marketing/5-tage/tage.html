@@ -150,14 +150,15 @@ const val = k => (store.get("f", {})[k] || "").trim();
 /* Day 3 examples follow the chosen path (job / tool / sicht), so the skill matches what day 4 does with it. */
 const EX_WEG = {
   job:   { task: "Notizen aus einem Treffen zu einem Protokoll machen", steps: "Datum und Teilnehmende oben, Entscheidungen, offene Aufgaben mit Name und Frist, nächster Termin", good: "Eine Seite, Aufgaben als Liste mit Verantwortlichen, sachlich und kurz", avoid: "Vertrauliches übernehmen, Aufgaben ohne Frist, etwas erfinden, das nicht in den Notizen steht" },
-  tool:  { task: "Pflanzen auf einem Balkon nach Gießbedarf sortieren", steps: "Pflanzen mit Standort erfassen, Licht- und Wasserbedarf zuordnen, nach Dringlichkeit sortieren, als kurze Liste ausgeben", good: "Eine Zeile pro Pflanze, was heute dran ist, steht oben", avoid: "Erfundene Pflegewerte, giftige Pflanzen ohne Warnung, mehr als zehn Einträge" },
+  tool:  { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Erst klären, welche eine Funktion die App können soll, dann als eine HTML-Datei bauen, Handy zuerst, Eingaben auf dem Gerät speichern, zum Schluss in drei Sätzen erklären, wie man sie benutzt", good: "Läuft sofort im Browser, eine Funktion, die wirklich klappt, Stadtgarten-Look mit dunklem Grün und Creme, große Knöpfe", avoid: "Login, Server oder externe Abhängigkeiten, erfundene Pflanzendaten, zehn halbe Funktionen statt einer ganzen" },
   sicht: { task: "Kurze Texte über Stadtgarten für Social Media schreiben", steps: "Thema klären, ein konkreter Tipp, höchstens vier Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir, keine Werbesprache", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten" }
 };
+const OLD_EX = { tool1: { task: "Pflanzen auf einem Balkon nach Gießbedarf sortieren", steps: "Pflanzen mit Standort erfassen, Licht- und Wasserbedarf zuordnen, nach Dringlichkeit sortieren, als kurze Liste ausgeben", good: "Eine Zeile pro Pflanze, was heute dran ist, steht oben", avoid: "Erfundene Pflegewerte, giftige Pflanzen ohne Warnung, mehr als zehn Einträge" } };
 const ex = k => (EX_WEG[weg()] || {})[k] || FIELDS[k][1];
 /* Fields still holding an untouched example (old Instagram default or another path's) follow the current path. */
 const syncEx = () => { const f = store.get("f", {}); let ch = false;
   ["task", "steps", "good", "avoid"].forEach(k => { const cur = (f[k] || "").trim(); if (!cur) return;
-    const known = [FIELDS[k][1], "Instagram-Posts für Stadtgarten schreiben"].concat(Object.values(EX_WEG).map(e => e[k]));
+    const known = [FIELDS[k][1], "Instagram-Posts für Stadtgarten schreiben", ...Object.values(OLD_EX).map(e => e[k])].concat(Object.values(EX_WEG).map(e => e[k]));
     if (known.includes(cur) && cur !== ex(k)) { f[k] = ex(k); ch = true; } });
   if (ch) store.set("f", f); };
 const ph = k => "[" + FIELDS[k][0].replace(/\?.*$/, "").replace(/ \(.*\)$/, "") + "]";
@@ -366,7 +367,7 @@ Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`
    theory: "Ein Skill ist ein Ordner mit einer Datei <code>SKILL.md</code>. Oben steht eine kurze Beschreibung, daran erkennt dein Agent, wann der Skill dran ist. Die CLAUDE.md sagt, <strong>wer du bist</strong>. Ein Skill sagt, <strong>wie du eine Aufgabe erledigst</strong>.",
    get steps() { return [
      ["Ordner öffnen", "Wieder <code>flow-workshop</code>. Darin liegen Projektkarte und CLAUDE.md." + OPEN_FOLDER],
-     ["Aufgabe beschreiben", "Welche Aufgabe machst du oft, wie gehst du vor, was ist gut, was soll nie passieren. " + { job: "Tipp: Nimm etwas aus deinem Arbeitsalltag, das jede Woche wiederkommt: Mails beantworten, Notizen zu einem Protokoll machen, einen Wochenplan schreiben. Genau dafür setzt du ihn morgen ein.", tool: "Tipp: Nimm die Aufgabe, die dein Tool später erledigen soll, bei einem Zeitplaner zum Beispiel „Aufgaben nach Wichtigkeit sortieren“. Morgen baut dein Agent damit die erste Version.", sicht: "Tipp: Nimm Texte für Social Media, die brauchst du morgen." }[weg()]],
+     ["Aufgabe beschreiben", "Welche Aufgabe machst du oft, wie gehst du vor, was ist gut, was soll nie passieren. " + { job: "Tipp: Nimm etwas aus deinem Arbeitsalltag, das jede Woche wiederkommt: Mails beantworten, Notizen zu einem Protokoll machen, einen Wochenplan schreiben. Genau dafür setzt du ihn morgen ein.", tool: "Tipp: Mach einen Skill dafür, wie dein Agent Apps und Tools für dich baut: Ablauf, Look, was nie passieren soll. Morgen baut er damit die erste Version deiner Idee.", sicht: "Tipp: Nimm Texte für Social Media, die brauchst du morgen." }[weg()]],
      ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."],
      ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]
    ]; },
@@ -384,7 +385,7 @@ Leg dann den Ordner ${skilldir()}/<kurzer-name>/ an (klein, mit Bindestrichen, z
 5. # Prüfe vor der Ausgabe: eine kurze Checkliste aus den Punkten oben.
 
 Ergänze in ${file()} unter „# Skills“ eine Zeile mit Skill-Name und Pfad. Zeig mir zum Schluss die SKILL.md.`],
-   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht.
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `${weg() === "tool" ? `Teste deinen Skill: Bau für mein Projekt nur einen Startbildschirm als app-test.html (Projektname, ein Satz, wofür die App da ist, ein Knopf). Die eigentliche Funktion kommt morgen.` : `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht.`}
 
 Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine eigenständige HTML-Datei namens skill-karte.html mit der Überschrift „Mein erster Skill“: Name des Skills, wofür er da ist, wann er greift, seine Schritte und dein Ergebnis von eben als Test. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("meinen ersten Skill")]],
    result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter ein Ergebnis in deinem Stil? Dann hat dein Agent ihn von selbst geladen.",
