@@ -207,7 +207,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
 .hi-send:disabled{opacity:.5;cursor:default}
 .hi-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b9b}
 .hi-err:empty{display:none}
-.hi-go{align-self:stretch;margin-top:4px;background:#25D366;color:#06210f;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
+.hi-go{align-self:stretch;margin-top:4px;background:var(--blue);color:#fff;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
 .hi-foot{display:flex;flex-direction:column;gap:8px;padding:0 16px 14px}.hi-foot:empty{display:none}
 .v-r067 h1 .line{padding-top:.12em;margin-top:-.08em}.v-r067 h1 .line>span.flow-word{display:inline-block;padding-top:.14em;margin-top:-.14em}.v-r067 .scene{background-image:none}.v-r067 footer .ai{display:none}.v-r067 .photo{background-image:url(maik-r067.jpg)}
 .hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
@@ -247,7 +247,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
           <a class="cta" data-join="rolle" data-role="selbststaendig" href="#">Selbstständig</a>
           <a class="cta" data-join="rolle" data-role="ki_interessiert" href="#">KI-interessiert</a>
         </div>
-        <p class="next">Tippen → in 1 Minute in der WhatsApp-Gruppe. Tag 1 startet sofort.</p>
+        <p class="next">Tippen → in 1 Minute in der Challenge-Gruppe. Tag 1 startet sofort.</p>
         <div class="info-row">
           <a class="ablauf" href="details.html#tage" data-cta="ablauf"><i></i>So laufen die 5 Tage ab <span>→</span></a>
           <p class="fine">Ohne Code · Feedback von Maik · kein Spam · jederzeit austreten</p>
@@ -354,7 +354,7 @@ async function pickRole(key, label, box, shown) {
   capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
   joinButton();   // Button immediately (as on THE TRIBE, Maik 16.12.2026); the messages type in above it
   await say(REPLY[key], 450);
-  await say("In der WhatsApp-Gruppe startest du mit Tag 1, wann es dir passt. Du musst nichts posten, mitlesen reicht für den Anfang.", 700);
+  await say("In der Challenge-Gruppe startest du mit Tag 1, wann es dir passt. Du musst nichts posten, mitlesen reicht für den Anfang.", 700);
   if (step === "drin") return;
   await say("Wenn du magst: Welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht, dann kann ich dich gezielt unterstützen.", 700);
   form.hidden = false; log.scrollTop = log.scrollHeight;
