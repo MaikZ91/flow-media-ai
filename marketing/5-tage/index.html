@@ -114,6 +114,7 @@ body::after{content:"";position:fixed;inset:-100%;z-index:2;pointer-events:none;
 @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
 main{justify-content:flex-end}
 main>div.copy{flex:none;display:block}
+.hinweis{display:inline-flex;align-items:center;gap:10px;margin:0 0 min(14px,calc(1.6*var(--vh,1vh)));padding:min(9px,calc(1.1*var(--vh,1vh))) 14px;border:1px solid rgba(47,91,255,.55);border-radius:14px;background:rgba(47,91,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 min(14px,calc(1.9*var(--vh,1vh)))/1.35 Inter,sans-serif;color:#fff;text-align:left;max-width:520px}.hinweis b{font-weight:700}.hinweis[hidden]{display:none}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:min(8px,calc(1*var(--vh,1vh))) 14px;border:1px solid var(--line2);border-radius:999px;background:rgba(255,255,255,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 min(12px,calc(1.6*var(--vh,1vh)))/1 Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff}
 .pill i{width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 12px var(--blue)}
 h1.display{margin:min(16px,calc(2*var(--vh,1vh))) 0 0;font:700 min(26vw,calc(13*var(--vh,1vh)))/.9 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.005em;color:#fff;text-shadow:none}
@@ -234,6 +235,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
   <main aria-labelledby="title">
     <div class="copy">
       <span class="pill"><i></i>Kostenlose Challenge · online</span>
+      <p class="hinweis" id="hinweis" hidden><span>Du kommst aus dem Video? Aus 7 Tagen sind <b>5 Tage</b> geworden: kürzer, 15 Minuten am Tag, und du startest <b>sofort</b>, nicht erst morgen.</span></p>
       <h1 id="title" class="display"><span class="line"><span>Lost</span></span><span class="line"><span class="flow-word">mit KI?</span></span></h1>
       <p class="lead" id="lead">Kein Plan, wo du anfangen sollst? In der *5-Tage* *Focus-Challenge* lernst du das Wesentliche, um mit KI *Zeit* *zu* *sparen.* 15 Minuten am Tag.</p>
       <div class="pick">
@@ -285,6 +287,10 @@ document.querySelector("a.ablauf").addEventListener("click", () => capture("five
 
 
 const el = id => document.getElementById(id);
+if (params.get("utm_content") === "reel_r067") { el("hinweis").hidden = false; window.fitPage && fitPage();
+  // Keep the note clear of Maik's floating video circle on phones
+  const fitHint = () => { const h = el("hinweis"), m = document.querySelector(".mvid"); h.style.marginRight = "0"; if (!m) return; const a = h.getBoundingClientRect(), b = m.getBoundingClientRect(); if (b.width && b.left < a.right && b.bottom > a.top && b.top < a.bottom) h.style.marginRight = (a.right - b.left + 10) + "px"; };
+  fitHint(); addEventListener("resize", fitHint); setTimeout(fitHint, 600); }
 const fbclid = params.get("fbclid"), landed = Date.now();
 const capi = (event, id, rolle) => { if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({event, fbclid, landed, role: rolle || "5-tage", url: location.origin + location.pathname, event_id: id + landed})}).catch(() => {}); } catch {} };
 // Ad visit without cookie consent: report the page view server-side so Meta can count landing page views (see Datenschutz 6b)
