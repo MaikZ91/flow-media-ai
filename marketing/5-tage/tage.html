@@ -362,7 +362,7 @@ Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`
    lead: "Gestern hat dein Agent gelernt, wer du bist. Heute lernt er, wie du eine Aufgabe erledigst. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
    facts: [["15 Min.", "Aufgabe"], ["SKILL.md", "eine Anleitung pro Aufgabe"]],
    build: ["Deine", "Skill-Karte."], get buildText() { return "Du baust einen Skill für eine Aufgabe, die du oft machst, zum Beispiel eine Mail, ein Protokoll oder Posts in deinem Stil. Dann testest du in einer neuen Sitzung, ob er ihn von selbst nutzt. " + { job: "Morgen erledigst du damit eine echte Aufgabe aus deinem Alltag.", tool: "Morgen baut dein Agent damit die erste Version deines Tools.", sicht: "Morgen setzt du ihn für dein Video ein." }[weg()]; },
-   example: "../challenge/tag-3/skill-karte.html",
+   get example() { return "../challenge/tag-3/" + { job: "skill-karte-protokoll.html", tool: "skill-karte-app.html", sicht: "skill-karte.html" }[weg()]; },
    video: ["L13", "Skills: eigene KI-Fähigkeiten", "../../flow-dna/?kurs=ki-basics&lektion=13"],
    theory: "Ein Skill ist ein Ordner mit einer Datei <code>SKILL.md</code>. Oben steht eine kurze Beschreibung, daran erkennt dein Agent, wann der Skill dran ist. Die CLAUDE.md sagt, <strong>wer du bist</strong>. Ein Skill sagt, <strong>wie du eine Aufgabe erledigst</strong>.",
    get steps() { return [
