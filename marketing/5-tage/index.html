@@ -111,11 +111,20 @@ h1 .l2{background:linear-gradient(100deg,#fff 0%,#fff 40%,#9fb4ff 50%,#fff 60%,#
 .rollen .cta:active{transform:scale(.97)}
 .badge.rein{animation:rein .8s cubic-bezier(.2,.8,.2,1) .1s forwards,puls 2.6s ease-out 1.2s infinite}
 @media (prefers-reduced-motion:reduce){.rein{opacity:1;transform:none;animation:none}.foto img,.badge,h1 .l2{animation:none}}
+/* Nicht scrollbar wie die alte Seite (Maik, 16.12.2026): alles passt in eine Bildschirmhöhe, fitPage verkleinert bei Bedarf */
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+.poster{height:var(--app-h,100svh);min-height:0;padding-bottom:0;justify-content:space-between}
+.copy{display:flex;flex-direction:column;align-items:center;width:100%;flex:1 1 auto;justify-content:center;min-height:0}
+.poster footer{width:100%;border-top:0;padding:4px 0 max(6px,env(safe-area-inset-bottom));font-size:11px}
+.poster footer a{min-height:28px}
+.weg{display:none!important}
+.copy>*{flex-shrink:0}
 </style>
 </head>
 <body>
 <canvas id="flow" aria-hidden="true"></canvas>
 <main class="poster" aria-labelledby="title">
+<div class="copy">
   <div class="top">
     <span class="badge rein" style="--i:0" id="badge">Start: sofort</span>
     <h1 id="title" class="rein" style="--i:1"><span class="l1">5-Tage</span><span class="l2">AI Focus-Challenge</span></h1>
@@ -139,13 +148,14 @@ h1 .l2{background:linear-gradient(100deg,#fff 0%,#fff 40%,#9fb4ff 50%,#fff 60%,#
     <a class="ablauf" href="details.html#tage" data-cta="ablauf">So laufen die 5 Tage ab</a>
     <p class="mark">Flow Media AI</p>
   </div>
-</main>
+</div>
 <footer>
   <a class="more" href="details.html">Alle Details &amp; FAQ</a>
   <a href="../landing-page/impressum.html">Impressum</a>
   <a href="../landing-page/datenschutz.html">Datenschutz</a>
   <span id="consent-slot"></span>
 </footer>
+</main>
 <div class="hi" id="hi" hidden role="dialog" aria-modal="true" aria-labelledby="hi-name">
   <div class="hi-box">
     <div class="hi-head"><img src="media/maik-bruecke.jpg" alt="" width="40" height="40"><div><b id="hi-name">Maik</b><small>● Online</small></div><button class="hi-x" id="hi-x" type="button" aria-label="Schließen">×</button></div>
@@ -279,6 +289,20 @@ const N=30,B=19,top=innerWidth<900?.2:.18,sp=innerWidth<900?.7:.7;
 for(let X=-20;X<=w+20;X+=14){const k=X/w,Y=base+Math.sin(k*5.5+t*.55+p*2.2)*amp+Math.sin(k*11-t*.35+p*4)*amp*.28+(k-mx)*(my-.5)*40*p;X===-20?x.moveTo(X,Y):x.lineTo(X,Y)}
 x.strokeStyle=bl?"rgba(47,91,255,.9)":`rgba(255,255,255,${.045+.085*Math.sin(p*Math.PI)})`;x.lineWidth=bl?1.6:1;x.shadowBlur=bl?18:0;x.shadowColor="rgba(47,91,255,.9)";x.stroke()}
 t+=red?0:.012;if(!red)requestAnimationFrame(d)})()})();
+</script>
+<script>
+/* echte sichtbare Höhe + alles auf eine Seite bringen: erst Nebensachen ausblenden, dann verkleinern */
+(()=>{const r=document.documentElement,v=window.visualViewport;
+function fit(){const h=Math.round(Math.min(v?v.height:innerHeight,innerHeight));r.style.setProperty("--app-h",h+"px");
+ const m=document.querySelector(".poster"),c=m.querySelector(".copy"),f=m.querySelector("footer");
+ const opt=[".mark",".fine",".list"].map(q=>c.querySelector(q)).filter(Boolean);
+ opt.forEach(e=>e.classList.remove("weg"));c.style.zoom=1;
+ const cs=getComputedStyle(m),free=()=>h-parseFloat(cs.paddingTop)-f.offsetHeight-4;
+ const need=()=>[...c.children].reduce((a,e)=>{if(e.offsetParent===null)return a;const st=getComputedStyle(e);return a+e.offsetHeight+parseFloat(st.marginTop)+parseFloat(st.marginBottom)},0);
+ let i=0;while(need()>free()&&i<opt.length)opt[i++].classList.add("weg");
+ const n=need(),fr=free();if(n>fr)c.style.zoom=Math.max(.55,fr/n);}
+window.fitPage=fit;fit();addEventListener("load",fit);document.fonts&&document.fonts.ready.then(fit);
+(v||window).addEventListener("resize",fit);addEventListener("orientationchange",()=>setTimeout(fit,300))})();
 </script>
 </body>
 </html>
