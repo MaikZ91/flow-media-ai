@@ -376,7 +376,7 @@ Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`
 
 Lies zuerst ${file()} in diesem Projektordner, damit der Skill zu meinem Projekt und meinem Ton passt.
 
-Leg dann den Ordner ${skilldir()}/<kurzer-name>/ an (klein, mit Bindestrichen, z. B. post-schreiben) und darin die Datei SKILL.md mit:
+Leg dann den Ordner ${skilldir()}/<kurzer-name>/ an (klein, mit Bindestrichen, z. B. ${{ job: "protokoll-schreiben", tool: "app-bauen", sicht: "post-schreiben" }[weg()]}) und darin die Datei SKILL.md mit:
 
 1. Ganz oben zwischen zwei Zeilen mit --- die Felder name (der Ordnername) und description: ein bis zwei Sätze, wofür der Skill da ist und wann er genutzt werden soll.
 2. # Ablauf: diese Schritte als nummerierte Liste: ${v("steps")}
