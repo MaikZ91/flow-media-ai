@@ -208,6 +208,8 @@ footer{border-top-color:rgba(255,255,255,.1)}
 .hi-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b9b}
 .hi-err:empty{display:none}
 .hi-go{align-self:stretch;margin-top:4px;background:#25D366;color:#06210f;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
+.hi-foot{display:flex;flex-direction:column;gap:8px;padding:0 16px 14px}.hi-foot:empty{display:none}
+.v-r067 h1 .line{padding-top:.12em;margin-top:-.08em}.v-r067 h1 .line>span.flow-word{display:inline-block;padding-top:.14em;margin-top:-.14em}.v-r067 .scene{background-image:none}.v-r067 footer .ai{display:none}.v-r067 .photo{background-image:url(maik-r067.jpg)}
 .hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
 @media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
 .mvid{position:fixed;z-index:5;right:16px;top:calc(15*var(--vh,1vh));display:grid;justify-items:center;gap:6px;padding:0;border:0;background:none;color:#fff;cursor:pointer;font:700 10px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 2px 10px #000}
@@ -267,6 +269,7 @@ footer{border-top-color:rgba(255,255,255,.1)}
   <div class="hi-box">
     <div class="hi-head"><img src="media/maik-bruecke.jpg" alt="" width="40" height="40"><div><b id="hi-name">Maik</b><small>● Online</small></div><button class="hi-x" id="hi-x" type="button" aria-label="Schließen">×</button></div>
     <div class="hi-log" id="hi-log" aria-live="polite"></div>
+    <div class="hi-foot" id="hi-foot"></div>
     <form class="hi-form" id="hi-form" hidden>
       <textarea id="hi-text" maxlength="1000" placeholder="z. B. eine Website für mein Coaching, eine App-Idee …" aria-label="Deine Idee"></textarea>
       <p class="hi-err" id="hi-err"></p>
@@ -287,7 +290,12 @@ document.querySelector("a.ablauf").addEventListener("click", () => capture("five
 
 
 const el = id => document.getElementById(id);
-if (params.get("utm_content") === "reel_r067") { el("hinweis").hidden = false; window.fitPage && fitPage();
+if (params.get("utm_content") === "reel_r067") {
+  // Same promise as the R067 reel (Maik in the selfie, "keine Zeit fuer KI")
+  document.documentElement.classList.add("v-r067");
+  el("title").innerHTML = '<span class="line"><span>Keine Zeit</span></span><span class="line"><span class="flow-word">für KI?</span></span>';
+  el("lead").textContent = "Du weißt, dass KI dir Zeit sparen kann, aber kommst nicht dazu? In der *5-Tage* *Focus-Challenge* lernst du das Wesentliche. *15* *Minuten* *am* *Tag.*";
+  el("hinweis").hidden = false; window.fitPage && fitPage();
   // Keep the note clear of Maik's floating video circle on phones
   const fitHint = () => { const h = el("hinweis"), m = document.querySelector(".mvid"); h.style.marginRight = "0"; if (!m) return; const a = h.getBoundingClientRect(), b = m.getBoundingClientRect(); if (b.width && b.left < a.right && b.bottom > a.top && b.top < a.bottom) h.style.marginRight = (a.right - b.left + 10) + "px"; };
   fitHint(); addEventListener("resize", fitHint); setTimeout(fitHint, 600); }
@@ -330,7 +338,7 @@ async function openHi(cta, preset) {
   started = true; step = "rolle";
   // Rolle schon auf der Seite gewählt: direkt weiter zur Idee
   const pre = ROLES.find(([k]) => k === preset);
-  if (pre) { mine(pre[1]); await wait(250); await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450); return pickRole(pre[0], pre[1], null, true); }
+  if (pre) { mine(pre[1]); joinButton(); await wait(250); await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450); return pickRole(pre[0], pre[1], null, true); }
   await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450);
   await say("Kurz vorab, damit ich die Challenge auf dich abstimmen kann: Wer bist du?", 900);
   const box = document.createElement("div"); box.className = "hi-opts";
@@ -344,23 +352,23 @@ async function openHi(cta, preset) {
 async function pickRole(key, label, box, shown) {
   role = key; if (box) box.remove(); if (!shown) mine(label); step = "beitritt";
   capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
-  await say(REPLY[key], 600);
-  await say("Du kannst sofort starten. Tag 1 und alle Aufgaben bekommst du in der WhatsApp-Gruppe der Challenge:", 850);
-  joinButton();
-  await wait(700);
+  joinButton();   // Button immediately (as on THE TRIBE, Maik 16.12.2026); the messages type in above it
+  await say(REPLY[key], 450);
+  await say("In der WhatsApp-Gruppe startest du mit Tag 1, wann es dir passt. Du musst nichts posten, mitlesen reicht für den Anfang.", 700);
   if (step === "drin") return;
   await say("Wenn du magst: Welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht, dann kann ich dich gezielt unterstützen.", 700);
   form.hidden = false; log.scrollTop = log.scrollHeight;
 }
 // Join button right after the role; the idea question below it is optional
 function joinButton() {
+  if (el("hi-foot").childElementCount) return;
   const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
   a.addEventListener("click", () => {
     if (step !== "drin" && !form.hidden && !el("hi-text").value.trim()) capture("five_day_chat_idea", {join_role: role, uebersprungen: true, direkt: true}, {send_instantly: true});
     step = "drin"; form.hidden = true; join("chat");
   });
   const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · kein Spam · du kannst jederzeit austreten";
-  log.append(a, f); log.scrollTop = log.scrollHeight;
+  el("hi-foot").replaceChildren(a, f);
 }
 form.addEventListener("submit", async e => {
   e.preventDefault();
@@ -375,8 +383,7 @@ form.addEventListener("submit", async e => {
   } catch { err.textContent = "Das hat gerade nicht geklappt. Versuch es noch einmal oder überspring es."; btn.disabled = false; btn.textContent = "Senden"; return; }
   mine(text); form.hidden = true;
   capture("five_day_chat_idea", {join_role: role, uebersprungen: false, laenge: text.length}, {send_instantly: true});
-  await say("Klingt richtig gut, daran arbeiten wir!", 650);
-  if (step !== "drin") joinButton();
+  await say("Klingt richtig gut, daran arbeiten wir! Jetzt nur noch in die Gruppe:", 650);
 });
 function closeHi() {
   if (!hi.classList.contains("open")) return;
