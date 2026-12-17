@@ -63,7 +63,7 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - Kaltmail-Versand nicht zeigen oder bewerben.
 - **Niemanden markieren** (keine @-Namen, User-Tags, Collabs) – **Ausnahme:** Maiks eigener Musik-Account **@mz.9_nyc** wird immer genannt, wenn ein MZ.9-Track läuft (Maik, 24.10.2026). Keine Kalt-DMs, keine KI-Menschen als „Kunden“, keine Computerstimme als Maik.
 - Keine Tokens, Passwörter, Mailadressen oder fremden Daten in Bildschirmaufnahmen – vorher prüfen.
-- Automatisches Posten läuft seit 23.11.2026 über den eigenen Zugang (Systemnutzer „Flow“, Network Secret) – Ablauf und Regeln in `content/autopilot/ROUTINE.md`. Nie den Zugang von Tribe oder Dating verwenden.
+- Automatisches Posten läuft seit 23.11.2026 über den eigenen Zugang (Systemnutzer „Flow“, Network Secret) – Ablauf und Regeln in `content/autopilot/ROUTINE.md`. Nie den Zugang von Tribe oder Dating verwenden. **Seit 17.12.2026 sieht der Systemnutzer „Flow“ auch THE TRIBE** (Seite the_tribe.bi, Partnerzugriff über hack.your.life_express; @the_tribe.bi.ms = IG-ID `17841439206364243`). Darum bei jedem Flow-Post die IG-ID ausdrücklich setzen: Flow nur auf `17841419830106399` (@flow.media.ai), nie auf die Tribe-ID; Tribe postet über seinen eigenen Workflow im Repo the-tribe-bot. Die Marken bleiben inhaltlich getrennt.
 
 
 ## Bildauswahl · Maik, 09.12.2026
