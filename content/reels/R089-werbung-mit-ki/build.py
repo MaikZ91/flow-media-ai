@@ -2,7 +2,7 @@
 
 Daten-Reel: Kosten pro Seitenbesucher je Anzeige (echte Meta-Zahlen, Stand 18.12.2026),
 jede Anzeige als kleine Karte mit kurzem Clip, Klickrate gegen den Meta-Branchenvergleich,
-dann "5 Dinge, die ich mit KI geändert habe" und Endkarte mit Maik.
+dann "5 Dinge, die ich mit KI geändert habe" und Endkarte als WhatsApp-Chat mit Maik (CTA: PN).
 
 Aufruf:  python3 build.py   (Quellvideos in src/, Musik aus content/musik/frei)
 """
@@ -47,7 +47,13 @@ T_HOOK = 7 * B
 T_ADS = T_HOOK + 6 * 3 * B
 T_BENCH = T_ADS + 8 * B
 T_DINGE = T_BENCH + 5 * 4 * B
-T_END = T_DINGE + 8 * B
+T_END = T_DINGE + 20 * B
+
+# WhatsApp-CTA (Maik, 18.12.2026): Nachrichten von Maik, nacheinander mit Tipp-Punkten
+CHAT = [("Du willst dir auch deinen Lead-Funnel aufbauen?", 5),
+        ("Ich unterstütze dich dabei und geb dir die Werkzeuge an die Hand: mein Lead-Optimierungs-Agenten-System.", 9),
+        ("Melde dich per PN.", 14)]
+WA_BG, WA_IN, WA_HEAD, WA_GREEN = (11, 20, 26), (32, 44, 51), (32, 44, 51), (37, 211, 102)
 CLIP_N = int(3 * B * FPS) + 2
 
 _fc = {}
@@ -86,6 +92,17 @@ def txt(d, xy, s, f, fill=WHITE, a=1.0, spacing=0, anchor="la"):
             x += d.textlength(c, font=f) + spacing
     else:
         d.text(xy, s, font=f, fill=col, anchor=anchor)
+
+
+def wrap(d, s, f, maxw):
+    out, line = [], ""
+    for w in s.split():
+        t = (line + " " + w).strip()
+        if d.textlength(t, font=f) <= maxw:
+            line = t
+        else:
+            out.append(line); line = w
+    return out + [line]
 
 
 def eur(v):
@@ -254,20 +271,45 @@ def main(out):
                 txt(d, (220, y + 88), DINGE[j][1], font("Regular", 34), a=a * 0.75)
         else:
             u = t - T_DINGE
-            a1, a2, a3 = ease(u / 0.3), ease((u - 2 * B) / 0.3), ease((u - 4 * B) / 0.3)
-            txt(d, (60, 380), "Klicks laufen.", font("osw", 120), a=a1)
-            glow(base, 400, 640, 380, a2 * 0.8)
+            a1, a2 = ease(u / 0.3), ease((u - 2 * B) / 0.3)
+            txt(d, (60, 300), "Klicks laufen.", font("osw", 100), a=a1)
+            glow(base, 400, 500, 320, a2 * 0.7)
             d = ImageDraw.Draw(base, "RGBA")
-            txt(d, (60, 520), "Jetzt ist die", font("osw", 120), fill=BLUE, a=a2)
-            txt(d, (60, 660), "Seite dran.", font("osw", 120), fill=BLUE, a=a2)
-            if a3 > 0:
-                mb = maik_b.copy()
-                mb.putalpha(Image.eval(mb.getchannel("A"), lambda p: int(p * a3)))
-                comp(base, mb, (60, 900))
-                d.ellipse((60, 900, 300, 1140), outline=BLUE + (int(255 * a3),), width=4)
-            txt(d, (340, 950), "Soll ich mir deine", font("Bold", 46), a=a3)
-            txt(d, (340, 1010), "Werbung ansehen?", font("Bold", 46), a=a3)
-            txt(d, (340, 1080), "Schreib mir.", font("Bold", 46), fill=BLUE, a=a3)
+            txt(d, (60, 420), "Jetzt ist die Seite dran.", font("osw", 100), fill=BLUE, a=a2)
+            ac = ease((u - 4 * B) / 0.35)
+            if ac > 0:
+                y0 = 600 + int((1 - ac) * 40)
+                d.rounded_rectangle((60, y0, 1020, 1530), 34, fill=WA_BG + (int(255 * ac),))
+                d.rounded_rectangle((60, y0, 1020, y0 + 120), 34, fill=WA_HEAD + (int(255 * ac),))
+                d.rectangle((60, y0 + 80, 1020, y0 + 120), fill=WA_HEAD + (int(255 * ac),))
+                ms = maik_s.resize((76, 76), Image.LANCZOS)
+                ms.putalpha(Image.eval(ms.getchannel("A"), lambda p: int(p * ac)))
+                comp(base, ms, (96, y0 + 22))
+                d = ImageDraw.Draw(base, "RGBA")
+                txt(d, (192, y0 + 26), "Maik · Flow Media AI", font("SemiBold", 34), a=ac)
+                txt(d, (192, y0 + 70), "online", font("Regular", 26), fill=WA_GREEN, a=ac)
+                y = y0 + 160
+                fb = font("Regular", 38)
+                for text, beat in CHAT:
+                    v = u - beat * B
+                    if v < -1.2 * B:
+                        break
+                    if v < 0:  # Tipp-Punkte
+                        d.rounded_rectangle((100, y, 250, y + 70), 26, fill=WA_IN + (255,))
+                        for k in range(3):
+                            on = int((t * 6 + k) % 3 == 0)
+                            d.ellipse((132 + k * 34, y + 27, 148 + k * 34, y + 43), fill=(160, 170, 175, 150 + 105 * on))
+                        break
+                    a = ease(v / 0.25)
+                    ls = wrap(d, text, fb, 720)
+                    bh = 36 + len(ls) * 52 + 30
+                    dy = int((1 - a) * 20)
+                    d.rounded_rectangle((100, y + dy, 100 + 776, y + dy + bh), 26, fill=WA_IN + (int(255 * a),))
+                    d.polygon([(100, y + dy + 4), (82, y + dy), (100, y + dy + 26)], fill=WA_IN + (int(255 * a),))
+                    for k, ln in enumerate(ls):
+                        txt(d, (132, y + dy + 26 + k * 52), ln, fb, a=a)
+                    txt(d, (840, y + dy + bh - 40), "12:34", font("Regular", 22), fill=(160, 170, 175), a=a, anchor="ra")
+                    y += bh + 24
             txt(d, (60, 1556), "Ausgewertet mit KI · Zahlen: Meta-Werbekonto, Stand 18.12.2026", font("Regular", 26), a=0.55 * a1)
         if i > 0 and any(abs(t - x) < 1 / FPS / 2 + 1e-6 for x in (T_HOOK, T_ADS, T_BENCH, T_DINGE)):
             comp(base, Image.new("RGBA", (W, H), (255, 255, 255, 120)))
