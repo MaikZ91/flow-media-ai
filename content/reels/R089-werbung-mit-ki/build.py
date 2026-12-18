@@ -9,9 +9,13 @@ Aufruf:  python3 build.py   (Quellvideos in src/, Musik aus content/musik/frei)
 import math
 import os
 import subprocess
+import sys
 import tempfile
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "tools", "render"))
+from fastframes import render  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
@@ -175,8 +179,7 @@ def main(out):
     hook_clip = clip_frames("ad_r088.mp4", 0.5, 300, 533)
 
     total = int((T_END + 0.0) * FPS)
-    tmp = tempfile.mkdtemp()
-    for i in range(total):
+    def frame(i):
         t = i / FPS
         base = Image.new("RGB", (W, H), BG)
         comp(base, lines_layer(t))
@@ -313,14 +316,9 @@ def main(out):
             txt(d, (60, 1556), "Ausgewertet mit KI · Zahlen: Meta-Werbekonto, Stand 18.12.2026", font("Regular", 26), a=0.55 * a1)
         if i > 0 and any(abs(t - x) < 1 / FPS / 2 + 1e-6 for x in (T_HOOK, T_ADS, T_BENCH, T_DINGE)):
             comp(base, Image.new("RGBA", (W, H), (255, 255, 255, 120)))
-        base.save(os.path.join(tmp, f"f{i:04d}.png"), compress_level=1)
+        return base
 
-    dur = total / FPS
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%04d.png"),
-                    "-ss", f"{MSTART:.3f}", "-i", MUSIC, "-t", f"{dur:.3f}",
-                    "-filter_complex", f"[1:a]afade=t=out:st={dur - 1.2:.2f}:d=1.2[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
-                    "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
+    dur = render(frame, total, out, fps=FPS, size=(W, H), audio=(MUSIC, MSTART))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2.4", "-i", out, "-frames:v", "1", "-q:v", "3",
                     os.path.join(HERE, "cover.jpg")], check=True)
     print(out, round(dur, 2))
