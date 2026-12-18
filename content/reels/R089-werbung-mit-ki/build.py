@@ -50,9 +50,9 @@ T_DINGE = T_BENCH + 5 * 4 * B
 T_END = T_DINGE + 20 * B
 
 # WhatsApp-CTA (Maik, 18.12.2026): Nachrichten von Maik, nacheinander mit Tipp-Punkten
-CHAT = [("Du willst dir auch deinen Lead-Funnel aufbauen?", 5),
-        ("Ich unterstütze dich dabei und geb dir die Werkzeuge an die Hand: mein Lead-Optimierungs-Agenten-System.", 9),
-        ("Melde dich per PN.", 14)]
+CHAT = [("Zusammen bringen wir deine Werbung aufs nächste Level.", 5),
+        ("Mit KI und meinem Agenten-System.", 9),
+        ("Melde dich per PN.", 13)]
 WA_BG, WA_IN, WA_HEAD, WA_GREEN = (11, 20, 26), (32, 44, 51), (32, 44, 51), (37, 211, 102)
 CLIP_N = int(3 * B * FPS) + 2
 
