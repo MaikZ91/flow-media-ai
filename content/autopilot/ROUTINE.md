@@ -16,11 +16,10 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
   - Befehle:
     - `insights` liest alle Posts mit Views, Reach, Saves, Shares und Likes, mit Uhrzeit in Berlin-Zeit. Es schreibt `content/autopilot/insights.json`.
     - `today` zeigt die heutigen Posts.
-    - `wait-url` wartet, bis eine Datei auf GitHub Pages online ist.
-    - `reel`, `carousel`, `image` und `story` veröffentlichen.
-- **Öffentliche URLs:** Medien müssen öffentlich erreichbar sein. Ins Repo committen und pushen, dann:
-  - URL: `https://maikz91.github.io/flow-media-ai/<pfad>`
-  - vor dem Posten `ig.py wait-url <url>` aufrufen (Pages braucht 1–3 Minuten).
+    - `url <pfad>` gibt die sofort erreichbare öffentliche URL einer committeten, gepushten Datei aus.
+    - `reel`, `carousel`, `image` und `story` veröffentlichen. Sie nehmen direkt lokale Repo-Pfade.
+    - `wait-url` wartet, bis eine Datei auf GitHub Pages online ist (nur noch für Dateien über 20 MB, läuft dann automatisch).
+- **Öffentliche URLs (schneller seit 18.12.2026):** Medien müssen öffentlich erreichbar sein. Ins Repo committen und pushen, dann `ig.py` einfach den **lokalen Pfad** geben. Das Skript liefert die Datei über jsDelivr am genauen Commit aus (`cdn.jsdelivr.net/gh/MaikZ91/flow-media-ai@<sha>/<pfad>`), online nach wenigen Sekunden statt 1–3 Minuten Pages-Deploy. Über 20 MB nimmt es automatisch GitHub Pages und wartet.
 - **Bauen:** HTML + Playwright + ffmpeg, wie bisher (R044, R045, R053 `reel.html`/`render.js`). Chromium unter `/opt/pw-browsers`, ohne `playwright install`.
 - **Video Cutter:** nur, wenn neues Rohmaterial von Maik da ist.
 
@@ -93,8 +92,7 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
    - Im Zweifel nicht posten, sondern im Bericht erklären, was fehlt.
 7. **Posten:**
    - Committen und pushen.
-   - `ig.py wait-url` aufrufen.
-   - `ig.py reel <mp4-url> <caption.txt> <cover-url>` (bzw. `carousel`) aufrufen.
+   - `ig.py reel <pfad.mp4> <caption.txt> <cover.jpg> --story` aufrufen. Mit `--story` geht dasselbe Video gleichzeitig als Story raus: Instagram verarbeitet Reel und Story parallel, statt nacheinander.
    - **Nur noch Reels (Maik, 12.12.2026):** Für @flow.media.ai wird **jeder** Feed-Post als Reel gepostet (`ig.py reel` ohne `--raster`, also nur Reels-Tab) – auch reine Bild- oder Text-Posts. Keine Einzelbilder, keine Karussells, keine Flyer mehr, weil die im Hauptraster landen und Maiks Profilraster (Werbung/Website-Plakat) zerstören. Ein Bild-Motiv wird als 9:16-Reel (1080×1920) mit Bewegung (Zoom/Einblenden, Text Schritt für Schritt) und freier Musik gebaut, 6–12 s. `ig.py image` und `ig.py carousel` nicht mehr benutzen. Stories bleiben erlaubt.
    - **Hauptraster (Maik, 05.12.2026):** Reels gehen standardmäßig **nicht** ins Hauptraster, nur in den Reels-Tab – das Raster ist Maiks Profilseite. `--raster` nur, wenn Maik es für diesen Post ausdrücklich will. Karussells und Bilder landen immer im Raster (API kann das nicht abschalten) – darum lieber als Reel posten oder vorher fragen.
    - Bei einem Fehler einmal beheben und erneut versuchen, dann aufhören und berichten.
@@ -103,7 +101,7 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
      - Den Verlauf in `content-themen` §6 eintragen.
      - Committen und pushen.
 7b. **Stories (Maik, 23.11.2026: „in Story auch posten“)**, 1–2 je Lauf:
-   - **Immer:** den neuen Feed-Post als Story ankündigen. Bei einem Reel das MP4 direkt als Story (`ig.py story <mp4-url>`). Bei Karussell oder Bild eine eigene Story-Grafik 1080×1920 als JPG mit „Neuer Post“, dem Hook und einem Bild daraus.
+   - **Immer:** den neuen Feed-Post als Story ankündigen. Bei einem Reel über `ig.py reel … --story` (gleichzeitig mit dem Reel). Bei Karussell oder Bild eine eigene Story-Grafik 1080×1920 als JPG mit „Neuer Post“, dem Hook und einem Bild daraus.
    - **Zusätzlich an Termin-Tagen** im Morgen- oder Mittag-Lauf eine Termin-Story im Flow-Look (Vorlage P022: dunkles s/w-Porträt, große Uhrzeit in Blau):
      - Montag: Workshop 18 Uhr, Thema aus `marketing/community/` (THEMEN-Map).
      - Freitag: Stammtisch.

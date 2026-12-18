@@ -8,14 +8,20 @@ the environment it is used instead (local runs).
   ig.py insights                 refresh content/autopilot/insights.json, print table
   ig.py today                    posts published today (Europe/Berlin)
   ig.py wait-url URL [secs]      wait until a public URL answers 200 (Pages deploy)
-  ig.py reel VIDEO_URL CAPTION_FILE [COVER_URL] [--raster]
+  ig.py url PATH                 public URL of a committed + pushed repo file (jsDelivr, sofort online)
+  ig.py reel VIDEO CAPTION_FILE [COVER] [--raster] [--story]
                                  Reels nur im Reels-Tab; --raster = auch ins Hauptraster (Maik, 05.12.2026)
+                                 --story = dasselbe Video gleichzeitig als Story posten
+
+VIDEO/COVER/MEDIA may be URLs or local repo paths. A local path must be committed and
+pushed; it is served via jsDelivr at the exact commit (online in seconds, no Pages wait).
+Files over 20 MB fall back to GitHub Pages (then wait-url is called automatically).
   ig.py carousel CAPTION_FILE IMG_URL [IMG_URL ...]   (2-10 JPEG)
   ig.py image CAPTION_FILE IMG_URL
   ig.py story MEDIA_URL          image (jpg) or video (mp4) story
   ig.py stories                  save insights of live stories (<24 h) into content/autopilot/stories.json
 """
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import json, os, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
@@ -109,19 +115,64 @@ def wait_url(url, secs=600):
     sys.exit("nicht erreichbar: " + url)
 
 
-def finish(cid):
-    for _ in range(60):
-        s = call(cid, {"fields": "status_code,status"})
-        if s.get("status_code") == "FINISHED":
-            break
-        if s.get("status_code") in ("ERROR", "EXPIRED"):
-            sys.exit("Container-Fehler: " + json.dumps(s))
-        time.sleep(10)
-    else:
-        sys.exit("Container nicht fertig nach 10 Min")
-    pub = call(f"{IG}/media_publish", {"creation_id": cid}, post=True)
-    m = call(pub["id"], {"fields": "permalink,timestamp"})
-    print("GEPOSTET", m.get("permalink"), m.get("timestamp"))
+REPO_SLUG = "MaikZ91/flow-media-ai"
+PAGES = "https://maikz91.github.io/flow-media-ai/"
+CDN_MAX = 20 * 1024 * 1024  # jsDelivr serves GitHub files up to 20 MB
+
+
+def git(*args):
+    return subprocess.run(["git", "-C", ROOT, *args], capture_output=True, text=True).stdout.strip()
+
+
+def public_url(path):
+    """URL or local repo path -> public URL that answers 200 right now."""
+    if path.startswith(("http://", "https://")):
+        return path
+    ab = os.path.abspath(path)
+    rel = os.path.relpath(ab, ROOT)
+    if rel.startswith("..") or not os.path.isfile(ab):
+        sys.exit("keine Datei im Repo: " + path)
+    if git("status", "--porcelain", "--", rel):
+        sys.exit("nicht committet: " + rel)
+    sha = git("log", "-1", "--format=%H", "--", rel)
+    if not sha or not git("branch", "-r", "--contains", sha):
+        sys.exit("nicht gepusht: " + rel)
+    rel = rel.replace(os.sep, "/")
+    if os.path.getsize(ab) > CDN_MAX:
+        url = PAGES + urllib.parse.quote(rel)
+        wait_url(url)
+        return url
+    url = f"https://cdn.jsdelivr.net/gh/{REPO_SLUG}@{sha}/{urllib.parse.quote(rel)}"
+    for _ in range(10):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+                if r.status == 200:
+                    return url
+        except Exception:
+            pass
+        time.sleep(3)
+    sys.exit("CDN antwortet nicht: " + url)
+
+
+def finish(*cids):
+    """Wait for all containers (processed in parallel by Instagram), then publish each."""
+    todo, t0 = list(cids), time.time()
+    while todo:
+        for cid in list(todo):
+            s = call(cid, {"fields": "status_code,status"})
+            if s.get("status_code") == "FINISHED":
+                todo.remove(cid)
+            elif s.get("status_code") in ("ERROR", "EXPIRED"):
+                sys.exit("Container-Fehler: " + json.dumps(s))
+        if todo:
+            if time.time() - t0 > 600:
+                sys.exit("Container nicht fertig nach 10 Min")
+            time.sleep(3)
+    print(f"verarbeitet in {time.time() - t0:.0f} s")
+    for cid in cids:
+        pub = call(f"{IG}/media_publish", {"creation_id": cid}, post=True)
+        m = call(pub["id"], {"fields": "permalink,timestamp"})
+        print("GEPOSTET", m.get("permalink"), m.get("timestamp"))
 
 
 def cap(path):
@@ -136,21 +187,26 @@ def main(a):
     elif cmd == "today": today()
     elif cmd == "stories": stories()
     elif cmd == "wait-url": wait_url(a[1], int(a[2]) if len(a) > 2 else 600)
+    elif cmd == "url": print(public_url(a[1]))
     elif cmd == "reel":
-        raster = "--raster" in a
-        a = [x for x in a if x != "--raster"]
+        raster, story = "--raster" in a, "--story" in a
+        a = [x for x in a if x not in ("--raster", "--story")]
+        video = public_url(a[1])
         # Standard: nicht ins Hauptraster, nur im Reels-Tab (Maik, 05.12.2026)
-        p = {"media_type": "REELS", "video_url": a[1], "caption": cap(a[2]), "share_to_feed": "true" if raster else "false"}
-        if len(a) > 3: p["cover_url"] = a[3]
-        finish(call(f"{IG}/media", p, post=True)["id"])
+        p = {"media_type": "REELS", "video_url": video, "caption": cap(a[2]), "share_to_feed": "true" if raster else "false"}
+        if len(a) > 3: p["cover_url"] = public_url(a[3])
+        cids = [call(f"{IG}/media", p, post=True)["id"]]
+        if story:
+            cids.append(call(f"{IG}/media", {"media_type": "STORIES", "video_url": video}, post=True)["id"])
+        finish(*cids)
     elif cmd == "carousel":
-        kids = [call(f"{IG}/media", {"image_url": u, "is_carousel_item": "true"}, post=True)["id"] for u in a[2:]]
+        kids = [call(f"{IG}/media", {"image_url": public_url(u), "is_carousel_item": "true"}, post=True)["id"] for u in a[2:]]
         finish(call(f"{IG}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap(a[1])}, post=True)["id"])
     elif cmd == "image":
-        finish(call(f"{IG}/media", {"image_url": a[2], "caption": cap(a[1])}, post=True)["id"])
+        finish(call(f"{IG}/media", {"image_url": public_url(a[2]), "caption": cap(a[1])}, post=True)["id"])
     elif cmd == "story":
         key = "video_url" if a[1].lower().endswith(".mp4") else "image_url"
-        finish(call(f"{IG}/media", {"media_type": "STORIES", key: a[1]}, post=True)["id"])
+        finish(call(f"{IG}/media", {"media_type": "STORIES", key: public_url(a[1])}, post=True)["id"])
     else:
         sys.exit(__doc__)
 
