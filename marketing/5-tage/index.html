@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<!-- PostHog (EU, ohne Cookies: persistence "memory", keine Aufzeichnungen) -->
+<!-- PostHog (EU, ohne Cookies: persistence "memory"; anonyme Sitzungsaufzeichnung, Eingaben und Chat maskiert) -->
 <script>
 !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify alias".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
 posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: false, session_recording: { maskAllInputs: true, maskTextSelector: ".hi-log, .hi-me, [data-private]" }, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage", variante: "flow-look" }) });
@@ -55,6 +55,19 @@ h1 .l2{display:block;font-size:.82em;white-space:nowrap}
 .mark{margin:26px 0 0;font:500 12px Montserrat,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 16px;padding:10px 16px max(12px,env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.1);color:var(--muted);font-size:12px}
 footer a{min-height:34px;display:inline-flex;align-items:center;text-underline-offset:3px}
+/* Umbau 18.12.2026: Headline aus R088, Nutzen immer sichtbar, ein Hauptknopf */
+h1 .l1{font-size:1em}
+.top .claim{margin-top:10px;font-size:clamp(22px,6.4vw,38px);color:rgba(255,255,255,.92)}
+.foto{width:min(42vw,210px);margin:10px 0 0}
+.wer-ich{margin:4px 0 0;font:600 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.nutzen{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;text-align:left;font:500 clamp(14px,3.9vw,17px)/1.35 Inter,sans-serif}
+.nutzen li{display:flex;gap:10px;align-items:baseline}
+.nutzen li::before{content:"✓";color:var(--blue);font-weight:700}
+.nutzen b{font-weight:700}
+.cta.haupt{margin-top:16px;width:min(360px,100%);min-height:58px;background:var(--blue);border-color:var(--blue);font-size:15px;letter-spacing:.12em}
+.cta.haupt:hover,.cta.haupt:focus-visible{background:#4a70ff;border-color:#4a70ff}
+.fine{margin-top:8px}
+.poster footer{margin-top:14px;opacity:.75}
 /* Kurzer Check-in-Chat vor dem Beitritt */
 .hi{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(5,5,5,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .hi.open{display:flex}
@@ -91,6 +104,8 @@ footer a{min-height:34px;display:inline-flex;align-items:center;text-underline-o
 .hi-go{align-self:stretch;margin-top:4px;background:var(--blue);color:#fff;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
 .hi-foot{display:flex;flex-direction:column;gap:8px;padding:0 16px 14px}.hi-foot:empty{display:none}
 .hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
+.hi-hilfe{display:grid;gap:7px;margin-top:6px;padding:12px;border:1px solid var(--rule);border-radius:14px;animation:hiIn .3s ease both;font:500 14px Inter,sans-serif}
+.hi-hilfe button,.hi-hilfe a{min-height:42px;display:flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
 @media (max-height:600px){h1{font-size:clamp(30px,9vw,44px)!important}.foto{width:min(52vw,240px)}.list{display:none}.claim{font-size:clamp(22px,6.6vw,34px)}.list{margin-top:10px;gap:2px;font-size:14px}.cta{margin-top:14px!important}}
 /* Fließende Linien + Einblenden (Maik, 16.12.2026: "Flow-Animation wie vorher, generell animieren") */
@@ -126,25 +141,20 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 <main class="poster" aria-labelledby="title">
 <div class="copy">
   <div class="top">
-    <span class="badge rein" style="--i:0" id="badge">Start: sofort</span>
-    <h1 id="title" class="rein" style="--i:1"><span class="l1">5-Tage</span><span class="l2">AI Focus-Challenge</span></h1>
-    <p class="kick rein" style="--i:2">Kostenlos · 15 Min. am Tag</p>
+    <span class="badge rein" style="--i:0" id="badge">5-Tage AI Focus-Challenge</span>
+    <h1 id="title" class="rein" style="--i:1"><span class="l1">Lost mit KI?</span></h1>
+    <p class="claim rein" style="--i:2" id="claim">In 5 Tagen weißt du,<br>wofür du sie nutzt.</p>
   </div>
   <div class="foto rein" style="--i:3"><img src="maik-poster.jpg" alt="Maik" width="1281" height="2000"></div>
+  <p class="wer-ich rein" style="--i:3">Maik · Flow Media AI · Bielefeld</p>
   <div class="bottom">
-    <p class="claim rein" style="--i:4" id="claim">Lerne das Wesentliche,<br>um mit KI Zeit zu sparen.</p>
-    <p class="wer rein" style="--i:5">Wer bist du?</p>
-    <div class="rollen">
-      <a class="cta rein" data-join="hero" data-role="selbststaendig" href="#" style="--i:6">Ich bin selbstständig →</a>
-      <a class="cta rein" data-join="hero" data-role="gruendung" href="#" style="--i:7">Ich bin Gründer →</a>
-      <a class="cta rein" data-join="hero" data-role="ki_interessiert" href="#" style="--i:8">Ich bin KI-interessiert →</a>
-    </div>
-    <ul class="list rein" style="--i:9">
-      <li>Jeden Tag eine kleine Aufgabe</li>
-      <li>Am Ende steht dein Mini-Projekt</li>
-      <li>Support von mir in der Challenge-Gruppe</li>
+    <ul class="nutzen rein" style="--i:4">
+      <li><b>15 Min.</b> am Tag, kostenlos</li>
+      <li>Jeden Tag <b>eine konkrete Aufgabe</b></li>
+      <li><b>Support von mir</b> in der WhatsApp-Gruppe</li>
     </ul>
-    <p class="fine">Tag 1 startet sofort · ohne Code · jederzeit austreten</p>
+    <a class="cta haupt rein" data-join="hero" href="#" style="--i:5">Kostenlos starten →</a>
+    <p class="fine rein" style="--i:6">Tag 1 startet sofort · ohne Code · jederzeit austreten</p>
     <a class="ablauf" href="details.html#tage" data-cta="ablauf">So laufen die 5 Tage ab</a>
     <p class="mark">Flow Media AI</p>
   </div>
@@ -187,7 +197,9 @@ const capi = (event, id, rolle) => { if (fbclid && !window.fbq) try { fetch("htt
 capi("PageView", "pv-");
 function join(cta) {
   capture("five_day_join_click", {cta, join_role: role || null}, {send_instantly: true});
-  capi("Lead", "lead-", role); // group goes to Meta as content_category (gruendung / selbststaendig / ki_interessiert)
+  // Real join = CompleteRegistration (Lead already fired on the first click, see openHi)
+  capi("CompleteRegistration", "reg-", role);
+  if (window.fbq) try { fbq("track", "CompleteRegistration", {content_name: "5-tage", content_category: role || "5-tage"}, {eventID: "reg-" + landed}); } catch {}
 }
 document.querySelectorAll("[data-join]").forEach(a => {
   a.setAttribute("role", "button");
@@ -218,6 +230,9 @@ async function openHi(cta, preset) {
   capture("five_day_chat_open", {cta, schritt: step, join_role: preset || role || null}, {send_instantly: true});
   if (started) return;
   started = true; step = "rolle";
+  // Meta optimises on the first click (Maik, 18.12.2026): Lead = "Kostenlos starten" / role tapped
+  capi("Lead", "lead-", preset || "5-tage");
+  if (window.fbq) try { fbq("track", "Lead", {content_name: "5-tage", content_category: preset || "5-tage"}, {eventID: "lead-" + landed}); } catch {}
   // Rolle schon auf der Seite gewählt: direkt weiter zur Idee
   const pre = ROLES.find(([k]) => k === preset);
   if (pre) { mine(pre[1]); joinButton(); await wait(250); await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450); return pickRole(pre[0], pre[1], null, true); }
@@ -237,21 +252,36 @@ async function pickRole(key, label, box, shown) {
   capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
   joinButton();   // Button immediately (as on THE TRIBE, Maik 16.12.2026); the messages type in above it
   await say(REPLY[key], 450);
-  await say("In der Challenge-Gruppe startest du mit Tag 1, wann es dir passt. Du musst nichts posten, mitlesen reicht für den Anfang.", 700);
-  if (step === "drin") return;
-  await say("Wenn du magst: Welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht, dann kann ich dich gezielt unterstützen.", 700);
-  form.hidden = false; log.scrollTop = log.scrollHeight;
+  await say("Tipp unten auf den Button: Du landest in der WhatsApp-Gruppe und startest mit Tag 1, wann es dir passt. Mitlesen reicht für den Anfang.", 700);
 }
 // Join button right after the role; the idea question below it is optional
 function joinButton() {
   if (el("hi-foot").childElementCount) return;
-  const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
-  a.addEventListener("click", () => {
-    if (step !== "drin" && !form.hidden && !el("hi-text").value.trim()) capture("five_day_chat_idea", {join_role: role, uebersprungen: true, direkt: true}, {send_instantly: true});
+  const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.dataset.lead = "nein"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
+  a.addEventListener("click", e => {
     step = "drin"; form.hidden = true; join("chat");
+    // Android in the Instagram/Facebook browser: open the WhatsApp app directly, fall back to the web link
+    const code = (FIVE.gruppe || "").split("/").pop();
+    if (/Android/i.test(navigator.userAgent) && code) {
+      e.preventDefault();
+      location.href = "intent://chat.whatsapp.com/" + code + "#Intent;scheme=https;package=com.whatsapp;S.browser_fallback_url=" + encodeURIComponent(FIVE.gruppe) + ";end";
+    }
+    setTimeout(hilfe, 2500);
   });
   const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · kein Spam · du kannst jederzeit austreten";
   el("hi-foot").replaceChildren(a, f);
+}
+// Help if WhatsApp did not open (common in in-app browsers): copy link, open in browser, or start Tag 1 right here
+function hilfe() {
+  if (el("hi-hilfe")) return;
+  const d = document.createElement("div"); d.id = "hi-hilfe"; d.className = "hi-hilfe";
+  d.innerHTML = '<b>WhatsApp nicht aufgegangen?</b><button type="button" data-h="kopieren">Link kopieren</button><a data-h="browser" data-lead="nein" href="' + (FIVE.gruppe || "#") + '" target="_blank" rel="noopener">Im Browser öffnen</a><a data-h="tag1" href="tage.html' + location.search + '">Tag 1 gleich hier starten</a>';
+  d.addEventListener("click", ev => {
+    const h = ev.target.dataset && ev.target.dataset.h; if (!h) return;
+    capture("five_day_join_help", {hilfe: h, join_role: role || null}, {send_instantly: true});
+    if (h === "kopieren") { ev.preventDefault(); try { navigator.clipboard.writeText(FIVE.gruppe); ev.target.textContent = "Kopiert ✓"; } catch { prompt("Link kopieren:", FIVE.gruppe); } }
+  });
+  el("hi-foot").append(d);
 }
 form.addEventListener("submit", async e => {
   e.preventDefault();
@@ -295,7 +325,7 @@ t+=red?0:.012;if(!red)requestAnimationFrame(d)})()})();
 (()=>{const r=document.documentElement,v=window.visualViewport;
 function fit(){const h=Math.round(Math.min(v?v.height:innerHeight,innerHeight));r.style.setProperty("--app-h",h+"px");
  const m=document.querySelector(".poster"),c=m.querySelector(".copy"),f=m.querySelector("footer");
- const opt=[".mark",".fine",".list"].map(q=>c.querySelector(q)).filter(Boolean);
+ const opt=[".mark",".ablauf",".fine",".wer-ich"].map(q=>c.querySelector(q)).filter(Boolean);
  opt.forEach(e=>e.classList.remove("weg"));c.style.zoom=1;
  const cs=getComputedStyle(m),free=()=>h-parseFloat(cs.paddingTop)-f.offsetHeight-4;
  const need=()=>[...c.children].reduce((a,e)=>{if(e.offsetParent===null)return a;const st=getComputedStyle(e);return a+e.offsetHeight+parseFloat(st.marginTop)+parseFloat(st.marginBottom)},0);
