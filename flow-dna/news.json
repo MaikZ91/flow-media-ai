@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T00:42+00:00",
+ "stand": "2026-12-18T09:46+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,76 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Open-Source-Agent Hermes bekommt offizielle App für iOS und Android",
+   "s": "Nous Research bringt seinen Open-Source-Agenten Hermes mit einer offiziellen App auf iPhone, iPad und Android. Die App bietet Routinen, Sprachgespräche und Multi-Agenten-Chats – doch im App Store kosten Abos rund 50 …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/open-source-agent-hermes-bekommt-offizielle-app-fuer-ios-und-android/",
+   "d": "2026-12-18T09:35:32+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten"
+   ],
+   "n": 2,
+   "r": 22.0
+  },
+  {
+   "t": "Google verbietet ab Januar 2027 den Zugriff durch KI-Agenten auf seine Werbeplattformen",
+   "s": "Google verbietet ab Januar 2027 den unbefugten Zugriff durch KI-Agenten und autonome Browser auf seine Werbeplattformen. Wer bisher Drittanbieter-Tools, Cloud-VMs oder eigene Skripte auf der Web-Oberfläche von Google Ad …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/",
+   "d": "2026-12-18T08:44:23+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini",
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 17.8
+  },
+  {
+   "t": "heise+ | Eigene Abnehm-App mit KI-Agent bauen",
+   "s": "Die perfekte Abnehm-App gibt es nicht? Dann bauen Sie sie eben selbst – mit Claude Code, Android Studio und unserem Kilocoach-Projekt als Vorlage.",
+   "q": "heise",
+   "l": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "d": "2026-12-18T06:30:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "KI-Agenten",
+    "Coding mit KI"
+   ],
+   "n": 2,
+   "r": 31.5
+  },
+  {
+   "t": "Dots als Social-Media-Manager: Wie der KI-Assistent arbeitet – und was daran kritisch ist",
+   "s": "OpenAI verkauft Dots als persönlichen Assistenten. Aber bietet das Tool auch im Business-Kontext echten Mehrwert? Unser Autor hat die KI-Assistenz als Social-Me",
+   "q": "t3n",
+   "l": "https://t3n.de/news/chatgpt-feature-dots-im-test-1778934",
+   "d": "2026-12-18T06:00:43+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 15.4
+  },
+  {
+   "t": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
+   "s": "Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-18T06:00:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Regulierung & AI Act"
+   ],
+   "n": 1,
+   "r": 17.4
+  },
   {
    "t": "Claude wird zum Diktiertool: Spracheingabe funktioniert jetzt fast überall auf dem Computer",
    "s": "Anthropic stattet Claudes Desktop-App mit \"Quick Write\" aus: Per Tastenkürzel diktieren Nutzer unter Mac, Windows und Linux direkt in fast jede App, die KI bereinigt gesprochene Sätze automatisch. Dazu kommen Diktat in …",
@@ -18,7 +88,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.2
+   "r": 11.7
   },
   {
    "t": "KI-Hacker greifen weiter Privatwirtschaft und US-Regierung an",
@@ -29,7 +99,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.0
+   "r": 5.5
   },
   {
    "t": "Von Korallen bis Erbgut-Eingriffen: Anthropics KI-Agenten liefern Hunderte vorläufige Biologie-Hypothesen",
@@ -42,8 +112,8 @@
     "Claude / Anthropic",
     "KI-Agenten"
    ],
-   "n": 1,
-   "r": 16.9
+   "n": 2,
+   "r": 25.4
   },
   {
    "t": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
@@ -56,7 +126,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 10.8
+   "r": 9.2
   },
   {
    "t": "Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
@@ -67,7 +137,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.2
   },
   {
    "t": "iPhone-Nutzer können sich ihre Finanzen jetzt von Googles KI aufschlüsseln lassen",
@@ -80,7 +150,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.2
   },
   {
    "t": "Global post-election report",
@@ -93,7 +163,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.2
   },
   {
    "t": "Arm und Anthropic erweitern Model Hardware Standard auf Robotik und Industrieautomation",
@@ -107,8 +177,8 @@
     "KI-Agenten",
     "Robotik"
    ],
-   "n": 1,
-   "r": 20.7
+   "n": 2,
+   "r": 29.2
   },
   {
    "t": "Metas neue Video-KI setzt sich in Vergleichstests an die Spitze",
@@ -122,7 +192,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 12.7
+   "r": 11.2
   },
   {
    "t": "OpenAIs donutförmiger ChatGPT-Lautsprecher verspätet sich angeblich wegen Lieferketten-Problemen",
@@ -135,7 +205,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.6
+   "r": 11.1
   },
   {
    "t": "Forscher findet mit Claude und GPT frühestes bekanntes Gerichtsdokument über Shakespeare",
@@ -148,7 +218,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.4
+   "r": 10.9
   },
   {
    "t": "Physical Intelligence stellt Roboter-Modell π1 für deutlich längere Aufgaben vor",
@@ -161,7 +231,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 10.3
+   "r": 8.8
   },
   {
    "t": "Google stellt Dialog-KI mit Vollduplex-Fähigkeit vor",
@@ -175,21 +245,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 18.1
-  },
-  {
-   "t": "Mathematiker entwickelt mit GPT-6.3 Astra theoretischen Angriff auf die Verschlüsselung hinter Bitcoin und Webverkehr",
-   "s": "Ein Mathematiker der Tsinghua-Universität hat mit OpenAIs GPT-6.3 Astra einen theoretischen Angriff auf Elliptische-Kurven-Kryptografie entwickelt – jene Verschlüsselung, die Bitcoin, Webverkehr und Messenger absichert. …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/mathematiker-entwickelt-mit-gpt-6-3-astra-theoretischen-angriff-auf-die-verschluesselung-hinter-bitcoin-und-webverkehr/",
-   "d": "2026-12-17T12:36:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Bildung & Schule"
-   ],
-   "n": 1,
-   "r": 14.0
+   "r": 16.6
   },
   {
    "t": "Wenn die KI einkauft, will Adobe den Händlern zeigen, wo sie scheitert",
@@ -200,20 +256,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.0
-  },
-  {
-   "t": "OpenAI zeigt, wie KI Angriffsprogramme in Echtzeit an den Speicher eines Zielsystems anpasst",
-   "s": "OpenAI beschreibt mit \"Dynamic Weird Machine Programming\" eine Methode, bei der GPT-6 Cyber Angriffscode während eines laufenden Angriffs in Echtzeit an den Speicherzustand des Zielsystems anpasst. Bei einer NGINX-Lücke …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-zeigt-wie-ki-angriffsprogramme-in-echtzeit-an-den-speicher-eines-zielsystems-anpasst/",
-   "d": "2026-12-17T11:48:57+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 21.9
+   "r": 4.5
   },
   {
    "t": "KI-Kritik von Fotografen: Adobe frickelt Panikknopf bei Photoshop rein",
@@ -224,7 +267,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.8
+   "r": 4.3
   },
   {
    "t": "KI knackt HDMI-Kopierschutz von über 300 Monitoren: Warum das die Geräte stark einschränken könnte",
@@ -235,7 +278,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.8
+   "r": 4.3
   },
   {
    "t": "ChatGPT 6.3 Astra: Kann das KI-Modell wirklich deine Smartphone-Pin erraten?",
@@ -249,7 +292,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 13.8
+   "r": 12.2
   },
   {
    "t": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
@@ -262,7 +305,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 21.7
+   "r": 20.2
   },
   {
    "t": "KI findet in einer Stunde Shakespeares unbekannte Schulden in Gerichtsakten",
@@ -275,7 +318,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 7.7
+   "r": 6.2
   },
   {
    "t": "100 Zero-Day-Lücken in 48 Stunden: Googles KI-Modell Titanium soll Cybersicherheit stärken",
@@ -288,7 +331,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 21.7
+   "r": 20.2
   },
   {
    "t": "KI-Halluzination oder absichtlicher Betrug? Wie eine KI-Analyse Hunderte Forschungsarbeiten unter Verdacht stellt",
@@ -299,7 +342,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 4.0
   },
   {
    "t": "Ohne Kamera: Wie KI Kakerlaken durch Hindernisse lenkt",
@@ -310,7 +353,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.4
+   "r": 3.8
   },
   {
    "t": "Quality Jobs Act: KI darf Beschäftigte bestrafen, Ausnahmen beim Feierabend",
@@ -324,7 +367,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 11.3
+   "r": 9.8
   },
   {
    "t": "heise+ | Meta Muse ausprobiert: Niedlicher KI-Freund oder gefährliche Datenkrake?",
@@ -338,7 +381,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 13.3
+   "r": 11.7
   },
   {
    "t": "KI in Unternehmen: Gemeinsamer Geschäftskontext ist der zentrale Erfolgsfaktor",
@@ -350,32 +393,8 @@
    "tags": [
     "KI-Agenten"
    ],
-   "n": 1,
-   "r": 9.2
-  },
-  {
-   "t": "Amazon GEO: Wie Produktbilder und \"A+\"-Content die KI-Kaufberatung beeinflussen",
-   "s": "Amazon hat einen neuen KI-Einkaufsassistenten eingeführt. Damit verändert sich endgültig, wie Kund:innen Produkte auf Amazon finden. Jetzt müssen Produktdaten,",
-   "q": "t3n",
-   "l": "https://t3n.de/news/amazon-geo-ki-kaufberatung-1778862",
-   "d": "2026-12-17T06:00:06+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.9
-  },
-  {
-   "t": "#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick",
-   "s": "In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?",
-   "q": "heise",
-   "l": "https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-17T05:11:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama"
-   ],
-   "n": 1,
-   "r": 8.7
+   "n": 2,
+   "r": 17.7
   },
   {
    "t": "PerfectTed is making AI everyone’s advantage",
@@ -388,34 +407,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.9
-  },
-  {
-   "t": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
-   "s": "Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-16T21:35:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini",
-    "KI-Blase & Geld"
-   ],
-   "n": 1,
-   "r": 11.5
-  },
-  {
-   "t": "Mini-Schlaganfall erkannt: ChatGPT rettet 60-Jährigem wohl das Leben",
-   "s": "Eigentlich sollte es in dem KI-Chat um die Lösung eines technischen Problems gehen. Doch ChatGPT fiel offenbar auf, dass sein Chat-Partner medizinische Hilfe benötigte. Ein entsprechender Hinweis rettete dem 60-jährigen …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/schlaganfall-chatgpt-rettet-leben-1779035",
-   "d": "2026-12-16T20:22:45+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 9.3
+   "r": 8.4
   },
   {
    "t": "How Deutsche Telekom turns conversation into connection",
@@ -442,19 +434,6 @@
    "r": 0.0
   },
   {
-   "t": "Dynamic Weird Machine Programming",
-   "s": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "q": "OpenAI",
-   "l": "https://openai.com/index/dynamic-weird-machine-programming",
-   "d": "2026-12-15T18:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 16.0
-  },
-  {
    "t": "The judgement bubble",
    "s": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "q": "OpenAI",
@@ -466,6 +445,19 @@
    ],
    "n": 1,
    "r": 2.0
+  },
+  {
+   "t": "Dynamic Weird Machine Programming",
+   "s": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/dynamic-weird-machine-programming",
+   "d": "2026-12-15T18:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 6.0
   },
   {
    "t": "How Meesho lets AI clear low-risk pull requests",
@@ -518,6 +510,19 @@
    ],
    "n": 1,
    "r": 6.0
+  },
+  {
+   "t": "Is insurance the answer?",
+   "s": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/is-insurance-the-answer",
+   "d": "2026-12-14T18:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 4.0
   }
  ],
  "kanaele": [
@@ -532,6 +537,30 @@
  ],
  "videos": [
   {
+   "id": "c0lNaI0BaUM",
+   "t": "Access your dot on Apple Watch",
+   "q": "OpenAI",
+   "d": "2026-12-18T02:54:31+00:00",
+   "lang": "en",
+   "tags": [
+    "Apple"
+   ],
+   "n": 1,
+   "r": 10.9
+  },
+  {
+   "id": "bu_S9DR5cjs",
+   "t": "What’s new for ChatGPT plugin developers",
+   "q": "OpenAI",
+   "d": "2026-12-18T01:18:17+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 12.6
+  },
+  {
    "id": "G0-g_luTZMc",
    "t": "Keep the day moving | with ChatGPT",
    "q": "OpenAI",
@@ -541,7 +570,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.6
+   "r": 12.1
   },
   {
    "id": "ag_WUtb08j8",
@@ -553,7 +582,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.6
+   "r": 12.1
   },
   {
    "id": "vLfgtS5Kr7U",
@@ -565,19 +594,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.6
-  },
-  {
-   "id": "ATvEGA9jpeM",
-   "t": "Calling your dot from Apple CarPlay",
-   "q": "OpenAI",
-   "d": "2026-12-17T20:13:07+00:00",
-   "lang": "en",
-   "tags": [
-    "Apple"
-   ],
-   "n": 1,
-   "r": 11.3
+   "r": 12.1
   },
   {
    "id": "l3FJZzTTXl0",
@@ -587,19 +604,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 6.9
-  },
-  {
-   "id": "OdtnEOckO10",
-   "t": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-   "q": "OpenAI",
-   "d": "2026-12-17T18:00:11+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 12.9
+   "r": 5.4
   },
   {
    "id": "mY9lemOtqmU",
@@ -609,7 +614,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.3
   },
   {
    "id": "1tyywaRhWck",
@@ -621,17 +626,17 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.8
+   "r": 11.2
   },
   {
    "id": "000X3nRmMTA",
-   "t": "Tom Lausen: KI wird das System bis 2030 übernehmen! DAS passiert danach",
+   "t": "Tom Lausen: Was 2027 mit KI passiert, entscheidet über ALLES!",
    "q": "Everlast AI",
    "d": "2026-12-17T16:15:27+00:00",
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.1
   },
   {
    "id": "aCTQE97erXo",
@@ -641,7 +646,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 5.9
+   "r": 4.4
   },
   {
    "id": "DGIJlMFJ5UU",
@@ -651,7 +656,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.6
+   "r": 4.1
   },
   {
    "id": "a22ukUDFHgY",
@@ -661,21 +666,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 2.9
-  },
-  {
-   "id": "YjM8Ag0Dszs",
-   "t": "Erstmals gefilmt: Dieser Humanoide Roboter hat in China schon einen ECHTEN Job!",
-   "q": "Everlast Robotics",
-   "d": "2026-12-16T15:45:12+00:00",
-   "lang": "de",
-   "tags": [
-    "DeepSeek & China",
-    "Robotik",
-    "Jobs & Arbeit"
-   ],
-   "n": 1,
-   "r": 12.5
+   "r": 1.4
   },
   {
    "id": "1I5ty4lQl2c",
@@ -685,7 +676,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 2.5
+   "r": 1.0
   },
   {
    "id": "kqsnjxIbCTg",
@@ -695,7 +686,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 1.9
+   "r": 0.4
   },
   {
    "id": "gDcIGyv1BKI",
@@ -707,7 +698,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 7.6
+   "r": 6.1
   },
   {
    "id": "WsdgTvE8N4A",
@@ -719,7 +710,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 5.6
+   "r": 4.1
   },
   {
    "id": "Ukl4QJYW-CU",
@@ -729,7 +720,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.6
+   "r": 0.1
   },
   {
    "id": "4zusa36h4W8",
@@ -979,12 +970,24 @@
    ],
    "n": 1,
    "r": 2.0
+  },
+  {
+   "id": "QzIFL1a1y1Y",
+   "t": "Es geht los: Chinas Humanoide Roboter kommen JETZT nach Deutschland! Ich war vor Ort (UBTech)",
+   "q": "Everlast Robotics",
+   "d": "2026-11-11T16:15:08+00:00",
+   "lang": "de",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 4.0
   }
  ],
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 15,
+   "meldungen": 14,
    "quellen": 5
   },
   {
@@ -994,17 +997,17 @@
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 4,
+   "meldungen": 6,
    "quellen": 3
   },
   {
    "name": "Claude / Anthropic",
-   "meldungen": 5,
-   "quellen": 2
+   "meldungen": 6,
+   "quellen": 3
   },
   {
-   "name": "Robotik",
-   "meldungen": 3,
+   "name": "Jobs & Arbeit",
+   "meldungen": 2,
    "quellen": 2
   },
   {
@@ -1013,14 +1016,14 @@
    "quellen": 2
   },
   {
-   "name": "Bildung & Schule",
+   "name": "Coding mit KI",
    "meldungen": 2,
-   "quellen": 2
+   "quellen": 1
   },
   {
-   "name": "Jobs & Arbeit",
+   "name": "Mistral & Europa",
    "meldungen": 2,
-   "quellen": 2
+   "quellen": 1
   }
  ],
  "aktien": [
@@ -1061,12 +1064,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 75.5,
+   "preis": 79.0,
    "cur": "HKD",
-   "d1": 6.64,
-   "m1": 13.0,
+   "d1": 4.64,
+   "m1": 16.5,
    "spark": [
-    67.8,
     66.8,
     57.9,
     60.25,
@@ -1087,9 +1089,10 @@
     66.6,
     72.15,
     70.8,
-    75.5
+    75.5,
+    79.0
    ],
-   "t": "2026-12-17T08:09+00:00"
+   "t": "2026-12-18T08:08+00:00"
   },
   {
    "name": "Tesla",
