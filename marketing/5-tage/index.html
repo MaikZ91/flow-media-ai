@@ -58,12 +58,17 @@ footer a{min-height:34px;display:inline-flex;align-items:center;text-underline-o
 /* Umbau 18.12.2026: Headline aus R088, Nutzen immer sichtbar, ein Hauptknopf */
 h1 .l1{font-size:1em}
 .top .claim{margin-top:10px;font-size:clamp(22px,6.4vw,38px);color:rgba(255,255,255,.92)}
-.foto{width:min(42vw,210px);margin:10px 0 0}
+.foto{width:min(36vw,180px);margin:10px 0 0}
 .wer-ich{margin:4px 0 0;font:600 11px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
 .nutzen{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;text-align:left;font:500 clamp(14px,3.9vw,17px)/1.35 Inter,sans-serif}
-.nutzen li{display:flex;gap:10px;align-items:baseline}
-.nutzen li::before{content:"✓";color:var(--blue);font-weight:700}
+.nutzen li{position:relative;padding-left:22px}
+.nutzen li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:700}
 .nutzen b{font-weight:700}
+.ende{margin:12px 0 0;font:600 12px Montserrat,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.ende+.nutzen{margin-top:6px}
+.tage5{list-style:none;margin:10px 0 0;padding:0;display:flex;gap:4px;width:100%;max-width:420px}
+.tage5 li{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 0;border:1px solid rgba(255,255,255,.18);border-radius:10px;font:500 11px Inter,sans-serif;color:rgba(255,255,255,.8)}
+.tage5 b{font:700 15px Oswald,sans-serif;color:var(--blue)}
 .cta.haupt{margin-top:16px;width:min(360px,100%);min-height:58px;background:var(--blue);border-color:var(--blue);font-size:15px;letter-spacing:.12em}
 .cta.haupt:hover,.cta.haupt:focus-visible{background:#4a70ff;border-color:#4a70ff}
 .fine{margin-top:8px}
@@ -107,7 +112,7 @@ h1 .l1{font-size:1em}
 .hi-hilfe{display:grid;gap:7px;margin-top:6px;padding:12px;border:1px solid var(--rule);border-radius:14px;animation:hiIn .3s ease both;font:500 14px Inter,sans-serif}
 .hi-hilfe button,.hi-hilfe a{min-height:42px;display:flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
-@media (max-height:600px){h1{font-size:clamp(30px,9vw,44px)!important}.foto{width:min(52vw,240px)}.list{display:none}.claim{font-size:clamp(22px,6.6vw,34px)}.list{margin-top:10px;gap:2px;font-size:14px}.cta{margin-top:14px!important}}
+@media (max-height:600px){h1{font-size:clamp(30px,9vw,44px)!important}.foto{width:min(30vw,140px)}.list{display:none}.claim{font-size:clamp(22px,6.6vw,34px)}.list{margin-top:10px;gap:2px;font-size:14px}.cta{margin-top:14px!important}}
 /* Fließende Linien + Einblenden (Maik, 16.12.2026: "Flow-Animation wie vorher, generell animieren") */
 #flow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .poster,footer{position:relative;z-index:1}
@@ -143,18 +148,20 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
   <div class="top">
     <span class="badge rein" style="--i:0" id="badge">5-Tage AI Focus-Challenge</span>
     <h1 id="title" class="rein" style="--i:1"><span class="l1">Lost mit KI?</span></h1>
-    <p class="claim rein" style="--i:2" id="claim">In 5 Tagen weißt du,<br>wofür du sie nutzt.</p>
+    <p class="claim rein" style="--i:2" id="claim">Deine Idee rein.<br>Dein Prototyp raus.</p>
   </div>
   <div class="foto rein" style="--i:3"><img src="maik-poster.jpg" alt="Maik" width="1281" height="2000"></div>
   <p class="wer-ich rein" style="--i:3">Maik · Flow Media AI · Bielefeld</p>
   <div class="bottom">
+    <p class="ende rein" style="--i:4">Nach 5 Tagen hast du:</p>
     <ul class="nutzen rein" style="--i:4">
-      <li><b>15 Min.</b> am Tag, kostenlos</li>
-      <li>Jeden Tag <b>eine konkrete Aufgabe</b></li>
-      <li><b>Support von mir</b> in der WhatsApp-Gruppe</li>
+      <li><b>Deine Projektseite</b>, live im Netz</li>
+      <li><b>Dein Mini-Tool</b>, Video oder Vorher/Nachher</li>
+      <li><b>Einen KI-Agenten</b>, der dich kennt</li>
     </ul>
+    <ol class="tage5 rein" style="--i:4" aria-label="Ablauf"><li><b>1</b>Idee</li><li><b>2</b>Agent</li><li><b>3</b>Skill</li><li><b>4</b>Bauen</li><li><b>5</b>Live</li></ol>
     <a class="cta haupt rein" data-join="hero" href="#" style="--i:5">Kostenlos starten →</a>
-    <p class="fine rein" style="--i:6">Tag 1 startet sofort · ohne Code · jederzeit austreten</p>
+    <p class="fine rein" style="--i:6">15 Min. am Tag · ohne Code · Support in der WhatsApp-Gruppe</p>
     <a class="ablauf" href="details.html#tage" data-cta="ablauf">So laufen die 5 Tage ab</a>
     <p class="mark">Flow Media AI</p>
   </div>
@@ -325,7 +332,7 @@ t+=red?0:.012;if(!red)requestAnimationFrame(d)})()})();
 (()=>{const r=document.documentElement,v=window.visualViewport;
 function fit(){const h=Math.round(Math.min(v?v.height:innerHeight,innerHeight));r.style.setProperty("--app-h",h+"px");
  const m=document.querySelector(".poster"),c=m.querySelector(".copy"),f=m.querySelector("footer");
- const opt=[".mark",".ablauf",".fine",".wer-ich"].map(q=>c.querySelector(q)).filter(Boolean);
+ const opt=[".mark",".ablauf",".wer-ich",".tage5",".fine"].map(q=>c.querySelector(q)).filter(Boolean);
  opt.forEach(e=>e.classList.remove("weg"));c.style.zoom=1;
  const cs=getComputedStyle(m),free=()=>h-parseFloat(cs.paddingTop)-f.offsetHeight-4;
  const need=()=>[...c.children].reduce((a,e)=>{if(e.offsetParent===null)return a;const st=getComputedStyle(e);return a+e.offsetHeight+parseFloat(st.marginTop)+parseFloat(st.marginBottom)},0);
