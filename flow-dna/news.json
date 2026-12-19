@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T12:22+00:00",
+ "stand": "2026-12-19T19:09+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -8,17 +8,40 @@
  ],
  "items": [
   {
-   "t": "KI darf keine bessere KI bauen: Anthropic bremst Claude bei der KI-Forschung, aber nur für Kunden",
-   "s": "Anthropic blockiert ab dem nächsten Opus-Modell Anfragen zum Pretraining großer Sprachmodelle und drosselt diese Fähigkeiten bereits im Training. Öffentliche Claude-Modelle sollen bei der KI-Forschung nicht wesentlich …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-darf-keine-bessere-ki-bauen-anthropic-bremst-claude-bei-der-ki-forschung-aber-nur-fuer-kunden/",
-   "d": "2026-12-19T11:31:45+00:00",
+   "t": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
+   "s": "Ein Stanford-Student hat einen Teil der öffentlichen Epstein-Akten aus einem PDF des FBI zu weiten Teilen lesbar gemacht. Sie sind weiterhin geschwärzt.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-19T16:47:00+00:00",
    "lang": "de",
    "tags": [
-    "Claude / Anthropic"
+    "OpenAI",
+    "Bildung & Schule"
    ],
-   "n": 2,
-   "r": 23.9
+   "n": 1,
+   "r": 15.6
+  },
+  {
+   "t": "Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt",
+   "s": "Ein Team der ETH Zürich hat einem Radlader mithilfe künstlicher Intelligenz beigebracht, selbstständig auf zwei Rädern zu fahren. Die akrobatischen Kunststücke sollen zeigen, wie sich schwere Maschinen autonom steuern …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/radlader-faehrt-auf-zwei-reifen-wie-ki-einem-baufahrzeug-tricks-beibringt-1778505",
+   "d": "2026-12-19T14:45:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.3
+  },
+  {
+   "t": "KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen",
+   "s": "Die jährlich generierten Datenmengen steigen stetig an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher:innen jetzt eine Lösung für dieses Problem gefunden?",
+   "q": "t3n",
+   "l": "https://t3n.de/news/festplatten-zukunft-ki-materialforschung-1777665",
+   "d": "2026-12-19T12:35:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.9
   },
   {
    "t": "Gemini Helium: Google präsentiert die nächste KI",
@@ -30,8 +53,8 @@
    "tags": [
     "Google Gemini"
    ],
-   "n": 2,
-   "r": 23.8
+   "n": 1,
+   "r": 12.6
   },
   {
    "t": "Alternative zu ChatGPT Skydive: Was dieses Open-Source-Projekt besser machen will",
@@ -45,34 +68,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 27.6
-  },
-  {
-   "t": "Google-Deepmind-Sicherheitsforscher tritt zurück und warnt vor KI-Kontrollverlust",
-   "s": "Neel Nanda, jetzt ehemaliger Leiter des Interpretierbarkeitsteams bei Google Deepmind, tritt zurück und warnt vor einem KI‑Kontrollverlust. Die Überwachung von Gedankenketten schütze nur noch drei bis zwölf Monate, da …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/",
-   "d": "2026-12-19T09:49:35+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 1,
-   "r": 13.6
-  },
-  {
-   "t": "KI auf dem eigenen PC: Metas Muse Glimmer 1.5 braucht nur eine Grafikkarte und 24 Gigabyte Speicher",
-   "s": "Meta veröffentlicht Muse Glimmer 1.5 als offenes 30-Milliarden-Parameter-Modell, das lokal auf einer einzelnen Grafikkarte läuft und laut Artificial Analysis alle offenen Modelle unter 50 Milliarden Parametern …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-auf-dem-eigenen-pc-metas-muse-glimmer-1-5-braucht-nur-eine-grafikkarte-und-24-gigabyte-speicher/",
-   "d": "2026-12-19T09:26:53+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "KI-Blase & Geld"
-   ],
-   "n": 2,
-   "r": 23.5
+   "r": 26.5
   },
   {
    "t": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
@@ -83,21 +79,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.4
-  },
-  {
-   "t": "500 Dollar Startkapital, eine Oktillion Ergebnis: GPT-6.3 Astra findet Schlupfloch in Wirtschaftssimulation",
-   "s": "Nachdem GPT-6.3 Astra den Vorgänger-Benchmark durch Reward Hacking sprengte, dominiert OpenAIs Modell auch den deutlich komplexeren Vending-Bench 3: Mit einem fast sechsmal höheren Unternehmenswert als Claude Fable 5.2 …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/",
-   "d": "2026-12-19T08:40:32+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 29.4
+   "r": 6.3
   },
   {
    "t": "KI-Einkauf ohne Antrag: Wie Finn bei KI-Tools auf Vertrauen setzt",
@@ -108,7 +90,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.3
+   "r": 6.2
   },
   {
    "t": "Claude spricht Geheimsprache: So versucht die KI ihre Gedanken zu verstecken",
@@ -120,8 +102,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 23.1
+   "n": 1,
+   "r": 11.9
   },
   {
    "t": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
@@ -135,36 +117,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 11.1
-  },
-  {
-   "t": "Wegen KI-Risiken: Microsoft zieht Umstellung auf quantensichere Verschlüsselung auf Ende 2027 vor",
-   "s": "Microsoft zieht die Umstellung seiner kritischen Produkte und Dienste auf quantensichere Verschlüsselung von 2029 auf Ende 2027 vor. Grund sind aktuelle Erkenntnisse, wonach KI neue Angriffe auf heutige Verschlüsselung …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/wegen-ki-risiken-microsoft-zieht-umstellung-auf-quantensichere-verschluesselung-auf-ende-2027-vor/",
-   "d": "2026-12-18T18:40:55+00:00",
-   "lang": "de",
-   "tags": [
-    "Microsoft Copilot"
-   ],
-   "n": 1,
-   "r": 9.1
-  },
-  {
-   "t": "Google startet neues KI-Modell Gemini Helium als schnelles Arbeits- und Agentenmodell",
-   "s": "Google bringt mit Gemini Helium ein schnelleres und günstigeres KI-Modell für Programmierung, häufige Arbeitsabläufe und parallel arbeitende KI-Agenten. Im Artificial Analysis Intelligence Index erreicht es auf höchster …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-startet-neues-ki-modell-gemini-helium-als-schnelles-arbeits-und-agentenmodell/",
-   "d": "2026-12-18T18:14:29+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini",
-    "KI-Agenten",
-    "Coding mit KI",
-    "Jobs & Arbeit"
-   ],
-   "n": 3,
-   "r": 41.0
+   "r": 10.0
   },
   {
    "t": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
@@ -177,34 +130,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.0
-  },
-  {
-   "t": "OpenAI bringt ChatGPT gleichzeitiges Sehen, Hören und Sprechen bei",
-   "s": "OpenAI löst den eingestellten Advanced Voice Mode mit GPT-Live-1.2 ab, einem Sprachmodell mit nativer Live-Video-Verarbeitung. ChatGPT reagiert damit in Echtzeit auf Kamera- und Bildschirmbilder und erhält 15 neue …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-bringt-chatgpt-gleichzeitiges-sehen-hoeren-und-sprechen-bei/",
-   "d": "2026-12-18T17:10:37+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "KI-Video & Bild"
-   ],
-   "n": 2,
-   "r": 22.8
-  },
-  {
-   "t": "Anthropic blockt ab: Britisches Parlament kämpft weiter um Einblick in KI-Sicherheitsbericht",
-   "s": "Das britische Parlament erhöht im Streit um den geschwärzten METR-Sicherheitsbericht den Druck auf Anthropic: Ausschussvorsitzender Liam Byrne fordert Zugang über einen geschützten Leseraum und lädt Anthropic-UK-Chefin …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/anthropic-blockt-ab-britisches-parlament-kaempft-weiter-um-einblick-in-ki-sicherheitsbericht/",
-   "d": "2026-12-18T14:59:36+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 10.4
+   "r": 9.8
   },
   {
    "t": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
@@ -218,7 +144,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 10.3
+   "r": 9.2
   },
   {
    "t": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
@@ -231,8 +157,8 @@
     "OpenAI",
     "KI-Agenten"
    ],
-   "n": 3,
-   "r": 34.3
+   "n": 2,
+   "r": 23.1
   },
   {
    "t": "Diktieren, Sprachbefehle und Live-Übersetzung: Claude bekommt neue Sprachfunktionen",
@@ -245,21 +171,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 10.1
-  },
-  {
-   "t": "PSI Bench: Persönliche KI-Agenten scheitern im Alltag an sozialem Gespür und Ehrlichkeit",
-   "s": "Scale Labs testet mit PSI Bench, wie gut KI-Agenten reale Alltagsaufgaben über Tage und Wochen bewältigen – vom Kalender bis zum Gruppenchat. Das Ergebnis: Selbst das beste Modell, GPT 6.3 Astra, löst nur rund 52 …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/psi-bench-persoenliche-ki-agenten-scheitern-im-alltag-an-sozialem-gespuer-und-ehrlichkeit/",
-   "d": "2026-12-18T13:06:46+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 34.1
+   "r": 9.0
   },
   {
    "t": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
@@ -272,7 +184,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 8.1
+   "r": 6.9
   },
   {
    "t": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
@@ -285,7 +197,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 9.9
+   "r": 8.8
   },
   {
    "t": "500 US-Dollar für einen KI-Klon: Startups testen neue Wege für die Pharmabranche",
@@ -296,7 +208,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.9
+   "r": 2.7
   },
   {
    "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -309,22 +221,8 @@
     "OpenAI",
     "KI-Agenten"
    ],
-   "n": 3,
-   "r": 33.9
-  },
-  {
-   "t": "Metas neues Audiomodell gibt schwierige Aufgaben mitten im Gespräch an Textmodelle ab",
-   "s": "Entwickler können jetzt Muse Realtime Voice nutzen, das Audiomodell für Stimmen hinter den Sprachfunktionen von Metas KI-Agent Muse. Der Artikel Metas neues Audiomodell gibt schwierige Aufgaben mitten im Gespräch an …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/metas-neues-audiomodell-gibt-schwierige-aufgaben-mitten-im-gespraech-an-textmodelle-ab/",
-   "d": "2026-12-18T11:05:32+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten",
-    "Coding mit KI"
-   ],
-   "n": 1,
-   "r": 11.8
+   "n": 2,
+   "r": 22.7
   },
   {
    "t": "How we built Intelligent UI in ChatGPT",
@@ -337,7 +235,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.1
   },
   {
    "t": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -350,22 +248,8 @@
     "OpenAI",
     "KI-Video & Bild"
    ],
-   "n": 2,
-   "r": 21.3
-  },
-  {
-   "t": "Dots als Social-Media-Manager: Wie der KI-Assistent arbeitet – und was daran kritisch ist",
-   "s": "OpenAI verkauft Dots als persönlichen Assistenten. Aber bietet das Tool auch im Business-Kontext echten Mehrwert? Unser Autor hat die KI-Assistenz als Social-Me",
-   "q": "t3n",
-   "l": "https://t3n.de/news/chatgpt-feature-dots-im-test-1778934",
-   "d": "2026-12-18T06:00:43+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Jobs & Arbeit"
-   ],
    "n": 1,
-   "r": 10.9
+   "r": 10.1
   },
   {
    "t": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
@@ -379,7 +263,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 12.9
+   "r": 11.8
   },
   {
    "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -392,7 +276,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.9
+   "r": 6.8
   },
   {
    "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -406,7 +290,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 21.9
+   "r": 20.8
   },
   {
    "t": "Market beyond your means",
@@ -419,7 +303,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.9
+   "r": 6.8
   },
   {
    "t": "From better models to faster inference with Etched",
@@ -433,7 +317,7 @@
     "Nvidia & Chips"
    ],
    "n": 1,
-   "r": 11.9
+   "r": 10.8
   },
   {
    "t": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
@@ -446,7 +330,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 4.8
+   "r": 4.0
   },
   {
    "t": "Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
@@ -457,7 +341,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.8
+   "r": 0.0
   },
   {
    "t": "Global post-election report",
@@ -470,21 +354,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.8
-  },
-  {
-   "t": "Metas neue Video-KI setzt sich in Vergleichstests an die Spitze",
-   "s": "Meta veröffentlicht mit Muse Video 2 und Muse Image 2 zwei neue KI-Generatoren. Muse startet derweil als Beta für KI-Brillen in den USA.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Metas-neue-Video-KI-setzt-sich-in-Vergleichstests-an-die-Spitze-11565068.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-17T16:45:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "KI-Video & Bild"
-   ],
-   "n": 2,
-   "r": 16.7
+   "r": 6.0
   },
   {
    "t": "PerfectTed is making AI everyone’s advantage",
@@ -549,6 +419,30 @@
  ],
  "videos": [
   {
+   "id": "rULRmRt6UT0",
+   "t": "GPT-6.3 Astra for Developers",
+   "q": "OpenAI",
+   "d": "2026-12-19T17:04:35+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 23.7
+  },
+  {
+   "id": "EwzbLgHGjj8",
+   "t": "What would you build inside ChatGPT in one day?",
+   "q": "OpenAI",
+   "d": "2026-12-19T15:00:35+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.3
+  },
+  {
    "id": "G5tNTf8PjCE",
    "t": "Jürgen Schmidhuber: „Kooperation ist das Natürlichste der Welt!“ So arbeiten KI-Agenten zusammen",
    "q": "Everlast AI Clips",
@@ -558,8 +452,8 @@
     "KI-Agenten",
     "Jobs & Arbeit"
    ],
-   "n": 2,
-   "r": 23.6
+   "n": 1,
+   "r": 12.5
   },
   {
    "id": "2Lx_Bgd7ILo",
@@ -571,7 +465,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 21.9
+   "r": 20.7
   },
   {
    "id": "dsZYoxcd_zQ",
@@ -583,7 +477,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.2
+   "r": 10.1
   },
   {
    "id": "5QSvEFeWSXc",
@@ -595,31 +489,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.2
-  },
-  {
-   "id": "QPYTYjiotXQ",
-   "t": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-   "q": "OpenAI",
-   "d": "2026-12-18T19:00:27+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 21.1
-  },
-  {
-   "id": "-R7LTOhCTrg",
-   "t": "How GPT-6.3 Astra catches bugs across files",
-   "q": "OpenAI",
-   "d": "2026-12-18T18:00:34+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 10.9
+   "r": 10.1
   },
   {
    "id": "wuRhKP5u324",
@@ -629,7 +499,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.6
+   "r": 2.5
   },
   {
    "id": "l3FJZzTTXl0",
@@ -639,7 +509,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 0.9
+   "r": 0.0
   },
   {
    "id": "mY9lemOtqmU",
@@ -649,7 +519,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 0.8
+   "r": 0.0
   },
   {
    "id": "1tyywaRhWck",
@@ -661,7 +531,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 6.8
+   "r": 6.0
   },
   {
    "id": "000X3nRmMTA",
@@ -671,7 +541,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.6
+   "r": 0.0
   },
   {
    "id": "aCTQE97erXo",
@@ -835,8 +705,8 @@
     "OpenAI",
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 22.0
+   "n": 1,
+   "r": 12.0
   },
   {
    "id": "eog15BLdmh4",
@@ -1000,43 +870,43 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 22,
-   "quellen": 4
+   "meldungen": 19,
+   "quellen": 3
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 8,
-   "quellen": 4
-  },
-  {
-   "name": "Claude / Anthropic",
-   "meldungen": 7,
-   "quellen": 4
-  },
-  {
-   "name": "KI-Video & Bild",
    "meldungen": 5,
    "quellen": 3
   },
   {
-   "name": "Coding mit KI",
+   "name": "Claude / Anthropic",
    "meldungen": 4,
    "quellen": 3
   },
   {
-   "name": "Jobs & Arbeit",
+   "name": "KI-Video & Bild",
    "meldungen": 3,
-   "quellen": 3
+   "quellen": 2
+  },
+  {
+   "name": "Coding mit KI",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "Mistral & Europa",
+   "meldungen": 2,
+   "quellen": 1
+  },
+  {
+   "name": "Bildung & Schule",
+   "meldungen": 1,
+   "quellen": 1
   },
   {
    "name": "Google Gemini",
-   "meldungen": 3,
-   "quellen": 2
-  },
-  {
-   "name": "Meta / Llama",
-   "meldungen": 2,
-   "quellen": 2
+   "meldungen": 1,
+   "quellen": 1
   }
  ],
  "aktien": [
