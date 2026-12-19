@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="de">
+<head>
+<!-- A/B-Test 19.12.2026: alte Fassung (Commit 4c491e1), erreichbar ueber index.html (50 %). Nicht direkt verlinken. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5-Tage Focus-Challenge – Flow Media AI</title>
+<meta name="description" content="Kostenlose Focus-Challenge für Gründer und Selbstständige: In 5 Tagen à 15 Minuten lernst du das Wesentliche, um mit KI Zeit zu sparen. Am Ende steht deine Projektseite, gebaut mit deinem eigenen KI-Agenten.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="5-Tage AI Focus-Challenge · kostenlos">
+<meta property="og:description" content="Lerne das Wesentliche, um mit KI Zeit zu sparen. Jeden Tag 15 Minuten. Start jederzeit.">
+<meta property="og:image" content="https://maikz91.github.io/flow-media-ai/marketing/bootcamp/ps-race.jpg">
+<script>if (location.hash.length > 1) location.replace("details.html" + location.search + location.hash);</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- PostHog (EU, ohne Cookies: persistence "memory", keine Aufzeichnungen) -->
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify alias".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: false, session_recording: { maskAllInputs: true, maskTextSelector: ".hi-log, .hi-me, [data-private]" }, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage", variante: "flow-look", ab: "alt" }) });
+/* Sofort-Signal beim Seitenaufruf (ohne auf die PostHog-Bibliothek zu warten), damit auch Besucher zählen, die vor deren Laden wieder gehen. Eigenes Event, kein doppelter $pageview. */
+try { const q = new URLSearchParams(location.search); fetch("https://eu.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({ api_key: "phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", event: "lp_hit", distinct_id: "hit-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8), properties: { $process_person_profile: false, $current_url: location.origin + location.pathname, site: "flow-5-tage", utm_content: q.get("utm_content"), utm_source: q.get("utm_source"), from_ad: q.has("fbclid"), insta: /Instagram|FBAN|FBAV/.test(navigator.userAgent) } }) }).catch(() => {}); } catch {}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0A0A0A;--blue:#2F5BFF;--muted:rgba(255,255,255,.62);--rule:#ffffff26;font-family:Inter,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:#fff}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:4px}
+/* Plakat-Look (Maik, 16.12.2026): s/w-Porträt, blaue Pille, große Oswald-Versalien, Outline-Knopf */
+.poster{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;
+ padding:max(28px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom))}
+.poster::before,.poster::after{content:none}
+.poster>*{position:relative;z-index:1}
+.top,.bottom{display:flex;flex-direction:column;align-items:center;width:100%;max-width:640px}
+.foto{position:relative;z-index:1;width:min(56vw,280px);aspect-ratio:1/.8;overflow:hidden;margin:12px 0 6px;flex:none}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:center 1%;filter:grayscale(1) contrast(1.05) brightness(.92);-webkit-mask-image:radial-gradient(ellipse 62% 70% at 50% 46%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 62% 70% at 50% 46%,#000 62%,transparent 100%)}
+.bottom{position:relative;z-index:2}
+.wer{margin:20px 0 10px;font:600 12px/1 Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.rollen{display:grid;gap:10px;width:min(360px,100%)}
+.rollen .cta{margin-top:0!important;width:100%;min-height:48px;font-size:13px;letter-spacing:.08em;padding:0 16px}
+.rollen{gap:8px}
+.wer{margin:14px 0 8px}
+.badge{display:inline-block;padding:9px 22px;border-radius:999px;background:var(--blue);font:700 clamp(12px,3.4vw,16px)/1.2 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+h1{margin:18px 0 0;font:700 clamp(40px,12.5vw,84px)/.98 Oswald,sans-serif;text-transform:uppercase;letter-spacing:0}
+h1 .l1{display:block;font-size:1.12em}
+h1 .l2{display:block;font-size:.82em;white-space:nowrap}
+.kick{margin:14px 0 0;font:600 clamp(11px,3vw,14px)/1.3 Montserrat,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.claim{margin:0;font:700 clamp(26px,7.6vw,46px)/1.08 Oswald,sans-serif;text-transform:uppercase}
+.list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px;font:500 clamp(15px,4vw,18px)/1.45 Montserrat,sans-serif}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;min-height:56px;padding:0 30px;border:2px solid #fff;border-radius:999px;background:rgba(10,10,10,.35);
+ color:#fff;text-decoration:none;font:700 clamp(13px,3.6vw,16px) Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;transition:background .2s,border-color .2s}
+.cta:hover,.cta:focus-visible{background:var(--blue);border-color:var(--blue)}
+.fine{margin:12px 0 0;font:400 13px/1.4 Inter,sans-serif;color:var(--muted)}
+.ablauf{margin-top:10px;font:500 14px Inter,sans-serif;color:#fff;text-underline-offset:4px}
+.mark{margin:26px 0 0;font:500 12px Montserrat,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 16px;padding:10px 16px max(12px,env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.1);color:var(--muted);font-size:12px}
+footer a{min-height:34px;display:inline-flex;align-items:center;text-underline-offset:3px}
+/* Kurzer Check-in-Chat vor dem Beitritt */
+.hi{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(5,5,5,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hi.open{display:flex}
+.hi-box{width:min(520px,100%);max-height:92svh;display:flex;flex-direction:column;background:rgba(10,14,30,.97);border:1px solid rgba(98,140,255,.5);border-radius:22px 22px 0 0;box-shadow:0 -20px 80px rgba(47,91,255,.3);overflow:hidden;animation:hiUp .35s cubic-bezier(.2,.8,.2,1)}
+@media (min-width:600px){.hi{align-items:center}.hi-box{border-radius:22px}}
+@keyframes hiUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.hi-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--rule)}
+.hi-head img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 28%;box-shadow:0 0 0 2px #fff}
+.hi-head b{display:block;font:700 17px Oswald,sans-serif;text-transform:uppercase}
+.hi-head small{font:600 10px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7CE3A0}
+.hi-x{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer}
+.hi-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:9px}
+.msg{max-width:86%;padding:10px 14px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.09);font:400 15px/1.45 Inter,sans-serif;animation:hiIn .3s ease both}
+.msg.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:var(--blue);white-space:pre-wrap;overflow-wrap:anywhere}
+@keyframes hiIn{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+.typing{display:inline-flex;gap:4px;padding:13px 15px}
+.typing i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.6);animation:hiDot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes hiDot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.hi-opts{display:grid;gap:7px;align-self:stretch;animation:hiIn .3s ease both}
+.hi-opts button{min-height:46px;padding:8px 14px;border-radius:12px;border:1px solid rgba(98,140,255,.55);background:rgba(47,91,255,.14);color:#fff;font:600 15px Inter,sans-serif;text-align:left;cursor:pointer}
+.hi-opts button:hover{background:rgba(47,91,255,.3)}
+.hi-form{padding:12px 14px 14px;border-top:1px solid var(--rule);display:grid;gap:8px}
+.hi-form[hidden]{display:none}
+.hi-form textarea{width:100%;min-height:84px;resize:vertical;padding:11px 13px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05);color:#fff;font:400 16px/1.4 Inter,sans-serif}
+.hi-form textarea:focus{outline:none;border-color:var(--blue)}
+.hi-opt{font:500 13px Inter,sans-serif;color:rgba(255,255,255,.55)}
+.hi-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hi-skip{border:0;background:none;color:rgba(255,255,255,.65);font:500 14px Inter,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+.hi-send,.hi-go{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 14px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.hi-send:disabled{opacity:.5;cursor:default}
+.hi-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b9b}
+.hi-err:empty{display:none}
+.hi-go{align-self:stretch;margin-top:4px;background:var(--blue);color:#fff;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
+.hi-foot{display:flex;flex-direction:column;gap:8px;padding:0 16px 14px}.hi-foot:empty{display:none}
+.hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
+@media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
+@media (max-height:600px){h1{font-size:clamp(30px,9vw,44px)!important}.foto{width:min(52vw,240px)}.list{display:none}.claim{font-size:clamp(22px,6.6vw,34px)}.list{margin-top:10px;gap:2px;font-size:14px}.cta{margin-top:14px!important}}
+/* Fließende Linien + Einblenden (Maik, 16.12.2026: "Flow-Animation wie vorher, generell animieren") */
+#flow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.poster,footer{position:relative;z-index:1}
+.rein{opacity:0;transform:translateY(18px);animation:rein .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i,0)*110ms + 100ms)}
+@keyframes rein{to{opacity:1;transform:none}}
+.foto.rein{transform:scale(.92)}
+.foto img{animation:atmen 9s ease-in-out infinite alternate}
+@keyframes atmen{from{transform:scale(1)}to{transform:scale(1.06)}}
+@keyframes glow{from{opacity:.45}to{opacity:1}}
+.badge{box-shadow:0 0 0 0 rgba(47,91,255,.6);animation:puls 2.6s ease-out infinite}
+@keyframes puls{0%{box-shadow:0 0 0 0 rgba(47,91,255,.55)}70%,100%{box-shadow:0 0 0 14px rgba(47,91,255,0)}}
+h1 .l2{background:linear-gradient(100deg,#fff 0%,#fff 40%,#9fb4ff 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:schimmer 5s ease-in-out 1.2s infinite}
+@keyframes schimmer{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+.rollen .cta{transition:background .2s,border-color .2s,transform .2s}
+.rollen .cta:hover{transform:translateY(-2px)}
+.rollen .cta:active{transform:scale(.97)}
+.badge.rein{animation:rein .8s cubic-bezier(.2,.8,.2,1) .1s forwards,puls 2.6s ease-out 1.2s infinite}
+@media (prefers-reduced-motion:reduce){.rein{opacity:1;transform:none;animation:none}.foto img,.badge,h1 .l2{animation:none}}
+/* Nicht scrollbar wie die alte Seite (Maik, 16.12.2026): alles passt in eine Bildschirmhöhe, fitPage verkleinert bei Bedarf */
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+.poster{height:var(--app-h,100svh);min-height:0;padding-bottom:0;justify-content:space-between}
+.copy{display:flex;flex-direction:column;align-items:center;width:100%;flex:1 1 auto;justify-content:center;min-height:0}
+.poster footer{width:100%;border-top:0;padding:4px 0 max(6px,env(safe-area-inset-bottom));font-size:11px}
+.poster footer a{min-height:28px}
+.weg{display:none!important}
+.copy>*{flex-shrink:0}
+</style>
+</head>
+<body>
+<canvas id="flow" aria-hidden="true"></canvas>
+<main class="poster" aria-labelledby="title">
+<div class="copy">
+  <div class="top">
+    <span class="badge rein" style="--i:0" id="badge">Start: sofort</span>
+    <h1 id="title" class="rein" style="--i:1"><span class="l1">5-Tage</span><span class="l2">AI Focus-Challenge</span></h1>
+    <p class="kick rein" style="--i:2">Kostenlos · 15 Min. am Tag</p>
+  </div>
+  <div class="foto rein" style="--i:3"><img src="maik-poster.jpg" alt="Maik" width="1281" height="2000"></div>
+  <div class="bottom">
+    <p class="claim rein" style="--i:4" id="claim">Lerne das Wesentliche,<br>um mit KI Zeit zu sparen.</p>
+    <p class="wer rein" style="--i:5">Wer bist du?</p>
+    <div class="rollen">
+      <a class="cta rein" data-join="hero" data-role="selbststaendig" href="#" style="--i:6">Ich bin selbstständig →</a>
+      <a class="cta rein" data-join="hero" data-role="gruendung" href="#" style="--i:7">Ich bin Gründer →</a>
+      <a class="cta rein" data-join="hero" data-role="ki_interessiert" href="#" style="--i:8">Ich bin KI-interessiert →</a>
+    </div>
+    <ul class="list rein" style="--i:9">
+      <li>Jeden Tag eine kleine Aufgabe</li>
+      <li>Am Ende steht dein Mini-Projekt</li>
+      <li>Support von mir in der Challenge-Gruppe</li>
+    </ul>
+    <p class="fine">Tag 1 startet sofort · ohne Code · jederzeit austreten</p>
+    <a class="ablauf" href="details.html#tage" data-cta="ablauf">So laufen die 5 Tage ab</a>
+    <p class="mark">Flow Media AI</p>
+  </div>
+</div>
+<footer>
+  <a class="more" href="details.html">Alle Details &amp; FAQ</a>
+  <a href="../landing-page/impressum.html">Impressum</a>
+  <a href="../landing-page/datenschutz.html">Datenschutz</a>
+  <span id="consent-slot"></span>
+</footer>
+</main>
+<div class="hi" id="hi" hidden role="dialog" aria-modal="true" aria-labelledby="hi-name">
+  <div class="hi-box">
+    <div class="hi-head"><img src="media/maik-bruecke.jpg" alt="" width="40" height="40"><div><b id="hi-name">Maik</b><small>● Online</small></div><button class="hi-x" id="hi-x" type="button" aria-label="Schließen">×</button></div>
+    <div class="hi-log" id="hi-log" aria-live="polite"></div>
+    <div class="hi-foot" id="hi-foot"></div>
+    <form class="hi-form" id="hi-form" hidden>
+      <textarea id="hi-text" maxlength="1000" placeholder="z. B. eine Website für mein Coaching, eine App-Idee …" aria-label="Deine Idee"></textarea>
+      <p class="hi-err" id="hi-err"></p>
+      <div class="hi-row"><span class="hi-opt">Freiwillig</span><button class="hi-send" id="hi-send" type="submit">Senden</button></div>
+    </form>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="../community/meta-pixel.js"></script>
+<script>
+const FIVE = window.FIVE || {};
+const params = new URLSearchParams(location.search);
+const attribution = Object.fromEntries(["utm_source","utm_medium","utm_campaign","utm_content"].map(k => [k, params.get(k)]).filter(([, x]) => x));
+const capture = (e, p, o) => { try { posthog.capture(e, {...attribution, ...p}, o); } catch {} };
+// Keep campaign parameters on the details link
+document.querySelectorAll("a.more, a.ablauf").forEach(l => l.search = location.search);
+document.querySelector("a.ablauf").addEventListener("click", () => capture("five_day_details_click", {from: "ablauf"}, {send_instantly: true}));
+
+
+const el = id => document.getElementById(id);
+const fbclid = params.get("fbclid"), landed = Date.now();
+const capi = (event, id, rolle) => { if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({event, fbclid, landed, role: rolle || "5-tage", url: location.origin + location.pathname, event_id: id + landed})}).catch(() => {}); } catch {} };
+// Ad visit without cookie consent: report the page view server-side so Meta can count landing page views (see Datenschutz 6b)
+capi("PageView", "pv-");
+function join(cta) {
+  capture("five_day_join_click", {cta, join_role: role || null}, {send_instantly: true});
+  capi("Lead", "lead-", role); // group goes to Meta as content_category (gruendung / selbststaendig / ki_interessiert)
+}
+document.querySelectorAll("[data-join]").forEach(a => {
+  a.setAttribute("role", "button");
+  a.addEventListener("click", e => { e.preventDefault(); openHi(a.dataset.join, a.dataset.role); });
+});
+// Check-in chat before joining: who are you, which idea. Every step is tracked to see where people drop off.
+const SB = "https://ykleosfvtqcmqxqihnod.supabase.co";
+const SBKEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const hi = el("hi"), log = el("hi-log"), form = el("hi-form");
+const wait = ms => new Promise(r => setTimeout(r, calm.matches ? 0 : ms));
+let role = "", step = "zu", started = false;
+async function say(text, pause = 700) {
+  const t = document.createElement("div"); t.className = "msg typing"; t.innerHTML = "<i></i><i></i><i></i>";
+  log.append(t); log.scrollTop = log.scrollHeight; await wait(pause);
+  t.className = "msg"; t.textContent = text; log.scrollTop = log.scrollHeight; await wait(200);
+}
+function mine(text) { const m = document.createElement("div"); m.className = "msg me"; m.textContent = text; log.append(m); log.scrollTop = log.scrollHeight; }
+const ROLES = [["gruendung", "Ich bin Gründer"], ["selbststaendig", "Ich bin selbstständig"], ["angestellt", "Angestellt, mit eigener Idee"], ["ki_interessiert", "Ich bin KI-interessiert"]];
+const REPLY = {
+  gruendung: "Stark, dann ist die Challenge genau richtig für dich.",
+  selbststaendig: "Cool, dann holen wir dir mit KI Zeit zurück.",
+  angestellt: "Perfekt, 15 Minuten am Tag passen auch neben den Job.",
+  ki_interessiert: "Sehr gut, Neugier ist der beste Start."
+};
+async function openHi(cta, preset) {
+  hi.hidden = false; hi.classList.add("open"); document.body.style.overflow = "hidden";
+  capture("five_day_chat_open", {cta, schritt: step, join_role: preset || role || null}, {send_instantly: true});
+  if (started) return;
+  started = true; step = "rolle";
+  // Rolle schon auf der Seite gewählt: direkt weiter zur Idee
+  const pre = ROLES.find(([k]) => k === preset);
+  if (pre) { mine(pre[1]); joinButton(); await wait(250); await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450); return pickRole(pre[0], pre[1], null, true); }
+  joinButton();   // button right away (as on THE TRIBE); the role question below is optional
+  await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450);
+  await say("Kurz vorab, damit ich die Challenge auf dich abstimmen kann: Wer bist du?", 800);
+  const box = document.createElement("div"); box.className = "hi-opts";
+  ROLES.forEach(([key, label]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = label;
+    b.addEventListener("click", () => pickRole(key, label, box));
+    box.append(b);
+  });
+  log.append(box); log.scrollTop = log.scrollHeight;
+}
+async function pickRole(key, label, box, shown) {
+  role = key; if (box) box.remove(); if (!shown) mine(label); step = "beitritt";
+  capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
+  joinButton();   // Button immediately (as on THE TRIBE, Maik 16.12.2026); the messages type in above it
+  await say(REPLY[key], 450);
+  await say("In der Challenge-Gruppe startest du mit Tag 1, wann es dir passt. Du musst nichts posten, mitlesen reicht für den Anfang.", 700);
+  if (step === "drin") return;
+  await say("Wenn du magst: Welche Idee willst du in den 5 Tagen umsetzen? Ein Satz reicht, dann kann ich dich gezielt unterstützen.", 700);
+  form.hidden = false; log.scrollTop = log.scrollHeight;
+}
+// Join button right after the role; the idea question below it is optional
+function joinButton() {
+  if (el("hi-foot").childElementCount) return;
+  const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
+  a.addEventListener("click", () => {
+    if (step !== "drin" && !form.hidden && !el("hi-text").value.trim()) capture("five_day_chat_idea", {join_role: role, uebersprungen: true, direkt: true}, {send_instantly: true});
+    step = "drin"; form.hidden = true; join("chat");
+  });
+  const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · kein Spam · du kannst jederzeit austreten";
+  el("hi-foot").replaceChildren(a, f);
+}
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const ta = el("hi-text"), err = el("hi-err"), btn = el("hi-send"), text = ta.value.trim();
+  err.textContent = "";
+  if (text.length < 15) { err.textContent = "Ein paar Worte mehr, bitte. Oder tritt direkt bei."; return; }
+  btn.disabled = true; btn.textContent = "…";
+  try {
+    const r = await fetch(SB + "/rest/v1/flow_community_intro", {method: "POST", headers: {apikey: SBKEY, Authorization: "Bearer " + SBKEY, "Content-Type": "application/json", Prefer: "return=minimal"},
+      body: JSON.stringify({seite: "5-tage", rolle: role, text, utm_content: (attribution.utm_content || "").slice(0, 80) || null, ueber_anzeige: !!fbclid})});
+    if (!r.ok) throw 0;
+  } catch { err.textContent = "Das hat gerade nicht geklappt. Versuch es noch einmal oder überspring es."; btn.disabled = false; btn.textContent = "Senden"; return; }
+  mine(text); form.hidden = true;
+  capture("five_day_chat_idea", {join_role: role, uebersprungen: false, laenge: text.length}, {send_instantly: true});
+  await say("Klingt richtig gut, daran arbeiten wir! Jetzt nur noch in die Gruppe:", 650);
+});
+function closeHi() {
+  if (!hi.classList.contains("open")) return;
+  hi.classList.remove("open"); hi.hidden = true; document.body.style.overflow = "";
+  if (step !== "drin") capture("five_day_chat_close", {schritt: step, join_role: role || null}, {send_instantly: true});
+}
+el("hi-x").addEventListener("click", closeHi);
+hi.addEventListener("click", e => { if (e.target === hi) closeHi(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeHi(); });
+
+capture("five_day_landing_view", {variante: "plakat"});
+</script>
+<script>
+/* Fließende Linien wie auf der Hauptseite: dünne Sinuswellen, eine davon in Flow-Blau */
+(()=>{const c=document.getElementById("flow"),x=c.getContext("2d"),red=matchMedia("(prefers-reduced-motion: reduce)").matches;let w,h,t=0,mx=.5,my=.5;
+const rs=()=>{const d=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)};rs();addEventListener("resize",rs);
+addEventListener("pointermove",e=>{mx=e.clientX/innerWidth;my=e.clientY/innerHeight},{passive:true});
+const N=30,B=19,top=innerWidth<900?.2:.18,sp=innerWidth<900?.7:.7;
+(function d(){x.clearRect(0,0,w,h);for(let i=0;i<N;i++){const p=i/(N-1),bl=i===B,base=h*(top+p*sp),amp=h*(.05+.07*Math.sin(p*3+t*.3))*(1+(my-.5)*.6);x.beginPath();
+for(let X=-20;X<=w+20;X+=14){const k=X/w,Y=base+Math.sin(k*5.5+t*.55+p*2.2)*amp+Math.sin(k*11-t*.35+p*4)*amp*.28+(k-mx)*(my-.5)*40*p;X===-20?x.moveTo(X,Y):x.lineTo(X,Y)}
+x.strokeStyle=bl?"rgba(47,91,255,.9)":`rgba(255,255,255,${.045+.085*Math.sin(p*Math.PI)})`;x.lineWidth=bl?1.6:1;x.shadowBlur=bl?18:0;x.shadowColor="rgba(47,91,255,.9)";x.stroke()}
+t+=red?0:.012;if(!red)requestAnimationFrame(d)})()})();
+</script>
+<script>
+/* echte sichtbare Höhe + alles auf eine Seite bringen: erst Nebensachen ausblenden, dann verkleinern */
+(()=>{const r=document.documentElement,v=window.visualViewport;
+function fit(){const h=Math.round(Math.min(v?v.height:innerHeight,innerHeight));r.style.setProperty("--app-h",h+"px");
+ const m=document.querySelector(".poster"),c=m.querySelector(".copy"),f=m.querySelector("footer");
+ const opt=[".mark",".fine",".list"].map(q=>c.querySelector(q)).filter(Boolean);
+ opt.forEach(e=>e.classList.remove("weg"));c.style.zoom=1;
+ const cs=getComputedStyle(m),free=()=>h-parseFloat(cs.paddingTop)-f.offsetHeight-4;
+ const need=()=>[...c.children].reduce((a,e)=>{if(e.offsetParent===null)return a;const st=getComputedStyle(e);return a+e.offsetHeight+parseFloat(st.marginTop)+parseFloat(st.marginBottom)},0);
+ let i=0;while(need()>free()&&i<opt.length)opt[i++].classList.add("weg");
+ const n=need(),fr=free();if(n>fr)c.style.zoom=Math.max(.55,fr/n);}
+window.fitPage=fit;fit();addEventListener("load",fit);document.fonts&&document.fonts.ready.then(fit);
+(v||window).addEventListener("resize",fit);addEventListener("orientationchange",()=>setTimeout(fit,300))})();
+</script>
+</body>
+</html>
