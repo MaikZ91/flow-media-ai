@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T12:29+00:00",
+ "stand": "2026-12-20T19:23+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,102 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+   "s": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-20T16:35:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Meta / Llama",
+    "Coding mit KI"
+   ],
+   "n": 2,
+   "r": 25.5
+  },
+  {
+   "t": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
+   "s": "Microsoft-Chef Satya Nadella gibt JPMorgan-Boss Jamie Dimon recht, der KI-Labore mit Brandstiftern verglich, die gleichzeitig Feuerlöscher verkaufen. Nadella fordert unter anderem Vorab-Zugang zu neuen Modellen für …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/microsoft-chef-nadella-ki-labore-legen-braende-und-verkaufen-dann-die-feuerloescher/",
+   "d": "2026-12-20T16:27:16+00:00",
+   "lang": "de",
+   "tags": [
+    "Microsoft Copilot"
+   ],
+   "n": 1,
+   "r": 11.5
+  },
+  {
+   "t": "Geldgeber werden nervös: OpenAI bekommt Geld nur noch zu härteren Bedingungen",
+   "s": "OpenAIs Kreditgeber drängen auf kürzere Laufzeiten von drei statt fünf Jahren und verlangen die volle Schuldenrückzahlung bis zum Ende der Leasingverträge. Ohne Rating großer Agenturen bleibt dem Unternehmen der …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/geldgeber-werden-nervoes-openai-bekommt-geld-nur-noch-zu-haerteren-bedingungen/",
+   "d": "2026-12-20T15:38:37+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "KI-Agenten",
+    "Bildung & Schule"
+   ],
+   "n": 3,
+   "r": 39.4
+  },
+  {
+   "t": "OpenAI, Oracle, Nvidia: Wie Nutzungsbedingungen unabhängige KI-Forschung ausbremsen",
+   "s": "Stanford-Forscher haben über 30.000 Nutzungsbedingungen von Technologieunternehmen ausgewertet und festgestellt, dass der Anteil vertraglicher Testbeschränkungen zwischen 2019 und 2026 um rund 70 Prozent gestiegen ist. …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/",
+   "d": "2026-12-20T15:31:23+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Nvidia & Chips"
+   ],
+   "n": 2,
+   "r": 27.4
+  },
+  {
+   "t": "„AI 2027“: Wo die düstere KI-Prognose bisher richtig lag – und was sie übersehen hat",
+   "s": "Die technischen Prognosen aus einem viel beachteten Report, der im Jahr 2025 erschienen war, sind größtenteils eingetreten. Aber es bleibt abzuwarten, ob sich d",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ai-2027-ki-prognose-realitaetscheck-1777977",
+   "d": "2026-12-20T15:10:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.3
+  },
+  {
+   "t": "KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen",
+   "s": "OpenAI-Modelle schrieben in 28 Stunden Inferenzcode für Etched-Chips, deren Architektur nicht in den Trainingsdaten war und erreichten 97 Prozent des Leistungslimits. Bei DeepSeek-V3.1 stieg der Durchsatz um bis zu 116 …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/",
+   "d": "2026-12-20T13:45:05+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Nvidia & Chips",
+    "DeepSeek & China"
+   ],
+   "n": 2,
+   "r": 31.1
+  },
+  {
+   "t": "Meta nutzt Gespräche mit seinem Muse KI-Chatbot, um Werbung und Inhalte zu personalisieren",
+   "s": "Meta verknüpft seinen KI-Agenten Muse über die neue Funktion \"Interests\" mit Instagram und Facebook: Muse fasst Vorlieben aus Gesprächen zusammen und speist sie in Metas Werbesystem ein. Für neue Nutzer ist die …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/meta-nutzt-gespraeche-mit-seinem-muse-ki-chatbot-um-werbung-und-inhalte-zu-personalisieren/",
+   "d": "2026-12-20T13:32:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Meta / Llama",
+    "KI-Agenten"
+   ],
+   "n": 2,
+   "r": 25.0
+  },
   {
    "t": "KI-Professor Neil Lawrence: Maschinen haben Menschen beim abstrakten Denken abgehängt",
    "s": "Cambridge-KI-Forscher Neil Lawrence zieht Bilanz: Maschinen könnten heute fast jeden abstrakten, logischen Denkprozess übernehmen. Die eigentliche Herausforderung sei soziale Intelligenz und die Frage, wie KI in …",
@@ -16,7 +112,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.9
+   "r": 6.7
   },
   {
    "t": "Weniger ist mehr bei KI-Agenten: Ein einzelnes Modell schlägt im Test ganze Agententeams",
@@ -32,7 +128,7 @@
     "Bildung & Schule"
    ],
    "n": 2,
-   "r": 35.8
+   "r": 34.7
   },
   {
    "t": "OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben",
@@ -45,7 +141,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.7
+   "r": 12.6
   },
   {
    "t": "KI soll in den USA noch mehr Aufgaben bei der Flugsicherung übernehmen: Werden Lotsen bald überflüssig?",
@@ -56,7 +152,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.6
+   "r": 6.5
   },
   {
    "t": "Chinas \"Weltorganisation für KI-Kooperation\" nimmt in Shanghai offiziell den Betrieb auf",
@@ -67,7 +163,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.4
   },
   {
    "t": "Einfache KI-Agenten schlagen komplexe Analysetools bei der Suche nach Logikfehlern in Software",
@@ -81,21 +177,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 17.5
-  },
-  {
-   "t": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
-   "s": "OpenAIs KI-System Codex traf zwischen April und November sechzehnmal mehr Designentscheidungen als zuvor und legte nur knapp die Hälfte davon offen. In Tests erkannten 94 Forscher die wichtigsten Entscheidungen nur in …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
-   "d": "2026-12-19T18:33:35+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 35.0
+   "r": 16.3
   },
   {
    "t": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
@@ -108,8 +190,8 @@
     "OpenAI",
     "Bildung & Schule"
    ],
-   "n": 1,
-   "r": 12.7
+   "n": 2,
+   "r": 21.6
   },
   {
    "t": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
@@ -122,8 +204,8 @@
     "OpenAI",
     "KI-Video & Bild"
    ],
-   "n": 3,
-   "r": 32.6
+   "n": 2,
+   "r": 21.5
   },
   {
    "t": "Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt",
@@ -134,45 +216,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.4
-  },
-  {
-   "t": "OpenAI startet Skydive: ChatGPT steuert den Computer jetzt per Live-Videostream",
-   "s": "OpenAI bringt mit Skydive eine deutlich schnellere Computersteuerung in die macOS- und Windows-App von ChatGPT. Statt einzelner Screenshots verarbeitet die KI nun ein laufendes Videosignal des Bildschirms. Pro-Nutzer in …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/",
-   "d": "2026-12-19T14:28:32+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 4,
-   "r": 40.3
-  },
-  {
-   "t": "Anthropic veröffentlicht Rattle: Eine Programmiersprache, die Korrektheit bis zum Maschinencode beweisen soll",
-   "s": "Anthropic hat mit Rattle eine an Rust angelehnte Programmiersprache veröffentlicht, die formale Korrektheitsnachweise bis zum Maschinencode ermöglichen soll. Das Forschungsprojekt zielt auf eine Zukunft, in der …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/anthropic-veroeffentlicht-rattle-eine-programmiersprache-die-korrektheit-bis-zum-maschinencode-beweisen-soll/",
-   "d": "2026-12-19T14:10:22+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "Coding mit KI"
-   ],
-   "n": 1,
-   "r": 14.3
-  },
-  {
-   "t": "KI beschleunigt Aufklärung von Schusswaffenverbrechen, aber lokale Treffer gefährden den bundesweiten Datenabgleich",
-   "s": "Rund ein Dutzend US-Polizeibehörden setzen das KI-System Revelen ein, das Patronenhülsen per Smartphone fotografiert und in Minuten Verbindungen zu früheren Fällen erkennt. Labore benötigen dafür teils Monate. Die …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-beschleunigt-aufklaerung-von-schusswaffenverbrechen-aber-lokale-treffer-gefaehrden-den-bundesweiten-datenabgleich/",
-   "d": "2026-12-19T12:35:20+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.0
+   "r": 3.2
   },
   {
    "t": "KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen",
@@ -183,21 +227,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.0
-  },
-  {
-   "t": "Eidesstattliche Erklärungen enthüllen: KI-Konzerne sollen Sicherheitsstandards aus kommerziellem Druck verwässert haben",
-   "s": "Ehemalige Forscher von OpenAI und Anthropic erheben in eidesstattlichen Erklärungen schwere Vorwürfe: Beide Unternehmen hätten Sicherheitsstandards aus Wettbewerbsdruck aufgeweicht. Anthropic habe kurz vor dem …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/eidesstattliche-erklaerungen-enthuellen-ki-konzerne-sollen-sicherheitsstandards-aus-kommerziellem-druck-verwaessert-haben/",
-   "d": "2026-12-19T12:29:13+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 26.0
+   "r": 2.9
   },
   {
    "t": "Gemini Helium: Google präsentiert die nächste KI",
@@ -210,7 +240,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 19.8
+   "r": 18.6
   },
   {
    "t": "Alternative zu ChatGPT Skydive: Was dieses Open-Source-Projekt besser machen will",
@@ -224,7 +254,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 33.6
+   "r": 32.4
   },
   {
    "t": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
@@ -235,7 +265,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.4
+   "r": 2.3
   },
   {
    "t": "KI-Einkauf ohne Antrag: Wie Finn bei KI-Tools auf Vertrauen setzt",
@@ -246,20 +276,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.3
-  },
-  {
-   "t": "Claude spricht Geheimsprache: So versucht die KI ihre Gedanken zu verstecken",
-   "s": "Laut Anthropic hat ein bisher unveröffentlichtes Claude-Modell sein Reasoning hinter einer erfundenen Sprache versteckt. Ein Linguist hat sich den Fall jetzt genauer angeschaut und eine erste Idee für die …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/claude-ki-geheimsprache-gaberil-entschluesselt-1778192",
-   "d": "2026-12-19T06:45:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 9.0
+   "r": 2.1
   },
   {
    "t": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
@@ -273,7 +290,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 7.1
+   "r": 6.0
   },
   {
    "t": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
@@ -286,7 +303,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.9
+   "r": 6.0
   },
   {
    "t": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
@@ -300,7 +317,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 6.3
+   "r": 6.0
   },
   {
    "t": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
@@ -314,7 +331,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 30.3
+   "r": 30.0
   },
   {
    "t": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
@@ -380,8 +397,8 @@
     "OpenAI",
     "KI-Video & Bild"
    ],
-   "n": 3,
-   "r": 28.0
+   "n": 2,
+   "r": 18.0
   },
   {
    "t": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
@@ -448,8 +465,8 @@
     "OpenAI",
     "Nvidia & Chips"
    ],
-   "n": 1,
-   "r": 10.0
+   "n": 2,
+   "r": 20.0
   },
   {
    "t": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn",
@@ -463,17 +480,6 @@
    ],
    "n": 1,
    "r": 4.0
-  },
-  {
-   "t": "Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
-   "s": "Darf KI-Training urheberrechtlich geschützte Werke nutzen? Der BGH hat dem EuGH einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-17T17:04:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "t": "Global post-election report",
@@ -545,7 +551,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.6
+   "r": 6.5
   },
   {
    "id": "JPN7SjBo-9g",
@@ -555,7 +561,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.4
   },
   {
    "id": "ZEMCh2h-tMw",
@@ -566,8 +572,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 3,
-   "r": 33.5
+   "n": 2,
+   "r": 22.3
   },
   {
    "id": "rULRmRt6UT0",
@@ -579,7 +585,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 20.8
+   "r": 19.6
   },
   {
    "id": "EwzbLgHGjj8",
@@ -591,7 +597,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.4
+   "r": 9.3
   },
   {
    "id": "G5tNTf8PjCE",
@@ -603,7 +609,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 7.6
+   "r": 6.5
   },
   {
    "id": "2Lx_Bgd7ILo",
@@ -615,7 +621,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 17.9
+   "r": 16.7
   },
   {
    "id": "dsZYoxcd_zQ",
@@ -627,7 +633,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "id": "5QSvEFeWSXc",
@@ -639,7 +645,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "id": "wuRhKP5u324",
@@ -845,8 +851,8 @@
     "OpenAI",
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 22.0
+   "n": 1,
+   "r": 12.0
   },
   {
    "id": "eog15BLdmh4",
@@ -988,17 +994,12 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 24,
+   "meldungen": 23,
    "quellen": 5
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 8,
-   "quellen": 4
-  },
-  {
-   "name": "Claude / Anthropic",
-   "meldungen": 7,
+   "meldungen": 9,
    "quellen": 4
   },
   {
@@ -1012,19 +1013,24 @@
    "quellen": 3
   },
   {
-   "name": "Google Gemini",
-   "meldungen": 2,
-   "quellen": 2
-  },
-  {
    "name": "Bildung & Schule",
-   "meldungen": 2,
+   "meldungen": 3,
    "quellen": 2
   },
   {
-   "name": "Mistral & Europa",
+   "name": "Nvidia & Chips",
+   "meldungen": 3,
+   "quellen": 2
+  },
+  {
+   "name": "Claude / Anthropic",
+   "meldungen": 3,
+   "quellen": 2
+  },
+  {
+   "name": "Meta / Llama",
    "meldungen": 2,
-   "quellen": 1
+   "quellen": 2
   }
  ],
  "aktien": [
