@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T05:13+00:00",
+ "stand": "2026-12-20T12:29+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,82 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "KI-Professor Neil Lawrence: Maschinen haben Menschen beim abstrakten Denken abgehängt",
+   "s": "Cambridge-KI-Forscher Neil Lawrence zieht Bilanz: Maschinen könnten heute fast jeden abstrakten, logischen Denkprozess übernehmen. Die eigentliche Herausforderung sei soziale Intelligenz und die Frage, wie KI in …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-professor-neil-lawrence-maschinen-haben-menschen-beim-abstrakten-denken-abgehaengt/",
+   "d": "2026-12-20T11:42:11+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.9
+  },
+  {
+   "t": "Weniger ist mehr bei KI-Agenten: Ein einzelnes Modell schlägt im Test ganze Agententeams",
+   "s": "Forscher der University of Cambridge und von Google Cloud AI Research stellen Multi-Agenten-Systeme auf den Prüfstand: Auf Claude Sonnet 5 und Gemini 3.8 Flash erreichen oder übertreffen optimierte Einzelagenten jedes …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/weniger-ist-mehr-bei-ki-agenten-ein-einzelnes-modell-schlaegt-im-test-ganze-agententeams/",
+   "d": "2026-12-20T11:27:42+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "Google Gemini",
+    "KI-Agenten",
+    "Bildung & Schule"
+   ],
+   "n": 2,
+   "r": 35.8
+  },
+  {
+   "t": "OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben",
+   "s": "Ein internes KI-Modell von OpenAI hat laut Unternehmensangaben einen Beweis für die schwache Version der Vermutung von Birch und Swinnerton-Dyer vorgelegt, ein seit über 60 Jahren ungelöstes Millennium-Problem. Eine …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/openai-will-ein-weiteres-grosses-ungeloestes-raetsel-der-mathematik-geknackt-haben/",
+   "d": "2026-12-20T10:56:08+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.7
+  },
+  {
+   "t": "KI soll in den USA noch mehr Aufgaben bei der Flugsicherung übernehmen: Werden Lotsen bald überflüssig?",
+   "s": "Das veraltete Flugsicherungssystem muss dringend modernisiert werden. Kritiker:innen bemängeln allerdings das zu schnelle Tempo. Manche prognostizieren sogar, dass der Einsatz von KI Menschenleben kosten könnte.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-soll-in-den-usa-noch-mehr-aufgaben-bei-der-flugsicherung-uebernehmen-werden-lotsen-bald-ueberfluessig-1779414",
+   "d": "2026-12-20T10:09:28+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.6
+  },
+  {
+   "t": "Chinas \"Weltorganisation für KI-Kooperation\" nimmt in Shanghai offiziell den Betrieb auf",
+   "s": "Chinas \"Weltorganisation für KI-Kooperation\" hat in Shanghai mit rund 300 Delegierten offiziell den Betrieb aufgenommen. Peking sagt den Mitgliedstaaten Modelltraining, Sprachdatenbanken und ein Open-Source-Ökosystem zu …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/chinas-weltorganisation-fuer-ki-kooperation-nimmt-in-shanghai-offiziell-den-betrieb-auf/",
+   "d": "2026-12-20T09:45:53+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
+  {
+   "t": "Einfache KI-Agenten schlagen komplexe Analysetools bei der Suche nach Logikfehlern in Software",
+   "s": "Anthropic zeigt in einer eigenen Studie, dass einfache KI-Agenten mit Claude komplexe Analysewerkzeuge bei der Suche nach Logikfehlern in Software deutlich übertreffen. Dabei entdeckte das Team bislang unbekannte …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/",
+   "d": "2026-12-20T09:24:20+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 17.5
+  },
   {
    "t": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
    "s": "OpenAIs KI-System Codex traf zwischen April und November sechzehnmal mehr Designentscheidungen als zuvor und legte nur knapp die Hälfte davon offen. In Tests erkannten 94 Forscher die wichtigsten Entscheidungen nur in …",
@@ -19,7 +95,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 36.2
+   "r": 35.0
   },
   {
    "t": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
@@ -33,7 +109,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 13.9
+   "r": 12.7
   },
   {
    "t": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
@@ -47,7 +123,7 @@
     "KI-Video & Bild"
    ],
    "n": 3,
-   "r": 33.9
+   "r": 32.6
   },
   {
    "t": "Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt",
@@ -58,7 +134,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.6
+   "r": 4.4
   },
   {
    "t": "OpenAI startet Skydive: ChatGPT steuert den Computer jetzt per Live-Videostream",
@@ -70,8 +146,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 3,
-   "r": 31.5
+   "n": 4,
+   "r": 40.3
   },
   {
    "t": "Anthropic veröffentlicht Rattle: Eine Programmiersprache, die Korrektheit bis zum Maschinencode beweisen soll",
@@ -85,7 +161,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 15.5
+   "r": 14.3
   },
   {
    "t": "KI beschleunigt Aufklärung von Schusswaffenverbrechen, aber lokale Treffer gefährden den bundesweiten Datenabgleich",
@@ -96,7 +172,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.2
+   "r": 4.0
   },
   {
    "t": "KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen",
@@ -107,7 +183,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.2
+   "r": 4.0
   },
   {
    "t": "Eidesstattliche Erklärungen enthüllen: KI-Konzerne sollen Sicherheitsstandards aus kommerziellem Druck verwässert haben",
@@ -121,34 +197,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 27.2
-  },
-  {
-   "t": "Wenn KI-Agenten zusammenarbeiten, drohen Ressourcenverschwendung, Bürokratie und Herdenverhalten",
-   "s": "Gruppen von KI-Agenten können an typisch menschlichen Koordinationsproblemen scheitern, von Ressourcenübernutzung über unkontrollierte Bürokratisierung bis zu Herdenverhalten. Tausende interne Claude-Agenten legten etwa …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/wenn-ki-agenten-zusammenarbeiten-drohen-ressourcenverschwendung-buerokratie-und-herdenverhalten/",
-   "d": "2026-12-19T12:23:12+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 15.2
-  },
-  {
-   "t": "KI darf keine bessere KI bauen: Anthropic bremst Claude bei der KI-Forschung, aber nur für Kunden",
-   "s": "Anthropic blockiert ab dem nächsten Opus-Modell Anfragen zum Pretraining großer Sprachmodelle und drosselt diese Fähigkeiten bereits im Training. Öffentliche Claude-Modelle sollen bei der KI-Forschung nicht wesentlich …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-darf-keine-bessere-ki-bauen-anthropic-bremst-claude-bei-der-ki-forschung-aber-nur-fuer-kunden/",
-   "d": "2026-12-19T11:31:45+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 21.1
+   "r": 26.0
   },
   {
    "t": "Gemini Helium: Google präsentiert die nächste KI",
@@ -160,8 +209,8 @@
    "tags": [
     "Google Gemini"
    ],
-   "n": 1,
-   "r": 11.0
+   "n": 2,
+   "r": 19.8
   },
   {
    "t": "Alternative zu ChatGPT Skydive: Was dieses Open-Source-Projekt besser machen will",
@@ -174,35 +223,8 @@
     "OpenAI",
     "Coding mit KI"
    ],
-   "n": 2,
-   "r": 24.8
-  },
-  {
-   "t": "Google-Deepmind-Sicherheitsforscher tritt zurück und warnt vor KI-Kontrollverlust",
-   "s": "Neel Nanda, jetzt ehemaliger Leiter des Interpretierbarkeitsteams bei Google Deepmind, tritt zurück und warnt vor einem KI‑Kontrollverlust. Die Überwachung von Gedankenketten schütze nur noch drei bis zwölf Monate, da …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-deepmind-sicherheitsforscher-tritt-zurueck-und-warnt-vor-ki-kontrollverlust/",
-   "d": "2026-12-19T09:49:35+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 1,
-   "r": 10.8
-  },
-  {
-   "t": "KI auf dem eigenen PC: Metas Muse Glimmer 1.5 braucht nur eine Grafikkarte und 24 Gigabyte Speicher",
-   "s": "Meta veröffentlicht Muse Glimmer 1.5 als offenes 30-Milliarden-Parameter-Modell, das lokal auf einer einzelnen Grafikkarte läuft und laut Artificial Analysis alle offenen Modelle unter 50 Milliarden Parametern …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-auf-dem-eigenen-pc-metas-muse-glimmer-1-5-braucht-nur-eine-grafikkarte-und-24-gigabyte-speicher/",
-   "d": "2026-12-19T09:26:53+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "KI-Blase & Geld"
-   ],
-   "n": 1,
-   "r": 10.7
+   "n": 3,
+   "r": 33.6
   },
   {
    "t": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
@@ -213,21 +235,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.6
-  },
-  {
-   "t": "500 Dollar Startkapital, eine Oktillion Ergebnis: GPT-6.3 Astra findet Schlupfloch in Wirtschaftssimulation",
-   "s": "Nachdem GPT-6.3 Astra den Vorgänger-Benchmark durch Reward Hacking sprengte, dominiert OpenAIs Modell auch den deutlich komplexeren Vending-Bench 3: Mit einem fast sechsmal höheren Unternehmenswert als Claude Fable 5.2 …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/500-dollar-startkapital-eine-oktillion-ergebnis-gpt-6-3-astra-findet-schlupfloch-in-wirtschaftssimulation/",
-   "d": "2026-12-19T08:40:32+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 26.6
+   "r": 3.4
   },
   {
    "t": "KI-Einkauf ohne Antrag: Wie Finn bei KI-Tools auf Vertrauen setzt",
@@ -238,7 +246,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.5
+   "r": 3.3
   },
   {
    "t": "Claude spricht Geheimsprache: So versucht die KI ihre Gedanken zu verstecken",
@@ -250,8 +258,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 20.3
+   "n": 1,
+   "r": 9.0
   },
   {
    "t": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
@@ -265,7 +273,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.3
+   "r": 7.1
   },
   {
    "t": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
@@ -278,7 +286,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.1
+   "r": 6.9
   },
   {
    "t": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
@@ -292,7 +300,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 7.5
+   "r": 6.3
   },
   {
    "t": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
@@ -306,20 +314,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 31.5
-  },
-  {
-   "t": "Diktieren, Sprachbefehle und Live-Übersetzung: Claude bekommt neue Sprachfunktionen",
-   "s": "Anthropic führt eine Reihe neuer Funktionen für Claude ein, mit denen sich der Chatbot ganz einfach per Sprache steuern lässt. Wer ab sofort darauf zugreifen kann.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/diktieren-sprachbefehle-und-live-uebersetzung-claude-bekommt-neue-sprachfunktionen-1779298",
-   "d": "2026-12-18T13:15:49+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 7.3
+   "r": 30.3
   },
   {
    "t": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
@@ -332,7 +327,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 5.2
+   "r": 4.0
   },
   {
    "t": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
@@ -345,18 +340,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 7.1
-  },
-  {
-   "t": "500 US-Dollar für einen KI-Klon: Startups testen neue Wege für die Pharmabranche",
-   "s": "Für Pharmaunternehmen bieten digitale Nachbildungen von Ärzt:innen eine neue Möglichkeit, Marktforschung zu betreiben. Doch wie originalgetreu spiegeln sie die",
-   "q": "t3n",
-   "l": "https://t3n.de/news/500-us-dollar-fuer-einen-ki-klon-startups-testen-neue-wege-fuer-die-pharmabranche-1778861",
-   "d": "2026-12-18T11:30:13+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 1.0
+   "r": 6.0
   },
   {
    "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -370,7 +354,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 31.0
+   "r": 30.0
   },
   {
    "t": "How we built Intelligent UI in ChatGPT",
@@ -383,7 +367,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.5
+   "r": 6.0
   },
   {
    "t": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -397,7 +381,7 @@
     "KI-Video & Bild"
    ],
    "n": 3,
-   "r": 28.5
+   "r": 28.0
   },
   {
    "t": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
@@ -411,7 +395,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 10.1
+   "r": 10.0
   },
   {
    "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -529,6 +513,17 @@
    ],
    "n": 1,
    "r": 6.0
+  },
+  {
+   "t": "How Brex is testing Daybreak to speed up security reviews",
+   "s": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "q": "OpenAI",
+   "l": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "d": "2026-12-16T00:00:00+00:00",
+   "lang": "en",
+   "tags": [],
+   "n": 1,
+   "r": 0.0
   }
  ],
  "kanaele": [
@@ -543,6 +538,38 @@
  ],
  "videos": [
   {
+   "id": "P4O14iELFFc",
+   "t": "Astronaut: „Es MUSS Außerirdische geben!“ DAS sagt die Wissenschaft (Prof. Ulrich Walter)",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-20T10:15:05+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.6
+  },
+  {
+   "id": "JPN7SjBo-9g",
+   "t": "DAS macht Nano Banana 3 so besonders (12 Praxisbeispiele)",
+   "q": "Cinetiq",
+   "d": "2026-12-20T09:45:28+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
+  {
+   "id": "ZEMCh2h-tMw",
+   "t": "ChatGPT Skydive ist der Wahnsinn! KI ist jetzt besser als jeder Mensch am Computer | KI-NEWS",
+   "q": "Everlast AI",
+   "d": "2026-12-20T09:15:33+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 3,
+   "r": 33.5
+  },
+  {
    "id": "rULRmRt6UT0",
    "t": "GPT-6.3 Astra for Developers",
    "q": "OpenAI",
@@ -552,7 +579,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.0
+   "r": 20.8
   },
   {
    "id": "EwzbLgHGjj8",
@@ -564,7 +591,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 10.4
   },
   {
    "id": "G5tNTf8PjCE",
@@ -576,7 +603,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 8.8
+   "r": 7.6
   },
   {
    "id": "2Lx_Bgd7ILo",
@@ -588,7 +615,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 19.1
+   "r": 17.9
   },
   {
    "id": "dsZYoxcd_zQ",
@@ -600,7 +627,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.4
+   "r": 7.2
   },
   {
    "id": "5QSvEFeWSXc",
@@ -612,7 +639,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.4
+   "r": 7.2
   },
   {
    "id": "wuRhKP5u324",
@@ -622,7 +649,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.8
+   "r": 0.0
   },
   {
    "id": "l3FJZzTTXl0",
@@ -658,7 +685,7 @@
   },
   {
    "id": "000X3nRmMTA",
-   "t": "Tom Lausen: Was 2027 mit KI passiert, entscheidet über ALLES!",
+   "t": "Sie sind überhaupt nicht bereit, was 2027 auf uns zu kommt. KI, Jobverluste & Zukunft - Tom Lausen",
    "q": "Everlast AI",
    "d": "2026-12-17T16:15:27+00:00",
    "lang": "de",
@@ -773,16 +800,6 @@
    "r": 16.0
   },
   {
-   "id": "D21AqpWnfKs",
-   "t": "„Die meisten Informatiker haben KEINE Ahnung!“ Die Zukunft des Rechnens (Prof. Klaus Mainzer)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-15T10:15:35+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
    "id": "AZ26UDqISdE",
    "t": "10.000 Stunden Claude-Wissen in 20 Minuten (Vom Anfänger zum Profi in 2027)",
    "q": "Everlast AI",
@@ -805,6 +822,18 @@
    ],
    "n": 1,
    "r": 6.0
+  },
+  {
+   "id": "y0w5VCRSnDg",
+   "t": "KRASS: 45 Sekunden Videos am Stück, 4x günstiger als Seedance 2.5 | HAPPY WAN im Praxistest",
+   "q": "Cinetiq",
+   "d": "2026-12-13T10:00:20+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 2.0
   },
   {
    "id": "Lfg51vZ-Wjg",
@@ -842,16 +871,6 @@
    "r": 6.0
   },
   {
-   "id": "eLMjaMj5kOs",
-   "t": "Die KI ist bewusster, als alle denken, doch keiner will es zugeben - Prof. Marcus Hutter",
-   "q": "Everlast AI",
-   "d": "2026-12-10T16:15:31+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
    "id": "BsfkD3cw1fU",
    "t": "NVIDIA's AI Just Made Game Physics Insanely Fast",
    "q": "Two Minute Papers",
@@ -864,6 +883,16 @@
    "r": 4.0
   },
   {
+   "id": "cvrb8U9X6Ks",
+   "t": "Ich habe den ersten Haushaltsroboter getestet: DAS hat mich wirklich überrascht! NEO von 1X",
+   "q": "Everlast Robotics",
+   "d": "2026-12-09T16:15:08+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 0.0
+  },
+  {
    "id": "9cAkSBXcPUk",
    "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
    "q": "Two Minute Papers",
@@ -872,21 +901,103 @@
    "tags": [],
    "n": 1,
    "r": 0.0
+  },
+  {
+   "id": "-CeUhRM4CX4",
+   "t": "Die EINZIGEN KI-Tools, die ich für Videos noch nutze",
+   "q": "Cinetiq",
+   "d": "2026-12-06T10:00:14+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 0.0
+  },
+  {
+   "id": "FuJ3VSXser8",
+   "t": "Dieser Humanoide Roboter spricht wie ein ECHTER Mensch!",
+   "q": "Everlast Robotics",
+   "d": "2026-12-02T16:15:24+00:00",
+   "lang": "de",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 4.0
+  },
+  {
+   "id": "2uRGY2YyPKM",
+   "t": "Erkennst du den KI-Avatar? HeyGen Avatar 6 im Test & MAGI-2 holt Seedance ein | KI-Video-News",
+   "q": "Cinetiq",
+   "d": "2026-11-29T10:00:29+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 2.0
+  },
+  {
+   "id": "G93jsYoVyjE",
+   "t": "Erstmals außerhalb Chinas: DIESER Humanoid startet JETZT in Deutschland! Wir waren dabei (DOBOT)",
+   "q": "Everlast Robotics",
+   "d": "2026-11-25T14:30:39+00:00",
+   "lang": "de",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 4.0
+  },
+  {
+   "id": "CrrQ7sra_U4",
+   "t": "Schau das BEVOR du KI Videos generierst! 5 Dinge die du vorher ändern solltest",
+   "q": "Cinetiq",
+   "d": "2026-11-22T10:00:19+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 0.0
+  },
+  {
+   "id": "k6VBIp19p0A",
+   "t": "China hat es wieder getan: Über 300 Roboter arbeiten JETZT im Freizeitpark! (Agibot Reportage)",
+   "q": "Everlast Robotics",
+   "d": "2026-11-18T16:15:33+00:00",
+   "lang": "de",
+   "tags": [
+    "DeepSeek & China",
+    "Robotik",
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 10.0
+  },
+  {
+   "id": "QzIFL1a1y1Y",
+   "t": "Es geht los: Chinas Humanoide Roboter kommen JETZT nach Deutschland! Ich war vor Ort (UBTech)",
+   "q": "Everlast Robotics",
+   "d": "2026-11-11T16:15:08+00:00",
+   "lang": "de",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 4.0
   }
  ],
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 23,
+   "meldungen": 24,
+   "quellen": 5
+  },
+  {
+   "name": "KI-Agenten",
+   "meldungen": 8,
    "quellen": 4
   },
   {
    "name": "Claude / Anthropic",
-   "meldungen": 9,
-   "quellen": 4
-  },
-  {
-   "name": "KI-Agenten",
    "meldungen": 7,
    "quellen": 4
   },
@@ -906,13 +1017,13 @@
    "quellen": 2
   },
   {
-   "name": "Mistral & Europa",
+   "name": "Bildung & Schule",
    "meldungen": 2,
-   "quellen": 1
+   "quellen": 2
   },
   {
-   "name": "Bildung & Schule",
-   "meldungen": 1,
+   "name": "Mistral & Europa",
+   "meldungen": 2,
    "quellen": 1
   }
  ],
