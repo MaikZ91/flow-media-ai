@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T23:55+00:00",
+ "stand": "2026-12-20T05:13+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -19,7 +19,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 37.1
+   "r": 36.2
   },
   {
    "t": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
@@ -33,7 +33,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 14.8
+   "r": 13.9
   },
   {
    "t": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
@@ -47,7 +47,7 @@
     "KI-Video & Bild"
    ],
    "n": 3,
-   "r": 34.7
+   "r": 33.9
   },
   {
    "t": "Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt",
@@ -58,7 +58,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.6
   },
   {
    "t": "OpenAI startet Skydive: ChatGPT steuert den Computer jetzt per Live-Videostream",
@@ -71,7 +71,7 @@
     "OpenAI"
    ],
    "n": 3,
-   "r": 32.4
+   "r": 31.5
   },
   {
    "t": "Anthropic veröffentlicht Rattle: Eine Programmiersprache, die Korrektheit bis zum Maschinencode beweisen soll",
@@ -85,7 +85,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 16.4
+   "r": 15.5
   },
   {
    "t": "KI beschleunigt Aufklärung von Schusswaffenverbrechen, aber lokale Treffer gefährden den bundesweiten Datenabgleich",
@@ -96,7 +96,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 5.2
   },
   {
    "t": "KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen",
@@ -107,7 +107,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 5.2
   },
   {
    "t": "Eidesstattliche Erklärungen enthüllen: KI-Konzerne sollen Sicherheitsstandards aus kommerziellem Druck verwässert haben",
@@ -121,7 +121,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 28.1
+   "r": 27.2
   },
   {
    "t": "Wenn KI-Agenten zusammenarbeiten, drohen Ressourcenverschwendung, Bürokratie und Herdenverhalten",
@@ -135,7 +135,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 16.1
+   "r": 15.2
   },
   {
    "t": "KI darf keine bessere KI bauen: Anthropic bremst Claude bei der KI-Forschung, aber nur für Kunden",
@@ -148,7 +148,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 21.9
+   "r": 21.1
   },
   {
    "t": "Gemini Helium: Google präsentiert die nächste KI",
@@ -161,7 +161,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 11.9
+   "r": 11.0
   },
   {
    "t": "Alternative zu ChatGPT Skydive: Was dieses Open-Source-Projekt besser machen will",
@@ -175,7 +175,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 25.7
+   "r": 24.8
   },
   {
    "t": "Google-Deepmind-Sicherheitsforscher tritt zurück und warnt vor KI-Kontrollverlust",
@@ -188,7 +188,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 11.7
+   "r": 10.8
   },
   {
    "t": "KI auf dem eigenen PC: Metas Muse Glimmer 1.5 braucht nur eine Grafikkarte und 24 Gigabyte Speicher",
@@ -202,7 +202,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 10.7
   },
   {
    "t": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
@@ -213,7 +213,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 4.6
   },
   {
    "t": "500 Dollar Startkapital, eine Oktillion Ergebnis: GPT-6.3 Astra findet Schlupfloch in Wirtschaftssimulation",
@@ -227,7 +227,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 27.5
+   "r": 26.6
   },
   {
    "t": "KI-Einkauf ohne Antrag: Wie Finn bei KI-Tools auf Vertrauen setzt",
@@ -238,7 +238,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.4
+   "r": 4.5
   },
   {
    "t": "Claude spricht Geheimsprache: So versucht die KI ihre Gedanken zu verstecken",
@@ -251,7 +251,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 21.1
+   "r": 20.3
   },
   {
    "t": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
@@ -265,7 +265,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 9.2
+   "r": 8.3
   },
   {
    "t": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
@@ -278,7 +278,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.0
+   "r": 8.1
   },
   {
    "t": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
@@ -292,7 +292,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.4
+   "r": 7.5
   },
   {
    "t": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
@@ -306,7 +306,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 32.3
+   "r": 31.5
   },
   {
    "t": "Diktieren, Sprachbefehle und Live-Übersetzung: Claude bekommt neue Sprachfunktionen",
@@ -319,7 +319,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 7.3
   },
   {
    "t": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
@@ -332,7 +332,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 6.1
+   "r": 5.2
   },
   {
    "t": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
@@ -345,7 +345,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 8.0
+   "r": 7.1
   },
   {
    "t": "500 US-Dollar für einen KI-Klon: Startups testen neue Wege für die Pharmabranche",
@@ -356,7 +356,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.9
+   "r": 1.0
   },
   {
    "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -370,7 +370,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 31.9
+   "r": 31.0
   },
   {
    "t": "How we built Intelligent UI in ChatGPT",
@@ -383,7 +383,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.3
+   "r": 6.5
   },
   {
    "t": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -397,7 +397,7 @@
     "KI-Video & Bild"
    ],
    "n": 3,
-   "r": 29.3
+   "r": 28.5
   },
   {
    "t": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
@@ -411,7 +411,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 11.0
+   "r": 10.1
   },
   {
    "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -552,7 +552,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.9
+   "r": 22.0
   },
   {
    "id": "EwzbLgHGjj8",
@@ -564,7 +564,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 11.6
   },
   {
    "id": "G5tNTf8PjCE",
@@ -576,7 +576,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 8.8
   },
   {
    "id": "2Lx_Bgd7ILo",
@@ -588,7 +588,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 20.0
+   "r": 19.1
   },
   {
    "id": "dsZYoxcd_zQ",
@@ -600,7 +600,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.4
   },
   {
    "id": "5QSvEFeWSXc",
@@ -612,7 +612,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.4
   },
   {
    "id": "wuRhKP5u324",
@@ -622,7 +622,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.7
+   "r": 0.8
   },
   {
    "id": "l3FJZzTTXl0",
@@ -807,18 +807,6 @@
    "r": 6.0
   },
   {
-   "id": "y0w5VCRSnDg",
-   "t": "KRASS: 45 Sekunden Videos am Stück, 4x günstiger als Seedance 2.5 | HAPPY WAN im Praxistest",
-   "q": "Cinetiq",
-   "d": "2026-12-13T10:00:20+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
-  },
-  {
    "id": "Lfg51vZ-Wjg",
    "t": "Riesiges Update: Claude Duet, GPT-6.3 Astra, Claude AppStore & Nano Banana 3 | KI-NEWS",
    "q": "Everlast AI",
@@ -876,16 +864,6 @@
    "r": 4.0
   },
   {
-   "id": "cvrb8U9X6Ks",
-   "t": "Ich habe den ersten Haushaltsroboter getestet: DAS hat mich wirklich überrascht! NEO von 1X",
-   "q": "Everlast Robotics",
-   "d": "2026-12-09T16:15:08+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
    "id": "9cAkSBXcPUk",
    "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
    "q": "Two Minute Papers",
@@ -894,106 +872,12 @@
    "tags": [],
    "n": 1,
    "r": 0.0
-  },
-  {
-   "id": "-CeUhRM4CX4",
-   "t": "Die EINZIGEN KI-Tools, die ich für Videos noch nutze",
-   "q": "Cinetiq",
-   "d": "2026-12-06T10:00:14+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "FuJ3VSXser8",
-   "t": "Dieser Humanoide Roboter spricht wie ein ECHTER Mensch!",
-   "q": "Everlast Robotics",
-   "d": "2026-12-02T16:15:24+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
-   "id": "2uRGY2YyPKM",
-   "t": "Erkennst du den KI-Avatar? HeyGen Avatar 6 im Test & MAGI-2 holt Seedance ein | KI-Video-News",
-   "q": "Cinetiq",
-   "d": "2026-11-29T10:00:29+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
-  },
-  {
-   "id": "G93jsYoVyjE",
-   "t": "Erstmals außerhalb Chinas: DIESER Humanoid startet JETZT in Deutschland! Wir waren dabei (DOBOT)",
-   "q": "Everlast Robotics",
-   "d": "2026-11-25T14:30:39+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
-   "id": "CrrQ7sra_U4",
-   "t": "Schau das BEVOR du KI Videos generierst! 5 Dinge die du vorher ändern solltest",
-   "q": "Cinetiq",
-   "d": "2026-11-22T10:00:19+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "k6VBIp19p0A",
-   "t": "China hat es wieder getan: Über 300 Roboter arbeiten JETZT im Freizeitpark! (Agibot Reportage)",
-   "q": "Everlast Robotics",
-   "d": "2026-11-18T16:15:33+00:00",
-   "lang": "de",
-   "tags": [
-    "DeepSeek & China",
-    "Robotik",
-    "Jobs & Arbeit"
-   ],
-   "n": 1,
-   "r": 10.0
-  },
-  {
-   "id": "aSntd-uCWc8",
-   "t": "DURCHBRUCH bei Live-Avataren, Fable 5.2 & Seedream 5.5 schlagen alles | KI-Video-News",
-   "q": "Cinetiq",
-   "d": "2026-11-15T09:45:26+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
-  },
-  {
-   "id": "QzIFL1a1y1Y",
-   "t": "Es geht los: Chinas Humanoide Roboter kommen JETZT nach Deutschland! Ich war vor Ort (UBTech)",
-   "q": "Everlast Robotics",
-   "d": "2026-11-11T16:15:08+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 4.0
   }
  ],
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 24,
+   "meldungen": 23,
    "quellen": 4
   },
   {
