@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <script>
 /* A/B-Test 19.12.2026: Haelfte der Besucher sieht die alte Seite (alt.html, Stand vor 18.12.). Zuteilung bleibt pro Geraet. ?ab=alt / ?ab=neu erzwingt. */
-(function(){try{var q=new URLSearchParams(location.search).get("ab"),k="ft_ab",v=q==="alt"||q==="neu"?q:null;
+(function(){try{var q=new URLSearchParams(location.search).get("ab"),k="ft_ab",V=["alt","neu","vertrauen"],v=V.indexOf(q)>=0?q:null;
 if(!v){try{v=localStorage.getItem(k)}catch(e){}}
-if(v!=="alt"&&v!=="neu"){v=Math.random()<0.5?"alt":"neu"}
+if(V.indexOf(v)<0){v=V[Math.floor(Math.random()*3)]}
 try{localStorage.setItem(k,v)}catch(e){}
-window.FT_AB=v;if(v==="alt"){location.replace("alt.html"+location.search+location.hash)}}catch(e){window.FT_AB="neu"}})();
+window.FT_AB=v;if(v!=="neu"){location.replace(v+".html"+location.search+location.hash)}}catch(e){window.FT_AB="neu"}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>5-Tage Focus-Challenge – Flow Media AI</title>
