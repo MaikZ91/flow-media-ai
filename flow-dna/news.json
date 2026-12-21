@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T19:23+00:00",
+ "stand": "2026-12-21T00:28+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -19,7 +19,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 25.5
+   "r": 24.7
   },
   {
    "t": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
@@ -32,7 +32,7 @@
     "Microsoft Copilot"
    ],
    "n": 1,
-   "r": 11.5
+   "r": 10.7
   },
   {
    "t": "Geldgeber werden nervös: OpenAI bekommt Geld nur noch zu härteren Bedingungen",
@@ -47,7 +47,7 @@
     "Bildung & Schule"
    ],
    "n": 3,
-   "r": 39.4
+   "r": 38.5
   },
   {
    "t": "OpenAI, Oracle, Nvidia: Wie Nutzungsbedingungen unabhängige KI-Forschung ausbremsen",
@@ -61,7 +61,7 @@
     "Nvidia & Chips"
    ],
    "n": 2,
-   "r": 27.4
+   "r": 26.5
   },
   {
    "t": "„AI 2027“: Wo die düstere KI-Prognose bisher richtig lag – und was sie übersehen hat",
@@ -72,7 +72,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.3
+   "r": 6.4
   },
   {
    "t": "KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen",
@@ -87,7 +87,7 @@
     "DeepSeek & China"
    ],
    "n": 2,
-   "r": 31.1
+   "r": 30.2
   },
   {
    "t": "Meta nutzt Gespräche mit seinem Muse KI-Chatbot, um Werbung und Inhalte zu personalisieren",
@@ -101,7 +101,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 25.0
+   "r": 24.2
   },
   {
    "t": "KI-Professor Neil Lawrence: Maschinen haben Menschen beim abstrakten Denken abgehängt",
@@ -112,7 +112,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.9
   },
   {
    "t": "Weniger ist mehr bei KI-Agenten: Ein einzelnes Modell schlägt im Test ganze Agententeams",
@@ -128,7 +128,7 @@
     "Bildung & Schule"
    ],
    "n": 2,
-   "r": 34.7
+   "r": 33.8
   },
   {
    "t": "OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben",
@@ -141,7 +141,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.6
+   "r": 11.7
   },
   {
    "t": "KI soll in den USA noch mehr Aufgaben bei der Flugsicherung übernehmen: Werden Lotsen bald überflüssig?",
@@ -152,7 +152,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.6
   },
   {
    "t": "Chinas \"Weltorganisation für KI-Kooperation\" nimmt in Shanghai offiziell den Betrieb auf",
@@ -163,7 +163,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.4
+   "r": 5.5
   },
   {
    "t": "Einfache KI-Agenten schlagen komplexe Analysetools bei der Suche nach Logikfehlern in Software",
@@ -177,7 +177,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 16.3
+   "r": 15.5
   },
   {
    "t": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
@@ -191,7 +191,7 @@
     "Bildung & Schule"
    ],
    "n": 2,
-   "r": 21.6
+   "r": 20.7
   },
   {
    "t": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
@@ -205,7 +205,7 @@
     "KI-Video & Bild"
    ],
    "n": 2,
-   "r": 21.5
+   "r": 20.7
   },
   {
    "t": "Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt",
@@ -216,7 +216,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.2
+   "r": 2.4
   },
   {
    "t": "KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen",
@@ -227,7 +227,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.9
+   "r": 2.0
   },
   {
    "t": "Gemini Helium: Google präsentiert die nächste KI",
@@ -240,7 +240,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 18.6
+   "r": 17.8
   },
   {
    "t": "Alternative zu ChatGPT Skydive: Was dieses Open-Source-Projekt besser machen will",
@@ -254,7 +254,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 32.4
+   "r": 31.6
   },
   {
    "t": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
@@ -265,7 +265,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.3
+   "r": 1.4
   },
   {
    "t": "KI-Einkauf ohne Antrag: Wie Finn bei KI-Tools auf Vertrauen setzt",
@@ -276,7 +276,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.1
+   "r": 1.3
   },
   {
    "t": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
@@ -544,6 +544,16 @@
  ],
  "videos": [
   {
+   "id": "OA4coY6IbQ4",
+   "t": "Introducing Skydive",
+   "q": "OpenAI",
+   "d": "2026-12-20T19:55:19+00:00",
+   "lang": "en",
+   "tags": [],
+   "n": 1,
+   "r": 7.2
+  },
+  {
    "id": "P4O14iELFFc",
    "t": "Astronaut: „Es MUSS Außerirdische geben!“ DAS sagt die Wissenschaft (Prof. Ulrich Walter)",
    "q": "Everlast AI Clips",
@@ -551,7 +561,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.6
   },
   {
    "id": "JPN7SjBo-9g",
@@ -561,7 +571,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.4
+   "r": 5.5
   },
   {
    "id": "ZEMCh2h-tMw",
@@ -573,7 +583,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.3
+   "r": 21.5
   },
   {
    "id": "rULRmRt6UT0",
@@ -585,7 +595,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 19.6
+   "r": 18.8
   },
   {
    "id": "EwzbLgHGjj8",
@@ -597,7 +607,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.4
   },
   {
    "id": "G5tNTf8PjCE",
@@ -609,7 +619,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 6.5
+   "r": 5.6
   },
   {
    "id": "2Lx_Bgd7ILo",
@@ -621,7 +631,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 16.7
+   "r": 16.0
   },
   {
    "id": "dsZYoxcd_zQ",
@@ -633,19 +643,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.1
-  },
-  {
-   "id": "5QSvEFeWSXc",
-   "t": "Plan your next group trip with ChatGPT Sites",
-   "q": "OpenAI",
-   "d": "2026-12-18T19:50:56+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.1
+   "r": 6.0
   },
   {
    "id": "wuRhKP5u324",
@@ -994,7 +992,7 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 23,
+   "meldungen": 18,
    "quellen": 5
   },
   {
@@ -1008,17 +1006,7 @@
    "quellen": 3
   },
   {
-   "name": "Coding mit KI",
-   "meldungen": 3,
-   "quellen": 3
-  },
-  {
    "name": "Bildung & Schule",
-   "meldungen": 3,
-   "quellen": 2
-  },
-  {
-   "name": "Nvidia & Chips",
    "meldungen": 3,
    "quellen": 2
   },
@@ -1029,6 +1017,16 @@
   },
   {
    "name": "Meta / Llama",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "Coding mit KI",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "Google Gemini",
    "meldungen": 2,
    "quellen": 2
   }
