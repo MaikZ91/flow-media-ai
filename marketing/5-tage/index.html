@@ -5,6 +5,8 @@
 <script>
 /* A/B-Test 19.12.2026: Haelfte der Besucher sieht die alte Seite (alt.html, Stand vor 18.12.). Zuteilung bleibt pro Geraet. ?ab=alt / ?ab=neu erzwingt. */
 (function(){try{var q=new URLSearchParams(location.search).get("ab"),k="ft_ab",V=["alt","neu","vertrauen"],v=V.indexOf(q)>=0?q:null;
+/* 21.12.2026 (Maik): Besucher aus der Anzeige R088 sehen nur noch die Vertrauensseite. */
+if(!v&&new URLSearchParams(location.search).get("utm_content")==="reel_r088"){v="vertrauen"}
 if(!v){try{v=localStorage.getItem(k)}catch(e){}}
 if(V.indexOf(v)<0){v=V[Math.floor(Math.random()*3)]}
 try{localStorage.setItem(k,v)}catch(e){}
