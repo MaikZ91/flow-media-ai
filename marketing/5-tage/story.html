@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>5-Tage Focus-Challenge – Flow Media AI</title>
+<meta name="description" content="Kostenlose 5-Tage AI Focus-Challenge für Gründer und Selbstständige: 15 Minuten am Tag, die KI-Grundlagen, die du wirklich brauchst, und am Ende ein funktionierender Prototyp für deine Idee.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="5-Tage AI Focus-Challenge · kostenlos">
+<meta property="og:description" content="Deine Idee. In 5 Tagen live. 15 Minuten am Tag, mit Support in der WhatsApp-Gruppe.">
+<meta property="og:image" content="https://maikz91.github.io/flow-media-ai/marketing/bootcamp/ps-race.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify alias".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: false, session_recording: { maskAllInputs: true, maskTextSelector: ".hi-log, .hi-me, [data-private]" }, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage", variante: "story", ab: "story" }) });
+/* Sofort-Signal beim Seitenaufruf (ohne auf die PostHog-Bibliothek zu warten), damit auch Besucher zählen, die vor deren Laden wieder gehen. Eigenes Event, kein doppelter $pageview. */
+try { const q = new URLSearchParams(location.search); fetch("https://eu.i.posthog.com/i/v0/e/", { method: "POST", keepalive: true, body: JSON.stringify({ api_key: "phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", event: "lp_hit", distinct_id: "hit-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8), properties: { $process_person_profile: false, $current_url: location.origin + location.pathname, site: "flow-5-tage", utm_content: q.get("utm_content"), utm_source: q.get("utm_source"), from_ad: q.has("fbclid"), insta: /Instagram|FBAN|FBAV/.test(navigator.userAgent) } }) }).catch(() => {}); } catch {}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0A0A0A;--blue:#2F5BFF;--muted:rgba(255,255,255,.66);--rule:#ffffff26;font-family:Inter,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#000;color:#fff;overflow:hidden;overscroll-behavior:none}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.blue{color:var(--blue)}
+/* Story frame: full screen on phones, 9:16 card on desktop */
+.story{position:fixed;inset:0;margin:auto;width:100%;height:100%;max-width:calc(100svh * 9 / 16);overflow:hidden;background:var(--bg);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+@media (min-width:700px){.story{height:min(100svh,920px);width:auto;aspect-ratio:9/16;border-radius:18px;box-shadow:0 0 0 1px #ffffff1f,0 30px 90px rgba(47,91,255,.25)}}
+.panel{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s .35s}
+.panel.on{opacity:1;visibility:visible;transition:opacity .35s ease}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel.on .kb{animation:kb 9s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.2) 34%,rgba(0,0,0,.3) 55%,rgba(0,0,0,.92) 88%)}
+.shade.dark{background:linear-gradient(180deg,rgba(5,5,8,.86) 0%,rgba(5,5,8,.62) 45%,rgba(5,5,8,.9) 100%)}
+.bw{filter:grayscale(1) contrast(1.1)}
+#vid{top:15%;height:85%;object-position:center top;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%);mask-image:linear-gradient(180deg,transparent 0,#000 12%)}
+.inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:calc(86px + env(safe-area-inset-top)) 24px calc(28px + env(safe-area-inset-bottom));pointer-events:none}
+.inner a,.inner button{pointer-events:auto}
+.kick{font:600 12px Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.badge{align-self:flex-start;display:inline-block;padding:7px 14px;border-radius:999px;background:var(--blue);font:700 11px/1.2 Montserrat,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+h1,h2{margin:12px 0 0;font:700 clamp(52px,15vw,84px)/.92 Oswald,sans-serif;text-transform:uppercase;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+h2{font-size:clamp(40px,11.5vw,62px)}
+.sub{margin:14px 0 0;max-width:30ch;font:500 18px/1.45 Inter,sans-serif;color:rgba(255,255,255,.9);text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.push{margin-top:auto}
+/* staggered lines */
+.st{opacity:0;transform:translateY(14px)}
+.panel.on .st{animation:up .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--d,0) * 1s)}
+@keyframes up{to{opacity:1;transform:none}}
+.pains{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.pains li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font:500 16.5px/1.4 Inter,sans-serif}
+.pains li b{flex:none;font:700 15px Oswald,sans-serif;color:rgba(255,255,255,.45);padding-top:1px}
+.pains-end{margin:18px 0 0;font:700 22px/1.15 Oswald,sans-serif;text-transform:uppercase}
+.facts{margin:20px 0 0;display:grid;gap:10px}
+.fact{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:16px;background:rgba(10,14,30,.72);border:1px solid rgba(98,140,255,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.fact b{flex:none;min-width:84px;font:700 30px/1 Oswald,sans-serif;text-transform:uppercase}
+.fact span{font:500 15px/1.35 Inter,sans-serif;color:rgba(255,255,255,.88)}
+.fine{margin:12px 0 0;font:500 13px Inter,sans-serif;color:var(--muted);text-align:center}
+.cta{display:flex;align-items:center;justify-content:center;min-height:58px;padding:0 24px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font:700 16px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 10px 40px rgba(47,91,255,.55)}
+.panel.on .cta.pulse.st{animation:up .5s cubic-bezier(.2,.8,.2,1) .8s both,pulse 2.2s ease-in-out 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 10px 40px rgba(47,91,255,.55)}50%{box-shadow:0 10px 60px rgba(47,91,255,.95)}}
+.ghost{background:rgba(255,255,255,.1);box-shadow:none;border:1px solid rgba(255,255,255,.3);min-height:48px;font-size:14px}
+.sig{display:flex;align-items:center;gap:10px;margin-top:14px;font:600 13px Inter,sans-serif;color:rgba(255,255,255,.85)}
+.sig img{width:34px;height:34px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff}
+.ton{position:absolute;right:16px;top:calc(76px + env(safe-area-inset-top));z-index:6;min-height:40px;padding:0 14px;border:0;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font:600 13px Inter,sans-serif;cursor:pointer;pointer-events:auto}
+.hint{position:absolute;left:0;right:0;bottom:calc(20px + env(safe-area-inset-bottom));text-align:center;font:600 11px Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.7);animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+/* chrome: progress bars + top button */
+.bars{position:absolute;left:10px;right:10px;top:calc(10px + env(safe-area-inset-top));z-index:5;display:flex;gap:4px}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;width:calc(var(--p,0) * 100%);background:#fff}
+.top{position:absolute;left:12px;right:12px;top:calc(22px + env(safe-area-inset-top));z-index:5;display:flex;align-items:center;gap:10px;pointer-events:none}
+.top .who{display:flex;align-items:center;gap:8px;white-space:nowrap;font:700 12px Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.top .who img{width:30px;height:30px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #fff}
+.cta-top{margin-left:auto;pointer-events:auto;min-height:40px;padding:0 16px;border-radius:999px;background:#fff;color:#0A0A0A;text-decoration:none;display:inline-flex;align-items:center;font:700 12px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.tap{position:absolute;top:70px;bottom:0;z-index:2;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tap.l{left:0;width:30%}.tap.r{right:0;width:70%}
+.panel .inner{z-index:3}
+.legal{position:fixed;z-index:4;left:0;right:0;bottom:4px;text-align:center;font:400 10px Inter,sans-serif;color:rgba(255,255,255,.35)}
+.legal a{color:inherit;margin:0 6px}
+@media (max-width:699px){.legal{display:none}}
+@media (max-height:640px){h1{font-size:46px}h2{font-size:36px}.pains li{padding:10px 12px;font-size:15px}.fact{padding:9px 14px}.fact b{font-size:24px}}
+@media (prefers-reduced-motion:reduce){.panel.on .kb,.panel.on .st,.panel.on .cta.pulse,.hint{animation:none}.st{opacity:1;transform:none}}
+.hi{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(5,5,5,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hi.open{display:flex}
+.hi-box{width:min(520px,100%);max-height:92svh;display:flex;flex-direction:column;background:rgba(10,14,30,.97);border:1px solid rgba(98,140,255,.5);border-radius:22px 22px 0 0;box-shadow:0 -20px 80px rgba(47,91,255,.3);overflow:hidden;animation:hiUp .35s cubic-bezier(.2,.8,.2,1)}
+@media (min-width:600px){.hi{align-items:center}.hi-box{border-radius:22px}}
+@keyframes hiUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.hi-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--rule)}
+.hi-head img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 28%;box-shadow:0 0 0 2px #fff}
+.hi-head b{display:block;font:700 17px Oswald,sans-serif;text-transform:uppercase}
+.hi-head small{font:600 10px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7CE3A0}
+.hi-x{margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer}
+.hi-log{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:9px}
+.msg{max-width:86%;padding:10px 14px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.09);font:400 15px/1.45 Inter,sans-serif;animation:hiIn .3s ease both}
+.msg.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:var(--blue);white-space:pre-wrap;overflow-wrap:anywhere}
+@keyframes hiIn{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}
+.typing{display:inline-flex;gap:4px;padding:13px 15px}
+.typing i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.6);animation:hiDot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes hiDot{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.hi-opts{display:grid;gap:7px;align-self:stretch;animation:hiIn .3s ease both}
+.hi-opts button{min-height:46px;padding:8px 14px;border-radius:12px;border:1px solid rgba(98,140,255,.55);background:rgba(47,91,255,.14);color:#fff;font:600 15px Inter,sans-serif;text-align:left;cursor:pointer}
+.hi-opts button:hover{background:rgba(47,91,255,.3)}
+.hi-form{padding:12px 14px 14px;border-top:1px solid var(--rule);display:grid;gap:8px}
+.hi-form[hidden]{display:none}
+.hi-form textarea{width:100%;min-height:84px;resize:vertical;padding:11px 13px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05);color:#fff;font:400 16px/1.4 Inter,sans-serif}
+.hi-form textarea:focus{outline:none;border-color:var(--blue)}
+.hi-opt{font:500 13px Inter,sans-serif;color:rgba(255,255,255,.55)}
+.hi-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hi-skip{border:0;background:none;color:rgba(255,255,255,.65);font:500 14px Inter,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+.hi-send,.hi-go{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 14px Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.hi-send:disabled{opacity:.5;cursor:default}
+.hi-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b9b}
+.hi-err:empty{display:none}
+.hi-go{align-self:stretch;margin-top:4px;background:var(--blue);color:#fff;white-space:normal;text-align:center;padding:10px 18px;animation:hiIn .3s ease both}
+.hi-foot{display:flex;flex-direction:column;gap:8px;padding:0 16px 14px}.hi-foot:empty{display:none}
+.hi-fine{margin:0;align-self:center;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.55)}
+.hi-hilfe{display:grid;gap:7px;margin-top:6px;padding:12px;border:1px solid var(--rule);border-radius:14px;animation:hiIn .3s ease both;font:500 14px Inter,sans-serif}
+.hi-hilfe button,.hi-hilfe a{min-height:42px;display:flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.hi-box,.msg,.hi-go,.hi-opts{animation:none}.typing i{animation:none}}
+</style>
+</head>
+<body>
+<main class="story" id="story" aria-label="5-Tage Focus-Challenge">
+  <div class="bars" id="bars" aria-hidden="true"></div>
+  <div class="top">
+    <span class="who"><img src="media/maik-bruecke.jpg" alt="" width="30" height="30">Flow Media AI</span>
+    <a class="cta-top" data-join="story-top" href="#">Kostenlos starten</a>
+  </div>
+
+  <!-- 1 · Hook -->
+  <section class="panel" data-dur="3200" data-name="hook">
+    <img class="bg kb" src="lost.jpg" alt="Maik mit einer alten Karte in der Wüste" fetchpriority="high">
+    <div class="shade"></div>
+    <div class="inner" style="padding-bottom:calc(64px + env(safe-area-inset-bottom))">
+      <div class="push">
+        <span class="kick st">Gründer &amp; Selbstständige</span>
+        <h1 class="st" style="--d:.15">Lost<br>mit <span class="blue">KI?</span></h1>
+        <p class="sub st" style="--d:.5">Ging mir genauso. Tipp weiter.</p>
+      </div>
+    </div>
+    <span class="hint" aria-hidden="true">Tippen →</span>
+  </section>
+
+  <!-- 2 · Pains -->
+  <section class="panel" data-dur="7500" data-name="pains">
+    <img class="bg bw" src="maik-poster.jpg" alt="" loading="lazy">
+    <div class="shade dark"></div>
+    <div class="inner">
+      <span class="kick st">Kennst du das?</span>
+      <ul class="pains">
+        <li class="st" style="--d:.2"><b>01</b>Deine Idee liegt seit Monaten rum. Du kommst einfach nicht ins Machen.</li>
+        <li class="st" style="--d:1.2"><b>02</b>Jeden Tag ein neues KI-Tool. Und du weißt nicht, wo du anfangen sollst.</li>
+        <li class="st" style="--d:2.2"><b>03</b>Für stundenlange Tutorials und YouTube-Marathons hast du keine Zeit.</li>
+      </ul>
+      <p class="pains-end st" style="--d:3.4">Du brauchst nicht mehr Tools.<br><span class="blue">Du brauchst Fokus.</span></p>
+    </div>
+  </section>
+
+  <!-- 3 · Solution -->
+  <section class="panel" data-dur="7500" data-name="loesung">
+    <video class="bg" src="wueste.mp4" poster="wueste.jpg" muted loop playsinline preload="none"></video>
+    <div class="shade dark"></div>
+    <div class="inner">
+      <span class="badge st">Die Lösung · kostenlos</span>
+      <h2 class="st" style="--d:.15">5-Tage<br><span class="blue">Focus-</span><br>Challenge.</h2>
+      <div class="facts">
+        <div class="fact st" style="--d:.9"><b>15 Min.</b><span>am Tag. Passt auch neben den Job.</span></div>
+        <div class="fact st" style="--d:1.6"><b>1 Aufgabe</b><span>pro Tag, mit Checkliste. Nur das Wesentliche.</span></div>
+        <div class="fact st" style="--d:2.3"><b>1 Prototyp</b><span>für deine eigene Idee. Am Ende funktioniert etwas.</span></div>
+      </div>
+      <p class="fine st" style="--d:3">Start jederzeit · programmieren musst du nicht können</p>
+    </div>
+  </section>
+
+  <!-- 4 · Maik + CTA -->
+  <section class="panel" data-dur="0" data-name="maik">
+    <video class="bg" id="vid" src="media/start.mp4" poster="media/start.jpg" muted playsinline preload="none"></video>
+    <div class="shade"></div>
+    <button class="ton" id="ton" type="button">🔊 Ton an</button>
+    <div class="inner">
+      <h2 class="st">Ich bin an<br><span class="blue">deiner Seite.</span></h2>
+      <div class="sig st" style="--d:.3"><img src="media/maik-bruecke.jpg" alt="" width="34" height="34">Maik · Flow Media AI</div>
+      <p class="sub st" style="--d:.6">Kommst du nicht weiter, hilft dir die WhatsApp-Gruppe der Challenge.</p>
+      <div class="push">
+        <a class="cta pulse st" style="--d:.8" data-join="story-ende" href="#">Kostenlos starten →</a>
+        <p class="fine st" style="--d:1">5 Tage · 15 Min. am Tag · austreten geht jederzeit</p>
+      </div>
+    </div>
+  </section>
+
+  <button class="tap l" id="tapL" type="button" aria-label="Zurück"></button>
+  <button class="tap r" id="tapR" type="button" aria-label="Weiter"></button>
+</main>
+<p class="legal"><a href="details.html">Alle Details &amp; FAQ</a><a href="../landing-page/impressum.html">Impressum</a><a href="../landing-page/datenschutz.html">Datenschutz</a><span id="consent-slot"></span></p>
+
+<div class="hi" id="hi" hidden role="dialog" aria-modal="true" aria-labelledby="hi-name">
+  <div class="hi-box">
+    <div class="hi-head"><img src="media/maik-bruecke.jpg" alt="" width="40" height="40"><div><b id="hi-name">Maik</b><small>● Online</small></div><button class="hi-x" id="hi-x" type="button" aria-label="Schließen">×</button></div>
+    <div class="hi-log" id="hi-log" aria-live="polite"></div>
+    <div class="hi-foot" id="hi-foot"></div>
+    <form class="hi-form" id="hi-form" hidden>
+      <textarea id="hi-text" maxlength="1000" placeholder="z. B. eine Website für mein Coaching, eine App-Idee …" aria-label="Deine Idee"></textarea>
+      <p class="hi-err" id="hi-err"></p>
+      <div class="hi-row"><span class="hi-opt">Freiwillig</span><button class="hi-send" id="hi-send" type="submit">Senden</button></div>
+    </form>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="../community/meta-pixel.js"></script>
+<script>
+const FIVE = window.FIVE || {};
+const params = new URLSearchParams(location.search);
+const attribution = Object.fromEntries(["utm_source","utm_medium","utm_campaign","utm_content"].map(k => [k, params.get(k)]).filter(([, x]) => x));
+const capture = (e, p, o) => { try { posthog.capture(e, {...attribution, ...p}, o); } catch {} };
+// Keep campaign parameters on the details link
+document.querySelectorAll("a.more").forEach(l => { l.search = location.search; l.addEventListener("click", () => capture("five_day_details_click", {from: "footer"}, {send_instantly: true})); });
+document.querySelectorAll("[data-ex]").forEach(l => l.addEventListener("click", () => capture("five_day_beispiel_click", {beispiel: l.dataset.ex}, {send_instantly: true})));
+document.querySelectorAll("[data-cta=programm]").forEach(l => { l.search = location.search; l.addEventListener("click", () => capture("five_day_programm_click", {from: "vertrauen"}, {send_instantly: true})); });
+
+
+
+const el = id => document.getElementById(id);
+const fbclid = params.get("fbclid"), landed = Date.now();
+const capi = (event, id, rolle) => { if (fbclid && !window.fbq) try { fetch("https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/flow-meta-capi", {method: "POST", keepalive: true, headers: {"content-type": "text/plain"}, body: JSON.stringify({event, fbclid, landed, role: rolle || "5-tage", url: location.origin + location.pathname, event_id: id + landed})}).catch(() => {}); } catch {} };
+// Ad visit without cookie consent: report the page view server-side so Meta can count landing page views (see Datenschutz 6b)
+capi("PageView", "pv-");
+function join(cta) {
+  capture("five_day_join_click", {cta, join_role: role || null}, {send_instantly: true});
+  // Real join = CompleteRegistration (Lead already fired on the first click, see openHi)
+  capi("CompleteRegistration", "reg-", role);
+  if (window.fbq) try { fbq("track", "CompleteRegistration", {content_name: "5-tage", content_category: role || "5-tage"}, {eventID: "reg-" + landed}); } catch {}
+}
+document.querySelectorAll("[data-join]").forEach(a => {
+  a.setAttribute("role", "button");
+  a.addEventListener("click", e => { e.preventDefault(); openHi(a.dataset.join, a.dataset.role); });
+});
+// Check-in chat before joining: who are you, which idea. Every step is tracked to see where people drop off.
+const SB = "https://ykleosfvtqcmqxqihnod.supabase.co";
+const SBKEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const hi = el("hi"), log = el("hi-log"), form = el("hi-form");
+const wait = ms => new Promise(r => setTimeout(r, calm.matches ? 0 : ms));
+let role = "", step = "zu", started = false;
+async function say(text, pause = 700) {
+  const t = document.createElement("div"); t.className = "msg typing"; t.innerHTML = "<i></i><i></i><i></i>";
+  log.append(t); log.scrollTop = log.scrollHeight; await wait(pause);
+  t.className = "msg"; t.textContent = text; log.scrollTop = log.scrollHeight; await wait(200);
+}
+function mine(text) { const m = document.createElement("div"); m.className = "msg me"; m.textContent = text; log.append(m); log.scrollTop = log.scrollHeight; }
+const ROLES = [["gruendung", "Ich bin Gründer"], ["selbststaendig", "Ich bin selbstständig"], ["angestellt", "Angestellt, mit eigener Idee"], ["ki_interessiert", "Ich bin KI-interessiert"]];
+const REPLY = {
+  gruendung: "Stark, dann ist die Challenge genau richtig für dich.",
+  selbststaendig: "Cool, dann holen wir dir mit KI Zeit zurück.",
+  angestellt: "Perfekt, 15 Minuten am Tag passen auch neben den Job.",
+  ki_interessiert: "Sehr gut, Neugier ist der beste Start."
+};
+async function openHi(cta, preset) {
+  hi.hidden = false; hi.classList.add("open"); document.body.style.overflow = "hidden";
+  capture("five_day_chat_open", {cta, schritt: step, join_role: preset || role || null}, {send_instantly: true});
+  if (started) return;
+  started = true; step = "rolle";
+  // Meta optimises on the first click (Maik, 18.12.2026): Lead = "Kostenlos starten" / role tapped
+  capi("Lead", "lead-", preset || "5-tage");
+  if (window.fbq) try { fbq("track", "Lead", {content_name: "5-tage", content_category: preset || "5-tage"}, {eventID: "lead-" + landed}); } catch {}
+  // Rolle schon auf der Seite gewählt: direkt weiter zur Idee
+  const pre = ROLES.find(([k]) => k === preset);
+  if (pre) { mine(pre[1]); joinButton(); await wait(250); await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450); return pickRole(pre[0], pre[1], null, true); }
+  joinButton();   // button right away (as on THE TRIBE); the role question below is optional
+  await say("Hey, schön, dass du dabei bist! Ich bin Maik.", 450);
+  await say("Kurz vorab, damit ich die Challenge auf dich abstimmen kann: Wer bist du?", 800);
+  const box = document.createElement("div"); box.className = "hi-opts";
+  ROLES.forEach(([key, label]) => {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = label;
+    b.addEventListener("click", () => pickRole(key, label, box));
+    box.append(b);
+  });
+  log.append(box); log.scrollTop = log.scrollHeight;
+}
+async function pickRole(key, label, box, shown) {
+  role = key; if (box) box.remove(); if (!shown) mine(label); step = "beitritt";
+  capture("five_day_chat_role", {join_role: key}, {send_instantly: true});
+  joinButton();   // Button immediately (as on THE TRIBE, Maik 16.12.2026); the messages type in above it
+  await say(REPLY[key], 450);
+  await say("Tipp unten auf den Button: Du landest in der WhatsApp-Gruppe und startest mit Tag 1, wann es dir passt. Mitlesen reicht für den Anfang.", 700);
+}
+// Join button right after the role; the idea question below it is optional
+function joinButton() {
+  if (el("hi-foot").childElementCount) return;
+  const a = document.createElement("a"); a.className = "hi-go"; a.href = FIVE.gruppe || "#"; a.target = "_blank"; a.rel = "noopener"; a.dataset.lead = "nein"; a.textContent = "Jetzt der Challenge-Gruppe beitreten →";
+  a.addEventListener("click", e => {
+    step = "drin"; form.hidden = true; join("chat");
+    // Android in the Instagram/Facebook browser: open the WhatsApp app directly, fall back to the web link
+    const code = (FIVE.gruppe || "").split("/").pop();
+    if (/Android/i.test(navigator.userAgent) && code) {
+      e.preventDefault();
+      location.href = "intent://chat.whatsapp.com/" + code + "#Intent;scheme=https;package=com.whatsapp;S.browser_fallback_url=" + encodeURIComponent(FIVE.gruppe) + ";end";
+    }
+    setTimeout(hilfe, 2500);
+  });
+  const f = document.createElement("p"); f.className = "hi-fine"; f.textContent = "Kostenlos · kein Spam · du kannst jederzeit austreten";
+  el("hi-foot").replaceChildren(a, f);
+}
+// Help if WhatsApp did not open (common in in-app browsers): copy link, open in browser, or start Tag 1 right here
+function hilfe() {
+  if (el("hi-hilfe")) return;
+  const d = document.createElement("div"); d.id = "hi-hilfe"; d.className = "hi-hilfe";
+  d.innerHTML = '<b>WhatsApp nicht aufgegangen?</b><button type="button" data-h="kopieren">Link kopieren</button><a data-h="browser" data-lead="nein" href="' + (FIVE.gruppe || "#") + '" target="_blank" rel="noopener">Im Browser öffnen</a><a data-h="tag1" href="tage.html' + location.search + '">Tag 1 gleich hier starten</a>';
+  d.addEventListener("click", ev => {
+    const h = ev.target.dataset && ev.target.dataset.h; if (!h) return;
+    capture("five_day_join_help", {hilfe: h, join_role: role || null}, {send_instantly: true});
+    if (h === "kopieren") { ev.preventDefault(); try { navigator.clipboard.writeText(FIVE.gruppe); ev.target.textContent = "Kopiert ✓"; } catch { prompt("Link kopieren:", FIVE.gruppe); } }
+  });
+  el("hi-foot").append(d);
+}
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const ta = el("hi-text"), err = el("hi-err"), btn = el("hi-send"), text = ta.value.trim();
+  err.textContent = "";
+  if (text.length < 15) { err.textContent = "Ein paar Worte mehr, bitte. Oder tritt direkt bei."; return; }
+  btn.disabled = true; btn.textContent = "…";
+  try {
+    const r = await fetch(SB + "/rest/v1/flow_community_intro", {method: "POST", headers: {apikey: SBKEY, Authorization: "Bearer " + SBKEY, "Content-Type": "application/json", Prefer: "return=minimal"},
+      body: JSON.stringify({seite: "5-tage", rolle: role, text, utm_content: (attribution.utm_content || "").slice(0, 80) || null, ueber_anzeige: !!fbclid})});
+    if (!r.ok) throw 0;
+  } catch { err.textContent = "Das hat gerade nicht geklappt. Versuch es noch einmal oder überspring es."; btn.disabled = false; btn.textContent = "Senden"; return; }
+  mine(text); form.hidden = true;
+  capture("five_day_chat_idea", {join_role: role, uebersprungen: false, laenge: text.length}, {send_instantly: true});
+  await say("Klingt richtig gut, daran arbeiten wir! Jetzt nur noch in die Gruppe:", 650);
+});
+function closeHi() {
+  if (!hi.classList.contains("open")) return;
+  hi.classList.remove("open"); hi.hidden = true; document.body.style.overflow = "";
+  if (step !== "drin") capture("five_day_chat_close", {schritt: step, join_role: role || null}, {send_instantly: true});
+}
+el("hi-x").addEventListener("click", closeHi);
+hi.addEventListener("click", e => { if (e.target === hi) closeHi(); });
+addEventListener("keydown", e => { if (e.key === "Escape") closeHi(); });
+
+
+capture("five_day_landing_view", {variante: "story"});
+// Story player: auto-advance per panel (data-dur ms, 0 = stay), tap right/left, hold to pause
+{
+  const panels = [...document.querySelectorAll(".panel")], bars = el("bars");
+  panels.forEach(() => bars.append(document.createElement("i")));
+  const barEls = [...bars.children];
+  let cur = -1, t0 = 0, paused = false;
+  const seen = new Set();
+  function show(i) {
+    i = Math.max(0, Math.min(panels.length - 1, i));
+    if (i === cur) return;
+    if (cur >= 0) { panels[cur].classList.remove("on"); const v = panels[cur].querySelector("video"); if (v) v.pause(); }
+    cur = i; const p = panels[i]; p.classList.add("on");
+    // restart line animations when revisiting
+    p.querySelectorAll(".st").forEach(x => { x.style.animation = "none"; x.offsetWidth; x.style.animation = ""; });
+    const v = p.querySelector("video"); if (v) { if (v.preload === "none") v.preload = "auto"; v.currentTime = 0; v.play().catch(() => {}); }
+    // preload the next panel's video
+    const nv = panels[i + 1] && panels[i + 1].querySelector("video"); if (nv && nv.preload === "none") nv.preload = "auto";
+    barEls.forEach((b, k) => b.style.setProperty("--p", k < i ? 1 : 0));
+    t0 = performance.now(); paused = false;
+    if (!seen.has(i)) { seen.add(i); capture("five_day_story_panel", {panel_index: i, panel_name: p.dataset.name, panel_total: panels.length}); }
+  }
+  let last = performance.now();
+  function loop(now) {
+    const dt = now - last; last = now;
+    const dur = +panels[cur].dataset.dur, hold = paused || el("hi").classList.contains("open") || document.hidden;
+    if (hold) t0 += dt;
+    if (!dur) barEls[cur].style.setProperty("--p", 1);
+    else { const f = (now - t0) / dur; barEls[cur].style.setProperty("--p", Math.min(f, 1)); if (f >= 1) show(cur + 1); }
+    requestAnimationFrame(loop);
+  }
+  let down = 0;
+  const press = () => { down = performance.now(); paused = true; };
+  const release = () => { paused = false; };
+  ["tapL", "tapR"].forEach(id => {
+    const b = el(id);
+    b.addEventListener("pointerdown", press);
+    b.addEventListener("pointerup", release); b.addEventListener("pointercancel", release); b.addEventListener("pointerleave", release);
+    b.addEventListener("click", () => { if (performance.now() - down > 450 && down) return; show(cur + (id === "tapL" ? -1 : 1)); });
+  });
+  addEventListener("keydown", e => { if (el("hi").classList.contains("open")) return; if (e.key === "ArrowRight" || e.key === " ") show(cur + 1); if (e.key === "ArrowLeft") show(cur - 1); });
+  show(0); requestAnimationFrame(loop);
+  // Sound on for Maik's greeting
+  const vid = el("vid"), ton = el("ton"); let played = false;
+  ton.addEventListener("click", () => {
+    vid.muted = !vid.muted; ton.textContent = vid.muted ? "🔊 Ton an" : "🔇 Ton aus";
+    if (!vid.muted) { vid.currentTime = 0; vid.play().catch(() => {}); if (!played) { played = true; capture("five_day_video_play", {video: "start", seite: "story"}, {send_instantly: true}); } }
+  });
+}
+</script>
+</body>
+</html>
