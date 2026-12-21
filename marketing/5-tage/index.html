@@ -3,14 +3,10 @@
 <head>
 <meta charset="utf-8">
 <script>
-/* A/B-Test 19.12.2026: Haelfte der Besucher sieht die alte Seite (alt.html, Stand vor 18.12.). Zuteilung bleibt pro Geraet. ?ab=alt / ?ab=neu erzwingt. */
-(function(){try{var q=new URLSearchParams(location.search).get("ab"),k="ft_ab",V=["alt","neu","vertrauen"],v=V.indexOf(q)>=0?q:null;
-/* 21.12.2026 (Maik): Besucher aus der Anzeige R088 sehen nur noch die Vertrauensseite. */
-if(!v&&new URLSearchParams(location.search).get("utm_content")==="reel_r088"){v="vertrauen"}
-if(!v){try{v=localStorage.getItem(k)}catch(e){}}
-if(V.indexOf(v)<0){v=V[Math.floor(Math.random()*3)]}
-try{localStorage.setItem(k,v)}catch(e){}
-window.FT_AB=v;if(v!=="neu"){location.replace(v+".html"+location.search+location.hash)}}catch(e){window.FT_AB="neu"}})();
+/* 21.12.2026 (Maik): A/B-Test beendet, kein Zufall mehr. Alle Besucher landen auf der Vertrauensseite. ?ab=alt / ?ab=neu oeffnet die anderen Fassungen zum Ansehen. */
+(function(){try{var q=new URLSearchParams(location.search).get("ab"),v=(q==="alt"||q==="neu")?q:"vertrauen";
+try{localStorage.setItem("ft_ab",v)}catch(e){}
+window.FT_AB=v;if(v!=="neu"){location.replace(v+".html"+location.search+location.hash)}}catch(e){location.replace("vertrauen.html"+location.search+location.hash)}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>5-Tage Focus-Challenge – Flow Media AI</title>
