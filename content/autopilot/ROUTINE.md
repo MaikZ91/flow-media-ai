@@ -101,6 +101,7 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
      - Permalink, Uhrzeit, Säule, Format, Hook, Variable und Hypothese in `log.md` eintragen.
      - Den Verlauf in `content-themen` §6 eintragen.
      - Committen und pushen.
+7a. **Immer Reel UND Story (Maik, 22.12.2026: „Poste bei Flow auch immer als Reel und Story“):** Jeder Inhalt geht als Reel und als Story raus, auch an reinen Story-Tagen im Plan (Story-Inhalt dann als 6–12-s-Reel bauen).
 7b. **Stories (Maik, 23.11.2026: „in Story auch posten“)**, 1–2 je Lauf:
    - **Immer:** den neuen Feed-Post als Story ankündigen. Bei einem Reel über `ig.py reel … --story` (gleichzeitig mit dem Reel). Bei Karussell oder Bild eine eigene Story-Grafik 1080×1920 als JPG mit „Neuer Post“, dem Hook und einem Bild daraus.
    - **Zusätzlich an Termin-Tagen** im Morgen- oder Mittag-Lauf eine Termin-Story im Flow-Look (Vorlage P022: dunkles s/w-Porträt, große Uhrzeit in Blau):
