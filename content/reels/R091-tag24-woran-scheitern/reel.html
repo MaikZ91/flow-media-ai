@@ -1,0 +1,37 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600&family=Inter:wght@500;700&display=swap"><style>
+html,body{margin:0}#s{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:Inter;background:#050505}
+.v{position:absolute;inset:0}
+#a{color:#fff;background:#050505}
+.ph{position:absolute;left:0;right:0;top:250px;height:700px;background:url(profil.jpg) 70% 30%/auto 700px no-repeat;filter:grayscale(1) contrast(1.08);-webkit-mask:linear-gradient(180deg,transparent 0,#000 12%,#000 66%,transparent 100%);transform-origin:60% 40%}
+.lbl{position:absolute;left:72px;top:230px;font:600 30px Montserrat;letter-spacing:.2em;color:#cfcfcf}
+#a h1{position:absolute;left:72px;margin:0;top:800px;font:700 112px/1.02 Oswald;text-transform:uppercase}
+.o{position:absolute;left:72px;right:140px;height:92px;box-sizing:border-box;display:flex;align-items:center;gap:30px;border:2px solid rgba(255,255,255,.4);border-radius:26px;padding:0 32px;font:700 42px Inter;background:#101010}
+.o b{font:700 54px/1 Oswald;width:40px}
+.bar{position:absolute;left:72px;right:140px;top:1500px;height:10px;border-radius:5px;background:rgba(255,255,255,.18)}.bar i{display:block;height:100%;border-radius:5px;background:#fff}
+#b{background:#F4F4F1;color:#0B0B0B}
+#b .lbl{color:#0B0B0B;right:72px;padding-bottom:24px;border-bottom:3px solid #0B0B0B}
+.d{position:absolute;left:62px;top:300px;font:700 430px/1 Oswald;color:#2F5BFF;transform-origin:20% 60%}
+.c{position:absolute;right:72px;top:355px;width:360px;height:360px;border-radius:50%;background:url(maik.jpg) 50% 25%/cover;filter:grayscale(1) contrast(1.1)}
+#b h1{position:absolute;left:72px;top:790px;margin:0;font:700 124px/1 Oswald;text-transform:uppercase}
+.l{position:absolute;left:72px;right:140px;font:700 52px/1.3 Inter;display:flex;gap:26px}.l b{font:700 58px/1.15 Oswald;color:#8a8a85;width:44px}
+.q{position:absolute;left:72px;right:140px;top:1400px;border-top:2px solid rgba(11,11,11,.2);padding-top:28px;font:700 44px/1.3 Inter}
+</style></head><body><div id="s">
+<div id="a" class="v"><div class="ph"></div><div class="lbl">STIMM AB</div><h1>Woran scheitern<br>die meisten Ideen?</h1>
+<div class="o" style="top:1060px"><b>A</b>Keine Zeit</div><div class="o" style="top:1168px"><b>B</b>Zu wenig Technik-Wissen</div><div class="o" style="top:1276px"><b>C</b>Kein Geld</div><div class="o" style="top:1384px"><b>D</b>Zu viel auf einmal</div>
+<div class="bar"><i></i></div></div>
+<div id="b" class="v"><div class="lbl">MEINE ANTWORT</div><div class="d">D</div><div class="c"></div><h1>Zu viel<br>auf einmal.</h1>
+<div class="l" style="top:1090px"><b>1</b>Eine Idee aussuchen.</div><div class="l" style="top:1180px"><b>2</b>Kleine Version bauen.</div><div class="l" style="top:1270px"><b>3</b>Erst fertig machen.</div>
+<div class="q">Und du? A, B, C oder D – schreib's in die Kommentare.</div></div>
+</div><script>
+const $=q=>[...document.querySelectorAll(q)],E=(t,a,d)=>{let x=Math.min(1,Math.max(0,(t-a)/d));return 1-Math.pow(1-x,3)},B=.5;
+function setT(t){
+ $('.ph')[0].style.transform=`scale(${1.12-.02*t})`;
+ $('.o').forEach((o,i)=>{const e=E(t,.35+i*.3,.3);let op=e;const r=E(t,4.4,.25);
+  if(i<3)op*=1-.75*r;else{o.style.background=r>0?`rgba(47,91,255,${r})`:'#101010';o.style.borderColor=r>.5?'#2F5BFF':'rgba(255,255,255,.4)'}
+  o.style.opacity=op;o.style.transform=`translateX(${(1-e)*140}px) scale(${i==3?1+.05*r:1})`});
+ $('.bar')[0].style.opacity=t<1.7?0:1-E(t,4.3,.2);$('.bar i')[0].style.width=100*(1-Math.min(1,Math.max(0,(t-1.7)/2.6)))+'%';
+ const s=E(t,5.3,.4);$('#b')[0].style.transform=`translateY(${(1-s)*1920}px)`;
+ $('.d')[0].style.transform=`scale(${.6+.4*E(t,5.5,.4)})`;$('.c')[0].style.transform=`scale(${E(t,5.7,.4)})`;
+ $('.l').forEach((l,i)=>{const e=E(t,6.7+i*.8,.35);l.style.opacity=e;l.style.transform=`translateX(${(1-e)*80}px)`});
+ $('.q')[0].style.opacity=E(t,9.3,.35);
+}setT(0)</script></body></html>
