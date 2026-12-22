@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T10:23+00:00",
+ "stand": "2026-12-22T19:25+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,196 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "EZB meldet deutlichen Anstieg gemeldeter Banken-Cybervorfälle seit April 2026",
+   "s": "EZB-Bankenaufseherin Anneli Tuominen fordert eine spezialisierte EU-Behörde für systemische Cyberangriffe, bisher ohne viel Rückhalt. Die Zahl gemeldeter Cybervorfälle bei Banken hat sich 2026 auf 90 verdoppelt, …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ezb-meldet-deutlichen-anstieg-gemeldeter-banken-cybervorfaelle-seit-april-2026/",
+   "d": "2026-12-22T19:09:21+00:00",
+   "lang": "de",
+   "tags": [
+    "Mistral & Europa"
+   ],
+   "n": 1,
+   "r": 12.0
+  },
+  {
+   "t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "s": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/chatgpt-financial-services-updates",
+   "d": "2026-12-22T19:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.9
+  },
+  {
+   "t": "KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe",
+   "s": "Anthropic legt detaillierte interne Daten offen: KI-Agenten übernehmen inzwischen rund die Hälfte der Forschungsarbeit, die Codeproduktion pro Person stieg auf das 150‑Fache. Laut Financial Times rechnet das Labor …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/",
+   "d": "2026-12-22T18:41:55+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 17.9
+  },
+  {
+   "t": "OpenAIs GPT-6.2 Cyber findet Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig",
+   "s": "OpenAIs neues Modell GPT-6.2 Cyber findet und behebt Sicherheitslücken in fertiger Software und Geräte-Firmware weitgehend selbstständig, teils ohne lesbaren Quellcode. Auf ExploitBench Plus erreicht es 82,7 Prozent, …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/",
+   "d": "2026-12-22T17:36:10+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 23.7
+  },
+  {
+   "t": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
+   "s": "KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.",
+   "q": "heise",
+   "l": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "d": "2026-12-22T16:30:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
+  {
+   "t": "Genervt von Googles KI-Zusammenfassungen? Diese Erweiterung macht Schluss damit",
+   "s": "Googles KI-Zusammenfassungen bestimmen mittlerweile die Ergebnisse der Suchmaschine. Doch das lässt sich jetzt mit einem neuen Browser-Addon rückgängig machen. Wie es funktioniert und wer hinter dem Tool steckt.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/genervt-von-googles-ki-zusammenfassungen-diese-erweiterung-macht-schluss-damit-1779733",
+   "d": "2026-12-22T14:30:49+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.2
+  },
+  {
+   "t": "Claude-Firma Anthropic entfernt kritische Inhalte über sich selbst aus den KI-Trainingsdaten",
+   "s": "Anthropic filtert laut eigener System Card Trainingsdaten, die \"Claude gegen Anthropic aufbringen\" könnten – auch Kritik an Positionen zu Model Welfare wurde entfernt. Anthropic-Forscher Samuel Marks widerspricht: Die …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/claude-firma-anthropic-entfernt-kritische-inhalte-ueber-sich-selbst-aus-den-ki-trainingsdaten/",
+   "d": "2026-12-22T14:30:18+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 3,
+   "r": 33.2
+  },
+  {
+   "t": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+   "s": "Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-22T14:19:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Nvidia & Chips",
+    "DeepSeek & China"
+   ],
+   "n": 1,
+   "r": 15.1
+  },
+  {
+   "t": "Amazon öffnet seinen Produktkatalog für den KI-Assistenten Instinct",
+   "s": "Das US-Start-up Instinct integriert Amazons KI-Dienst \"Alexa for Shopping\" in iMessage und RCS, um Produktempfehlungen direkt im Messenger-Chat zu liefern. Persönliche Chat-Daten wie Budget und Vorlieben fließen in die …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/amazon-oeffnet-seinen-produktkatalog-fuer-den-ki-assistenten-instinct/",
+   "d": "2026-12-22T13:58:21+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.1
+  },
+  {
+   "t": "Mehr Schaden als Nutzen? Microsoft-CEO warnt vor Folgen des KI-Fortschritts",
+   "s": "KI macht Cyberkriminelle mächtiger denn je. Microsoft-Chef Satya Nadella fürchtet, dass der KI-Fortschritt mehr Schaden als Nutzen könnte, und schlägt drei Maßnahmen vor, um das Gleichgewicht zugunsten der Verteidiger …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/mehr-schaden-als-nutzen-microsoft-ceo-warnt-vor-folgen-des-ki-fortschritts-1779736",
+   "d": "2026-12-22T13:30:28+00:00",
+   "lang": "de",
+   "tags": [
+    "Microsoft Copilot"
+   ],
+   "n": 1,
+   "r": 11.0
+  },
+  {
+   "t": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
+   "s": "Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-22T12:35:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Apple",
+    "Regulierung & AI Act"
+   ],
+   "n": 1,
+   "r": 14.9
+  },
+  {
+   "t": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+   "s": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-22T11:45:00+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 22.7
+  },
+  {
+   "t": "Moonshots Kimi K3.2 Flash erreicht in Benchmarks Pro-Niveau, verbraucht aber viel mehr Token",
+   "s": "Moonshots Kimi K3.2 Flash erreicht im Intelligence Index mit 43 Punkten das Niveau des hauseigenen Pro-Modells bei einem Listenpreis von nur 0,30 Dollar pro Million Eingabe-Token. Allerdings produziert das Flash-Modell …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/",
+   "d": "2026-12-22T11:34:59+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.7
+  },
+  {
+   "t": "KI hat Robotern unsere Welt erklärt – jetzt müssen die Maschinen in Bewegung kommen",
+   "s": "Damit die Robotik vorankommt, reicht es nicht, intelligente Befehle von KI-Systemen zu empfangen. Das Ausführen mit dem eigenen Körper ist das Problem. Forscher",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-hat-robotern-unsere-welt-erklaert-jetzt-muessen-die-maschinen-in-bewegung-kommen-1779171",
+   "d": "2026-12-22T11:30:20+00:00",
+   "lang": "de",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 1,
+   "r": 10.7
+  },
+  {
+   "t": "Opus 5.6 und Sonnet 5.6 sind da: Für wen sich die neuen Claude-Modelle lohnen",
+   "s": "Nach der Veröffentlichung der Vorgängermodelle im September hat Anthropic jetzt zwei neue Versionen auf den Markt gebracht. Laut unabhängigen Tests sind sie sehr leistungsfähig – aber auch langsam und ausführlich.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694",
+   "d": "2026-12-22T11:00:36+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 3,
+   "r": 32.6
+  },
   {
    "t": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
    "s": "Wer LLMs im Browser betreibt, muss Modellformat, Quantisierung, Caching und Speicherbudget im Griff haben – sonst drohen Wartezeiten und Abbrüche.",
@@ -16,7 +206,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.9
+   "r": 6.4
   },
   {
    "t": "Anthropics Prompting-Tipps für Opus 5.6 setzen auf klare Ziele und offene Lösungswege",
@@ -28,8 +218,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 23.9
+   "n": 3,
+   "r": 32.4
   },
   {
    "t": "100 Prozent KI-Code: Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht",
@@ -43,7 +233,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 17.8
+   "r": 16.3
   },
   {
    "t": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
@@ -55,8 +245,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 23.6
+   "n": 3,
+   "r": 32.1
   },
   {
    "t": "Rund 9.100 manipulierte Skills schleusen Schadsoftware in KI-Agenten ein",
@@ -69,7 +259,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 10.1
   },
   {
    "t": "Muse Network: Meta lässt KI-Agenten miteinander kommunizieren – welche Vorteile das hat",
@@ -83,20 +273,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 35.6
-  },
-  {
-   "t": "heise+ | Angriffe durch KI-Agenten: Wie Sie sich schützen",
-   "s": "Agentenschwärme hacken schneller und auf breiter Front, aber über altbekannte Wege. Wer die Grundlagen absichert, macht es auch KI-Agenten schwer.",
-   "q": "heise",
-   "l": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "d": "2026-12-22T06:30:00+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 11.4
+   "r": 34.1
   },
   {
    "t": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
@@ -107,7 +284,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.3
+   "r": 5.8
   },
   {
    "t": "Metas KI-Agent Muse verhandelt Termine künftig mit den Agenten von Freunden",
@@ -121,7 +298,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 35.2
+   "r": 33.7
   },
   {
    "t": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
@@ -133,8 +310,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 23.1
+   "n": 1,
+   "r": 11.6
   },
   {
    "t": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
@@ -147,35 +324,20 @@
     "Nvidia & Chips"
    ],
    "n": 1,
-   "r": 10.9
+   "r": 9.4
   },
   {
-   "t": "Anthropics Claude Opus 5.6 und Sonnet 5.6 starten mit besserem Computer Use und visuellen Verständnis",
-   "s": "Anthropic startet Claude Opus 5.6 und Sonnet 5.6 zum bisherigen Token-Preis und macht Sonnet 5.6 zum kostenlosen Standardmodell. Beim agentischen Coding setzen sich die neuen Modelle vor die Konkurrenz, auch bei …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/",
-   "d": "2026-12-21T20:48:47+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "KI-Agenten",
-    "Coding mit KI"
-   ],
-   "n": 2,
-   "r": 29.7
-  },
-  {
-   "t": "Für Chipdesign und Game-Entwicklung: OpenAI öffnet KI-Modell GPT-Ada nur für Partner",
-   "s": "OpenAI hat mit GPT-Ada ein neues KI-Modell vorgestellt, das seine Stärken vor allem in den Bereichen Chipdesign sowie Game- und Softwareentwicklung entfalten soll. Zugang erhalten aber nur ausgewählte Partner über das …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/chip-game-openai-gpt-ada-1779641",
-   "d": "2026-12-21T19:30:31+00:00",
-   "lang": "de",
+   "t": "Opening an OpenAI Office in Canada",
+   "s": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "d": "2026-12-22T00:00:00+00:00",
+   "lang": "en",
    "tags": [
     "OpenAI"
    ],
-   "n": 3,
-   "r": 31.5
+   "n": 1,
+   "r": 10.8
   },
   {
    "t": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
@@ -189,46 +351,7 @@
     "KI-Agenten"
    ],
    "n": 3,
-   "r": 33.5
-  },
-  {
-   "t": "OpenAIs und Anthropics beste KI-Modelle könnten bald nur noch für zahlungskräftige Großkunden verfügbar sein",
-   "s": "OpenAI und Anthropic verhandeln laut Axios mit ausgewählten Partnern über exklusive Zugänge zu unveröffentlichten Spitzenmodellen, teils im neunstelligen Dollarbereich. OpenAI bündelt das im geschlossenen Programm …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openais-und-anthropics-beste-ki-modelle-koennten-bald-nur-noch-fuer-zahlungskraeftige-grosskunden-verfuegbar-sein/",
-   "d": "2026-12-21T19:11:37+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 27.5
-  },
-  {
-   "t": "OpenAIs GPT-Ada löst ein Forschungsproblem, an dem ein Experte jahrelang gescheitert war",
-   "s": "OpenAIs GPT-Ada hat in 48 Stunden eigenständig einen Pokerbot für Heads-up No-Limit Hold'em gebaut, der laut OpenAIs Reasoning-Profi Noam Brown der stärkste seiner Art ist. Dabei löste das Modell ein …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openais-gpt-ada-loest-ein-forschungsproblem-an-dem-ein-experte-jahrelang-gescheitert-war/",
-   "d": "2026-12-21T18:34:59+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.4
-  },
-  {
-   "t": "New York verpflichtet KI-Entwickler zur Offenlegung ihrer Trainingsdaten",
-   "s": "New Yorks Gouverneurin Kathy Hochul hat zwei Gesetze zur KI-Regulierung unterzeichnet: Eines verpflichtet Entwickler, Zusammenfassungen ihrer Trainingsdaten offenzulegen, das andere schreibt Herkunfts-Metadaten für …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/new-york-verpflichtet-ki-entwickler-zur-offenlegung-ihrer-trainingsdaten/",
-   "d": "2026-12-21T17:16:46+00:00",
-   "lang": "de",
-   "tags": [
-    "Coding mit KI",
-    "Regulierung & AI Act"
-   ],
-   "n": 1,
-   "r": 13.1
+   "r": 32.0
   },
   {
    "t": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
@@ -240,48 +363,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 21.1
-  },
-  {
-   "t": "OpenAI startet Partnerprogramm Voyager mit Forschungsmodell GPT-Ada",
-   "s": "Mit Voyager gibt OpenAI ausgewählten Partnern Zugang zu KI-Modellen in Entwicklung, angefangen mit GPT‑Ada. Laut OpenAI optimiert das System Hard- und Software für KI, entwickelt 3D-Umgebungen und eignet sich für den …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-startet-partnerprogramm-voyager-mit-forschungsmodell-gpt-ada/",
-   "d": "2026-12-21T16:59:31+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 3,
-   "r": 31.1
-  },
-  {
-   "t": "OpenAI will die Entwicklung von Videospielen mit GPT-Ada beschleunigen",
-   "s": "OpenAI stellt mit GPT-Ada ein experimentelles KI-Modell vor, das den Aufbau spielbarer 3D-Welten beschleunigen soll. Als Demonstration entwickelte die KI-Firma nach eigenen Angaben in zwei Wochen zwei Spiele: \"CRITTERZ\" …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-will-die-entwicklung-von-videospielen-mit-gpt-ada-beschleunigen/",
-   "d": "2026-12-21T16:28:23+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 21.0
-  },
-  {
-   "t": "ChatGPT soll eine Bitlocker-Sperre unter Windows geknackt haben: Wie geht das?",
-   "s": "Ein Entwickler hat ChatGPT auf einen Windows-Laptop losgelassen, der eigentlich durch Bitlocker verschlüsselt wurde. Die KI soll innerhalb kürzester Zeit einen Weg an der Sperre vorbeigefunden haben. Wie es dazu kam.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/chatgpt-bitlocker-sperre-windows-geknackt-1779541",
-   "d": "2026-12-21T15:30:51+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Coding mit KI"
-   ],
-   "n": 2,
-   "r": 24.9
+   "n": 1,
+   "r": 9.6
   },
   {
    "t": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
@@ -294,22 +377,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.7
-  },
-  {
-   "t": "KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, PIN-Diebstahl",
-   "s": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/KI-Update-kompakt-Mistral-Datenschutz-Claude-Conjectures-PIN-Diebstahl-11566133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-21T14:00:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "Mistral & Europa",
-    "Regulierung & AI Act"
-   ],
-   "n": 2,
-   "r": 28.6
+   "r": 9.2
   },
   {
    "t": "Introducing OpenAI Voyager",
@@ -322,29 +390,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.6
-  },
-  {
-   "t": "\"Dann haben wir schon bei den Bildern einen Einheitsbrei\": Wie KI unsere Esskultur beeinflusst",
-   "s": "Auf Speisekarten mit makellosen Gerichten ist die Verwendung von KI am deutlichsten sichtbar. Doch auch auf anderen Ebenen findet die Technologie Eingang in uns",
-   "q": "t3n",
-   "l": "https://t3n.de/news/dann-haben-wir-schon-bei-den-bildern-einen-einheitsbrei-wie-ki-unsere-esskultur-beeinflusst-1779469",
-   "d": "2026-12-21T13:00:55+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.4
-  },
-  {
-   "t": "Telekom will erste KI-Gigafactory in Bayern bauen",
-   "s": "Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-21T10:23:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 4.0
+   "r": 9.1
   },
   {
    "t": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -355,20 +401,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.3
-  },
-  {
-   "t": "OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-   "s": "Eine KI sollte bei OpenAI Computerchips optimieren, schrieb aber Musik und Gedichte. Das war noch nicht das Seltsamste an dem Vorfall.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/OpenAI-schaltet-KI-Modell-nach-ungewoehnlichem-Verhalten-ab-11567460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-21T05:50:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 19.2
+   "r": 1.8
   },
   {
    "t": "The next generation of game development",
@@ -381,20 +414,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.2
-  },
-  {
-   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "s": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "d": "2026-12-21T00:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 8.3
+   "r": 7.7
   },
   {
    "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -407,7 +427,20 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.3
+   "r": 6.8
+  },
+  {
+   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "s": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "q": "OpenAI",
+   "l": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "d": "2026-12-21T00:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 6.8
   },
   {
    "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -451,38 +484,10 @@
    "r": 8.0
   },
   {
-   "t": "From better models to faster inference with Etched",
-   "s": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "t": "Market beyond your means",
+   "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "q": "OpenAI",
-   "l": "https://openai.com/index/faster-inference-with-etched",
-   "d": "2026-12-18T00:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI",
-    "Nvidia & Chips"
-   ],
-   "n": 1,
-   "r": 10.0
-  },
-  {
-   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "s": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/qodo",
-   "d": "2026-12-18T00:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI",
-    "Coding mit KI"
-   ],
-   "n": 2,
-   "r": 20.0
-  },
-  {
-   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "s": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "l": "https://openai.com/index/market-beyond-your-means",
    "d": "2026-12-18T00:00:00+00:00",
    "lang": "en",
    "tags": [
@@ -492,10 +497,10 @@
    "r": 6.0
   },
   {
-   "t": "Market beyond your means",
-   "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "s": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "q": "OpenAI",
-   "l": "https://openai.com/index/market-beyond-your-means",
+   "l": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "d": "2026-12-18T00:00:00+00:00",
    "lang": "en",
    "tags": [
@@ -517,6 +522,43 @@
  ],
  "videos": [
   {
+   "id": "XBz1yGo2NH4",
+   "t": "What happens when writing code gets easy?",
+   "q": "OpenAI",
+   "d": "2026-12-22T19:00:30+00:00",
+   "lang": "en",
+   "tags": [
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 11.9
+  },
+  {
+   "id": "DUvM458rSL4",
+   "t": "AI Is Running Out Of Impossible Math Problems",
+   "q": "Two Minute Papers",
+   "d": "2026-12-22T17:09:08+00:00",
+   "lang": "en",
+   "tags": [],
+   "n": 1,
+   "r": 7.6
+  },
+  {
+   "id": "NQuYA7F9MMo",
+   "t": "Das passiert 2027: Claude Model 7, Neues ChatGPT-Gerät, 1 Million Roboter & 800.000 Jobs weg",
+   "q": "Everlast AI",
+   "d": "2026-12-22T16:22:48+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic",
+    "Robotik",
+    "Jobs & Arbeit"
+   ],
+   "n": 2,
+   "r": 35.5
+  },
+  {
    "id": "dtoIt3YlWLI",
    "t": "Abhörsicher dank Quanten: China nutzt es SCHON per Satellit! (Prof. Klaus Mainzer)",
    "q": "Everlast AI Clips",
@@ -526,7 +568,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 12.0
+   "r": 10.5
   },
   {
    "id": "Q1ZCj4CJ8-o",
@@ -538,8 +580,8 @@
     "OpenAI",
     "Coding mit KI"
    ],
-   "n": 2,
-   "r": 25.4
+   "n": 1,
+   "r": 13.9
   },
   {
    "id": "xEXg5UPsouw",
@@ -549,7 +591,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 5.2
+   "r": 3.7
   },
   {
    "id": "ayePaKxAjfA",
@@ -560,8 +602,8 @@
    "tags": [
     "Robotik"
    ],
-   "n": 1,
-   "r": 9.0
+   "n": 2,
+   "r": 17.5
   },
   {
    "id": "Fe1KhJWR-UI",
@@ -571,7 +613,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 4.6
+   "r": 3.1
   },
   {
    "id": "X4SyCMN4P8Y",
@@ -581,19 +623,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 4.6
-  },
-  {
-   "id": "k6k-l4MAPCg",
-   "t": "Introducing OpenAI Voyager",
-   "q": "OpenAI",
-   "d": "2026-12-21T14:10:11+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 20.6
+   "r": 3.1
   },
   {
    "id": "n959__SVV4E",
@@ -603,7 +633,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.0
+   "r": 2.5
   },
   {
    "id": "P4O14iELFFc",
@@ -688,8 +718,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 16.0
+   "n": 1,
+   "r": 6.0
   },
   {
    "id": "000X3nRmMTA",
@@ -784,8 +814,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 16.0
+   "n": 1,
+   "r": 6.0
   },
   {
    "id": "AZ26UDqISdE",
@@ -822,19 +852,6 @@
    ],
    "n": 1,
    "r": 2.0
-  },
-  {
-   "id": "Lfg51vZ-Wjg",
-   "t": "Riesiges Update: Claude Duet, GPT-6.3 Astra, Claude AppStore & Nano Banana 3 | KI-NEWS",
-   "q": "Everlast AI",
-   "d": "2026-12-13T09:15:03+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 22.0
   },
   {
    "id": "eog15BLdmh4",
@@ -876,16 +893,6 @@
    "q": "Everlast Robotics",
    "d": "2026-12-09T16:15:08+00:00",
    "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "9cAkSBXcPUk",
-   "t": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-   "q": "Two Minute Papers",
-   "d": "2026-12-08T14:23:44+00:00",
-   "lang": "en",
    "tags": [],
    "n": 1,
    "r": 0.0
@@ -957,24 +964,29 @@
     "Robotik",
     "Jobs & Arbeit"
    ],
-   "n": 1,
-   "r": 10.0
+   "n": 2,
+   "r": 20.0
   }
  ],
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 16,
-   "quellen": 5
+   "meldungen": 14,
+   "quellen": 4
+  },
+  {
+   "name": "Claude / Anthropic",
+   "meldungen": 7,
+   "quellen": 4
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 6,
+   "meldungen": 5,
    "quellen": 3
   },
   {
-   "name": "Coding mit KI",
-   "meldungen": 5,
+   "name": "Robotik",
+   "meldungen": 3,
    "quellen": 3
   },
   {
@@ -983,23 +995,18 @@
    "quellen": 3
   },
   {
-   "name": "Claude / Anthropic",
-   "meldungen": 6,
+   "name": "Coding mit KI",
+   "meldungen": 3,
    "quellen": 2
   },
   {
-   "name": "Regulierung & AI Act",
+   "name": "DeepSeek & China",
    "meldungen": 2,
    "quellen": 2
   },
   {
    "name": "Nvidia & Chips",
-   "meldungen": 1,
-   "quellen": 1
-  },
-  {
-   "name": "Mistral & Europa",
-   "meldungen": 1,
+   "meldungen": 2,
    "quellen": 1
   }
  ],
@@ -1008,10 +1015,10 @@
    "name": "SpaceX",
    "sym": "SPCX",
    "info": "Raumfahrt · KI-Rechenzentren",
-   "preis": 151.77,
+   "preis": 150.23,
    "cur": "USD",
-   "d1": -1.45,
-   "m1": 13.8,
+   "d1": -1.01,
+   "m1": 12.7,
    "spark": [
     133.35,
     125.81,
@@ -1032,9 +1039,10 @@
     147.21,
     152.41,
     154.0,
-    151.77
+    151.77,
+    150.23
    ],
-   "t": "2026-12-21T21:00+00:00"
+   "t": "2026-12-22T19:25+00:00"
   },
   {
    "name": "UBTech Robotics",
@@ -1042,7 +1050,7 @@
    "info": "Humanoide Roboter",
    "preis": 76.55,
    "cur": "HKD",
-   "d1": -2.48,
+   "d1": -3.1,
    "m1": 27.1,
    "spark": [
     60.25,
@@ -1065,8 +1073,7 @@
     70.8,
     75.5,
     79.0,
-    78.5,
-    76.55
+    78.5
    ],
    "t": "2026-12-22T08:08+00:00"
   },
@@ -1074,10 +1081,10 @@
    "name": "Tesla",
    "sym": "TSLA",
    "info": "Optimus-Roboter · KI",
-   "preis": 391.54,
+   "preis": 391.89,
    "cur": "USD",
-   "d1": -0.46,
-   "m1": 1.6,
+   "d1": 0.09,
+   "m1": 1.7,
    "spark": [
     385.46,
     384.68,
@@ -1098,18 +1105,19 @@
     363.56,
     376.03,
     393.33,
-    391.54
+    391.54,
+    391.89
    ],
-   "t": "2026-12-21T21:00+00:00"
+   "t": "2026-12-22T19:25+00:00"
   },
   {
    "name": "Nvidia",
    "sym": "NVDA",
    "info": "KI-Chips",
-   "preis": 141.44,
+   "preis": 135.38,
    "cur": "USD",
-   "d1": 0.16,
-   "m1": -14.3,
+   "d1": -4.29,
+   "m1": -18.0,
    "spark": [
     165.05,
     155.38,
@@ -1130,18 +1138,19 @@
     123.28,
     137.77,
     141.22,
-    141.44
+    141.44,
+    135.38
    ],
-   "t": "2026-12-21T21:00+00:00"
+   "t": "2026-12-22T19:25+00:00"
   },
   {
    "name": "Alphabet",
    "sym": "GOOGL",
    "info": "Google · Gemini",
-   "preis": 290.16,
+   "preis": 289.5,
    "cur": "USD",
-   "d1": 2.72,
-   "m1": 2.9,
+   "d1": -0.23,
+   "m1": 2.6,
    "spark": [
     282.1,
     279.05,
@@ -1162,18 +1171,19 @@
     266.0,
     279.92,
     282.49,
-    290.16
+    290.16,
+    289.51
    ],
-   "t": "2026-12-21T21:00+00:00"
+   "t": "2026-12-22T19:25+00:00"
   },
   {
    "name": "Microsoft",
    "sym": "MSFT",
    "info": "Copilot · OpenAI-Partner",
-   "preis": 458.76,
+   "preis": 457.57,
    "cur": "USD",
-   "d1": 1.46,
-   "m1": -6.9,
+   "d1": -0.26,
+   "m1": -7.1,
    "spark": [
     492.5,
     496.13,
@@ -1194,9 +1204,10 @@
     422.29,
     439.2,
     452.15,
-    458.76
+    458.76,
+    457.57
    ],
-   "t": "2026-12-21T21:00+00:00"
+   "t": "2026-12-22T19:25+00:00"
   },
   {
    "name": "Anthropic",
