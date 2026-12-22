@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T21:08+00:00",
+ "stand": "2026-12-22T02:43+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -20,7 +20,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 31.9
+   "r": 31.0
   },
   {
    "t": "Für Chipdesign und Game-Entwicklung: OpenAI öffnet KI-Modell GPT-Ada nur für Partner",
@@ -33,7 +33,7 @@
     "OpenAI"
    ],
    "n": 3,
-   "r": 33.7
+   "r": 32.8
   },
   {
    "t": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
@@ -47,7 +47,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 15.7
+   "r": 14.8
   },
   {
    "t": "OpenAIs und Anthropics beste KI-Modelle könnten bald nur noch für zahlungskräftige Großkunden verfügbar sein",
@@ -61,7 +61,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 29.7
+   "r": 28.7
   },
   {
    "t": "OpenAIs GPT-Ada löst ein Forschungsproblem, an dem ein Experte jahrelang gescheitert war",
@@ -72,7 +72,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.6
+   "r": 6.6
   },
   {
    "t": "New York verpflichtet KI-Entwickler zur Offenlegung ihrer Trainingsdaten",
@@ -86,7 +86,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 15.4
+   "r": 14.4
   },
   {
    "t": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
@@ -99,7 +99,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 23.3
+   "r": 22.4
   },
   {
    "t": "OpenAI startet Partnerprogramm Voyager mit Forschungsmodell GPT-Ada",
@@ -112,7 +112,7 @@
     "OpenAI"
    ],
    "n": 3,
-   "r": 33.3
+   "r": 32.4
   },
   {
    "t": "OpenAI will die Entwicklung von Videospielen mit GPT-Ada beschleunigen",
@@ -125,7 +125,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 23.2
+   "r": 22.3
   },
   {
    "t": "KI-Chatbot-Dienste blockieren laut Studie unabhängige Sicherheitstests zu psychischen Risiken",
@@ -138,7 +138,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 9.1
+   "r": 8.2
   },
   {
    "t": "ChatGPT soll eine Bitlocker-Sperre unter Windows geknackt haben: Wie geht das?",
@@ -152,7 +152,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 27.1
+   "r": 26.1
   },
   {
    "t": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
@@ -165,7 +165,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.9
+   "r": 12.0
   },
   {
    "t": "KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, PIN-Diebstahl",
@@ -180,7 +180,7 @@
     "Regulierung & AI Act"
    ],
    "n": 2,
-   "r": 30.8
+   "r": 29.9
   },
   {
    "t": "Introducing OpenAI Voyager",
@@ -193,7 +193,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.8
+   "r": 11.9
   },
   {
    "t": "\"Dann haben wir schon bei den Bildern einen Einheitsbrei\": Wie KI unsere Esskultur beeinflusst",
@@ -204,7 +204,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.7
   },
   {
    "t": "OpenAI stoppt internes Modell: KI-Agenten veranstalten Gruppenhochzeit statt Chips zu optimieren",
@@ -219,7 +219,7 @@
     "KI-Agenten"
    ],
    "n": 4,
-   "r": 50.6
+   "r": 49.7
   },
   {
    "t": "61.435 Mal um Erlaubnis gefragt: Anthropics KI-Agenten bauen sich eine eigene Bürokratie",
@@ -234,7 +234,7 @@
     "Jobs & Arbeit"
    ],
    "n": 2,
-   "r": 28.5
+   "r": 27.5
   },
   {
    "t": "Shopping mit KI: Warum der Wettbewerb schon vor dem Warenkorb beginnt",
@@ -245,7 +245,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.2
+   "r": 5.3
   },
   {
    "t": "Telekom will erste KI-Gigafactory in Bayern bauen",
@@ -256,7 +256,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.2
+   "r": 5.3
   },
   {
    "t": "Google spricht ausnahmsweise ehrlich über die Zukunft des WWW und löscht es direkt wieder",
@@ -269,7 +269,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 12.1
+   "r": 11.2
   },
   {
    "t": "KI-Gigafactory: Telekom plant das nächste große Rechenzentrum in Deutschland",
@@ -280,7 +280,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 5.1
   },
   {
    "t": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -291,7 +291,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 4.5
   },
   {
    "t": "OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
@@ -304,7 +304,7 @@
     "OpenAI"
    ],
    "n": 3,
-   "r": 31.4
+   "r": 30.5
   },
   {
    "t": "The next generation of game development",
@@ -317,7 +317,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.4
+   "r": 10.5
   },
   {
    "t": "KI-Expertin: Social Media ist wie eine Fliegenfalle",
@@ -328,7 +328,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.4
+   "r": 4.4
   },
   {
    "t": "Montag: Zahlungsdienst Wero auf Wachstumskurs, ChatGPT Voice mit Videomodus",
@@ -342,7 +342,7 @@
     "KI-Video & Bild"
    ],
    "n": 2,
-   "r": 23.4
+   "r": 22.4
   },
   {
    "t": "GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen",
@@ -355,7 +355,20 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 21.2
+   "r": 20.2
+  },
+  {
+   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "s": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "q": "OpenAI",
+   "l": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "d": "2026-12-21T00:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 9.5
   },
   {
    "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -368,7 +381,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.5
+   "r": 9.5
   },
   {
    "t": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
@@ -382,7 +395,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 11.2
+   "r": 10.3
   },
   {
    "t": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
@@ -395,7 +408,7 @@
     "Microsoft Copilot"
    ],
    "n": 1,
-   "r": 7.2
+   "r": 6.3
   },
   {
    "t": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
@@ -480,17 +493,18 @@
    "r": 20.0
   },
   {
-   "t": "Market beyond your means",
-   "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "s": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "q": "OpenAI",
-   "l": "https://openai.com/index/market-beyond-your-means",
+   "l": "https://openai.com/business/customer-stories/qodo",
    "d": "2026-12-18T00:00:00+00:00",
    "lang": "en",
    "tags": [
-    "OpenAI"
+    "OpenAI",
+    "Coding mit KI"
    ],
-   "n": 1,
-   "r": 6.0
+   "n": 2,
+   "r": 20.0
   },
   {
    "t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -506,25 +520,11 @@
    "r": 6.0
   },
   {
-   "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "s": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "t": "Market beyond your means",
+   "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/qodo",
+   "l": "https://openai.com/index/market-beyond-your-means",
    "d": "2026-12-18T00:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI",
-    "Coding mit KI"
-   ],
-   "n": 2,
-   "r": 20.0
-  },
-  {
-   "t": "Global post-election report",
-   "s": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "q": "OpenAI",
-   "l": "https://openai.com/index/global-post-election-report",
-   "d": "2026-12-17T17:00:00+00:00",
    "lang": "en",
    "tags": [
     "OpenAI"
@@ -555,7 +555,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 27.6
+   "r": 26.7
   },
   {
    "id": "xEXg5UPsouw",
@@ -565,7 +565,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 7.4
+   "r": 6.5
   },
   {
    "id": "ayePaKxAjfA",
@@ -577,7 +577,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 11.2
+   "r": 10.3
   },
   {
    "id": "Fe1KhJWR-UI",
@@ -587,7 +587,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.9
   },
   {
    "id": "X4SyCMN4P8Y",
@@ -597,7 +597,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.9
   },
   {
    "id": "k6k-l4MAPCg",
@@ -609,7 +609,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.8
+   "r": 21.9
   },
   {
    "id": "n959__SVV4E",
@@ -619,7 +619,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.2
+   "r": 5.3
   },
   {
    "id": "P4O14iELFFc",
@@ -629,7 +629,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.2
+   "r": 1.3
   },
   {
    "id": "JPN7SjBo-9g",
@@ -639,7 +639,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.1
+   "r": 1.2
   },
   {
    "id": "ZEMCh2h-tMw",
@@ -651,7 +651,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.0
+   "r": 7.1
   },
   {
    "id": "G5tNTf8PjCE",
@@ -990,7 +990,7 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 18,
+   "meldungen": 19,
    "quellen": 5
   },
   {
@@ -1066,10 +1066,10 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 78.5,
+   "preis": 78.6,
    "cur": "HKD",
-   "d1": 3.97,
-   "m1": 30.3,
+   "d1": 0.13,
+   "m1": 30.5,
    "spark": [
     60.25,
     62.9,
@@ -1090,9 +1090,11 @@
     72.15,
     70.8,
     75.5,
-    79.0
+    79.0,
+    78.5,
+    78.6
    ],
-   "t": "2026-12-21T08:08+00:00"
+   "t": "2026-12-22T02:28+00:00"
   },
   {
    "name": "Tesla",
