@@ -1,0 +1,19 @@
+Dieses Reel hat kein Mensch gebaut. Claude Opus 5.6 hat es programmiert, Bild für Bild.
+
+Ich hab nur gesagt: „Mach ein Video zum neuen Opus-Modell.“ Daraus wurden rund 200.000 Lichtpunkte, die mein Gesicht, Code und Zahlen formen. Kein Schnittprogramm, kein Videogenerator.
+
+Was du über das neue Modell von Anthropic wissen musst:
+→ Seit 21. Dezember da, zum gleichen Token-Preis wie der Vorgänger.
+→ Es sieht besser: Ein Puzzle nur per Maus löste es in 5 von 5 Versuchen, der Vorgänger in keinem.
+→ Im Programmier-Test FrontierCode 2.0 schafft es auf mittlerer Stufe 56 % statt 31 %.
+→ Opus 5.6 gibt's in den Bezahl-Abos. Kostenlos bekommst du das neue Sonnet 5.6.
+→ Bis 3. Januar gibt es in vielen Bezahl-Abos bis zu doppelt so viel Nutzung, wenn dein Konto schon vor dem 21.12. bestand.
+
+Ehrlich dazu: Die Zahlen kommen von Anthropic selbst. Und es ist nicht überall vorn, bei Geschäftsabläufen liegt Gemini 4 Neon vor ihm.
+
+Was würdest du damit bauen? Schreib's in die Kommentare und schick das Reel jemandem, der noch eine Idee liegen hat.
+
+KI-generiert. Foto: echt. Musik: Mixkit.
+Quelle: anthropic.com, 21.12.2026
+
+#ClaudeOpus #KI #Claude #KINews #FlowMediaAI
