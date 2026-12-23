@@ -48,8 +48,15 @@ h1,h2{font:700 clamp(38px,11.4vw,60px)/1.02 Oswald,sans-serif;text-transform:upp
 #own{display:flex;flex-direction:column;justify-content:center;background:var(--ink);color:#fff}#own input{width:100%;border-bottom:3px solid #fff;font:700 31px/1.25 Oswald;text-transform:uppercase;padding:10px 0;border-radius:0;outline:0}#own input::placeholder{color:#777}
 /* consent line is styled for dark pages, adapt to paper */
 .fm-inline,.fm-inline a,.fm-inline button{color:var(--mute)!important}.fm-inline button{border-color:#0b0b0b66!important;min-height:32px;min-width:44px}.fm-inline button[data-c=ja]{background:var(--ink)!important;color:#fff!important}
+.mini{margin-left:auto;display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font:700 16px/1 Oswald;letter-spacing:.02em;min-height:44px;white-space:nowrap}.mini svg{width:24px;height:24px}.q{animation:q 4.5s cubic-bezier(.6,0,.2,1) infinite}@keyframes q{0%{stroke-dasharray:0 100}35%,88%{stroke-dasharray:25 100;opacity:1}100%{stroke-dasharray:25 100;opacity:0}}
+/* 15 minute clock: every day sweeps one quarter */
+.clock{position:relative;width:min(300px,80vw);aspect-ratio:1;margin:26px auto 0;container-type:inline-size}.clock svg{width:100%;height:100%;overflow:visible}
+#tk line{stroke:#0b0b0b2e;stroke-width:3;stroke-linecap:butt;transition:stroke .25s,stroke-width .25s,transform .45s cubic-bezier(.2,1.6,.4,1)}#tk line.on{stroke:var(--blue);stroke-width:8}#tk line.ink{stroke:var(--ink);stroke-width:8}
+#hd{fill:var(--blue)}.cc{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.cc b{font:700 36cqw/1 Oswald;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:-4px 0 2px}.cc small{font:700 max(15px,5.8cqw)/1.2 Oswald;text-transform:uppercase}.cc #cm{color:var(--mute)}
+.clock.end #hd{opacity:0}.clock.end .cc b{color:var(--blue);animation:pop .5s cubic-bezier(.2,1.7,.4,1)}@keyframes pop{from{transform:scale(.7)}}
+.days b,.days strong{transition:color .3s,transform .45s cubic-bezier(.2,1.6,.4,1)}.days li{position:relative}.days li::after{content:"";position:absolute;left:0;bottom:-2px;height:3px;width:100%;background:var(--blue);transform:scaleX(var(--p,0));transform-origin:0 0}.days li.done b{color:var(--blue)}.days li.now strong{transform:translateX(6px)}
 /* rest */
-section{padding-top:84px}.days{list-style:none;padding:0;margin-top:26px;border-top:3px solid var(--ink)}.days li{display:grid;grid-template-columns:62px 1fr;align-items:center;padding:17px 0;border-bottom:1px solid #0b0b0b26}.days b{font:700 44px/1 Oswald;color:#b9b9b1}.days li:last-child b{color:var(--blue)}.days strong{display:block;font:600 21px/1.25 Oswald;text-transform:uppercase}.days span{font-size:15px;color:var(--mute)}
+section{padding-top:84px}.days{list-style:none;padding:0;margin-top:26px;border-top:3px solid var(--ink)}.days li{display:grid;grid-template-columns:62px 1fr;align-items:center;padding:17px 0;border-bottom:1px solid #0b0b0b26}.days b{font:700 44px/1 Oswald;color:#b9b9b1}.days strong{display:block;font:600 21px/1.25 Oswald;text-transform:uppercase}.days span{font-size:15px;color:var(--mute)}
 .mk{background:var(--ink);color:#fff;margin-top:84px;padding:64px 0 60px}.mk em,.b{font-style:normal;color:#fff;background:var(--blue);padding:0 .16em;display:inline-block}.mk video{display:block;width:100%;aspect-ratio:9/14;object-fit:cover;margin-top:28px;background:#222}.mk p{margin-top:16px;color:#d6d6d0}
 .legal{text-align:center;font-size:13px;color:var(--mute);padding-top:30px}.legal a{color:inherit;display:inline-block;padding:8px 9px}
 .dock{position:fixed;z-index:20;left:0;right:0;bottom:0;padding:10px 20px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(#F4F4F100,var(--paper) 30%)}
@@ -62,11 +69,12 @@ dialog{border:0;padding:0;margin:auto auto 0;width:min(520px,100%);max-width:non
 @media(min-height:800px){:root{--k:.66}}@media(max-height:690px){:root{--k:.48}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
 </style></head><body>
-<div class="w"><header><img src="media/maik-bruecke.jpg" alt="">Flow Media AI</header>
+<div class="w"><header><img src="media/maik-bruecke.jpg" alt="">Flow Media AI<a class="mini" href="#zeit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="2"/><circle class="q" cx="12" cy="12" r="4.5" fill="none" stroke="#2F5BFF" stroke-width="9" pathLength="100" stroke-dasharray="25 100" transform="rotate(-90 12 12)"/></svg>15 Min. am Tag</a></header>
 <h1>Bau dir <span class="rl" id="rl"></span></h1><p class="sub" id="sub"></p></div>
 <div class="shelf" id="shelf" tabindex="0" aria-label="Beispiele, wischen zum Blättern"></div>
 <div class="dots" id="dots" aria-hidden="true"></div><p class="cap">Alle Beispiele sind mit KI gebaut. Betriebe und Zahlen sind erfunden.</p>
-<div class="w"><section><h2>In 5 Tagen<br><span style="color:var(--blue)">zum Prototyp.</span></h2><ol class="days"><li><b>1</b><div><strong>KI startklar machen</strong></div></li><li><b>2</b><div><strong>Dein Agent kennt dich</strong></div></li><li><b>3</b><div><strong>Dein erster Skill</strong></div></li><li><b>4</b><div><strong>Dein Skill arbeitet für dich</strong></div></li><li><b>5</b><div><strong>Dein Projekt steht</strong></div></li></ol><p style="margin-top:18px;color:var(--mute)">Kostenlos. 15 Minuten am Tag. Start, wann du willst.</p></section></div>
+<div class="w"><section id="zeit"><h2>15 Minuten<br><span style="color:var(--blue)">am Tag.</span></h2><p class="sub" style="min-height:0">In 5 Tagen zum Prototyp. Neben dem Tagesgeschäft.</p>
+<div class="clock" id="clock" aria-hidden="true"><svg viewBox="-160 -160 320 320"><g id="tk"></g><g id="hd"><circle cx="0" cy="-104" r="7"/></g></svg><div class="cc"><small id="cd">5 Tage</small><b id="cn">15</b><small id="cm">Minuten</small></div></div><ol class="days"><li><b>1</b><div><strong>KI startklar machen</strong></div></li><li><b>2</b><div><strong>Dein Agent kennt dich</strong></div></li><li><b>3</b><div><strong>Dein erster Skill</strong></div></li><li><b>4</b><div><strong>Dein Skill arbeitet für dich</strong></div></li><li><b>5</b><div><strong>Dein Projekt steht</strong></div></li></ol><p style="margin-top:18px;color:var(--mute)">Kostenlos. Start, wann du willst.</p></section></div>
 <div class="mk"><div class="w"><h2>Ich bin an<br><em>deiner Seite.</em></h2><video src="media/start.mp4" poster="media/start.jpg" controls playsinline preload="none"></video><p>Du hängst fest? Schreib in die WhatsApp-Gruppe. Ich helfe dir weiter.</p></div></div>
 <p class="legal"><a href="details.html">Alle Details</a><a href="../../flow-dna/">Demos &amp; Fotonachweise</a><a href="../landing-page/impressum.html">Impressum</a><a href="../landing-page/datenschutz.html">Datenschutz</a><br><span id="consent-slot"></span></p>
 <div class="dock"><button class="cta" id="cta">Kostenlos mitbauen →</button></div>
@@ -157,4 +165,14 @@ document.querySelector('a[href="details.html"]').onclick=()=>capture("five_day_d
 document.querySelectorAll('a[href="details.html"],a[href="tage.html"]').forEach(a=>a.search=location.search);
 document.querySelector(".mk video").addEventListener("play",()=>capture("five_day_video_play",{video:"start",seite:"idee"},{send_instantly:true}),{once:true});
 capture("five_day_landing_view",{variante:"idee"});
+document.querySelector(".mini").onclick=e=>{e.preventDefault();$("zeit").scrollIntoView({behavior:calm?"auto":"smooth"})};
+// 15 minute clock, runs only while visible
+{const L=[...document.querySelectorAll(".days li")],NS="http://www.w3.org/2000/svg",tk=[];for(let i=0;i<60;i++){const l=document.createElementNS(NS,"line");l.setAttribute("y1",-150);l.setAttribute("y2",i%5?-128:-118);const g=document.createElementNS(NS,"g");g.setAttribute("transform",`rotate(${i*6+3})`);g.append(l);$("tk").append(g);tk.push(l)}
+const txt=(i,t)=>{if($(i).textContent!==t)$(i).textContent=t},DAY=2100,RUN=1500,END=3800;
+function draw(ms){const d=Math.min(4,Math.floor(ms/DAY)),end=ms>=5*DAY,q=end?1:Math.min(1,(ms-d*DAY)/RUN),e=q<.5?2*q*q:1-2*(1-q)*(1-q),m=d*15+e*15;
+ tk.forEach((l,i)=>{l.classList.toggle("on",end||i<m);l.classList.toggle("ink",!end&&i<m-60)});$("hd").setAttribute("transform",`rotate(${end?450:m*6})`);
+ txt("cd",end?"5 Tage":"Tag "+(d+1));txt("cn",String(end?75:Math.round(e*15)));txt("cm",end?"Minuten gesamt":"Minuten");$("clock").classList.toggle("end",end);
+ L.forEach((l,i)=>{l.style.setProperty("--p",end||i<d?1:i===d?e:0);l.classList.toggle("done",end||i<d||(i===d&&q===1));l.classList.toggle("now",!end&&i===d)})}
+if(calm)draw(5*DAY);else{draw(0);let on=false,ms=0,last=0;const f=t=>{if(!on)return;ms+=Math.min(60,t-last);last=t;if(ms>5*DAY+END)ms=0;draw(ms);requestAnimationFrame(f)};
+new IntersectionObserver(x=>{const v=x[x.length-1].isIntersecting;if(v&&!on){on=true;last=performance.now();requestAnimationFrame(f);if(!seen.has("zeit")){seen.add("zeit");capture("five_day_zeit_view",{})}}else if(!v)on=false},{threshold:.35}).observe($("clock"))}}
 </script></body></html>
