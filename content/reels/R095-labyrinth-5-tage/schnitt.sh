@@ -1,0 +1,2 @@
+set -e
+ffmpeg -v error -y -framerate 24 -i fin/%04d.jpg -framerate 24 -i ov/%04d.png -i ton.wav -filter_complex "[0]scale=1080:1920:flags=lanczos,format=gbrp,split[a][b];[b]curves=all='0/0 0.72/0 1/1',scale=270:480,gblur=sigma=16,scale=1080:1920[g];[a][g]blend=all_mode=screen:all_opacity=0.75,unsharp=5:5:0.5,format=gbrp[c];[c][1]overlay=format=gbrp,format=yuv420p[o]" -map "[o]" -map 2:a -t 13.5 -r 24 -c:v libx264 -preset medium -crf 17 -maxrate 10M -bufsize 14M -c:a aac -b:a 256k -movflags +faststart R095.mp4

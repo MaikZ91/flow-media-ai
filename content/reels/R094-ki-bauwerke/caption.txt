@@ -1,0 +1,20 @@
+Wenn KI ein Bauwerk wäre: vom Kölner Dom zum 1.000-Meter-Turm. In vier Jahren. 🏗️
+
+ChatGPT 2022: Kölner Dom, 157 m
+GPT-4: Eiffelturm, 330 m
+GPT-4o mini: Berliner Fernsehturm, 368 m
+GPT-4o: Empire State Building, 443 m
+Gemini 2.5 Pro: Shanghai Tower, 632 m
+GPT-5: Merdeka 118, 679 m
+GPT-5.6 Sol: Burj Khalifa, 830 m
+GPT-Ada: Jeddah Tower, geplant über 1.000 m und noch im Bau. Genau wie KI.
+
+Wie ich rechne: Epoch AI gibt KI-Modellen eine Punktzahl. ChatGPT habe ich auf den Kölner Dom gelegt, das aktuell höchste Modell auf den Jeddah Tower, alles dazwischen umgerechnet und das passende Bauwerk gesucht. Ein Bild zum Verstehen, keine exakte Messung.
+
+Bei welchem Bauwerk bist du eingestiegen?
+
+Schick das jemandem, der KI noch beim Kölner Dom einordnet.
+
+3D-Animation, mit Claude Opus 5.6 in Blender gebaut. Punktzahlen: Epoch AI, Dezember 2026.
+
+#KI #ChatGPT #Architektur #Blender3D #FlowMediaAI
