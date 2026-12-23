@@ -153,7 +153,8 @@ $("go").onclick=e=>{step="drin";join("chat");if(/Android/i.test(navigator.userAg
 document.querySelector("#help a").onclick=()=>capture("five_day_join_help",{hilfe:"tag1",join_role:role||null},{send_instantly:true});
 $("copy").onclick=async()=>{capture("five_day_join_help",{hilfe:"kopieren",join_role:role||null},{send_instantly:true});try{await navigator.clipboard.writeText(G);$("copy").textContent="Kopiert ✓"}catch{prompt("Link kopieren:",G)}};
 document.fonts.ready.then(()=>{const s=$("rl").querySelector("span");if(s)word(P[cur][0],1)});go(0);
-document.querySelectorAll('a[href="tage.html"]').forEach(a=>a.search=location.search);
+document.querySelector('a[href="details.html"]').onclick=()=>capture("five_day_details_click",{from:"footer"},{send_instantly:true});
+document.querySelectorAll('a[href="details.html"],a[href="tage.html"]').forEach(a=>a.search=location.search);
 document.querySelector(".mk video").addEventListener("play",()=>capture("five_day_video_play",{video:"start",seite:"idee"},{send_instantly:true}),{once:true});
 capture("five_day_landing_view",{variante:"idee"});
 </script></body></html>
