@@ -3,6 +3,9 @@ html,body{margin:0;background:transparent}#s{width:1080px;height:1920px;position
 .g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,8,.35),rgba(12,11,8,0) 220px,rgba(12,11,8,0) 1030px,#0c0b08 1128px)}#phs{position:absolute;inset:0;z-index:1}
 .ph{position:absolute;left:34px;top:255px;width:436px;height:890px;background:#0b0b0b;border-radius:62px;box-shadow:0 0 0 2px rgba(255,255,255,.22),0 40px 90px rgba(0,0,0,.6);overflow:hidden;box-sizing:border-box;border:12px solid #0b0b0b}
 .ph img{position:absolute;left:0;top:0;width:100%}
+.clk{position:absolute;inset:0;background:#F4F4F1;color:#0b0b0b}.clk svg{position:absolute;left:14px;top:46px;width:384px;height:384px;overflow:visible}
+.clk .cc{position:absolute;left:0;right:0;top:118px;text-align:center;font:700 30px/1.2 Oswald;text-transform:uppercase}.clk .cc b{display:block;font:700 148px/1.08 Oswald;letter-spacing:-.03em}
+.clk .d{position:absolute;left:28px;right:28px;height:68px;display:flex;align-items:center;gap:16px;font:700 23px Inter;border-top:2px solid #0b0b0b22;white-space:nowrap}.clk .d b{font:700 38px Oswald;width:26px}.clk .d i{position:absolute;left:0;bottom:-3px;height:5px;width:100%;background:#2F5BFF;transform-origin:0 50%}
 .t{position:absolute;left:60px;right:60px;top:1245px;z-index:5}
 .t .a{font:700 88px/1.1 Oswald;text-transform:uppercase;white-space:nowrap}
 .t .w{display:inline-block;margin-top:14px;padding:4px 24px 12px;background:#2F5BFF;font:700 104px/1.15 Oswald;text-transform:uppercase;white-space:nowrap;transform-origin:0 50%}
@@ -14,20 +17,28 @@ html,body{margin:0;background:transparent}#s{width:1080px;height:1920px;position
 const $=i=>document.getElementById(i),C=x=>Math.min(1,Math.max(0,x)),E=(t,a,d)=>1-Math.pow(1-C((t-a)/d),3);
 // [start, image, word]
 const S=[[0,'p6.png'],[.27,'p2.png'],[.54,'p5.png'],[.81,'p3.png'],[1.08,'p4.png'],[1.35,'p1.png'],[1.62,'p7.png'],
-[2.2,'physio.jpg','deine Website.'],[4,'p1.png','dein Cockpit.','p1b.png'],[5.7,'p2.png','deinen KI-Agenten.'],[7.4,'p3.png','dein Angebots-Tool.'],[9.1,'p4.png','dein Content-System.'],[10.8,'p5.png','dein Buchungssystem.'],[12.4,'p6.png','deine Kunden-App.'],[14,'p7.png','deine Idee.']],END=17.23;
-$('phs').innerHTML=S.map(s=>`<div class="ph"><img src="${s[1]}">${s[3]?`<img src="${s[3]}">`:''}</div>`).join('');const P=[...document.querySelectorAll('.ph')];
+[2.2,'physio.jpg','deine Website.'],[3.75,'p1.png','dein Cockpit.','p1b.png'],[5.05,'CLOCK','am Tag.'],[7.75,'p2.png','deinen KI-Agenten.'],[9.05,'p3.png','dein Angebots-Tool.'],[10.3,'p4.png','dein Content-System.'],[11.55,'p5.png','dein Buchungssystem.'],[12.8,'p6.png','deine Kunden-App.'],[14.1,'p7.png','deine Idee.']],K=9,END=17.23;
+// 15 minute clock from the landing page: spoken "jeden Tag 15 Minuten" at 5.4-7.0 s
+const D=['KI startklar machen','Dein Agent kennt dich','Dein erster Skill','Dein Skill arbeitet für dich','Dein Projekt steht'],T0=5.3,DAY=.38;
+const CLK=`<div class="clk"><svg viewBox="-160 -160 320 320">${[...Array(60)].map((_,i)=>`<g transform="rotate(${i*6+3})"><line class="tk" y1="-150" y2="${i%5?-128:-118}"/></g>`).join('')}<g id="hd"><circle cy="-111" r="8" fill="#2F5BFF"/></g></svg><div class="cc"><span id="cd"></span><b id="cn"></b><span id="cm"></span></div>${D.map((x,i)=>`<div class="d" style="top:${462+i*76}px"><b>${i+1}</b>${x}<i></i></div>`).join('')}</div>`;
+function clock(t){const x=Math.max(0,(t-T0)/DAY),end=x>=5,d=Math.min(4,Math.floor(x)),f=end?1:C((x-d)/.84),m=end?75:d*15+f*15;
+ document.querySelectorAll('.tk').forEach((l,i)=>{const n=Math.floor(m),on=i<n,ink=!end&&i<n-60;l.setAttribute('stroke',ink?'#0b0b0b':on?'#2F5BFF':'#0b0b0b2e');l.setAttribute('stroke-width',on?8:3)});
+ $('hd').setAttribute('transform',`rotate(${m*6})`);$('hd').style.opacity=end?0:1;
+ $('cd').textContent=end?'5 Tage':'Tag '+(d+1);$('cn').textContent=end?'75':Math.max(1,Math.round(f*15));$('cn').style.color=end?'#2F5BFF':'';$('cm').textContent=end?'Minuten gesamt':$('cn').textContent=='1'?'Minute':'Minuten';
+ document.querySelectorAll('.d').forEach((l,i)=>{l.children[1].style.transform=`scaleX(${end||i<d?1:i==d?f:0})`;l.children[0].style.color=end||i<d?'#2F5BFF':''})}
+$('phs').innerHTML=S.map(s=>s[1]=='CLOCK'?`<div class="ph">${CLK}</div>`:`<div class="ph"><img src="${s[1]}">${s[3]?`<img src="${s[3]}">`:''}</div>`).join('');const P=[...document.querySelectorAll('.ph')];
 function fit(){const w=$('w');w.style.transform='';const m=960/w.offsetWidth;return Math.min(1,m)}
 function setT(t){
- let c=0;S.forEach((s,i)=>{if(t>=s[0])c=i});
+ let c=0;clock(t);S.forEach((s,i)=>{if(t>=s[0])c=i});
  P.forEach((p,i)=>{const on=i==c||i==c-1;p.style.visibility=on?'visible':'hidden';if(!on)return;const fast=i<7||c<7,d=fast?.2:.34;
   if(i==c){const e=i==0?1:E(t,S[i][0],d);p.style.zIndex=2;p.style.transform=`translateY(${(1-e)*1300}px) rotate(${(1-e)*8-1.5}deg)`;
    if(i==7){const f=C((t-S[i][0]-.6)/1.15),g=f*f*(3-2*f);p.firstChild.style.transform=`translateY(${-g*1100}px)`}
    if(p.children[1])p.children[1].style.opacity=E(t,S[i][0]+.85,.18)}
   else{const e=E(t,S[c][0],d);p.style.zIndex=1;p.style.transform=`translate(${-e*620}px,${-e*40}px) rotate(${-1.5-e*10}deg)`}});
  const q=t<2.1?0:t<15.55?1:2;
- $('a').textContent=['Gründer?','In 5 Tagen baust du','Melde dich heute'][q];
+ $('a').textContent=c==K&&q==1?'Nur 15 Minuten':['Gründer?','In 5 Tagen baust du','Melde dich heute'][q];document.querySelector('.b').style.visibility=c==K?'hidden':'visible';
  $('w').textContent=q==0?'Und lost mit KI?':q==1?S[c][2]||'':'noch an.';
- $('u').textContent=q==0?'Dann schau dir das an.':q==1?(t<11.1?'Kostenlos. 15 Minuten am Tag.':'Du baust. Ich zeige dir wie.'):'Kostenlos: 5-Tage Focus-Challenge.';
+ $('u').textContent=q==0?'Dann schau dir das an.':q==1?(c==K?'In 5 Tagen zum Prototyp.':t<11.1?'Kostenlos. 15 Minuten am Tag.':'Du baust. Ich zeige dir wie.'):'Kostenlos: 5-Tage Focus-Challenge.';
  $('w').style.visibility=$('w').textContent?'visible':'hidden';const k=fit(),st=q==1?S[c][0]:q==2?15.55:-1,e=E(t,st,.22);
  $('w').style.transform=`scale(${k*(.86+.14*e)})`;
 }setT(0)</script></body></html>
