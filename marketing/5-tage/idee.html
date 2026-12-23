@@ -89,7 +89,7 @@ const WHO=[
 const MINE=["Eigene",["Kennenlernen","Angebot ansehen","Frage stellen"],"Schön, dass du hier bist.","Was bietet ihr an?","Gern zeige ich dir alles. Was interessiert dich am meisten?",["Anfrage kommt rein","KI sortiert und fasst zusammen","Antwort liegt bereit"]];
 const WHAT=["App","KI-Assistent","Automation","Website","Dashboard"];
 const DAYS=[["KI startklar machen","Du richtest dein Werkzeug ein."],["Dein Agent kennt dich","Er weiß, wer du bist und was du vorhast."],["Dein erster Skill","Du bringst deiner KI eine Aufgabe bei."],["Dein Skill arbeitet für dich","Du setzt ihn für deine Idee ein."],["Dein Projekt steht","Am Ende funktioniert etwas, das dir gehört."]];
-let sel=[0,0],own="",shown="",timer;
+let sel=[0,4],own="",shown="",timer;
 const T={
 0:(w,n)=>`<span class=tag>${n}</span><h3>Was darf es sein?</h3>${w[1].map((o,i)=>`<button class="row${i?"":" on"}" data-a=pick>${o}</button>`).join("")}<div class=slots>${["09:30","11:00","14:15","16:00","17:30","19:00"].map((s,i)=>`<button class="${i==2?"on":""}" data-a=pick>${s}</button>`).join("")}</div><button class=go data-a=book>Termin buchen</button>`,
 1:(w,n)=>`<span class=tag>Assistent · ${n}</span><h3>Antwortet sofort.</h3><div class=log aria-live=polite><div class=b>Hi! Wie kann ich dir helfen?</div></div><button class=q data-a=ask data-i=0>${w[3]}</button><button class=q data-a=ask data-i=1>Hast du einen Termin frei?</button>`,
@@ -126,5 +126,6 @@ DAYS.forEach((d,i)=>{const b=document.createElement("button");b.textContent=i+1;
 // join
 const G=window.FIVE.gruppe;$("cta").href=G;$("cta").onclick=e=>{if(/Android/i.test(navigator.userAgent)){e.preventDefault();location.href="intent://chat.whatsapp.com/"+G.split("/").pop()+"#Intent;scheme=https;package=com.whatsapp;S.browser_fallback_url="+encodeURIComponent(G)+";end"}setTimeout(()=>$("help").classList.add("on"),2500)};
 $("copy").onclick=async()=>{try{await navigator.clipboard.writeText(G);$("copy").textContent="Kopiert ✓"}catch{prompt("Link kopieren:",G)}};
-draw();setTimeout(()=>{if(!reels[0].scrollTop&&!reels[1].scrollTop){spin(0,3,1500);spin(1,1,2000)}},500);
+let touched=0;document.querySelector(".dial").addEventListener("pointerdown",()=>touched=1);$("mix").addEventListener("click",()=>touched=1);
+reels[1].scrollTop=4*HT;draw();setTimeout(()=>{if(!touched&&!own){spin(0,3,1500);spin(1,0,2000)}},500);
 </script></body></html>
