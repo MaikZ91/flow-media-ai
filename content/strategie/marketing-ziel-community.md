@@ -76,7 +76,8 @@ Auslöser: ein unpassender Beitritt aus der Anzeige; seit 30.11. klickten 16 von
 
 ## Challenge-Seite seit 23.12.2026: „Bau dir …“ für alle (Maik: „Stell auf 100 Prozent“)
 
-- Alle Besucher von `marketing/5-tage/` sehen `idee.html` (PostHog `variante`/`ab` = `idee`). Der A/B-Test Vertrauensseite gegen Story-Seite (seit 21.12.) ist damit beendet; beide bleiben über `?ab=vertrauen` und `?ab=story` ansehbar.
+- Alle Besucher von `marketing/5-tage/` sehen dieselbe Seite, sie liegt direkt in `index.html` (keine Umleitung mehr; `idee.html` leitet nur weiter, die frühere Fassung liegt in `neu.html`; PostHog `variante`/`ab` = `idee`). Der A/B-Test Vertrauensseite gegen Story-Seite (seit 21.12.) ist damit beendet; beide bleiben über `?ab=vertrauen` und `?ab=story` ansehbar.
 - Aufbau: Handys mit Business-Anwendungen (Website, Business-Cockpit, Anfragen-Agent, Angebote, Content, Buchung, Kunden-App, eigene Idee) laufen von selbst durch, dann Chat, dann WhatsApp-Gruppe. Events: `five_day_regal_view` (`auto` = von selbst), `five_day_chat_open`, `five_day_chat_role`, `five_day_join_click`.
 - Look-Vorgabe von Maik: heller Papier-Look, große schwarze Versalien, eine blaue Zeile, echte Handys. Kein dunkler Blau-Glow, keine 3D-Deko, keine Hunde, keine Spielerei: Anwendungen für Selbstständige und Gründer.
 - Vergleich nur noch vorher/nachher (nicht zeitgleich), deshalb vorsichtig auswerten.
+- Tempo-Regel von Maik (23.12.): Besucher kommen aus Instagram und haben keine Zeit. Angebot in der ersten Sekunde klar (Überschrift „In 5 Tagen baust du …“, „Kostenlose Challenge“), rund 1,5 s pro Idee, Animationen höchstens 2 s.
