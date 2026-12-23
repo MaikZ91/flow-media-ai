@@ -22,7 +22,7 @@ for fr in ([int(x)-1 for x in __import__('sys').argv[1:]] or range(360)):
         else:
             z='500 m, noch im Bau' if i==7 and t<GROW else (f'geplant {dz(500+int(508*(1-(1-min(1,(t-GROW)/1.4))**3)))} m' if i==7 else f'{dz(n)} m')
             nm=(m if 'mini' in m or '4o' in m else m.upper())
-            o=lay([(nm,f('Oswald700',122),165,O),(b.upper(),f('Oswald700',64),318,W),(z+'  ·  KI-Stand '+y,f('Montserrat600',42),408,W)],u,int((1-u)*26))
+            o=lay([(nm,f('Oswald700',122),165,O),(b.upper(),f('Oswald700',64),318,W),(z if i==7 and t<GROW else z+'  ·  KI-Stand '+y,f('Montserrat600',42),408,W)],u,int((1-u)*26))
     else:
         u=min(1,(t-WIDE-.35)/.3)
         o=lay([('VIER JAHRE.',f('Oswald700',140),165,W),('Vom Kölner Dom zum 1.000-Meter-Turm',f('Montserrat600',42),342,O),('Höhe = Punktzahl im KI-Index von Epoch AI, in Meter umgerechnet',f('Montserrat600',27),420,W)],u,int((1-u)*26))
