@@ -1,0 +1,30 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600&family=Inter:wght@500;700&display=swap"><style>
+html,body{margin:0}#s{width:1080px;height:1920px;position:relative;overflow:hidden;background:#050505;color:#fff;font-family:Inter}
+.v,.im{position:absolute;inset:0}.im{background-size:cover}
+#f{background-image:url(maik.jpg);filter:grayscale(1) contrast(1.08)}#p{background-image:url(pixel.jpg)}
+.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.6),rgba(5,5,5,.05) 24%,rgba(5,5,5,.1) 40%,rgba(5,5,5,.9) 66%,#050505 84%)}
+#dk{background:#050505}
+.lbl{position:absolute;left:72px;top:230px;font:600 30px Montserrat;letter-spacing:.18em}
+h1{position:absolute;left:72px;right:100px;margin:0;font:700 124px/1.04 Oswald;text-transform:uppercase}
+h1 small{display:block;font:700 48px/1.3 Inter;text-transform:none;margin-bottom:18px;color:#ddd}
+.n{position:absolute;left:72px}.n b{display:block;font:700 330px/1 Oswald}.n span{font:700 58px/1.2 Inter;color:#cfcfcf}
+.q{position:absolute;left:72px;right:140px;font:700 50px/1.35 Inter}
+</style></head><body><div id="s"><div id="f" class="im"></div><div id="p" class="im"></div><div class="sh"></div><div id="dk" class="v"></div>
+<div class="lbl">TAG 25/31 · MEINE GESCHICHTE</div>
+<h1 id="a" style="top:1010px"><small>Was kaum jemand weiß:</small>Mein erster<br>Business-Kanal<br>ging schief.</h1>
+<div class="n" id="n1" style="top:470px"><b>59</b><span>Follower.</span></div><div class="n" id="n2" style="top:980px"><b>0</b><span>Anfragen.</span></div>
+<h1 id="c" style="top:1060px"><small>Mein Fehler:</small>Ich war nirgends<br>zu sehen.</h1>
+<h1 id="d" style="top:980px"><small>Also hab ich neu angefangen.</small>Diesmal<br>mit Gesicht.</h1>
+<div class="q" id="e" style="top:1375px">Und bei dir? Was ging erst mal schief? Schreib's in die Kommentare.</div>
+</div><script>
+const $=i=>document.getElementById(i),C=x=>Math.min(1,Math.max(0,x)),E=(t,a,d)=>1-Math.pow(1-C((t-a)/d),3);
+const show=(el,t,a,b,first)=>{const i=first?1:E(t,a,.3),o=b?1-E(t,b,.2):1;el.style.opacity=i*o;el.style.transform=`translateY(${(1-i)*70}px)`};
+function setT(t){
+ const z=1.14-.01*t+.22*(1-E(t,-.15,1.3));document.querySelector(".lbl").style.opacity=1-E(t,8.3,.2);$('f').style.transform=$('p').style.transform=`scale(${z})`;
+ $('dk').style.opacity=E(t,2.7,.25)*(1-E(t,5.9,.3))*.93;
+ show($('a'),t,0,2.6,1);show($('n1'),t,2.9,5.7);show($('n2'),t,4,5.7);
+ $('n1').firstChild.textContent=Math.round(59*E(t,2.9,.8));
+ show($('c'),t,6,8.3);
+ $('p').style.clipPath=`inset(0 0 ${100*E(t,8.4,.6)}% 0)`;
+ show($('d'),t,8.6);show($('e'),t,10);
+}setT(0)</script></body></html>
