@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T01:27+00:00",
+ "stand": "2026-12-23T10:16+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,81 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Dieses Spiel wurde zu 99 Prozent von KI entwickelt – und ist ein Hit auf Steam",
+   "s": "Auf Steam wird aktuell ein Spiel gefeiert, das zahlreiche Gamer:innen normalerweise verurteilen würden. Denn der Verantwortliche dahinter hat größtenteils KI für sein Spiel genutzt. Warum viele dennoch davon begeistert …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/spiel-99-prozent-ki-entwickelt-hit-auf-steam-1779882",
+   "d": "2026-12-23T10:00:23+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 8.0
+  },
+  {
+   "t": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
+   "s": "Sorgen um die Sicherheit von Kryptowährungen hatten den Bitcoin-Kurs Anfang Dezember deutlich unter die Marke von 50.000 US-Dollar gedrückt. Jetzt scheint eine Anthropic-Studie Anleger:innen vorerst zu beruhigen.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-quantencomputer-bitcoin-1779862",
+   "d": "2026-12-23T08:30:55+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.7
+  },
+  {
+   "t": "Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen",
+   "s": "Ein Stanford-Forscher hat Anthropics erste \"Claude Conjecture\" mit Lean 4 formal verifiziert, ganz ohne Experimente im Labor. Tuomo Kiiskinen nutzt das Wort \"könnte\" als logisches Schlupfloch: Unter seiner Definition …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/",
+   "d": "2026-12-23T08:15:56+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.7
+  },
+  {
+   "t": "„Ich habe mir erlaubt, nichts zu tun”: Dieses KI-Tool lehnt all deine Prompts ab – das ist der Grund",
+   "s": "Ein neues KI-Tool geht einen gänzlich anderen Weg als ChatGPT, Claude und Co. Denn „Claudn’t“ beantwortet keine einzige Frage von User:innen. Warum das Tool so designt wurde und wer dahintersteckt.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-tool-lehnt-alle-prompts-ab-1779859",
+   "d": "2026-12-23T08:00:18+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic"
+   ],
+   "n": 2,
+   "r": 29.6
+  },
+  {
+   "t": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
+   "s": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-23T08:00:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 11.6
+  },
+  {
+   "t": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+   "s": "Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-23T07:23:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
   {
    "t": "Österreich reguliert KI – mit vielen Behörden",
    "s": "Bürger sollen KI Vertrauen schenken, Österreich möchte wettbewerbsfähig sein. Die „effiziente Behördenstruktur” zur KI-Regulierung überrascht.",
@@ -18,7 +93,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 11.0
+   "r": 9.5
   },
   {
    "t": "EZB meldet deutlichen Anstieg gemeldeter Banken-Cybervorfälle seit April 2026",
@@ -31,7 +106,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 10.9
+   "r": 9.5
   },
   {
    "t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -44,7 +119,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.9
+   "r": 11.5
   },
   {
    "t": "KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe",
@@ -58,7 +133,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 16.9
+   "r": 15.4
   },
   {
    "t": "OpenAIs GPT-6.2 Cyber findet Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig",
@@ -71,7 +146,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.7
+   "r": 21.2
   },
   {
    "t": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
@@ -82,7 +157,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.0
   },
   {
    "t": "Genervt von Googles KI-Zusammenfassungen? Diese Erweiterung macht Schluss damit",
@@ -93,7 +168,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.2
+   "r": 4.7
   },
   {
    "t": "Claude-Firma Anthropic entfernt kritische Inhalte über sich selbst aus den KI-Trainingsdaten",
@@ -105,8 +180,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 3,
-   "r": 32.2
+   "n": 2,
+   "r": 20.7
   },
   {
    "t": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
@@ -120,7 +195,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 14.1
+   "r": 12.7
   },
   {
    "t": "Amazon öffnet seinen Produktkatalog für den KI-Assistenten Instinct",
@@ -131,7 +206,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 4.6
   },
   {
    "t": "Mehr Schaden als Nutzen? Microsoft-CEO warnt vor Folgen des KI-Fortschritts",
@@ -144,7 +219,7 @@
     "Microsoft Copilot"
    ],
    "n": 1,
-   "r": 10.0
+   "r": 8.5
   },
   {
    "t": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
@@ -158,7 +233,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 13.9
+   "r": 12.4
   },
   {
    "t": "An update on OpenAI’s approach to safety cases",
@@ -171,7 +246,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.8
+   "r": 10.3
   },
   {
    "t": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
@@ -184,7 +259,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 21.7
+   "r": 20.2
   },
   {
    "t": "Moonshots Kimi K3.2 Flash erreicht in Benchmarks Pro-Niveau, verbraucht aber viel mehr Token",
@@ -195,7 +270,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.7
+   "r": 4.2
   },
   {
    "t": "KI hat Robotern unsere Welt erklärt – jetzt müssen die Maschinen in Bewegung kommen",
@@ -208,20 +283,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 9.7
-  },
-  {
-   "t": "Opus 5.6 und Sonnet 5.6 sind da: Für wen sich die neuen Claude-Modelle lohnen",
-   "s": "Nach der Veröffentlichung der Vorgängermodelle im September hat Anthropic jetzt zwei neue Versionen auf den Markt gebracht. Laut unabhängigen Tests sind sie sehr leistungsfähig – aber auch langsam und ausführlich.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/opus-5-6-und-sonnet-5-6-sind-da-fuer-wen-sich-die-neuen-claude-modelle-lohnen-1779694",
-   "d": "2026-12-22T11:00:36+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 3,
-   "r": 31.6
+   "r": 8.2
   },
   {
    "t": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
@@ -232,7 +294,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.4
+   "r": 3.9
   },
   {
    "t": "Anthropics Prompting-Tipps für Opus 5.6 setzen auf klare Ziele und offene Lösungswege",
@@ -244,8 +306,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 3,
-   "r": 31.4
+   "n": 2,
+   "r": 19.9
   },
   {
    "t": "100 Prozent KI-Code: Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht",
@@ -259,7 +321,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 15.3
+   "r": 13.8
   },
   {
    "t": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
@@ -271,8 +333,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 3,
-   "r": 31.1
+   "n": 2,
+   "r": 19.7
   },
   {
    "t": "Rund 9.100 manipulierte Skills schleusen Schadsoftware in KI-Agenten ein",
@@ -285,21 +347,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 9.1
-  },
-  {
-   "t": "Muse Network: Meta lässt KI-Agenten miteinander kommunizieren – welche Vorteile das hat",
-   "s": "Meta will, dass KI-Agenten miteinander kommunizieren, um dir und deinen engen Kontakten Aufgaben abzugeben. Dafür startet das Unternehmen jetzt das Muse Network. Welche Funktionen die KI-Agenten dadurch erfüllen können.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/muse-network-ki-agenten-kommunizieren-miteinander-1779673",
-   "d": "2026-12-22T08:00:27+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 33.1
+   "r": 7.6
   },
   {
    "t": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
@@ -310,21 +358,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.8
-  },
-  {
-   "t": "Metas KI-Agent Muse verhandelt Termine künftig mit den Agenten von Freunden",
-   "s": "Meta verbindet seinen KI-Agenten Muse über das neue Muse Network mit den Agenten anderer Nutzer, etwa für Terminabstimmung oder Reiseplanung. Ein zweites Modell prüft dabei jede ausgehende Nachricht auf unerlaubte …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/metas-ki-agent-muse-verhandelt-termine-kuenftig-mit-den-agenten-von-freunden/",
-   "d": "2026-12-22T05:47:09+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 32.7
+   "r": 3.4
   },
   {
    "t": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
@@ -337,7 +371,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 10.6
+   "r": 9.2
   },
   {
    "t": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
@@ -350,7 +384,7 @@
     "Nvidia & Chips"
    ],
    "n": 1,
-   "r": 8.4
+   "r": 7.0
   },
   {
    "t": "Opening an OpenAI Office in Canada",
@@ -363,34 +397,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.8
-  },
-  {
-   "t": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
-   "s": "Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-21T19:30:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "KI-Agenten"
-   ],
-   "n": 3,
-   "r": 31.0
-  },
-  {
-   "t": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
-   "s": "Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-21T17:01:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 8.6
+   "r": 8.3
   },
   {
    "t": "Introducing OpenAI Voyager",
@@ -403,7 +410,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.1
+   "r": 6.6
   },
   {
    "t": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -414,7 +421,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 0.8
+   "r": 0.0
   },
   {
    "t": "The next generation of game development",
@@ -427,7 +434,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 6.7
+   "r": 6.0
   },
   {
    "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -523,6 +530,16 @@
  ],
  "videos": [
   {
+   "id": "cdADcf8bpTM",
+   "t": "Der Vater der KI: KI erobert das SONNENSYSTEM! DAS kommt nach der Menschheit",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-23T10:15:02+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 8.0
+  },
+  {
    "id": "Ja10jidCRf8",
    "t": "Create live music videos with Skydive",
    "q": "OpenAI",
@@ -530,7 +547,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 7.3
+   "r": 5.8
   },
   {
    "id": "LTjFyjJPhA0",
@@ -542,7 +559,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.1
+   "r": 11.6
   },
   {
    "id": "3Zat8CbqKqw",
@@ -554,7 +571,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.1
+   "r": 11.6
   },
   {
    "id": "XBz1yGo2NH4",
@@ -566,7 +583,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 10.9
+   "r": 9.5
   },
   {
    "id": "DUvM458rSL4",
@@ -578,7 +595,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.6
+   "r": 11.1
   },
   {
    "id": "NQuYA7F9MMo",
@@ -592,8 +609,8 @@
     "Robotik",
     "Jobs & Arbeit"
    ],
-   "n": 2,
-   "r": 34.5
+   "n": 3,
+   "r": 43.0
   },
   {
    "id": "dtoIt3YlWLI",
@@ -605,7 +622,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 8.0
   },
   {
    "id": "Q1ZCj4CJ8-o",
@@ -618,7 +635,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 12.9
+   "r": 11.5
   },
   {
    "id": "ayePaKxAjfA",
@@ -630,7 +647,7 @@
     "Robotik"
    ],
    "n": 2,
-   "r": 16.5
+   "r": 15.0
   },
   {
    "id": "n959__SVV4E",
@@ -640,7 +657,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.5
+   "r": 0.0
   },
   {
    "id": "P4O14iELFFc",
@@ -685,16 +702,6 @@
    ],
    "n": 1,
    "r": 4.0
-  },
-  {
-   "id": "wuRhKP5u324",
-   "t": "SO knackt der Quantencomputer die Codes, auf denen unsere Sicherheit beruht (Prof. Klaus Mainzer)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-18T10:15:07+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "id": "l3FJZzTTXl0",
@@ -978,17 +985,17 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 17,
-   "quellen": 5
+   "meldungen": 16,
+   "quellen": 6
   },
   {
    "name": "Claude / Anthropic",
-   "meldungen": 7,
+   "meldungen": 9,
    "quellen": 4
   },
   {
-   "name": "KI-Agenten",
-   "meldungen": 5,
+   "name": "Coding mit KI",
+   "meldungen": 4,
    "quellen": 3
   },
   {
@@ -997,22 +1004,22 @@
    "quellen": 3
   },
   {
-   "name": "Meta / Llama",
-   "meldungen": 3,
-   "quellen": 3
-  },
-  {
-   "name": "Coding mit KI",
-   "meldungen": 3,
-   "quellen": 2
-  },
-  {
    "name": "DeepSeek & China",
    "meldungen": 2,
    "quellen": 2
   },
   {
    "name": "Regulierung & AI Act",
+   "meldungen": 2,
+   "quellen": 1
+  },
+  {
+   "name": "KI-Agenten",
+   "meldungen": 2,
+   "quellen": 1
+  },
+  {
+   "name": "Nvidia & Chips",
    "meldungen": 2,
    "quellen": 1
   }
@@ -1054,10 +1061,10 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 76.1,
+   "preis": 73.35,
    "cur": "HKD",
-   "d1": -0.59,
-   "m1": 26.3,
+   "d1": -4.18,
+   "m1": 21.7,
    "spark": [
     62.9,
     55.55,
@@ -1080,9 +1087,9 @@
     79.0,
     78.5,
     76.55,
-    76.1
+    73.35
    ],
-   "t": "2026-12-23T01:27+00:00"
+   "t": "2026-12-23T08:08+00:00"
   },
   {
    "name": "Tesla",
