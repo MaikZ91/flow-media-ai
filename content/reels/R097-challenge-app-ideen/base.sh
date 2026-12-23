@@ -1,0 +1,2 @@
+# Maik: crop away the old captions, shift him right, extend the wall on the left
+ffmpeg -loglevel error -y -i "$1" -filter_complex "[0:v]crop=720:695:0:205,scale=1080:1042:flags=lanczos,unsharp=5:5:0.5,eq=brightness=0.01:contrast=1.04:saturation=0.95,split[a][b];[b]crop=130:1042:0:0,hflip[l];[l][a]hstack,crop=1080:1042:0:0,split[m][n];[n]crop=1080:16:0:0,scale=1080:90,boxblur=20:3[t];[t][m]vstack,pad=1080:1920:0:0:0x0c0b08" -an -c:v libx264 -preset fast -crf 14 -pix_fmt yuv420p "$2"
