@@ -73,3 +73,10 @@ Auslöser: ein unpassender Beitritt aus der Anzeige; seit 30.11. klickten 16 von
 - **Testseite (nicht verlinkt):** `marketing/5-tage/tag1-handy.html` – Tag 1 in 5 Minuten am Handy, kostenlos, Claude/ChatGPT öffnen oder laden (Play Store/App Store), Projektkarte, Screenshot in die Gruppe. PostHog-Events `t1h_*`.
 - **Idee, wenn Maik es angehen will:** Rollenwahl am Start entscheidet den Weg. „Bei der Arbeit“ (Angestellte): eine echte Arbeitsaufgabe in 5 Min. (E-Mail, Protokoll, Text), danach passt das Komplettpaket. „Mein Business“ (Selbstständige/Gründer): Projektkarte oder Business-Aufgabe, danach Erstgespräch/1:1. Anzeigen bleiben, wie sie sind; nach Rolle messen, wer startet, durchhält, kauft.
 - Weitere Optionen (nicht beschlossen): Zielgruppe im ersten Satz der Anzeigen, Interessen „Unternehmen“/„KMU“ entfernen, Rolle „KI-interessiert“ auf der Seite nach hinten.
+
+## Challenge-Seite seit 23.12.2026: „Bau dir …“ für alle (Maik: „Stell auf 100 Prozent“)
+
+- Alle Besucher von `marketing/5-tage/` sehen `idee.html` (PostHog `variante`/`ab` = `idee`). Der A/B-Test Vertrauensseite gegen Story-Seite (seit 21.12.) ist damit beendet; beide bleiben über `?ab=vertrauen` und `?ab=story` ansehbar.
+- Aufbau: Handys mit Business-Anwendungen (Website, Business-Cockpit, Anfragen-Agent, Angebote, Content, Buchung, Kunden-App, eigene Idee) laufen von selbst durch, dann Chat, dann WhatsApp-Gruppe. Events: `five_day_regal_view` (`auto` = von selbst), `five_day_chat_open`, `five_day_chat_role`, `five_day_join_click`.
+- Look-Vorgabe von Maik: heller Papier-Look, große schwarze Versalien, eine blaue Zeile, echte Handys. Kein dunkler Blau-Glow, keine 3D-Deko, keine Hunde, keine Spielerei: Anwendungen für Selbstständige und Gründer.
+- Vergleich nur noch vorher/nachher (nicht zeitgleich), deshalb vorsichtig auswerten.

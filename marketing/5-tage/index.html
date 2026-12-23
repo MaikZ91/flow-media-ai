@@ -3,11 +3,9 @@
 <head>
 <meta charset="utf-8">
 <script>
-/* 21.12.2026 (Maik): A/B-Test Vertrauensseite (scrollbar) gegen Story-Seite (story.html, Pains -> Challenge als Loesung). 50/50, bleibt pro Geraet fest (eigener Schluessel ft_ab2, damit alte Zuteilungen nicht mitzaehlen). ?ab=vertrauen / ?ab=story erzwingt eine Seite, ?ab=alt / ?ab=neu oeffnet die frueheren Fassungen zum Ansehen. */
-(function(){var go=function(v){location.replace(v+".html"+location.search+location.hash)};try{var q=new URLSearchParams(location.search).get("ab"),v;
-if(q==="alt"||q==="neu"){v=q}else{var ok=function(x){return x==="vertrauen"||x==="story"};var st=null;try{st=localStorage.getItem("ft_ab2")}catch(e){}
-v=ok(q)?q:(ok(st)?st:(Math.random()<.5?"vertrauen":"story"));try{localStorage.setItem("ft_ab2",v)}catch(e){}}
-window.FT_AB=v;if(v!=="neu"){go(v)}}catch(e){go(Math.random()<.5?"vertrauen":"story")}})();
+/* 23.12.2026 (Maik): alle Besucher sehen idee.html ("Bau dir ..."). Fruehere Seiten nur zum Ansehen: ?ab=vertrauen, ?ab=story, ?ab=alt, ?ab=neu. */
+(function(){var q=null;try{q=new URLSearchParams(location.search).get("ab")}catch(e){}
+var v=["vertrauen","story","alt","neu"].indexOf(q)>=0?q:"idee";window.FT_AB=v;if(v!=="neu"){location.replace(v+".html"+location.search+location.hash)}})();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>5-Tage Focus-Challenge – Flow Media AI</title>
