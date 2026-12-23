@@ -9,3 +9,5 @@
 
 ## Fassung 2 (23.12.2026, Maik: „die 15 min pro Tag Animation fehlt“)
 Von 5,05 bis 7,75 s zeigt das Handy die 15-Minuten-Uhr von der Challenge-Seite (Tag 1–5, am Ende 75 Minuten gesamt), passend zu „jeden Tag 15 Minuten“ im Ton. Die acht Ideen rücken etwas zusammen, Ton unverändert.
+
+Organisch gepostet am 23.12.2026 als Reel (https://www.instagram.com/reel/DhS4nNsuCMQ/) und Story.
