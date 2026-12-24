@@ -115,6 +115,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 ## 6. Verlauf (neueste oben)
 | Datum | ID | Säule | Format | Idee/Titel | Test-Variable |
 |---|---|---|---|---|---|
+| 24.12.2026 | R098 | challenge · behind the scenes | Reel 11 s (hell, Papier-Look, Brückenfoto) | Tag 26/31 „Wünsch dir ein Reel.“: Wunschzettel A–D, Kommentar-Abstimmung | hook = Aufforderung, saisonal |
 | 18.12.2026 | R089 | build in public · alles selbst machen | Reel 27,6 s (dunkel, Glas-Karten, Daten-Balken mit Clips aller 6 Anzeigen) | Tag 21/31 „Werbung mit KI optimiert“: 13,08 $ → 1,03 $ pro Seitenbesucher, Klickrate 4,02 % vs. Branche 2,84 %, 5 Dinge, Engpass Landingpage; CTA „Schreib mir“ | format = Daten-Reel mit echten Anzeigen-Clips (erstmals) |
 | 23.11.2026 | P022 | workshop | Story 1080×1920 (s/w-Porträt, Look P017) | „Heute 18 Uhr – Bild & Video mit KI“ | look = story porträt (wie P017) |
 | 23.11.2026 | R054 | build in public · Zeitmangel | Reel 20 s (hell, Daten-Balken, Ende dunkel) | „Mein Instagram postet ab heute selbst“ – Autopilot Tag 1, echte Insights je Thema (957/228/174/68), Regeln der KI; CTA folgen + Kommentarfrage | hook = Experiment/Serie (erstmals), erster Auto-Post |
