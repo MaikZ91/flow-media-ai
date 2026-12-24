@@ -3,14 +3,25 @@
 <title>Impressum – Flow Media AI</title>
 <style>:root{--bg:#f6f6f2;--ink:#121512;--muted:#5b625c;--accent:#2f5bff}@media (prefers-color-scheme:dark){:root{--bg:#0f1210;--ink:#ecefea;--muted:#a3aba4;--accent:#7d97ff;color-scheme:dark}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans",system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:48px max(20px,env(safe-area-inset-left)) 80px}
-h1{font:800 40px/1.1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}h2{font:700 22px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin-top:32px}a{color:var(--accent)}.todo{background:#ffe08a;color:#121512;padding:0 4px;border-radius:3px}p.back{margin-bottom:32px}</style>
+h1{font:800 40px/1.1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}h2{font:700 22px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin-top:32px}a{color:var(--accent)}.todo{background:#ffe08a;color:#121512;padding:0 4px;border-radius:3px}p.back{margin-bottom:32px}
+.ich{display:flex;align-items:center;gap:18px;margin:28px 0 8px}.ich img{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none}.ich p{margin:0;font-size:18px;line-height:1.5}
+.zur{display:none;align-items:center;justify-content:center;min-height:56px;margin-top:40px;background:var(--ink);color:var(--bg);font-weight:600;font-size:18px;text-decoration:none}.von5 .zur{display:flex}.von5 .back{display:none}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;600&display=swap">
 </head><body><main><p class="back"><a href="./">← Zur Startseite</a></p>
 <h1>Impressum</h1>
+<div class="ich"><img src="../5-tage/media/maik-bruecke.jpg" alt="Maik Zschach"><p>Hinter Flow Media AI stecke ich, Maik aus Bielefeld.</p></div>
 <h2>Angaben gemäß § 5 DDG</h2>
 <p>Maik Zschach<br>Flow Media AI<br>Merianstr. 8<br>33615 Bielefeld</p>
 <h2>Kontakt</h2>
 <p>E-Mail: <a href="mailto:maik.z@gmx.de">maik.z@gmx.de</a></p>
 <h2>Verantwortlich für den Inhalt</h2>
 <p>Maik Zschach, Anschrift wie oben.</p>
+<a class="zur" href="../5-tage/">Zurück zur Challenge</a>
+<script>
+/* Von der Challenge gekommen: Knopf zurueck dorthin statt zur Startseite. history.back() behaelt die Anzeigen-Kennung. */
+(function(){var r=/\/marketing\/5-tage\//.test(document.referrer);
+if(!r&&!/[?&]von=5-tage/.test(location.search))return;
+document.documentElement.classList.add('von5');
+document.querySelector('.zur').onclick=function(e){if(r&&history.length>1){e.preventDefault();history.back()}};})();
+</script>
 </main></body></html>
