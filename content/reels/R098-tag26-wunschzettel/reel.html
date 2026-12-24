@@ -1,0 +1,33 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600&family=Inter:wght@500;700&family=Caveat:wght@700&display=swap"><style>
+html,body{margin:0}#s{width:1080px;height:1920px;position:relative;overflow:hidden;background:#F4F4F1;color:#0B0B0B;font-family:Inter}
+#w{position:absolute;left:0;right:0;top:0;height:1000px;overflow:hidden}#f{position:absolute;inset:0;background:url(maik.jpg) 34% 0/1190px auto no-repeat;filter:grayscale(1) contrast(1.08);transform-origin:44% 38%}
+#pa{position:absolute;left:-60px;right:-60px;top:800px;height:1300px;background:#F4F4F1;transform-origin:50% 0;box-shadow:0 -14px 50px rgba(0,0,0,.35)}
+.lbl{position:absolute;left:72px;font:600 30px Montserrat;letter-spacing:.16em}
+h1{position:absolute;left:72px;margin:0;top:985px;white-space:nowrap;font:700 170px/1.16 Oswald;text-transform:uppercase}
+h2{position:absolute;left:72px;margin:0;top:868px;font:700 74px/1.1 Oswald;text-transform:uppercase}
+.o{position:absolute;left:72px;right:90px;height:100px;display:flex;align-items:center;gap:26px;border-bottom:2px solid rgba(11,11,11,.14)}
+.bx{width:58px;height:58px;border:5px solid #0B0B0B;box-sizing:border-box;position:relative;flex:none}
+.bx svg{position:absolute;left:-6px;top:-26px;width:84px;height:84px;overflow:visible}
+.o b{font:700 50px/1 Oswald;width:32px}.o span{font:700 76px/1 Caveat;white-space:nowrap;padding:10px 20px 10px 0}
+.q{position:absolute;left:72px;right:140px;top:1446px;font:700 46px/1.3 Inter}
+</style></head><body><div id="s"><div id="w"><div id="f"></div></div><div id="pa"></div>
+<div id="a"><div class="lbl" style="top:890px">HEUTE IST HEILIGABEND</div><h1>Wünsch dir<br>ein Reel.</h1></div>
+<h2 id="h">Dein Wunschzettel</h2>
+<div class="q">Was kreuzt du an? Schreib A, B, C oder D in die Kommentare.</div>
+</div><script>
+const T=['Einen Lead-Agenten bauen','Aus einer Idee wird eine App','So läuft meine Werbung','Was bei mir schiefging'];
+document.getElementById('h').insertAdjacentHTML('afterend',T.map((x,i)=>`<div class="o" style="top:${976+i*112}px"><div class="bx"><svg viewBox="0 0 84 84"><path d="M14 46 L34 68 L78 10" fill="none" stroke="#2F5BFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg></div><b>${'ABCD'[i]}</b><span>${x}</span></div>`).join(''));
+const $=q=>document.querySelector(q),A=q=>[...document.querySelectorAll(q)],E=(t,a,d)=>1-Math.pow(1-Math.min(1,Math.max(0,(t-a)/d)),3);
+const TK=[[5.6,0],[6.2,1],[6.8,2],[7.4,3]];
+function setT(t){
+ const p=E(t,2.3,.4),q=E(t,8.1,.4);
+ $('#f').style.transform=`scale(${1.0+.2*(1-E(t,-.1,1))+.012*t+.07*p-.07*q})`;
+ $('#pa').style.transform=`rotate(${-1.6+.8*p}deg)`;
+ const o=1-E(t,2.2,.2);$('#a').style.opacity=o;$('#a').style.transform=`translateY(${-60*(1-o)}px)`;
+ $('#h').style.opacity=p;$('#h').style.transform=`translateY(${(1-p)*60}px)`;
+ A('.o').forEach((e,i)=>{const s=2.4+i*.65;e.style.opacity=E(t,s,.15);
+  e.lastChild.style.clipPath=`inset(-20% ${100-100*Math.min(1,Math.max(0,(t-s-.05)/.45))}% -20% 0)`;
+  const k=TK[i][0],on=t>=k?(t<k+.55?E(t,k,.22):0):0,pt=e.querySelector('path');pt.style.strokeDashoffset=1-on;pt.style.opacity=on>.01?1:0;
+  const pu=q>0?Math.max(0,Math.sin((t-8.1)*5-i*.8))*.12:0;e.firstChild.style.transform=`scale(${1+pu+(on?.1:0)})`});
+ $('.q').style.opacity=q;$('.q').style.transform=`translateY(${(1-q)*50}px)`;
+}setT(0)</script></body></html>
