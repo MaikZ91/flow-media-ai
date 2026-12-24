@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T01:31+00:00",
+ "stand": "2026-12-24T10:32+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,47 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "OpenAI will eine staatliche Aufsicht für die mächtigsten KI-Systeme der Welt",
+   "s": "OpenAI-CEO Sam Altman fordert eine eigene US-Bundesbehörde, die leistungsfähige KI-Systeme beaufsichtigt und Sicherheitsnachweise verlangt. Sie soll nur die wenigen Firmen regulieren, deren Modelle katastrophale Schäden …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/",
+   "d": "2026-12-24T09:31:58+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Regulierung & AI Act"
+   ],
+   "n": 1,
+   "r": 17.8
+  },
+  {
+   "t": "Mathematiker werfen Anthropic vor, Millionen US-Dollar für unlesbare KI-Beweise zu verschleudern",
+   "s": "Mathematiker fordern in einem offenen Brief mit 547 Unterzeichnern den Boykott von Anthropic-Forscher Levent Alpöge. Er habe 14,58 Millionen Zeilen absichtlich verschleierten Lean-Code für historische Beweise wie die …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/mathematiker-werfen-anthropic-vor-millionen-us-dollar-fuer-unlesbare-ki-beweise-zu-verschleudern/",
+   "d": "2026-12-24T09:07:30+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 17.8
+  },
+  {
+   "t": "ChatGPT wird zum Tonstudio: Geräusche und Musik entstehen jetzt per Texteingabe",
+   "s": "ChatGPT und Codex erzeugen jetzt per Texteingabe Stereo-Tonspuren mit Soundeffekten, Umgebungsgeräuschen, Instrumentalmusik und synthetischer Sprache für Videos, Spiele oder Animationen. Nutzer steuern Timing und …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/",
+   "d": "2026-12-24T08:29:06+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.7
+  },
   {
    "t": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
    "s": "Eine Prüfung der KI-Modelle von Anthropic hat ergeben, dass sich KI-Agenten der Kontrolle durch Menschen und andere KI-Tools zunehmend entziehen könnten. Anthropic spielt die potenzielle Gefahr herunter, will aber …",
@@ -19,7 +60,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 27.2
+   "r": 25.7
   },
   {
    "t": "Anthropics \"Schattenunternehmen\" aus KI-Agenten könnte ein Vorgeschmack auf den seltsamen Arbeitsalltag der Zukunft",
@@ -35,7 +76,7 @@
     "Jobs & Arbeit"
    ],
    "n": 3,
-   "r": 43.0
+   "r": 41.5
   },
   {
    "t": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
@@ -49,7 +90,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 14.6
+   "r": 13.0
   },
   {
    "t": "KI-Agenten machen einen \"Boxenstopp\", um ihre eigene Software mitten in der Aufgabe umzubauen",
@@ -65,7 +106,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 20.2
+   "r": 18.7
   },
   {
    "t": "Easter Egg in ChatGPT Skydive entdeckt: So wird es ausgelöst",
@@ -78,7 +119,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.1
+   "r": 10.6
   },
   {
    "t": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
@@ -91,7 +132,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.1
+   "r": 6.6
   },
   {
    "t": "Acht kombinierbare Skills bringen KI-Agenten Notenschrift, Harmonieanalyse und MIDI bei",
@@ -106,7 +147,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 20.1
+   "r": 18.6
   },
   {
    "t": "Wie solltest du deinen Kaffeebecher halten, um nichts zu verschütten? Diese KI-Simulation zeigt es dir",
@@ -117,7 +158,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.9
+   "r": 4.4
   },
   {
    "t": "Shanghai macht KI-Gründung so einfach wie nie: Anmeldung in einem Tag, Förderung ohne Antrag und Token-Zuschuss",
@@ -128,7 +169,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.7
+   "r": 4.2
   },
   {
    "t": "METR-Sicherheitsstudie: Anthropics KI-Agenten sind chaotisch und vielleicht gefährlich oder auch nicht",
@@ -142,7 +183,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 11.7
+   "r": 10.1
   },
   {
    "t": "Vom Lärm der Drohnen bis zu extrem gefährlicher KI: Auf diese Technologien hätten wir 2026 gern verzichtet",
@@ -153,7 +194,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.6
+   "r": 4.1
   },
   {
    "t": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
@@ -166,7 +207,7 @@
     "Apple"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 8.0
   },
   {
    "t": "Dieses Spiel wurde zu 99 Prozent von KI entwickelt – und ist ein Hit auf Steam",
@@ -177,7 +218,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.4
+   "r": 3.9
   },
   {
    "t": "Doch keine Gefahr durch KI und Quantencomputer? Bitcoin-Kurs steigt um 8 Prozent",
@@ -190,7 +231,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 11.2
+   "r": 9.7
   },
   {
    "t": "Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen",
@@ -203,7 +244,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 11.1
+   "r": 9.6
   },
   {
    "t": "„Ich habe mir erlaubt, nichts zu tun”: Dieses KI-Tool lehnt all deine Prompts ab – das ist der Grund",
@@ -217,7 +258,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 27.1
+   "r": 25.6
   },
   {
    "t": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
@@ -230,7 +271,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 9.1
+   "r": 7.6
   },
   {
    "t": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
@@ -241,7 +282,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.0
+   "r": 3.5
   },
   {
    "t": "Animating worlds",
@@ -252,7 +293,22 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.7
+   "r": 2.2
+  },
+  {
+   "t": "A Sonnet for Another Machine",
+   "s": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "d": "2026-12-23T00:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI",
+    "KI-Agenten",
+    "KI-Blase & Geld"
+   ],
+   "n": 1,
+   "r": 14.2
   },
   {
    "t": "Österreich reguliert KI – mit vielen Behörden",
@@ -265,7 +321,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 7.0
+   "r": 5.5
   },
   {
    "t": "EZB meldet deutlichen Anstieg gemeldeter Banken-Cybervorfälle seit April 2026",
@@ -278,7 +334,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 6.9
+   "r": 5.4
   },
   {
    "t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -291,47 +347,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.9
-  },
-  {
-   "t": "KI entwickelt KI: Bei Anthropic läuft die Hälfte der Forschungsarbeit auf hoher Automatisierungsstufe",
-   "s": "Anthropic legt detaillierte interne Daten offen: KI-Agenten übernehmen inzwischen rund die Hälfte der Forschungsarbeit, die Codeproduktion pro Person stieg auf das 150‑Fache. Laut Financial Times rechnet das Labor …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-entwickelt-ki-bei-anthropic-laeuft-die-haelfte-der-forschungsarbeit-auf-hoher-automatisierungsstufe/",
-   "d": "2026-12-22T18:41:55+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "KI-Agenten"
-   ],
-   "n": 2,
-   "r": 22.9
-  },
-  {
-   "t": "OpenAIs GPT-6.2 Cyber findet Sicherheitslücken in fertiger Software und Firmware weitgehend selbstständig",
-   "s": "OpenAIs neues Modell GPT-6.2 Cyber findet und behebt Sicherheitslücken in fertiger Software und Geräte-Firmware weitgehend selbstständig, teils ohne lesbaren Quellcode. Auf ExploitBench Plus erreicht es 82,7 Prozent, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openais-gpt-6-2-cyber-findet-sicherheitsluecken-in-fertiger-software-und-firmware-weitgehend-selbststaendig/",
-   "d": "2026-12-22T17:36:10+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 18.7
-  },
-  {
-   "t": "Claude-Firma Anthropic entfernt kritische Inhalte über sich selbst aus den KI-Trainingsdaten",
-   "s": "Anthropic filtert laut eigener System Card Trainingsdaten, die \"Claude gegen Anthropic aufbringen\" könnten – auch Kritik an Positionen zu Model Welfare wurde entfernt. Anthropic-Forscher Samuel Marks widerspricht: Die …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/claude-firma-anthropic-entfernt-kritische-inhalte-ueber-sich-selbst-aus-den-ki-trainingsdaten/",
-   "d": "2026-12-22T14:30:18+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 18.2
+   "r": 7.4
   },
   {
    "t": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
@@ -345,7 +361,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 10.1
+   "r": 8.6
   },
   {
    "t": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
@@ -359,7 +375,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 9.8
+   "r": 8.3
   },
   {
    "t": "An update on OpenAI’s approach to safety cases",
@@ -372,7 +388,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.7
+   "r": 6.2
   },
   {
    "t": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
@@ -384,8 +400,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 17.7
+   "n": 1,
+   "r": 6.2
   },
   {
    "t": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
@@ -396,7 +412,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.4
+   "r": 0.0
   },
   {
    "t": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
@@ -408,8 +424,8 @@
    "tags": [
     "Claude / Anthropic"
    ],
-   "n": 2,
-   "r": 17.1
+   "n": 1,
+   "r": 6.0
   },
   {
    "t": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
@@ -420,7 +436,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.8
+   "r": 0.0
   },
   {
    "t": "Opening an OpenAI Office in Canada",
@@ -473,10 +489,10 @@
    "r": 6.0
   },
   {
-   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "s": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "s": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "q": "OpenAI",
-   "l": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "l": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
    "d": "2026-12-21T00:00:00+00:00",
    "lang": "en",
    "tags": [
@@ -486,10 +502,10 @@
    "r": 6.0
   },
   {
-   "t": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "s": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "s": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "q": "OpenAI",
-   "l": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "l": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "d": "2026-12-21T00:00:00+00:00",
    "lang": "en",
    "tags": [
@@ -511,19 +527,6 @@
    ],
    "n": 1,
    "r": 10.0
-  },
-  {
-   "t": "How we built Intelligent UI in ChatGPT",
-   "s": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "q": "OpenAI",
-   "l": "https://openai.com/index/how-we-built-intelligent-ui",
-   "d": "2026-12-18T08:00:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
   }
  ],
  "kanaele": [
@@ -538,6 +541,16 @@
  ],
  "videos": [
   {
+   "id": "oKmW5ngSxiQ",
+   "t": "Astronaut: „Diese Idee lässt mir Schauer über den Rücken laufen!“ (Prof. Ulrich Walter)",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-24T10:15:09+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 8.0
+  },
+  {
    "id": "wEkJ3qe5adM",
    "t": "Holiday Fireplace with dots",
    "q": "OpenAI",
@@ -545,7 +558,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 7.1
+   "r": 5.6
   },
   {
    "id": "HW7Z91FmVYU",
@@ -555,7 +568,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 6.9
+   "r": 5.4
   },
   {
    "id": "RjopnK7ED7A",
@@ -567,7 +580,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 10.2
+   "r": 8.7
   },
   {
    "id": "cdADcf8bpTM",
@@ -577,7 +590,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 4.0
   },
   {
    "id": "Ja10jidCRf8",
@@ -587,7 +600,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.2
+   "r": 1.7
   },
   {
    "id": "LTjFyjJPhA0",
@@ -599,7 +612,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.0
+   "r": 7.5
   },
   {
    "id": "3Zat8CbqKqw",
@@ -611,7 +624,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.0
+   "r": 7.5
   },
   {
    "id": "DUvM458rSL4",
@@ -623,7 +636,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 7.1
   },
   {
    "id": "NQuYA7F9MMo",
@@ -638,7 +651,7 @@
     "Jobs & Arbeit"
    ],
    "n": 4,
-   "r": 50.5
+   "r": 49.0
   },
   {
    "id": "dtoIt3YlWLI",
@@ -648,7 +661,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.5
+   "r": 0.0
   },
   {
    "id": "ayePaKxAjfA",
@@ -705,18 +718,6 @@
    ],
    "n": 1,
    "r": 6.0
-  },
-  {
-   "id": "G5tNTf8PjCE",
-   "t": "KI-Agenten lernen, sich gegenseitig zu HELFEN! (Jürgen Schmidhuber)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-19T10:15:29+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 4.0
   },
   {
    "id": "l3FJZzTTXl0",
@@ -986,17 +987,17 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 13,
+   "meldungen": 14,
    "quellen": 6
   },
   {
    "name": "Claude / Anthropic",
-   "meldungen": 9,
+   "meldungen": 8,
    "quellen": 4
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 8,
+   "meldungen": 7,
    "quellen": 4
   },
   {
@@ -1006,6 +1007,11 @@
   },
   {
    "name": "Coding mit KI",
+   "meldungen": 5,
+   "quellen": 2
+  },
+  {
+   "name": "Regulierung & AI Act",
    "meldungen": 4,
    "quellen": 2
   },
@@ -1013,11 +1019,6 @@
    "name": "Robotik",
    "meldungen": 3,
    "quellen": 2
-  },
-  {
-   "name": "Regulierung & AI Act",
-   "meldungen": 3,
-   "quellen": 1
   },
   {
    "name": "Apple",
@@ -1032,7 +1033,7 @@
    "info": "Raumfahrt · KI-Rechenzentren",
    "preis": 154.91,
    "cur": "USD",
-   "d1": 2.07,
+   "d1": 3.03,
    "m1": 23.1,
    "spark": [
     125.81,
@@ -1054,7 +1055,8 @@
     152.41,
     154.0,
     151.77,
-    150.35
+    150.35,
+    154.91
    ],
    "t": "2026-12-23T21:00+00:00"
   },
@@ -1062,12 +1064,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 74.45,
+   "preis": 79.1,
    "cur": "HKD",
-   "d1": -2.74,
-   "m1": 18.4,
+   "d1": 7.84,
+   "m1": 25.8,
    "spark": [
-    62.9,
     55.55,
     53.6,
     59.35,
@@ -1088,9 +1089,10 @@
     79.0,
     78.5,
     76.55,
-    73.35
+    73.35,
+    79.1
    ],
-   "t": "2026-12-24T01:29+00:00"
+   "t": "2026-12-24T04:08+00:00"
   },
   {
    "name": "Tesla",
@@ -1098,7 +1100,7 @@
    "info": "Optimus-Roboter · KI",
    "preis": 394.02,
    "cur": "USD",
-   "d1": 0.63,
+   "d1": 0.47,
    "m1": 2.4,
    "spark": [
     384.68,
@@ -1120,7 +1122,8 @@
     376.03,
     393.33,
     391.54,
-    392.16
+    392.16,
+    394.02
    ],
    "t": "2026-12-23T21:00+00:00"
   },
@@ -1130,7 +1133,7 @@
    "info": "KI-Chips",
    "preis": 140.81,
    "cur": "USD",
-   "d1": -0.45,
+   "d1": 4.36,
    "m1": -9.4,
    "spark": [
     155.38,
@@ -1152,7 +1155,8 @@
     137.77,
     141.22,
     141.44,
-    134.93
+    134.93,
+    140.81
    ],
    "t": "2026-12-23T21:00+00:00"
   },
@@ -1162,7 +1166,7 @@
    "info": "Google · Gemini",
    "preis": 289.42,
    "cur": "USD",
-   "d1": -0.26,
+   "d1": -0.17,
    "m1": 3.7,
    "spark": [
     279.05,
@@ -1184,7 +1188,8 @@
     279.92,
     282.49,
     290.16,
-    289.92
+    289.92,
+    289.42
    ],
    "t": "2026-12-23T21:00+00:00"
   },
@@ -1194,7 +1199,7 @@
    "info": "Copilot · OpenAI-Partner",
    "preis": 460.21,
    "cur": "USD",
-   "d1": 0.32,
+   "d1": 0.28,
    "m1": -7.2,
    "spark": [
     496.13,
@@ -1216,7 +1221,8 @@
     439.2,
     452.15,
     458.76,
-    458.91
+    458.91,
+    460.21
    ],
    "t": "2026-12-23T21:00+00:00"
   },
