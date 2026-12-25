@@ -51,6 +51,7 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - Musik nur mit freier Lizenz (z. B. Mixkit); Quelle notieren.
 
 ## 5. CTA
+- **Jedes Reel zahlt auf die Challenge ein (Maik, 25.12.2026):** Alle Reels auf @flow.media.ai führen zur kostenlosen 5-Tage Focus-Challenge, auch Persönliches, KI-News und Unterhaltung. Das Thema muss zu etwas passen, das man dort bauen oder lernen kann, und am Ende stehen der Name „5-Tage Focus-Challenge“ und „Link in der Bio“ (im Bild und in der Caption). Kein Zwang zum harten Verkaufen: ein Satz reicht. Geht vor „Nicht in jeden Post“.
 - Nicht in jeden Post. Wenn, dann leise: „Folg mir, wenn du sehen willst, wie's weitergeht“ · „Du hast eine Idee, die du umsetzen willst? Schreib mir.“ · „Kostenloses Erstgespräch – Link in der Bio“ · bei Reels eine echte Frage für die Kommentare.
 - Verkaufs-CTAs zeigen auf Sparring/Begleitung, Masterclass oder Workshop – nicht auf einzelne Tools. Preise nur, wenn Maik sie für den Post freigibt.
 - Kein Keyword-Funnel („Kommentiere X“), solange es keine Auto-DM für diesen Account gibt.

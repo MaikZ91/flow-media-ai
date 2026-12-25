@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#F4F4F1;color:#0B0B0B;font-family:Inter}
+.s{position:absolute;inset:0;overflow:hidden;visibility:hidden}h1,h2,.n{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.04;letter-spacing:-.01em}
+.lb{font:700 30px Montserrat;letter-spacing:.12em;text-transform:uppercase}.b{color:#2F5BFF}
+#hook img{position:absolute;left:0;top:660px;width:1080px;filter:grayscale(1) contrast(1.1);transform-origin:50% 40%}
+#hook .f{position:absolute;left:0;right:0;top:0;height:690px;background:#F4F4F1;border-bottom:8px solid #0B0B0B}
+#hook .lb{position:absolute;left:80px;top:230px}#hook h1{position:absolute;left:80px;top:290px;font-size:172px}
+#tk{position:absolute;right:70px;top:1130px;width:300px;height:300px;background:#2F5BFF;color:#fff;display:grid;place-items:center;font-size:210px;font-family:Oswald;font-weight:700;box-shadow:0 20px 60px #0005}
+#idea .n{position:absolute;left:76px;top:215px;font-size:250px}#idea .k{position:absolute;left:400px;top:262px;color:#6B6B66}
+#idea .k2{position:absolute;left:400px;top:318px;right:130px;font:600 44px/1.24 Inter}
+#idea h2{position:absolute;left:80px;top:530px;white-space:nowrap}
+.ph{position:absolute;left:200px;top:760px;width:680px;height:1440px;border-radius:78px;background:#0B0B0B;padding:16px;box-shadow:0 50px 90px -20px #0006}
+.ph div{width:100%;height:100%;border-radius:64px;overflow:hidden;position:relative}.ph img{position:absolute;left:0;top:0;width:100%}
+#own{background:#0B0B0B;color:#fff}#own .n{position:absolute;left:76px;top:300px;font-size:420px}#own h1{position:absolute;left:80px;top:850px;font-size:168px}
+#own p{position:absolute;left:84px;top:1250px;font:600 48px/1.3 Inter}
+#end h1{position:absolute;left:64px;top:205px;font-size:122px;line-height:1.06}
+.g{position:absolute;width:262px;height:262px;background:#fff;border:3px solid #0B0B0B;overflow:hidden}.g img{position:absolute;left:0;top:0;width:100%}
+.g i{position:absolute;right:0;top:0;width:76px;height:76px;background:#0B0B0B;color:#fff;font:700 50px/74px Oswald;text-align:center}
+.g b{position:absolute;left:0;right:0;bottom:0;background:#0B0B0B;color:#fff;font:700 29px/54px Oswald;text-transform:uppercase;text-align:center}
+#cta{position:absolute;left:64px;top:1392px;display:flex;gap:26px;align-items:center}#cta img{width:140px;height:140px;border-radius:50%;object-fit:cover}
+#cta b{font:700 56px/1.12 Oswald;text-transform:uppercase;display:block}#cta span{font:600 35px/1.35 Inter}</style>
+<div class="s" id="hook"><img src="maik.jpg"><div class="f"></div><div class="lb">Was baust du mit KI?</div><h1>Nimm eine<br>Nummer.</h1><div id="tk">1</div></div>
+<div class="s" id="idea"><div class="n b"></div><div class="lb k" style="font-size:25px">Beispiel, mit KI gebaut</div><div class="k2"></div><h2></h2><div class="ph"><div><img></div></div></div>
+<div class="s" id="own"><div class="n b">9</div><h1>Deine<br>eigene Idee.</h1><p>Was fehlt dir in deinem Business?</p></div>
+<div class="s" id="end"><h1>Welche Nummer<br>nimmst du?</h1><div id="gr"></div><div id="cta"><img src="kreis.jpg"><div><b>5-Tage <em style="font-style:normal" class="b">Focus-Challenge</em></b><span>15 Min. am Tag · kostenlos · Link in der Bio</span></div></div></div>
+<script>
+const B=.6037,H=3*B,D=1.5*B,O=H+8*D,E=O+2*B,$=q=>document.querySelector(q);
+const I=[["Lead-Agent","Findet passende Kunden und bereitet die Nachricht vor.",["s03","s04"]],["Content-Agent","Aus einem Satz wird Content für die Woche.",["s13","s14"]],["Kunden-App","Begleitet deine Kunden zwischen den Terminen.",["s2"]],["Website","Erklärt dein Angebot und bringt Anfragen.",["s3"]],["Cockpit","Umsatz, Werbung und Kunden auf einen Blick.",["s4"]],["Anfragen-Agent","Bereitet Antworten vor, auch nach Feierabend.",["s5"]],["Angebots-Tool","Vom Gespräch zum fertigen Angebot.",["s6"]],["Buchungssystem","Kunden buchen ihren Termin selbst.",["s7"]]];
+[...new Set(I.flatMap(x=>x[2]))].forEach(n=>{new Image().src=n+'.jpg'});
+$('#gr').innerHTML=I.map((x,i)=>`<div class="g"><img src="${x[2][0]}.jpg"><i>${i+1}</i><b>${x[0]}</b></div>`).join('')+`<div class="g" style="background:#2F5BFF"><i>9</i><b>Deine Idee</b><u style="position:absolute;left:0;right:0;top:62px;text-align:center;text-decoration:none;color:#fff;font:700 120px/1.1 Oswald">?</u></div>`;
+document.querySelectorAll('.g').forEach((g,i)=>{g.style.left=64+i%3*278+'px';g.style.top=530+(i/3|0)*278+'px'});
+const c=(x)=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),show=id=>document.querySelectorAll('.s').forEach(s=>s.style.visibility=s.id==id?'visible':'hidden');
+window.setT=async t=>{if(t<H){show('hook');$('#hook img').style.transform=`scale(${1.14-.1*t/H})`;const n=Math.floor(t/(B/4))%9+1;$('#tk').textContent=n;$('#tk').style.transform=`rotate(${-6+3*Math.sin(t*9)}deg) scale(${1+.09*(1-c((t%B)/.25))})`}
+else if(t<O){show('idea');const i=Math.min(7,Math.floor((t-H)/D)),u=t-H-i*D,x=I[i],p=eo(u/.32);$('#idea .n').textContent=i+1;$('#idea .n').style.transform=`translateY(${-60*(1-p)}px)`;$('#idea h2').textContent=x[0]+'.';$('#idea h2').style.fontSize='176px';{const w=$('#idea h2').offsetWidth;if(w>850)$('#idea h2').style.fontSize=176*850/w+'px'}$('#idea h2').style.transform=`translateX(${90*(1-p)}px)`;$('.k2').textContent=x[1];
+const im=$('.ph img'),src=x[2][u>D*.52&&x[2][1]?1:0]+'.jpg';if(!im.src.endsWith('/'+src)){im.src=src;await im.decode()}$('.ph').style.transform=`translateY(${520*(1-p)-14*u}px) rotate(${(i%2?-1:1)*5*(1-p)}deg)`;im.style.transform=i==3?`translateY(${-300*c((u-.3)/.7)}px)`:''}
+else if(t<E){show('own');const u=t-O,p=eo(u/.3);$('#own .n').style.transform=`scale(${1.25-.25*p})`;$('#own .n').style.transformOrigin='0 50%';$('#own h1').style.transform=`translateX(${110*(1-p)}px)`}
+else{show('end');const u=t-E;document.querySelectorAll('.g').forEach((g,i)=>{const p=eo((u-i*.035)/.28);g.style.opacity=c(p*3);const hl=u>.9?Math.floor((u-.9)/B)%9:-1;const z=[0,3,5,1,7,8,4,2,6][hl];g.style.transform=`translateY(${50*(1-p)}px)`;g.style.outline=hl>=0&&z==i?'12px solid #2F5BFF':'none';g.style.zIndex=hl>=0&&z==i?2:1})}
+void document.body.offsetHeight};
+</script>
