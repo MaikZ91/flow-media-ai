@@ -1,0 +1,28 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600&family=Inter:wght@500;700&display=swap"><style>
+html,body{margin:0}#s{width:1080px;height:1920px;position:relative;overflow:hidden;background:#0B0B0B;color:#fff;font-family:Inter}
+#f{position:absolute;inset:0;background:url(maik.jpg) 62% 0/auto 1920px no-repeat;filter:grayscale(1) contrast(1.12);transform-origin:60% 32%}
+#g{position:absolute;inset:0;background:linear-gradient(#0b0b0b99 0,#0b0b0b22 16%,#0b0b0b00 38%,#0b0b0bcc 60%,#0b0b0b 78%)}#k{position:absolute;inset:0;background:#0B0B0B}
+.lbl{position:absolute;left:72px;font:600 32px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#c9c9c4}
+h1,h2,h3{position:absolute;left:72px;margin:0;font-family:Oswald;font-weight:700;text-transform:uppercase;white-space:nowrap}
+h1{top:1030px;font-size:150px;line-height:1.16}h2{top:330px;font-size:104px;line-height:1.14}h3{top:560px;font-size:150px;line-height:1.16}
+.o{position:absolute;left:72px;right:90px;height:172px;display:grid;grid-template-columns:200px 1fr 84px;align-items:center;border-top:2px solid #ffffff33}
+.o b{font:700 62px/1 Oswald;color:#9a9a96}.o span{font:700 48px/1.22 Inter}
+.o svg{width:84px;height:84px;overflow:visible}
+.p{position:absolute;left:72px;right:130px;font:500 50px/1.35 Inter;color:#d6d6d0}
+</style></head><body><div id="s"><div id="f"></div><div id="g"></div><div id="k"></div>
+<div id="a"><div class="lbl" style="top:960px">25. Dezember</div><h1>Weihnachten.<br>Mein KI-Team<br>arbeitet.</h1></div>
+<div id="b"><div class="lbl" style="top:270px">25. Dezember</div><h2>Das ist heute<br>schon erledigt:</h2></div>
+<div id="c"><h3>Mein Job?<br>Entscheiden.</h3><div class="p" style="top:950px">Ich schreibe, was ich will. Meine Agenten setzen es um.</div></div>
+<div id="d"><h3>Was würdest<br>du zuerst<br>abgeben?</h3><div class="p" style="top:1130px">Schreib’s in die Kommentare.</div></div>
+</div><script>
+const T=[['06:51','Bericht zu meiner Werbung'],['09:07','Neuer Knopf auf meiner Seite'],['12:50','Knopf noch mal verbessert'],['Jetzt','Dieses Reel']];
+document.getElementById('b').insertAdjacentHTML('beforeend',T.map((x,i)=>`<div class="o" style="top:${640+i*172}px"><b>${x[0]}</b><span>${x[1]}</span><svg viewBox="0 0 84 84"><path d="M12 46 L34 68 L76 16" fill="none" stroke="#2F5BFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg></div>`).join(''));
+const $=q=>document.querySelector(q),A=q=>[...document.querySelectorAll(q)],E=(t,a,d)=>1-Math.pow(1-Math.min(1,Math.max(0,(t-a)/d)),3);
+const show=(q,t,a,b)=>{const i=a<0?1:E(t,a,.3),o=1-E(t,b,.18),e=$(q);e.style.opacity=i*o;e.style.transform=`translateY(${(1-i)*60-(1-o)*50}px)`};
+function setT(t){
+ $('#f').style.transform=`scale(${1+.16*(1-E(t,-.1,.9))+.018*t})`;
+ $('#k').style.opacity=.87*E(t,2.3,.3);
+ show('#a',t,-1,2.25);show('#b',t,2.45,6.75);show('#c',t,6.95,8.75);show('#d',t,8.95,99);
+ A('.o').forEach((e,i)=>{const s=2.75+i*.8;e.style.opacity=E(t,s,.2);e.style.transform=`translateX(${(1-E(t,s,.3))*70}px)`;
+  const k=E(t,s+.38,.25),pt=e.querySelector('path');pt.style.strokeDashoffset=1-k;pt.style.opacity=k>.01?1:0;e.lastChild.style.transform=`scale(${1+.25*Math.sin(Math.PI*Math.min(1,Math.max(0,(t-s-.38)/.35)))})`});
+}setT(0)</script></body></html>

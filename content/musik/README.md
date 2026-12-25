@@ -54,3 +54,4 @@ Energieverläufe (eine Stelle = 1 s, `@` = am lautesten):
 
 | `house-vibez.mp3` | „House Vibez“, Lily J · [Mixkit](https://mixkit.co/free-stock-music/house/) · [Stock Music Free License](https://mixkit.co/license/#musicFree), geprüft 09.12.2026 · https://assets.mixkit.co/music/745/745.mp3 | R081 Revision · Ausschnitt ab 32,007 s, ruhiger House-Groove |
 | `holidays-2.mp3` | „Holidays 2“, Grigoriy Nuzhny · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree), geprüft 24.12.2026 · https://assets.mixkit.co/music/691/691.mp3 | weihnachtliche Filmmusik; R098 |
+| `simon-says.mp3` | „Simon Says“, Michael Ramir C. · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | funky, locker, Alltag (R099, ab 79,5 s) |
