@@ -95,8 +95,10 @@ h1,h2{font:700 clamp(38px,11.4vw,60px)/1.02 Oswald,sans-serif;text-transform:upp
 /* Vorher/Nachher-Band an jedem Beispiel (24.12.2026), nur am aktiven Handy sichtbar */
 .vn{position:absolute;left:50%;bottom:52px;z-index:4;width:max(calc(100% + 36px),268px);display:grid;grid-template-columns:1fr 1fr;transform:translate(-50%,14px);opacity:0;transition:opacity .25s,transform .35s;box-shadow:0 14px 30px -8px #0007;pointer-events:none}.on .vn{opacity:1;transform:translate(-50%,0)}
 .vn div{padding:7px 11px 9px;background:#fff;color:#2b2b28;white-space:nowrap;overflow:hidden}.vn small{display:block;font:500 12px/1.3 Inter}.vn b{position:relative;display:inline-block;font:700 18px/1.2 Oswald}.vn div:first-child b::after{content:"";position:absolute;left:-2px;right:-2px;top:50%;height:2px;background:#D2382B;transform:rotate(-7deg) scaleX(0);transform-origin:0 50%}.on .vn div:first-child b::after{transform:rotate(-7deg) translateY(3px);transition:transform .3s .7s}
-.vn div+div{background:var(--blue);color:#fff;clip-path:inset(0 100% 0 0)}.on .vn div+div{clip-path:inset(0);transition:clip-path .35s .95s cubic-bezier(.7,0,.2,1),background .3s}.it:has(.sz[data-s="4"]) .vn div+div{background:var(--ink)}
-.it .tag{bottom:122px!important;font-size:16px;padding:4px 11px;min-height:36px}@media(max-height:829px){.vn{bottom:104px}.it .tag{bottom:172px!important}}@media(max-height:690px){.vn{bottom:88px}.it .tag{bottom:150px!important}}@media(max-height:600px){.vn{bottom:214px}.it .tag{display:none}}@media(max-width:359px){.vn{bottom:142px}}
+.vn div+div{background:var(--ink);color:#fff;clip-path:inset(0 100% 0 0)}.on .vn div+div{clip-path:inset(0);transition:clip-path .35s .95s cubic-bezier(.7,0,.2,1)}
+/* "Möchte ich bauen" after every example (25.12.2026): grows below the band, for agent scenes once the result is shown */
+.vb{grid-column:1/-1;display:block;height:0;overflow:hidden;visibility:hidden;background:var(--blue);color:#fff;font:700 19px/1 Oswald;text-transform:uppercase;letter-spacing:.02em;pointer-events:auto}.on .vb{height:50px;visibility:visible;transition:height .3s .8s cubic-bezier(.2,.8,.2,1),visibility 0s .8s}.on:has(.sz:not([data-s="4"])) .vb{height:0;visibility:hidden;transition:none}.on:has(.sz[data-s="4"]) .vb{transition-delay:.25s}
+.it .tag{bottom:172px!important;font-size:16px;padding:4px 11px;min-height:36px}@media(max-height:829px){.vn{bottom:104px}.it .tag{bottom:222px!important}}@media(max-height:690px){.vn{bottom:88px}.it .tag{bottom:200px!important}}@media(max-height:600px){.vn{bottom:214px}.it .tag{display:none}}@media(max-width:359px){.vn{bottom:142px}}
 .tm .fr small{display:block;font-size:13.5px;color:var(--mute)}.tm .fr::after{top:12px}
 /* rest */
 section{padding-top:56px}.days{list-style:none;padding:0;margin-top:26px;border-top:3px solid var(--ink)}.days li{display:grid;grid-template-columns:62px 1fr;align-items:center;padding:17px 0;border-bottom:1px solid #0b0b0b26}.days b{font:700 44px/1 Oswald;color:#b9b9b1}.days strong{display:block;font:600 21px/1.25 Oswald;text-transform:uppercase}.days span{font-size:15px;color:var(--mute)}
@@ -167,7 +169,7 @@ const P=[
 ["dein Buchungssystem.","Termine",X("#F3EEE7","#231A14",`<div class=hd>Erstgespräch<small>30 Minuten · online</small></div><div class=dy>${[["Mo",11],["Di",12],["Mi",13],["Do",14],["Fr",15]].map(d=>`<button data-pick aria-pressed=${d[1]==14}><small>${d[0]}</small>${d[1]}</button>`).join("")}</div><div class=sl>${["09:00","10:00","11:30","14:00","15:30","17:00"].map(t=>`<button data-pick aria-pressed=${t=="10:00"}>${t}</button>`).join("")}</div><div class=cd><small>Danach automatisch</small>${row("Bestätigung per Mail","✓")+row("Eintrag im Kalender","✓")+row("Erinnerung am Vortag","✓")}</div><button class=bt data-do="Gebucht ✓" style="background:#231A14">Termin buchen</button>`),"Kunden buchen selbst. Kein Hin und Her mehr."],
 ["deine Idee.","Deine",`<div class=x id=own><label for=idee style="font-size:42px;font-weight:600;letter-spacing:-.03em;line-height:1.08;margin-bottom:26px">Welche Arbeit willst du loswerden?</label><input id=idee maxlength=40 placeholder="Tipp sie ein" autocomplete=off><p id=ok style="min-height:60px;margin-top:20px;font-size:20px;opacity:.8"></p></div>`,"Was in deinem Business fehlt, baust du dir selbst."]];
 const VN={"Neue Kunden":["Lead-Agentur mtl.","ab 1.500 €","Dein Agent","Nur abschicken"],"Creative Director":["Content-Agentur mtl.","ab 750 €","Dein Agent","1 Satz, 1 Klick"],Coaching:["App-Entwickler","ab 5.000 €","Du in 5 Tagen","15 Min. am Tag"],Web:["Webdesigner","ab 1.000 €","Du in 5 Tagen","15 Min. am Tag"],Dashboard:["Früher","Zahlen suchen","Dein Cockpit","1 Blick"],"KI-Agent":["Früher","Abends antworten","Dein Agent","1 Klick"],Angebote:["Früher","Von Hand tippen","Dein Tool","1 Klick"],Termine:["Früher","Hin und her","Dein System","Bucht von selbst"]};
-$("shelf").innerHTML="<div class=track id=track>"+P.map((p,i)=>`<div class=it data-i=${i}><div class=ph><div class=sc>${p[2]}</div></div>${Array.isArray(p[1])?`<button class=tag aria-label="Nächste Website zeigen">${p[1][0]} ↻</button>`:""}${(v=>v?`<div class=vn><div><small>${v[0]}</small><b>${v[1]}</b></div><div><small>${v[2]}</small><b>${v[3]}</b></div></div>`:"")(VN[Array.isArray(p[1])?"Web":p[1]])}</div>`).join("")+"</div>";
+$("shelf").innerHTML="<div class=track id=track>"+P.map((p,i)=>`<div class=it data-i=${i}><div class=ph><div class=sc>${p[2]}</div></div>${Array.isArray(p[1])?`<button class=tag aria-label="Nächste Website zeigen">${p[1][0]} ↻</button>`:""}${(v=>`<div class=vn>${v?`<div><small>${v[0]}</small><b>${v[1]}</b></div><div><small>${v[2]}</small><b>${v[3]}</b></div>`:""}<button class=vb>Möchte ich bauen →</button></div>`)(VN[Array.isArray(p[1])?"Web":p[1]])}</div>`).join("")+"</div>";
 const WEB=P.findIndex(p=>Array.isArray(p[1])),COC=P.findIndex(p=>p[1]==="Dashboard");
 $("dots").innerHTML="<i></i>".repeat(P.length);
 const seen=new Set();let hand=-1e9,held=0,typed=-1e9;const byHand=()=>performance.now()-hand<2500;const its=[...document.querySelectorAll(".it")];let cur=-1,web=0;
@@ -195,7 +197,7 @@ function nextWeb(){web=(web+1)%P[WEB][1].length;its[WEB].querySelector(".tag").t
 its[WEB].querySelector(".tag").onclick=()=>nextWeb();
 function tab(n){const b=document.querySelectorAll("[data-tab]");[...b].forEach((x,k)=>x.setAttribute("aria-pressed",k===n));$("ck").innerHTML=COCK[b[n].dataset.tab]}
 // the shelf always moves on by itself: it waits only while a finger is down, the chat is open or someone is typing
-const STAY=[7400,7400,2200,2000,1700,1700,1500,1500,2200];
+const STAY=[8800,8800,3200,3200,3000,3000,3000,3000,3400];
 setInterval(()=>{const now=performance.now();const f=document.activeElement===$("idee"),w=now-typed<($("idee").value.trim()?5000:4000);if(f&&!w)$("idee").blur();
  if((held&&now-held<2500)||$("hi").open||w){y0=Math.max(y0,now-300);return}
  const t=now-y0; if(t<STAY[cur])return;if(cur<P.length-1)return to(cur+1);
@@ -214,13 +216,13 @@ const REPLY = {
   ki_interessiert: "Sehr gut, Neugier ist der beste Start."
 };
 const G=window.FIVE.gruppe,hi=$("hi"),log=$("log"),wait=ms=>new Promise(r=>setTimeout(r,calm?0:ms));let started=0,role="",step="zu";
-$("go").href=G;$("cta").onclick=openHi;
+$("go").href=G;$("cta").onclick=()=>openHi("idee");document.querySelectorAll(".vb").forEach(b=>b.onclick=()=>openHi("beispiel"));
 async function say(t,ms){const d=document.createElement("div");d.className="msg";d.textContent="…";log.append(d);log.scrollTop=9e9;await wait(ms);d.textContent=t;log.scrollTop=9e9;await wait(200)}
 function mine(t){const d=document.createElement("div");d.className="msg me";d.textContent=t;log.append(d);log.scrollTop=9e9}
-async function openHi(){hi.showModal();capture("five_day_chat_open",{cta:"idee",schritt:step,tool:P[cur][0],eigene_idee:!!$("idee").value.trim()},{send_instantly:true});if(started)return;started=1;step="rolle";
+async function openHi(cta){hi.showModal();capture("five_day_chat_open",{cta,schritt:step,tool:P[cur][0],eigene_idee:!!$("idee").value.trim()},{send_instantly:true});if(started)return;started=1;step="rolle";
  capi("Lead","lead-","5-tage");if(window.fbq)try{fbq("track","Lead",{content_name:"5-tage",content_category:"5-tage"},{eventID:"lead-"+landed})}catch{}
  const own=$("idee").value.trim(),w=P[cur][0].replace(".","");
- await say("Hey, schön, dass du da bist! Ich bin Maik.",450);if(own){mine(own);await say("Gut, genau damit fangen wir an.",600)}else if(cur<P.length-1&&hand>0)await say(`Du willst dir ${w} bauen? Das nehmen wir uns zusammen vor.`,700);
+ await say("Hey, schön, dass du da bist! Ich bin Maik.",450);if(own){mine(own);await say("Gut, genau damit fangen wir an.",600)}else if(cur<P.length-1&&(cta==="beispiel"||hand>0))await say(`Du willst dir ${w} bauen? Das nehmen wir uns zusammen vor.`,700);
  await say("Kurz vorab: Wer bist du?",600);const box=document.createElement("div");box.className="opts";
  ROLES.forEach(([k,l])=>{const b=document.createElement("button");b.textContent=l;b.onclick=async()=>{box.remove();mine(l);role=k;step="beitritt";capture("five_day_chat_role",{join_role:k},{send_instantly:true});await say(REPLY[k],450);await say("Tipp unten auf den Button. Du landest in der WhatsApp-Gruppe und startest mit Tag 1, wann es dir passt.",700)};box.append(b)});log.append(box);log.scrollTop=9e9}
 $("hx").onclick=()=>hi.close();hi.addEventListener("close",()=>{if(step!=="drin")capture("five_day_chat_close",{schritt:step,join_role:role||null},{send_instantly:true})});hi.onclick=e=>{if(e.target===hi)hi.close()};
@@ -231,7 +233,7 @@ document.fonts.ready.then(()=>{const s=$("rl").querySelector("span");if(s)word(P
 document.querySelector('a[href="details.html"]').onclick=()=>capture("five_day_details_click",{from:"footer"},{send_instantly:true});
 document.querySelectorAll('a[href="details.html"],a[href="tage.html"]').forEach(a=>a.search=location.search);
 document.querySelector(".mk video").addEventListener("play",()=>capture("five_day_video_play",{video:"start",seite:"idee"},{send_instantly:true}),{once:true});
-capture("five_day_landing_view",{variante:"agenten-preise"});
+capture("five_day_landing_view",{variante:"bauen-knopf"});
 document.querySelector(".mini").onclick=e=>{e.preventDefault();$("zeit").scrollIntoView({behavior:calm?"auto":"smooth"})};
 // strike-throughs and the tangle play once they come into view
 {const o=new IntersectionObserver(x=>x.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}),{rootMargin:"0px 0px -14% 0px",threshold:.3});document.querySelectorAll(".weg li,.tm li,#knot").forEach(e=>o.observe(e))}
