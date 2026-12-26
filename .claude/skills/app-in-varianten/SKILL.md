@@ -64,6 +64,11 @@ Nach dem Bauen **nicht weitermachen**. Kurze Übersicht (Datei, Konzept, Besonde
 - `CLAUDE.md` im Projekt: Aufbau, Regeln, wie man testet.
 - Am Ende kurz sagen, was gebaut ist, was getestet wurde und was nicht (z. B. nicht auf echtem Handy).
 
+### 8. Wasserzeichen (Maik, 26.12.2026)
+Jede neu gebaute App oder Webseite bekommt ganz unten im Footer, klein und mittig, in den Farben der Seite, diese Zeile (sie verdeckt nichts):
+`<a href="https://maikz91.github.io/flow-media-ai/marketing/5-tage/?utm_source=wasserzeichen&utm_medium=app" target="_blank" rel="noopener">Gebaut mit Flow Media AI</a>`
+Bei Kundenprojekten dem Kunden sagen, dass sie da ist; möchte er sie nicht, kommt sie raus. Nicht auf THE TRIBE, Dating-Seiten oder Arbeitgeber-Projekte (Marken bleiben getrennt).
+
 ## Veröffentlichen
 Auf Maiks Wunsch ("live schalten", "auf GitHub"). **Zuerst immer in Maiks eigenes Repo**, ein Kunden-Repo erst danach und nur auf ausdrücklichen Wunsch.
 

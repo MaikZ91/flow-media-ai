@@ -167,6 +167,9 @@ const tool = () => store.get("tool", "claude");
 const file = () => tool() === "codex" ? "AGENTS.md" : "CLAUDE.md";
 const skilldir = () => tool() === "codex" ? ".agents/skills" : ".claude/skills";
 const SHARE_ON = () => store.get("share", true);
+/* Watermark: small credit line in every page or app a participant builds. Removable on request. */
+const MARK_URL = "https://maikz91.github.io/flow-media-ai/marketing/5-tage/?utm_source=wasserzeichen&utm_medium=app";
+const markLine = () => `\n\nSetz ganz unten auf die Seite, klein und mittig, dezent in den Farben der Seite, aber gut lesbar, genau diese Zeile als Wasserzeichen. Sie darf nichts verdecken:\n<a href="${MARK_URL}" target="_blank" rel="noopener">Gebaut mit Flow Media AI</a>\nSage ich dir, dass ich sie nicht möchte, lass sie weg.`;
 const shareLine = what => SHARE_ON() ? `\n\nZum Schluss: Schreib mir eine kurze Nachricht für meine Challenge-Gruppe in WhatsApp, höchstens zwei Zeilen, per Du: was ich heute gebaut habe (${what}) und eine konkrete Frage, zu der ich Feedback möchte.` : "";
 
 const OPEN_FOLDER = `<div class="how">
@@ -244,7 +247,7 @@ Mein Material dazu (Stichpunkte): ${v("input")}
 
 Sag mir, welchen Skill du benutzt hast. Erfinde nichts, was nicht in meinem Material steht. Fehlt etwas, setz einen Platzhalter in eckigen Klammern.
 
-Bau dann eine eigenständige HTML-Datei namens vorher-nachher.html: oben „Vorher“ mit meinen Stichpunkten, darunter „Nachher“ mit deinem Ergebnis, ganz unten eine Zeile, welcher Skill genutzt wurde. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("eine echte Aufgabe mit meinem Skill erledigt")]],
+Bau dann eine eigenständige HTML-Datei namens vorher-nachher.html: oben „Vorher“ mit meinen Stichpunkten, darunter „Nachher“ mit deinem Ergebnis, ganz unten eine Zeile, welcher Skill genutzt wurde. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("eine echte Aufgabe mit meinem Skill erledigt")]],
    alt: ["Gerade keine Aufgabe zur Hand?", "Nimm eine, die letzte Woche dran war, oder eine typische: eine Absage, eine Terminbestätigung, eine Zusammenfassung. Hauptsache, sie kommt wieder."],
    result: "Öffne <code>vorher-nachher.html</code> im Browser. Klingt das Nachher nach dir, und stimmt jeder Fakt mit deinem Vorher überein? Dann arbeitet dein Skill. Poste einen Screenshot in der Gruppe.",
    check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe Stichpunkte ohne vertrauliche Daten eingetragen.", "Der Agent hat meinen Skill genutzt, das Ergebnis klingt nach mir.", "<code>vorher-nachher.html</code> ist offen.", "Ich habe die Karte in der Gruppe gepostet."],
@@ -276,7 +279,7 @@ Regeln:
 4. Mobile first, CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.
 5. Erfinde keine Daten. Beispielinhalte kennzeichnest du als Beispiel.
 
-Erklär mir zum Schluss in drei Sätzen, wie ich das Tool benutze und was du als Nächstes einbauen würdest.` + shareLine("die erste Version meines Tools")]],
+Erklär mir zum Schluss in drei Sätzen, wie ich das Tool benutze und was du als Nächstes einbauen würdest.` + markLine() + shareLine("die erste Version meines Tools")]],
    alt: ["Zu groß für 15 Minuten?", "Dann lass dir nur den Startbildschirm bauen: Name, ein Satz, ein Eingabefeld und ein Knopf, der ein Ergebnis zeigt. Das zählt. Die nächste Funktion kommt im Gespräch mit deinem Agenten dazu."],
    result: "Öffne <code>werkzeug/index.html</code> im Browser und probier es aus. Macht es die eine Sache? Dann hast du gerade deine Idee angefasst. Poste einen Screenshot in der Gruppe.",
    check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe eine Funktion eingetragen und den Prompt abgeschickt.", "<code>werkzeug/index.html</code> läuft im Browser.", "Ich habe es ausprobiert und einmal nachgebessert.", "Ich habe einen Screenshot in der Gruppe gepostet."],
@@ -313,7 +316,7 @@ Ziel: ${v("goal")}
 Nächster Schritt: ${v("next")}
 Gewünschter Stil: ${val("style") || "frei wählbar, passend zur Idee"}
 
-Prüfe zum Schluss, ob projektkarte.html im Projektordner liegt, und nenne mir den relativen Pfad.` + shareLine("meine Projektkarte")]],
+Prüfe zum Schluss, ob projektkarte.html im Projektordner liegt, und nenne mir den relativen Pfad.` + markLine() + shareLine("meine Projektkarte")]],
    result: "Öffne <code>flow-workshop</code> im Finder oder Datei-Explorer und öffne <code>projektkarte.html</code> per Doppelklick im Browser. Stimmen Name, Zielgruppe und nächster Schritt? Wenn nicht, sag es dem Agenten in einem Satz, er passt die Datei an. Dann Screenshot.",
    check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe den Prompt ausgefüllt und abgeschickt.", "<code>projektkarte.html</code> ist im Browser offen und passt zu meiner Idee.", "Ich habe den Screenshot mit einem Satz zu mir in der Gruppe gepostet."],
    share: () => `Tag 1 geschafft: meine Projektkarte für ${v("name")}. ${v("idea")}`,
@@ -351,7 +354,7 @@ Ton: ${v("tone")}
 - Nichts erfinden. Fehlt eine Angabe, frag nach.
 
 Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`],
-   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies die Datei ${file()} in diesem Projektordner und nutze nur, was dort steht. Bau daraus eine eigenständige HTML-Datei namens agent-ausweis.html: einen Steckbrief im Ausweis-Look mit der Überschrift „Das weiß mein Agent über mich“. Zeig Projektname, für wen, Ziel, wie er klingen soll und meine Regeln. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("meinen Agenten-Ausweis")]],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies die Datei ${file()} in diesem Projektordner und nutze nur, was dort steht. Bau daraus eine eigenständige HTML-Datei namens agent-ausweis.html: einen Steckbrief im Ausweis-Look mit der Überschrift „Das weiß mein Agent über mich“. Zeig Projektname, für wen, Ziel, wie er klingen soll und meine Regeln. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("meinen Agenten-Ausweis")]],
    result: "Öffne <code>agent-ausweis.html</code> im Browser. Erkennst du dich wieder? Dann wirkt dein Handbuch, und zwar in jeder Sitzung ab jetzt. Screenshot machen.",
    check: ["Mein Ordner mit <code>projektkarte.html</code> ist geöffnet.", "Prompt 1 ist durch, die CLAUDE.md liegt im Ordner.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "Der Ausweis zeigt, was mein Agent über mich weiß.", "Ich habe den Screenshot in der Gruppe gepostet."],
    share: () => `Tag 2: Mein Agent kennt mich jetzt. Er weiß, dass er ${v("tone").toLowerCase()} klingen soll.`,
@@ -387,7 +390,7 @@ Leg dann den Ordner ${skilldir()}/<kurzer-name>/ an (klein, mit Bindestrichen, z
 Ergänze in ${file()} unter „# Skills“ eine Zeile mit Skill-Name und Pfad. Zeig mir zum Schluss die SKILL.md.`],
    ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `${weg() === "tool" ? `Teste deinen Skill: Bau für mein Projekt nur einen Startbildschirm als app-test.html (Projektname, ein Satz, wofür die App da ist, ein Knopf). Die eigentliche Funktion kommt morgen.` : `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht.`}
 
-Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine eigenständige HTML-Datei namens skill-karte.html mit der Überschrift „Mein erster Skill“: Name des Skills, wofür er da ist, wann er greift, seine Schritte und dein Ergebnis von eben als Test. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + shareLine("meinen ersten Skill")]],
+Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine eigenständige HTML-Datei namens skill-karte.html mit der Überschrift „Mein erster Skill“: Name des Skills, wofür er da ist, wann er greift, seine Schritte und dein Ergebnis von eben als Test. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("meinen ersten Skill")]],
    result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter ein Ergebnis in deinem Stil? Dann hat dein Agent ihn von selbst geladen.",
    check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, die SKILL.md liegt im Skill-Ordner.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "<code>skill-karte.html</code> ist offen.", "Ich habe die Skill-Karte in der Gruppe gepostet."],
    share: () => `Tag 3: Mein erster Skill. Ab jetzt erledigt mein Agent „${v("task")}“ nach meinem Ablauf.`,
@@ -418,7 +421,7 @@ ${{ job: "4. Liegt vorher-nachher.html im Projektordner, übernimm daraus Vorher
 5. Kurz über mich, aus ${file()}.
 6. Am Ende ein großer Knopf: ${v("cta")}.
 
-Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde keine Kunden, Zahlen oder Bewertungen. Stil: ${val("style") || "passend zu meiner Projektkarte"}. Mobile first, CSS direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("meine Projektseite")]],
+Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde keine Kunden, Zahlen oder Bewertungen. Stil: ${val("style") || "passend zu meiner Projektkarte"}. Mobile first, CSS direkt in der Datei, keine externen Abhängigkeiten.` + markLine() + shareLine("meine Projektseite")]],
    result: "Öffne <code>projektseite/index.html</code> im Browser. Das ist dein Projekt, gebaut in fünf Tagen à 15 Minuten. Poste eine Bildschirmaufnahme in der Gruppe.",
    check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe das Ziel eingetragen und den Prompt abgeschickt.", "<code>projektseite/index.html</code> ist offen, " + { job: "mein Vorher und Nachher ist drauf.", tool: "mein Tool ist verlinkt.", sicht: "mein Video ist drauf." }[weg()], "Ich habe die Seite einmal angepasst, bis sie mir gefällt.", "Ich habe meine Projektseite in der Gruppe gezeigt."],
    share: () => `Tag 5: Meine Projektseite für ${v("name")} steht, mit Video. Fünf Tage, je 15 Minuten.`,
