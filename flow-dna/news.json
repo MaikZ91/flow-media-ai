@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T18:47+00:00",
+ "stand": "2026-12-26T01:15+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,20 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive",
+   "s": "Forscher der Carnegie Mellon University haben mit FlashCUA einen Open-Source-Baukasten vorgestellt, der offene KI-Modelle ohne spezielles Training zu Echtzeit-Computer-Agenten macht. Qwen4-35B-A3B reagiert damit auf …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/",
+   "d": "2026-12-25T19:06:47+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten",
+    "Bildung & Schule"
+   ],
+   "n": 1,
+   "r": 13.0
+  },
   {
    "t": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
    "s": "Das Nvidia-Nanolize-Team hat den Code-zu-Video-Agenten \"nano-code2video\" als Open Source veröffentlicht. Der Agent erzeugt bearbeitbare 3D-Szenen in Blender: eine Rallye-Demo mit Reifenphysik kostete 515 Agenten, 33 …",
@@ -21,7 +35,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 21.9
+   "r": 20.9
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -35,7 +49,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 15.4
+   "r": 14.3
   },
   {
    "t": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
@@ -49,7 +63,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 15.3
+   "r": 14.2
   },
   {
    "t": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
@@ -62,7 +76,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.2
+   "r": 12.1
   },
   {
    "t": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
@@ -75,7 +89,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 20.6
+   "r": 19.5
   },
   {
    "t": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
@@ -86,7 +100,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.4
+   "r": 5.3
   },
   {
    "t": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
@@ -99,8 +113,8 @@
     "OpenAI",
     "Regulierung & AI Act"
    ],
-   "n": 3,
-   "r": 36.4
+   "n": 2,
+   "r": 25.3
   },
   {
    "t": "Selbst die besten KI-Assistenten scheitern laut neuem Deepmind-Benchmark an fast jeder dritten Alltagsaufgabe",
@@ -114,7 +128,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 18.2
+   "r": 17.1
   },
   {
    "t": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
@@ -125,7 +139,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.0
+   "r": 5.0
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -136,7 +150,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.3
+   "r": 2.2
   },
   {
    "t": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
@@ -151,7 +165,7 @@
     "Jobs & Arbeit"
    ],
    "n": 2,
-   "r": 25.2
+   "r": 24.1
   },
   {
    "t": "Die Offenheit gegenüber KI-Inhalten nimmt zu – die Ablehnung wächst allerdings noch stärker",
@@ -162,7 +176,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.1
+   "r": 2.0
   },
   {
    "t": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
@@ -176,8 +190,8 @@
     "Coding mit KI",
     "Regulierung & AI Act"
    ],
-   "n": 3,
-   "r": 37.0
+   "n": 2,
+   "r": 25.9
   },
   {
    "t": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr",
@@ -190,7 +204,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 8.8
+   "r": 7.7
   },
   {
    "t": "Anthropics Claude-Forschungsförderung befeuert Vertrauensdebatte zwischen Wissenschaft und KI-Laboren",
@@ -203,21 +217,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 8.7
-  },
-  {
-   "t": "OpenAI will eine staatliche Aufsicht für die mächtigsten KI-Systeme der Welt",
-   "s": "OpenAI-CEO Sam Altman fordert eine eigene US-Bundesbehörde, die leistungsfähige KI-Systeme beaufsichtigt und Sicherheitsnachweise verlangt. Sie soll nur die wenigen Firmen regulieren, deren Modelle katastrophale Schäden …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/",
-   "d": "2026-12-24T09:31:58+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Regulierung & AI Act"
-   ],
-   "n": 3,
-   "r": 32.5
+   "r": 7.6
   },
   {
    "t": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
@@ -231,7 +231,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 20.4
+   "r": 20.0
   },
   {
    "t": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
@@ -548,7 +548,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.5
   },
   {
    "id": "0m_ksWy_J9c",
@@ -560,7 +560,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 7.1
   },
   {
    "id": "0R96QvzoPfI",
@@ -572,7 +572,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 19.7
+   "r": 18.6
   },
   {
    "id": "sv32lXG0BRQ",
@@ -584,7 +584,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 8.6
   },
   {
    "id": "eoweBWfIiv4",
@@ -594,7 +594,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 1.5
   },
   {
    "id": "oKmW5ngSxiQ",
@@ -604,7 +604,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 1.5
   },
   {
    "id": "wEkJ3qe5adM",
@@ -614,7 +614,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 0.3
+   "r": 0.0
   },
   {
    "id": "HW7Z91FmVYU",
@@ -985,17 +985,17 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 11,
+   "meldungen": 7,
    "quellen": 5
   },
   {
    "name": "KI-Agenten",
    "meldungen": 5,
-   "quellen": 4
+   "quellen": 3
   },
   {
    "name": "Regulierung & AI Act",
-   "meldungen": 6,
+   "meldungen": 4,
    "quellen": 3
   },
   {
