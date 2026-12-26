@@ -167,9 +167,10 @@ const tool = () => store.get("tool", "claude");
 const file = () => tool() === "codex" ? "AGENTS.md" : "CLAUDE.md";
 const skilldir = () => tool() === "codex" ? ".agents/skills" : ".claude/skills";
 const SHARE_ON = () => store.get("share", true);
-/* Watermark: small credit line in every page or app a participant builds. Removable on request. */
+/* Watermark: every page or app a participant builds is marked as a prototype and leads to the free first call (Maik, 26.12.2026). */
 const MARK_URL = "https://maikz91.github.io/flow-media-ai/marketing/5-tage/?utm_source=wasserzeichen&utm_medium=app";
-const markLine = () => `\n\nSetz ganz unten auf die Seite, klein und mittig, dezent in den Farben der Seite, aber gut lesbar, genau diese Zeile als Wasserzeichen. Sie darf nichts verdecken:\n<a href="${MARK_URL}" target="_blank" rel="noopener">Gebaut mit Flow Media AI</a>\nSage ich dir, dass ich sie nicht möchte, lass sie weg.`;
+const MARK_CALL = "https://calendly.com/flow_media_ai/1-kennenlernen?utm_source=wasserzeichen&utm_medium=prototyp";
+const markLine = () => `\n\nSetz ganz unten auf die Seite, mittig, in den Farben der Seite und gut lesbar, genau diesen Hinweis. Er verdeckt nichts, gehört fest zum Prototyp und bleibt auch bei späteren Änderungen stehen:\n<p>Prototyp · <a href="${MARK_URL}" target="_blank" rel="noopener">gebaut mit Flow Media AI</a><br>Du willst deinen Prototyp weiterentwickeln? <a href="${MARK_CALL}" target="_blank" rel="noopener"><strong>Melde dich zum kostenlosen Erstgespräch</strong></a></p>`;
 const shareLine = what => SHARE_ON() ? `\n\nZum Schluss: Schreib mir eine kurze Nachricht für meine Challenge-Gruppe in WhatsApp, höchstens zwei Zeilen, per Du: was ich heute gebaut habe (${what}) und eine konkrete Frage, zu der ich Feedback möchte.` : "";
 
 const OPEN_FOLDER = `<div class="how">
