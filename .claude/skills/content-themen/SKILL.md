@@ -117,6 +117,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 |---|---|---|---|---|---|
 | 24.12.2026 | R098 | challenge · behind the scenes | Reel 11 s (hell, Papier-Look, Brückenfoto) | Tag 26/31 „Wünsch dir ein Reel.“: Wunschzettel A–D, Kommentar-Abstimmung | hook = Aufforderung, saisonal |
 | 25.12.2026 | R099 | challenge · founder story | Reel 11,5 s (dunkel, Restaurant-Foto s/w) | Tag 27/31 „Weihnachten. Mein KI-Team arbeitet.“: echte To-do-Liste mit Uhrzeiten | hook = bold statement |
+| 26.12.2026 | R101 | agentic · Mein KI-Team | Reel 31,9 s (hell/Paper, 3D-Roboter, Brückenfoto s/w) | „Offizielle Vorstellung: Mein Marketing-Team.“: neun Rollen mit Aufgaben und Erfolgen | format = 3D-Figuren |
 | 25.12.2026 | R100 | challenge · ideen | Reel 14,2 s (hell/Paper, Brückenfoto s/w) | „Nimm eine Nummer.“: neun Ideen zum Bauen, Auswahl per Kommentar | hook = aufforderung |
 | 18.12.2026 | R089 | build in public · alles selbst machen | Reel 27,6 s (dunkel, Glas-Karten, Daten-Balken mit Clips aller 6 Anzeigen) | Tag 21/31 „Werbung mit KI optimiert“: 13,08 $ → 1,03 $ pro Seitenbesucher, Klickrate 4,02 % vs. Branche 2,84 %, 5 Dinge, Engpass Landingpage; CTA „Schreib mir“ | format = Daten-Reel mit echten Anzeigen-Clips (erstmals) |
 | 23.11.2026 | P022 | workshop | Story 1080×1920 (s/w-Porträt, Look P017) | „Heute 18 Uhr – Bild & Video mit KI“ | look = story porträt (wie P017) |

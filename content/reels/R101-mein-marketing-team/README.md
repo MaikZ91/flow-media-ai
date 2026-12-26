@@ -1,6 +1,6 @@
 # R101 · Mein Marketing-Team (offizielle Vorstellung)
 
-31,9 s, 1080 × 1920, heller Papier-Look, 3D-Roboter (three.js), Brückenfoto s/w am Anfang und Ende. Wunsch Maik (26.12.2026): Team ausführlich vorstellen, mit Aufgaben und Erfolgen.
+Gepostet am 26.12.2026 (Reel + Story). 31,9 s, 1080 × 1920, heller Papier-Look, 3D-Roboter (three.js), Brückenfoto s/w am Anfang und Ende. Wunsch Maik (26.12.2026): Team ausführlich vorstellen, mit Aufgaben und Erfolgen.
 
 | Rolle | Erfolg im Reel | Beleg |
 |---|---|---|
