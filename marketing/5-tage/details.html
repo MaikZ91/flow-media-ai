@@ -416,7 +416,7 @@ footer #consent-slot{margin-left:12px}
 </div></section>
 <section class="final" id="mitmachen"><div class="wrap">
   <h2>Fünf Tage. <span class="chrome">Dein Start.</span></h2>
-  <p>Kostenlos, 15 Minuten am Tag, mit persönlichem Feedback. Am Freitag steht deine Projektseite.</p>
+  <p>Kostenlos, 15 Minuten am Tag, mit persönlichem Feedback. Nach fünf Tagen steht dein erster Prototyp.</p>
   <a class="btn pri" href="#" data-join="final">Kostenlos mitmachen <span class="ar">→</span></a>
 </div></section>
 </main>
@@ -435,7 +435,7 @@ const capture = (e, p, o) => { try { posthog.capture(e, {...attribution, ...p}, 
   const hero = document.querySelector(".lhero"), v = document.getElementById("hv"), big = document.getElementById("big"),
     dl = document.getElementById("dl"), bar = document.getElementById("bar"), flash = document.getElementById("flash");
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); return; }
-  const DAYS = ["KI einrichten", "Dein Agent kennt dich", "Dein erster Skill", "Skill im Einsatz", "Deine Projektseite"];
+  const DAYS = ["KI einrichten", "Dein Agent kennt dich", "Dein erster Skill", "Deine erste Version", "Dein Prototyp"];
   hero.classList.add("run");
   let t0 = null, shown = -1, over = false;
   const now = () => (!v.paused && v.currentTime > 0 && v.currentTime < 6) ? v.currentTime : (performance.now() - t0) / 1000;
