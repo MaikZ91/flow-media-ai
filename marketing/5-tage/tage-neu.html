@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>5 Tage Focus-Challenge · Die Tage</title>
+<meta name="description" content="Die 5 Tage der kostenlosen Focus-Challenge von Flow Media AI: jeden Tag 15 Minuten, ein Ergebnis.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4F3EF">
+<meta property="og:title" content="5 Tage Focus-Challenge · Die Tage">
+<meta property="og:description" content="Jeden Tag 15 Minuten. Am Ende steht deine Projektseite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same look as the Flow DNA lesson player (flow-dna/index.html, .k6* and #kst). */
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#F4F3EF;color:#0B0B0B;font:400 16px/1.55 Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;border-bottom:2px solid #0B0B0B;background:#F4F3EF;position:sticky;top:0;z-index:5}
+.top .wm{font:600 13px Montserrat;letter-spacing:.34em;text-transform:uppercase}.top .wm small{display:block;font-size:9px;letter-spacing:.3em;color:#6B6B66}
+.top a{font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:2px solid #0B0B0B;padding:8px 12px;background:#fff}
+.kd{max-width:680px;margin:0 auto;padding:0 16px 40px}
+.kd .meta{font:600 12px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:#6B6B66;margin-bottom:10px}
+.kd h2{font:700 38px/1 Oswald;text-transform:uppercase;margin:12px 0 4px}
+.kd .sub{font-size:15px;color:#444;margin:10px 0 6px}
+.hero{position:relative;margin:0 -16px;overflow:hidden;background:#0B0B0B;color:#fff}.hero img{display:block;width:100%;aspect-ratio:17/20;max-height:68svh;object-fit:cover;object-position:center 18%}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,0) 35%,rgba(11,11,11,.55) 62%,rgba(11,11,11,.92) 100%)}.hero .hx{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:0 20px 22px}.hero small{font:600 11px Montserrat;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.75)}.hero h1{font:700 clamp(54px,16vw,88px)/.92 Oswald;text-transform:uppercase;margin:8px 0 10px;letter-spacing:-.01em}.hero h1 span{color:#2F5BFF}.hero p{margin:0;font:400 16px/1.45 Inter;color:rgba(255,255,255,.88);max-width:30em}.hero .sig{display:block;margin-top:8px;font:600 12px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.pj{background:#0B0B0B;color:#fff;margin:0 -16px;padding:4px 20px 24px}.pj small{display:block;font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#2F5BFF;margin-top:14px}.pj b{display:block;font:700 30px/1.05 Oswald;text-transform:uppercase;margin:6px 0 0;overflow-wrap:anywhere}.pj .pl{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.pj .pl span{padding:6px 12px;border:1px solid rgba(255,255,255,.25);border-radius:99px;font:500 13px Inter}.pj p{margin:6px 0 0;color:rgba(255,255,255,.85);font-size:15px}
+.k6h{display:flex;gap:16px;align-items:center;border:2px solid #0B0B0B;background:#fff;padding:16px;margin:18px 0 8px}
+.k6h>.tx{flex:1;min-width:0}.k6h h2{margin:2px 0 0}
+.k6r{flex:0 0 84px;height:84px;border-radius:50%;background:conic-gradient(#2F5BFF calc(var(--p)*1turn),#E4E3DE 0);display:grid;place-items:center}
+.k6r::after{content:attr(data-t);width:66px;height:66px;border-radius:50%;background:#fff;display:grid;place-items:center;font:700 20px Oswald}
+.k6c{display:block;width:100%;text-align:left;margin:12px 0 18px;padding:20px;background:#0B0B0B;color:#fff;border:0;cursor:pointer}
+.k6c small{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;opacity:.65}.k6c b{display:block;font:700 28px/1 Oswald;text-transform:uppercase;margin:8px 0 14px}
+.k6c span{display:inline-block;padding:11px 18px;border-radius:99px;background:#2F5BFF;font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase}
+.k6g{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#6B6B66;margin:20px 0 4px}
+.k6l{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 2px;border:0;border-bottom:1px solid rgba(11,11,11,.12);background:none;color:inherit;font:500 15px/1.35 Inter;cursor:pointer}
+.k6l i{font:700 18px Oswald;font-style:normal;color:#6B6B66;width:28px}.k6l>span{flex:1}.k6l small{display:block;font:600 10px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:#2F5BFF}
+.k6l .rg{flex:0 0 26px;height:26px;border-radius:50%;background:conic-gradient(#2F5BFF calc(var(--p)*1turn),#E4E3DE 0);display:grid;place-items:center}
+.k6l .rg::after{content:"";width:18px;height:18px;border-radius:50%;background:#F4F3EF}.k6l .rg.ok{background:#2F5BFF}.k6l .rg.ok::after{content:"✓";background:none;color:#fff;font-size:13px;display:grid;place-items:center}
+.k6l .lk{flex:0 0 26px;text-align:center}
+.kd h3{font:700 24px/1 Oswald;text-transform:uppercase;margin:26px 0 10px;padding-bottom:8px;border-bottom:2px solid #0B0B0B}
+.tk{border:2px solid #0B0B0B;padding:12px 14px;margin:8px 0;background:#fff;font-size:14px}.tk small{display:block;font:700 11px Montserrat;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px;color:#2F5BFF}
+.btnx{display:inline-block;margin-top:10px;padding:12px 16px;font:700 15px Oswald;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;border:2px solid #0B0B0B;background:#fff}
+.btnx.b{background:#2F5BFF;border-color:#2F5BFF;color:#fff}
+.end{background:#0B0B0B;color:#fff;padding:22px 18px;margin-top:26px}
+.end h4{font:700 34px/1 Oswald;text-transform:uppercase;margin:6px 0 10px}.end h4 span{color:#2F5BFF}
+.end p{font-size:14px;line-height:1.5;color:#ddd;margin:0 0 14px}.end .tag{font:700 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#9a9a95}
+.end .btnx{color:#0B0B0B}.end .btnx.b{color:#fff;margin-right:6px}
+.end .av{position:relative;width:min(70vw,260px);aspect-ratio:1;margin:14px auto 10px;border-radius:50%;padding:4px;background:conic-gradient(#2F5BFF calc(var(--p,0)*1turn),#2A2A2A 0)}.end .av video{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;background:#000;cursor:pointer}.end .av b{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}.end .av b::after{content:"▶";width:64px;height:64px;border-radius:50%;background:rgba(11,11,11,.55);color:#fff;display:grid;place-items:center;font-size:24px;padding-left:4px;box-sizing:border-box}.end .av.pl b{display:none}.end p.vt{text-align:center;font:600 11px Montserrat;letter-spacing:.12em;text-transform:uppercase;color:#9a9a95}
+footer{max-width:680px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:#6B6B66}footer a{color:#6B6B66}
+
+/* story player */
+#kst{--bg:#F4F3EF;--card:#fff;--ink:#0B0B0B;--mut:rgba(11,11,11,.56);--line:rgba(11,11,11,.12);--acc:#2F5BFF;position:fixed;inset:0;z-index:55;background:var(--bg);color:var(--ink);display:none;flex-direction:column;font:400 16px/1.55 Inter,sans-serif}
+#kst[data-th=dark]{--bg:#050505;--card:#131418;--ink:#fff;--mut:rgba(255,255,255,.6);--line:rgba(255,255,255,.13);color-scheme:dark}
+#kst.on{display:flex}
+#kst .sg{display:flex;gap:4px;padding:calc(10px + env(safe-area-inset-top)) 14px 8px}#kst .sg i{flex:1;height:3px;border-radius:2px;background:var(--line)}#kst .sg i.ok{background:var(--ink)}#kst .sg i.on{background:linear-gradient(90deg,var(--ink) 50%,var(--line) 50%)}
+#kst .hd{display:flex;align-items:center;gap:10px;padding:4px 14px 8px}#kst .hd .cp{flex:1;min-width:0;font:600 11px/1.3 Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+#kst .rb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:17px}
+#kst .tm{height:40px;padding:0 12px;border-radius:99px;border:1px solid var(--line);font:700 14px Oswald;letter-spacing:.04em;display:flex;align-items:center;gap:6px}
+#kst .tm.run{background:var(--acc);border-color:var(--acc);color:#fff}#kst .tm.end{background:var(--ink);color:var(--bg)}
+#kst .mr{flex:0 0 38px;height:38px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--p)*1turn),var(--line) 0);display:grid;place-items:center}
+#kst .mr::after{content:attr(data-t);width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font:700 11px Oswald}
+#kst .av{position:relative;width:min(70vw,290px);aspect-ratio:1;margin:8px auto 14px;border-radius:50%;padding:4px;background:conic-gradient(var(--acc) calc(var(--p,0)*1turn),var(--line) 0)}
+#kst .av video{width:100%;height:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0;background:#000;cursor:pointer}
+#kst .av b{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}#kst .av b::after{content:"▶";width:64px;height:64px;border-radius:50%;background:rgba(11,11,11,.55);color:#fff;display:grid;place-items:center;font-size:24px;padding-left:4px;box-sizing:border-box}#kst .av.pl b{display:none}
+#kst .bd{flex:1;overflow-y:auto;padding:8px 20px 28px;width:100%;max-width:680px;margin:0 auto;-webkit-overflow-scrolling:touch}
+#kst .bd>div{animation:k6in .28s cubic-bezier(.2,.7,.2,1)}@keyframes k6in{from{opacity:0;transform:translateX(26px)}}
+#kst .bd .ca{font:600 11px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+#kst .bd h2{font:700 40px/.95 Oswald;text-transform:uppercase;margin:6px 0 18px;overflow-wrap:anywhere}
+#kst .c p{margin:0 0 12px}#kst .c ul,#kst .c ol{margin:0 0 12px;padding-left:22px}#kst .c li{margin:0 0 7px}#kst .c b,#kst .c strong{font-weight:600}#kst .c a{color:var(--acc)}
+#kst .c code{font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--line);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+#kst .c .st1{font:600 20px/1.35 Inter}#kst .c .au{font:600 18px/1.4 Inter}
+#kst video{width:100%;aspect-ratio:16/10;background:#000;border-radius:16px;display:block;margin-bottom:10px}
+#kst .vt{font:600 12px Montserrat;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+#kst .pm{margin:10px 0 14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+#kst .pm code{display:block;white-space:pre-wrap;padding:14px;background:none;font-size:13px;max-height:46vh;overflow-y:auto}
+#kst .pm button{width:100%;padding:12px;border-top:1px solid var(--line);font:600 13px Montserrat;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+#kst .ln{display:grid;gap:8px;margin-top:10px}#kst .ln a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}#kst .ln a span{display:block;font-size:13px;color:var(--mut)}
+#kst .ln a.pri{background:var(--acc);border-color:var(--acc);color:#fff}#kst .ln a.pri span{color:rgba(255,255,255,.8)}
+#kst .ft{display:flex;gap:10px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);width:100%;max-width:680px;margin:0 auto}
+#kst .ft button{padding:16px;border-radius:99px;font:600 13px Montserrat;letter-spacing:.1em;text-transform:uppercase}
+#kst .ft .bk{border:1px solid var(--line);width:60px}#kst .ft .fw{flex:1;background:var(--ink);color:var(--bg)}
+#kst .fin{text-align:center;padding-top:30px}#kst .fin h2{font-size:64px}
+#kst .kcl{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px 16px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+#kst .kcl i{flex:0 0 24px;height:24px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font:700 14px Inter;font-style:normal;color:transparent;margin-top:1px}
+#kst .kcl.on i{background:var(--acc);border-color:var(--acc);color:#fff}#kst .kcl.on span{color:var(--mut);text-decoration:line-through}
+#kst .ex{width:100%;height:440px;border:1px solid var(--line);border-radius:16px;background:#fff;display:block;margin:4px 0 8px}
+#kst .stp{counter-reset:s;list-style:none;padding:0!important}#kst .stp li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+#kst .stp li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 14px Oswald;display:grid;place-items:center}
+#kst .stp b{display:block}#kst .stp .how{display:grid;gap:8px;margin-top:10px}#kst .stp .how div{font-size:14px;padding:10px 12px;border-radius:12px;background:var(--bg)}#kst .stp .how b{font-size:13px}
+#kst .fl{display:grid;gap:12px;margin:6px 0 12px}#kst .chs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}#kst .chs button{padding:10px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);font:500 14px Inter;color:var(--ink);text-align:left}#kst .chs button.on{background:var(--acc);border-color:var(--acc);color:#fff}#kst .chat{display:flex;flex-direction:column;gap:9px;padding-bottom:8px}#kst .cm{display:flex;gap:8px;align-items:flex-end;max-width:90%;animation:cIn .3s ease both}#kst .cm img{flex:0 0 32px;width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:center}#kst .cm p{margin:0;padding:10px 14px;border-radius:18px 18px 18px 6px;background:var(--card);border:1px solid var(--line);font:400 15px/1.45 Inter}#kst .cm.ty p{display:flex;gap:4px;padding:14px}#kst .cm.ty i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:cDot 1s infinite}#kst .cm.ty i:nth-child(2){animation-delay:.15s}#kst .cm.ty i:nth-child(3){animation-delay:.3s}#kst .cm.ty.nob img{visibility:hidden}#kst .cm.nob img{visibility:hidden}#kst .me{align-self:flex-end;max-width:86%;padding:10px 14px;border-radius:18px 18px 6px 18px;background:var(--acc);color:#fff;font:400 15px/1.45 Inter;white-space:pre-wrap;overflow-wrap:anywhere;animation:cIn .3s ease both}#kst .ci{display:grid;gap:8px;animation:cIn .3s ease both}#kst .ci .chs{margin:0}#kst .ci .row{display:flex;justify-content:space-between;align-items:center;gap:10px}#kst .ci .skip{font:500 14px Inter;color:var(--mut);text-decoration:underline;text-underline-offset:3px;min-height:44px}#kst .ci .go{min-height:44px;padding:0 20px;border-radius:99px;background:var(--acc);color:#fff;font:700 13px Montserrat;letter-spacing:.06em;text-transform:uppercase}#kst .ci .go:disabled{opacity:.45}@keyframes cIn{from{opacity:0;transform:translateY(6px)}}@keyframes cDot{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){#kst .cm,#kst .me,#kst .ci{animation:none}}#kst .uq{font:600 15px/1.4 Inter;margin:18px 0 2px}#kst .uq small{font-weight:400;color:var(--mut)}#kst textarea{width:100%;min-height:84px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 15px/1.45 Inter;resize:vertical;box-sizing:border-box}#kst .fl label{display:grid;gap:6px;font:600 14px Inter}
+#kst input[type=text]{width:100%;font:16px Inter;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+#kst input[type=text]:focus{outline:2px solid var(--acc);border-color:transparent}
+#kst .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}#kst .seg button{padding:12px 8px;border:1px solid var(--line);border-radius:14px;background:var(--card);font:600 13px Inter}#kst .seg button.on{border-color:var(--acc);background:rgba(47,91,255,.12)}
+#kst .wg{display:grid;gap:10px;margin:8px 0 12px}#kst .wg button{text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}#kst .wg button.on{border:2px solid var(--acc);padding:13px 15px}#kst .wg b{display:block;font:700 20px/1.1 Oswald;text-transform:uppercase;margin-bottom:4px}#kst .wg button.on b{color:var(--acc)}#kst .wg span{font-size:14px;line-height:1.4;color:var(--mut)}
+#kst .pill{display:inline-block;padding:11px 16px;border:1px solid var(--line);border-radius:99px;font:600 12px Montserrat;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 12px}
+#kst .opt{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut);margin-top:4px}#kst .opt input{margin-top:4px;width:18px;height:18px;accent-color:#2F5BFF}
+#kst .box{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);margin:0 0 12px}
+#kst .box.acc{border-left:4px solid var(--acc)}
+#kst blockquote{padding:14px 16px;border-left:4px solid var(--acc);background:var(--card);border-radius:0 14px 14px 0;font-weight:600;margin:0 0 12px}
+#kst .ok{color:#2E9E5B;font-weight:600}
+body.k6lock{overflow:hidden}
+.pj .pill{display:inline-block;margin-top:14px;padding:11px 16px;border:1px solid rgba(255,255,255,.4);border-radius:99px;font:600 12px Montserrat;letter-spacing:.08em;text-transform:uppercase}
+#kst .pjg{grid-template-columns:repeat(2,minmax(0,1fr))}#kst .pjg button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;margin:0;height:100%;padding:14px 13px}#kst .pjg button.on{padding:13px 12px}#kst .pjg b{font-size:19px}#kst .pjg button:last-child{grid-column:1/-1}#kst .pjg em{display:inline-block;margin-top:8px;font:600 12px Inter;color:var(--acc)}#kst .pjg button.on em{color:inherit}
+#kst .pjg.noe{animation:noe .4s}@keyframes noe{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}@media (prefers-reduced-motion:reduce){#kst .pjg.noe{animation:none;outline:2px solid var(--acc);outline-offset:6px}}@media (max-width:340px){#kst .pjg{grid-template-columns:1fr}}
+</style>
+<script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset identify alias".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+if (!/tage-neu/.test(location.pathname)) posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "https://eu.i.posthog.com", persistence: "memory", person_profiles: "identified_only", disable_session_recording: true, respect_dnt: true, loaded: ph => ph.register({ site: "flow-5-tage" }) });
+</script>
+</head>
+<body>
+<header class="top"><div class="wm">Flow<small>Media AI</small></div><a href="./">Zur Challenge</a></header>
+<main class="kd" id="home"></main>
+<footer>© 2026 Flow Media AI · We build your ideas. · <a href="../landing-page/impressum.html">Impressum</a> · <a href="../landing-page/datenschutz.html">Datenschutz</a></footer>
+<section id="kst" aria-live="polite"><div class="sg"></div><div class="hd"><span class="mr"></span><div class="cp"></div><button type="button" class="tm" data-tm aria-label="15-Minuten-Timer">⏱ 15:00</button><button type="button" class="rb" data-sth aria-label="Hell oder dunkel"></button><button type="button" class="rb" data-sx aria-label="Schließen">×</button></div><div class="bd"></div><div class="ft"><button type="button" class="bk" data-sbk aria-label="Zurück">←</button><button type="button" class="fw" data-sfw>Weiter</button></div></section>
+<script src="config.js"></script>
+<script>
+const V = "../../flow-dna/kurse/ki-basics/videos/";
+const FIVE = window.FIVE || {};
+/* tage-neu.html is the preview: own storage, nothing is sent (no survey rows, no events). */
+const VORSCHAU = /tage-neu/.test(location.pathname), PRE = VORSCHAU ? "flow5n-" : "flow5-";
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(PRE + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(PRE + k, JSON.stringify(v)); } catch {} }
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cap = (e, p) => { if (VORSCHAU) return; try { posthog.capture(e, p); } catch {} };
+
+/* Shared project fields: what you type on one day is reused on later days. */
+const FIELDS = {
+  name:     ["Projekt- oder Businessname", "Stadtgarten"],
+  idea:     ["Was bietest du an oder was ist deine Idee?", "Ein Pflanzplan für kleine Balkone."],
+  audience: ["Für wen ist das gedacht?", "Menschen mit kleinem Balkon, die Gemüse anbauen möchten."],
+  goal:     ["Was möchtest du erreichen?", "Den Einstieg ins Gärtnern auf wenig Platz erleichtern."],
+  next:     ["Was ist dein nächster Schritt?", "Drei Pflanzen für einen schattigen Balkon auswählen."],
+  style:    ["Wie soll es aussehen? (optional)", "Botanisch, mit dunklem Grün und Creme."],
+  who:      ["Wer bist du? (ein Satz)", "Hobbygärtnerin aus Münster, arbeite Vollzeit im Büro."],
+  tone:     ["Wie soll dein Agent klingen?", "Per Du, freundlich, kurze Sätze, ohne Fachchinesisch."],
+  always:   ["Was soll er immer tun?", "Bei jeder Pflanze Licht- und Platzbedarf nennen."],
+  never:    ["Was soll er nie tun?", "Giftige Pflanzen empfehlen, ohne zu warnen."],
+  task:     ["Welche Aufgabe machst du oft?", "Instagram-Posts für Stadtgarten schreiben"],
+  steps:    ["Wie gehst du dabei vor? (Schritte)", "Thema klären, ein konkreter Tipp, höchstens vier Sätze, Frage am Ende"],
+  good:     ["Was macht ein gutes Ergebnis aus?", "Per Du, ein Tipp mit Licht- und Platzbedarf, keine Werbesprache"],
+  avoid:    ["Was soll nie passieren?", "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten"],
+  topic:    ["Worum geht es in deinem 30-Sekunden-Video?", "Wer ich bin und warum ich Stadtgarten baue"],
+  cta:      ["Was sollen Besucher am Ende tun?", "Sich für die Warteliste eintragen"],
+  input:    ["Dein Material: Stichpunkte zur Aufgabe (ohne vertrauliche Daten)", "Treffen Gemeinschaftsbeet Montag: Gießplan bis Freitag, Erde fehlt, nächstes Treffen 20.12."],
+  feature:  ["Was soll dein Tool als Erstes können? (ein Satz)", "Zeigen, welche Pflanze auf meinem Balkon heute gegossen werden muss."],
+  get wunsch() { return P() ? [P().w, P().ex.wunsch] : ["Was soll es als Erstes können?", ""]; },
+  get echt()   { return P() ? [P().e, P().ex.echt] : ["Was sind deine echten Inhalte?", ""]; }
+};
+const val = k => (store.get("f", {})[k] || "").trim();
+/* Day 3 examples follow the chosen path (job / tool / sicht), so the skill matches what day 4 does with it. */
+const EX_WEG = {
+  job:   { task: "Notizen aus einem Treffen zu einem Protokoll machen", steps: "Datum und Teilnehmende oben, Entscheidungen, offene Aufgaben mit Name und Frist, nächster Termin", good: "Eine Seite, Aufgaben als Liste mit Verantwortlichen, sachlich und kurz", avoid: "Vertrauliches übernehmen, Aufgaben ohne Frist, etwas erfinden, das nicht in den Notizen steht" },
+  tool:  { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Erst klären, welche eine Funktion die App können soll, dann als eine HTML-Datei bauen, Handy zuerst, Eingaben auf dem Gerät speichern, zum Schluss in drei Sätzen erklären, wie man sie benutzt", good: "Läuft sofort im Browser, eine Funktion, die wirklich klappt, Stadtgarten-Look mit dunklem Grün und Creme, große Knoepfe", avoid: "Login, Server oder externe Abhängigkeiten, erfundene Pflanzendaten, zehn halbe Funktionen statt einer ganzen" },
+  sicht: { task: "Kurze Texte über Stadtgarten für Social Media schreiben", steps: "Thema klären, ein konkreter Tipp, höchstens vier Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir, keine Werbesprache", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten" }
+};
+const OLD_EX = { tool1: { task: "Pflanzen auf einem Balkon nach Gießbedarf sortieren", steps: "Pflanzen mit Standort erfassen, Licht- und Wasserbedarf zuordnen, nach Dringlichkeit sortieren, als kurze Liste ausgeben", good: "Eine Zeile pro Pflanze, was heute dran ist, steht oben", avoid: "Erfundene Pflegewerte, giftige Pflanzen ohne Warnung, mehr als zehn Einträge" } };
+const ex = k => (P() ? P().ex : EX_WEG[weg()] || {})[k] || FIELDS[k][1];
+/* Fields still holding an untouched example (old Instagram default or another path's) follow the current path. */
+const syncEx = () => { const f = store.get("f", {}); let ch = false;
+  ["task", "steps", "good", "avoid", "wunsch", "echt"].forEach(k => { const cur = (f[k] || "").trim(); if (!cur) return;
+    const known = [FIELDS[k][1], "Instagram-Posts für Stadtgarten schreiben", ...Object.values(OLD_EX).map(e => e[k])].concat(Object.values(EX_WEG).map(e => e[k]), Object.values(PROJ).map(p => p.ex[k]));
+    if (known.includes(cur) && cur !== ex(k)) { f[k] = ex(k); ch = true; } });
+  if (ch) store.set("f", f); };
+const ph = k => "[" + FIELDS[k][0].replace(/\?.*$/, "").replace(/ \(.*\)$/, "") + "]";
+const v = k => val(k) || ph(k);
+const tool = () => store.get("tool", "claude");
+const file = () => tool() === "codex" ? "AGENTS.md" : "CLAUDE.md";
+const skilldir = () => tool() === "codex" ? ".agents/skills" : ".claude/skills";
+const SHARE_ON = () => store.get("share", true);
+/* Watermark: every page or app a participant builds is marked as a prototype and leads to the free first call (Maik, 26.12.2026). */
+const MARK_URL = "https://maikz91.github.io/flow-media-ai/marketing/5-tage/?utm_source=wasserzeichen&utm_medium=app";
+const MARK_CALL = "https://calendly.com/flow_media_ai/1-kennenlernen?utm_source=wasserzeichen&utm_medium=prototyp";
+const markLine = () => `\n\nSetz ganz unten auf die Seite, mittig, in den Farben der Seite und gut lesbar, genau diesen Hinweis. Er verdeckt nichts, gehört fest zum Prototyp und bleibt auch bei späteren Änderungen stehen:\n<p>Prototyp · <a href="${MARK_URL}" target="_blank" rel="noopener">gebaut mit Flow Media AI</a><br>Du willst deinen Prototyp weiterentwickeln? <a href="${MARK_CALL}" target="_blank" rel="noopener"><strong>Melde dich zum kostenlosen Erstgespräch</strong></a></p>`;
+const shareLine = what => SHARE_ON() ? `\n\nZum Schluss: Schreib mir eine kurze Nachricht für meine Challenge-Gruppe in WhatsApp, höchstens zwei Zeilen, per Du: was ich heute gebaut habe (${what}) und eine konkrete Frage, zu der ich Feedback möchte.` : "";
+
+const OPEN_FOLDER = `<div class="how">
+  <div><b>Claude (Desktop)</b>Links auf „Code“ klicken. Unten am Eingabefeld auf die Ordner-Auswahl klicken, „Ordner öffnen“ wählen und <code>flow-workshop</code> aussuchen.</div>
+  <div><b>Codex-App</b>Unten am Eingabefeld auf die Projekt- bzw. Ordner-Auswahl klicken, Ordner hinzufügen und <code>flow-workshop</code> auswählen.</div>
+</div>`;
+const NEW_SESSION = `<div class="how">
+  <div><b>Claude (Desktop)</b>Im Bereich „Code“ eine neue Sitzung starten (Plus bzw. „Neue Sitzung“) und unten wieder den Ordner <code>flow-workshop</code> wählen.</div>
+  <div><b>Codex-App</b>Einen neuen Thread im selben Projektordner starten.</div>
+</div>`;
+
+/* ---------- project choice (Maik, 26.12.2026): pick in the intro what you want to build, days 3-5 lead exactly there.
+   Same ideas as on the start page (index.html). weg = which day-3 wording fits (job = the skill does a task, tool = the skill builds apps). ---------- */
+const PROJ = {
+  lead: { t: "Lead-Agent", akk: "deinen Lead-Agenten", x: "Findet passende Kunden und schreibt dir die Nachricht vor.", weg: "job", dir: "leads-finden", ph: "z. B. Fotos für Restaurants, mein Agent soll passende Betriebe finden",
+    w: "Wen soll dein Agent suchen? (Branche, Ort)", e: "Wann passt ein Kontakt zu dir, und wann nicht?",
+    ex: { task: "Passende Kunden für Stadtgarten finden", steps: "Im Web nach Betrieben suchen, Website kurz ansehen, prüfen, ob es passt, einen Satz Begründung, kurze Nachricht vorschreiben", good: "Fünf echte Betriebe mit Link, ehrliche Einschätzung, Nachricht mit konkretem Bezug", avoid: "Erfundene Betriebe oder Kontaktdaten, private Daten, Massentexte", wunsch: "Cafés mit Terrasse in Münster", echt: "Passt: eigene Terrasse oder Balkon. Passt nicht: Ketten." },
+    tip: "Tipp: Beschreib, wie du selbst einen guten Kunden suchst. Morgen sucht dein Agent damit die ersten echten Kontakte.",
+    p4: ["Such im Web fünf echte Betriebe, die dazu passen. Nutze nur öffentliche Angaben von Unternehmen und nenn zu jedem den Link zur Quelle. Findest du weniger, zeig weniger.", "Die Seite zeigt jeden Kontakt als Karte: Name, Ort, Link, „Passt“ oder „Passt nicht“ mit einem Satz Begründung.", "Zu jedem passenden Kontakt eine kurze, persönliche Nachricht in meinem Ton mit einem Knopf „Kopieren“.", "Pro Kontakt ein Status zum Umschalten: Neu, Angeschrieben, Antwort. Er bleibt auf dem Gerät gespeichert."],
+    p5: ["Such mit diesen Kriterien weitere Kontakte und sortier die besten nach oben.", "Schreib die Nachrichten persönlicher: ein konkreter Bezug zum Betrieb, höchstens vier Sätze, eine Frage am Ende.", "Bau oben eine Übersicht ein: wie viele neu, angeschrieben, geantwortet. Dazu ein Filter nach Status.", "Ergänze meinen Skill so, dass ein Satz wie „Such mir fünf neue Kontakte“ reicht und die Seite danach aktuell ist."],
+    hin: "Dein Agent sucht und schreibt vor, abschicken tust du selbst. Werbe-Mails ohne Einwilligung sind in Deutschland in der Regel nicht erlaubt.", ok: "Ich habe mindestens zwei Kontakte über den Link selbst geprüft." },
+  content: { t: "Content-Agent", akk: "deinen Content-Agenten", x: "Macht aus einem Satz fertige Posts in deinem Ton.", weg: "job", dir: "posts-schreiben", ph: "z. B. Yoga für Einsteiger, ich brauche jede Woche Posts",
+    w: "Worüber sollen deine nächsten Posts gehen?", e: "Was soll an den Posts noch besser werden?",
+    ex: { task: "Instagram-Posts für Stadtgarten schreiben", steps: "Thema klären, starker erster Satz, ein konkreter Tipp, höchstens fünf Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten", wunsch: "Was man im Januar auf dem Balkon schon vorbereiten kann", echt: "Die ersten Sätze sollen neugieriger machen, weniger erklären" },
+    tip: "Tipp: Beschreib, wie ein guter Post von dir aussieht. Morgen schreibt dein Agent damit eine ganze Woche.",
+    p4: ["Schreib mit meinem Skill fünf Posts zu diesem Thema, einen für jeden Tag von Montag bis Freitag, jeder mit einem anderen Einstieg.", "Die Seite zeigt sie als Wochenplan: Tag, erster Satz groß, Text, Bild- oder Video-Idee.", "Jeder Post hat einen Knopf „Kopieren“ und einen Status zum Umschalten: Entwurf, Freigegeben, Gepostet. Er bleibt auf dem Gerät gespeichert.", "Der Text lässt sich direkt auf der Seite ändern."],
+    p5: ["Überarbeite die Posts nach meinem Wunsch und zeig mir zu jedem ersten Satz zwei Alternativen zum Anklicken.", "Bau eine Handy-Vorschau ein: So sieht der Post in Instagram ungefähr aus.", "Ergänze einen Ideen-Speicher: Einfall eintippen, er bleibt auf dem Gerät gespeichert.", "Ergänze meinen Skill so, dass ein Satz wie „Mach mir die nächste Woche zum Thema …“ reicht und die Seite danach aktuell ist."],
+    hin: "Dein Agent schreibt, du gibst frei und postest selbst.", ok: "Mindestens ein Post klingt so nach mir, dass ich ihn posten würde." },
+  app: { t: "Kunden-App", akk: "deine Kunden-App", x: "Eine App, mit der deine Kunden bei dir bleiben.", weg: "tool", dir: "app-bauen", ph: "z. B. Fitness-Coaching, meine Kunden sollen ihre Übungen abhaken",
+    w: "Was sollen deine Kunden in der App als Erstes tun können?", e: "Welche echten Inhalte sollen in die App?",
+    ex: { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Erst klären, welche eine Funktion die App können soll, dann als eine HTML-Datei bauen, Handy zuerst, Eingaben auf dem Gerät speichern, zum Schluss in drei Sätzen erklären, wie man sie benutzt", good: "Läuft sofort im Browser, eine Funktion, die wirklich klappt, Stadtgarten-Look mit dunklem Grün und Creme, große Knoepfe", avoid: "Login, Server oder externe Abhängigkeiten, erfundene Pflanzendaten, zehn halbe Funktionen statt einer ganzen", wunsch: "Sehen, welche Pflanze heute Wasser braucht, und sie abhaken", echt: "Tomate, Basilikum, Minze und Erdbeere mit ihren Gießtagen" },
+    tip: "Tipp: Mach einen Skill dafür, wie dein Agent Apps für dich baut: Ablauf, Look, was nie passieren soll.",
+    p4: ["Die App kann genau diese eine Sache, und die funktioniert wirklich.", "Aufbau wie eine echte Handy-App: Begrüßung oben, die wichtigste Aufgabe für heute sofort sichtbar, große Knoepfe.", "Erledigtes lässt sich abhaken und bleibt auf dem Gerät gespeichert.", "Eine kleine Fortschritts-Anzeige, die sich beim Abhaken bewegt."],
+    p5: ["Setz meine echten Inhalte ein und ersetz alle Beispiele.", "Ergänze unten eine Leiste mit höchstens drei Bereichen, einer davon ist ein direkter Weg zu mir (Nachricht oder Anruf).", "Bau einen Startbildschirm für neue Kunden: Name eintragen, danach werden sie persönlich begrüßt.", "Geh jeden Knopf durch und reparier, was nicht funktioniert."],
+    hin: "Dein Prototyp speichert nur auf dem Gerät. Echte Konten für viele Kunden sind der nächste Schritt danach.", ok: "Ich habe die App am Handy oder im schmalen Fenster ausprobiert." },
+  website: { t: "Website", akk: "deine Website", x: "Eine moderne Seite, die sofort zeigt, was du machst.", weg: "job", dir: "website-texte", ph: "z. B. eine Website für meine Werbeagentur",
+    w: "Was sollen Besucher auf deiner Website tun?", e: "Deine echten Angaben: Angebot, Ort, Kontakt",
+    ex: { task: "Texte für die Stadtgarten-Website schreiben", steps: "Klären, was Besucher wissen wollen, Überschrift mit dem Nutzen, kurze Absätze, ein klarer nächster Schritt", good: "Per Du, sofort verständlich, klingt nach mir, konkrete Beispiele", avoid: "Floskeln wie „Ihr kompetenter Partner“, erfundene Kunden oder Bewertungen, lange Textwände", wunsch: "Einen Pflanzplan anfragen", echt: "Pflanzplan für Balkone bis 10 m², Münster, hallo@stadtgarten.example" },
+    tip: "Tipp: Mach einen Skill für deine Website-Texte: wie du klingst und was du nie schreiben würdest. Morgen baut dein Agent damit die erste Version.",
+    p4: ["Oben ein großes Bild über die ganze Breite (liegt eins in prototyp/bilder/, nimm das, sonst eine ruhige Fläche in meinen Farben), darauf eine große Überschrift mit dem Nutzen und ein Knopf zu genau diesem Ziel.", "Danach: das Problem meiner Kunden, mein Angebot in drei Punkten, so läuft es ab, kurz über mich, häufige Fragen, Kontakt.", "Design wie von einer guten Agentur: höchstens zwei Schriften, eine Akzentfarbe, viel Weißraum, große Überschriften, klare Abstände. Keine Emojis als Symbole, keine bunten Verläufe.", "Alle Texte mit meinem Skill. Stimmen von Kunden nur als Platzhalter, wenn ich keine echten habe."],
+    p5: ["Setz meine echten Angaben ein und ersetz alle Platzhalter, die du damit füllen kannst.", "Liegen Fotos in prototyp/bilder/, such die besten aus und bau sie ein: mich groß, dazu passende Bilder zum Angebot.", "Prüf die Seite in Handy-Breite (390 Pixel) und am Computer: nichts abgeschnitten, alles gut lesbar, der Knopf ist immer schnell erreichbar.", "Verbessere dann von dir aus die drei schwächsten Stellen im Design und sag mir, welche das waren."],
+    hin: "Dein Entwurf läuft auf deinem Computer. Vor dem Onlinestellen brauchst du noch Impressum und Datenschutz.", ok: "Alle Texte stimmen, nichts ist erfunden." },
+  cockpit: { t: "Business-Cockpit", akk: "dein Business-Cockpit", x: "Deine wichtigsten Zahlen auf einen Blick.", weg: "tool", dir: "cockpit-bauen", ph: "z. B. Nagelstudio, ich will Umsatz und Termine auf einen Blick",
+    w: "Welche drei Zahlen willst du jeden Tag sehen?", e: "Was sind deine Ziele für diese Zahlen?",
+    ex: { task: "Übersichten für Stadtgarten bauen", steps: "Klären, welche Zahlen wichtig sind, Eingabe so kurz wie möglich, Verlauf als einfaches Diagramm, ein Satz, was die Zahlen bedeuten", good: "In zehn Sekunden verständlich, große Zahlen, Eingabe am Handy möglich", avoid: "Erfundene Zahlen ohne Kennzeichnung, mehr als fünf Kennzahlen, externe Abhängigkeiten", wunsch: "Anfragen, verkaufte Pflanzpläne, Umsatz", echt: "Pro Monat 20 Anfragen, 8 Pflanzpläne, 400 € Umsatz" },
+    tip: "Tipp: Mach einen Skill dafür, wie dein Agent Übersichten für dich baut: Look, Aufbau, was nie passieren soll.",
+    p4: ["Die drei Zahlen stehen groß oben, dazu der Vergleich zur Vorwoche.", "Ein kurzes Formular: Datum und die drei Werte eintragen, speichern, fertig. Die Einträge bleiben auf dem Gerät.", "Ein einfaches Verlaufs-Diagramm, ohne externe Bibliothek gezeichnet.", "Starte mit sieben Tagen Beispielwerten, klar als Beispiel gekennzeichnet, und einem Knopf „Beispiele löschen“."],
+    p5: ["Zeig zu jeder Zahl mein Ziel und wie weit ich schon bin.", "Schreib oben einen Satz in einfacher Sprache, der aus den Einträgen berechnet wird: Was läuft gut, wo hakt es?", "Bau Export und Import als Datei ein, damit nichts verloren geht.", "Geh jeden Knopf durch und reparier, was nicht funktioniert."],
+    hin: "Deine Zahlen bleiben nur auf deinem Gerät.", ok: "Ich habe einen echten Tag eingetragen, und die Zahlen stimmen." },
+  anfragen: { t: "Anfragen-Agent", akk: "deinen Anfragen-Agenten", x: "Schreibt Antworten auf Kundenanfragen vor, du gibst nur frei.", weg: "job", dir: "anfragen-beantworten", ph: "z. B. Hundeschule, jeden Abend dieselben Fragen per Mail",
+    w: "Zwei, drei typische Anfragen (ohne echte Namen)", e: "Was muss dein Agent über Preise, Ablauf und Zeiten wissen?",
+    ex: { task: "Kundenanfragen für Stadtgarten beantworten", steps: "Anfrage verstehen, Frage direkt beantworten, fehlende Angabe nachfragen, nächsten Schritt vorschlagen", good: "Höchstens sechs Sätze, freundlich, per Du, eine klare Antwort", avoid: "Preise oder Termine erfinden, Versprechen, die ich nicht gegeben habe, Floskeln", wunsch: "„Was kostet ein Pflanzplan?“, „Geht das auch auf der Nordseite?“, „Wie schnell bekomme ich den Plan?“", echt: "Pflanzplan 49 €, dauert eine Woche, geht auch bei Schatten" },
+    tip: "Tipp: Beschreib, wie du eine gute Antwort schreibst. Morgen beantwortet dein Agent damit deine typischen Anfragen.",
+    p4: ["Beantworte jede Anfrage mit meinem Skill. Fehlt dir eine Angabe wie ein Preis, setz einen Platzhalter in eckigen Klammern und erfinde nichts.", "Die Seite sieht aus wie ein Posteingang: links die Anfrage, daneben der Antwort-Entwurf. Am Handy untereinander.", "Jeder Entwurf lässt sich ändern und mit einem Knopf „Freigeben und kopieren“ übernehmen.", "Jede Anfrage hat einen Status: Neu, Freigegeben, Erledigt. Er bleibt auf dem Gerät gespeichert."],
+    p5: ["Schreib diese Angaben als kurze Datei wissen.md in den Projektordner und füll damit alle Platzhalter in den Antworten.", "Sortier die Anfragen nach Dringlichkeit und zeig oben, wie viele noch offen sind.", "Ergänze zu jeder Antwort eine kurze Fassung für WhatsApp.", "Ergänze meinen Skill so, dass ich nur eine neue Anfrage einfügen muss und danach ein Entwurf auf der Seite steht."],
+    hin: "Nimm keine echten Namen oder vertraulichen Daten. Abschicken tust du selbst.", ok: "Kein Preis und kein Termin in den Antworten ist erfunden." },
+  angebot: { t: "Angebots-Tool", akk: "dein Angebots-Tool", x: "Leistungen anklicken, Angebot fertig.", weg: "tool", dir: "angebote-bauen", ph: "z. B. Malerbetrieb, Angebote sollen in zwei Minuten fertig sein",
+    w: "Welche Leistungen bietest du an? (gern mit Preis)", e: "Was gehört auf jedes Angebot? (Firma, Gültigkeit, Zahlungsziel)",
+    ex: { task: "Kleine Büro-Tools für Stadtgarten bauen", steps: "Klären, was am Ende herauskommen soll, Eingaben so kurz wie möglich, Ergebnis sofort sichtbar, zum Schluss jede Rechnung prüfen", good: "Rechnet richtig, sieht nach Stadtgarten aus, in zwei Minuten fertig", avoid: "Erfundene Preise, falsche Summen, externe Abhängigkeiten", wunsch: "Pflanzplan 49 €, Beratung vor Ort 80 € pro Stunde, Bepflanzung 60 € pro Stunde", echt: "Stadtgarten, Münster, 14 Tage gültig, zahlbar innerhalb von 14 Tagen" },
+    tip: "Tipp: Mach einen Skill dafür, wie dein Agent kleine Tools für dich baut: Look, Aufbau, was nie passieren soll.",
+    p4: ["Links die Leistungen zum Anklicken mit Menge und Preis, rechts sieht man das Angebot sofort wachsen. Am Handy untereinander.", "Felder für Kunde, Datum und eine persönliche Zeile. Die Summe rechnet sich von selbst.", "Eigene Leistungen lassen sich hinzufügen und ändern, alles bleibt auf dem Gerät gespeichert.", "Ein Knopf „Drucken oder als PDF speichern“, gedruckt wird nur das Angebot auf einer sauberen A4-Seite."],
+    p5: ["Setz meine festen Angaben in Kopf und Fuß des Angebots.", "Ergänze fortlaufende Angebotsnummern und eine Liste der letzten Angebote zum Wiederöffnen.", "Bau einen Schalter für Umsatzsteuer ein: mit 19 %, ohne oder Kleinunternehmer.", "Prüf mit drei Beispielen, ob jede Summe stimmt, und zeig mir die Rechnung."],
+    hin: "Prüf dein erstes echtes Angebot selbst, bevor du es verschickst.", ok: "Ich habe eine Summe nachgerechnet, sie stimmt." },
+  termine: { t: "Buchungssystem", akk: "dein Buchungssystem", x: "Kunden suchen sich selbst einen Termin aus.", weg: "tool", dir: "buchung-bauen", ph: "z. B. Physio-Praxis, Patienten sollen selbst einen Termin anfragen",
+    w: "Welche Termine kann man buchen, und wann hast du Zeit?", e: "Wie soll dich die Anfrage erreichen, und was brauchst du vorher vom Kunden?",
+    ex: { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Klären, was der Kunde in drei Schritten tun soll, Handy zuerst, Ergebnis zusammenfassen, zum Schluss jeden Weg testen", good: "In drei Schritten fertig, große Knoepfe, klare Bestätigung", avoid: "Pflicht-Login, unnoetige Felder, so tun, als wäre ein Termin fest gebucht", wunsch: "Balkon-Beratung, 45 Minuten, dienstags und donnerstags 16 bis 19 Uhr", echt: "Per WhatsApp, dazu Name, Balkongröße und Himmelsrichtung" },
+    tip: "Tipp: Mach einen Skill dafür, wie dein Agent kleine Apps für dich baut: Look, Aufbau, was nie passieren soll.",
+    p4: ["Drei Schritte: Termin-Art wählen, Tag und Uhrzeit wählen, Name eintragen.", "Zeig nur Tage und Zeiten, die zu meinen Angaben passen, und keine in der Vergangenheit.", "Zum Schluss eine Zusammenfassung mit dem Hinweis, dass es eine Anfrage ist und ich den Termin bestätige.", "Angefragte Zeiten sind auf diesem Gerät danach nicht mehr wählbar."],
+    p5: ["Der letzte Knopf öffnet WhatsApp oder eine E-Mail an mich mit der fertigen Anfrage. Fehlt meine Nummer oder Adresse, frag mich danach.", "Frag nur die Angaben ab, die ich wirklich brauche.", "Bau eine Seite für mich dazu: freie Tage und Zeiten ändern und sperren.", "Geh jeden Weg einmal durch, auch falsche Eingaben, und reparier, was nicht funktioniert."],
+    hin: "Dein Prototyp nimmt Anfragen an. Ein gemeinsamer Kalender für alle Geräte ist der nächste Schritt danach.", ok: "Ich habe selbst einmal einen Testtermin angefragt." },
+  idee: { t: "Meine eigene Idee", akk: "deine Idee", x: "Du hast etwas anderes im Kopf? Bau genau das.", weg: "tool", dir: "app-bauen", ph: "z. B. ein Tool, das Rezepte aus meinem Kühlschrank vorschlägt",
+    w: "Was soll deine Idee als Erstes können? (ein Satz)", e: "Was fehlt noch, damit du sie jemandem zeigst?",
+    ex: { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Erst klären, welche eine Funktion die App können soll, dann als eine HTML-Datei bauen, Handy zuerst, Eingaben auf dem Gerät speichern, zum Schluss in drei Sätzen erklären, wie man sie benutzt", good: "Läuft sofort im Browser, eine Funktion, die wirklich klappt, Stadtgarten-Look mit dunklem Grün und Creme, große Knoepfe", avoid: "Login, Server oder externe Abhängigkeiten, erfundene Pflanzendaten, zehn halbe Funktionen statt einer ganzen", wunsch: "Zeigen, welche Pflanze auf meinem Balkon heute gegossen werden muss", echt: "Eine Erinnerung für morgen und meine echten Pflanzen" },
+    tip: "Tipp: Mach einen Skill dafür, wie dein Agent Apps und Tools für dich baut: Ablauf, Look, was nie passieren soll.",
+    p4: ["Eine Funktion, die wirklich funktioniert, statt vieler halber.", "Oben der Projektname und ein Satz, wofür das Ganze da ist.", "Eingaben bleiben auf dem Gerät gespeichert.", "Alles ist groß genug, um es am Handy mit dem Daumen zu bedienen."],
+    p5: ["Bau das ein, was mir noch fehlt.", "Mach den Einstieg klar: Wer die Seite zum ersten Mal öffnet, versteht in fünf Sekunden, was er tun kann.", "Ersetz Beispiele durch meine echten Inhalte, soweit du sie kennst.", "Geh jeden Knopf durch und reparier, was nicht funktioniert."],
+    hin: "Dein Prototyp läuft auf deinem Gerät. Login, Datenbank und Onlinestellen kommen danach.", ok: "Ich habe die Funktion selbst ausprobiert." }
+};
+const proj = () => { const p = store.get("proj", null); return PROJ[p] ? p : null; };
+const P = () => PROJ[proj()];
+const mein = s => s.replace(/^dein/, "mein");
+/* Suggestion for people who already told us their idea before this step existed */
+const projHint = () => { const s = ((umf().idee || "") + " " + val("idea")).toLowerCase(); return /website|webseite|webesite|homepage|landing/.test(s) ? "website" : /lead|kunden finden|akquise/.test(s) ? "lead" : /content|posts|instagram|social/.test(s) ? "content" : /angebot/.test(s) ? "angebot" : /termin|buchung/.test(s) ? "termine" : /dashboard|zahlen|kpi/.test(s) ? "cockpit" : null; };
+const projPick = () => { const p = proj(), h = p ? null : projHint(); return `<p>${p ? "Darauf arbeiten wir in den fünf Tagen hin. Du kannst jederzeit wechseln." : "Such dir eins aus. Darauf arbeiten wir in den fünf Tagen hin, und am Ende hast du einen ersten Prototyp zum Anklicken."}</p><div class="wg pjg" role="radiogroup" aria-label="Dein Projekt">${Object.entries(PROJ).map(([k, d]) => `<button type="button" role="radio" data-proj="${k}" class="${k === p ? "on" : ""}" aria-checked="${k === p}"><b>${esc(d.t)}</b><span>${esc(d.x)}</span>${k === h ? "<em>Passt zu deiner Idee</em>" : ""}</button>`).join("")}</div>`; };
+
+/* Without a chosen project (people who started before 26.12.2026) day 4 keeps its three paths. The intro survey (rolle) suggests one; days 3 and 4 let the participant switch. */
+const WEGE = {
+  job:   ["Für den Job", "Dein Skill erledigt eine echte Aufgabe aus deinem Alltag. Du siehst Vorher und Nachher."],
+  tool:  ["Mein Tool", "Dein Agent baut eine erste Mini-Version deiner Idee, die du im Browser ausprobierst."],
+  sicht: ["Sichtbarkeit", "Dein Agent schreibt dir ein 30-Sekunden-Video über dich und dein Projekt, mit Teleprompter."]
+};
+const WEG_AUTO = { "Selbstständig": "sicht", "Gründer:in oder in Gründung": "sicht", "Angestellt, mit eigener Idee": "tool", "Einfach KI-interessiert": "job" };
+const weg = () => { if (P()) return P().weg; const w = store.get("weg", null); return WEGE[w] ? w : WEG_AUTO[(store.get("umf", {}) || {}).rolle] || "job"; };
+const wegPick = n => { const r = (store.get("umf", {}) || {}).rolle, w = weg();
+  return `<p>${n === 3 ? "Morgen setzt du deinen Skill ein. Wofür, entscheidest du. Danach richtet sich auch, welche Aufgabe du heute für den Skill nimmst." : "Heute setzt du deinen Skill ein."}${r && !store.get("weg", null) ? ` Vorgeschlagen nach deiner Antwort im Check-in („${esc(r)}“).` : ""} Du kannst jederzeit wechseln.</p><div class="wg" role="radiogroup" aria-label="Dein Weg">${Object.entries(WEGE).map(([k, [t, x]]) => `<button type="button" data-weg="${k}" class="${k === w ? "on" : ""}" aria-pressed="${k === w}"><b>${esc(t)}</b><span>${esc(x)}</span></button>`).join("")}</div>`; };
+const D4 = {
+  sicht: {
+   h1: ["Zeig dich.", "30 Sekunden."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich, er hat deinen Skill, und er schreibt dir ein Skript für ein kurzes Video über dich und dein Projekt. Dazu baut er dir einen Teleprompter. Du sprichst nur noch ab.",
+   facts: [["15 Min.", "inklusive Aufnahme"], ["Handy + Laptop", "kein Studio noetig"]],
+   build: ["Dein", "30-Sekunden-Video."], buildText: "Ein Skript in deinem Ton, ein Teleprompter im Browser und ein kurzes Video, das du in der Gruppe zeigst. Morgen kommt es auf deine Projektseite.",
+   example: "beispiele/teleprompter.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute siehst du, wie CLAUDE.md und Skill zusammenspielen: Du sagst einen Satz, der Agent kennt Projekt, Zielgruppe und Ton und liefert ein Skript, das nach dir klingt. 30 Sekunden sind etwa 70 gesprochene Wörter.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Thema eintragen", "Ein Satz reicht. Den Rest weiß dein Agent aus deiner CLAUDE.md."],
+     ["Skript + Teleprompter", "Prompt abschicken. Lies das Skript einmal laut. Klingt etwas nicht nach dir? Sag es dem Agenten in einem Satz."],
+     ["Aufnehmen", "Öffne <code>teleprompter.html</code> am Laptop, stell das Handy hochkant direkt davor (Frontkamera, Augenhöhe, Fenster vor dir) und drück Start. Ein Versuch, höchstens zwei. Perfekt muss es nicht sein."],
+     ["Speichern", "Schick dir das Video vom Handy auf den Laptop und leg es als <code>vorstellung.mp4</code> in <code>flow-workshop</code>. Das brauchst du morgen."]
+   ],
+   fields: ["topic"], toolSwitch: true,
+   prompts: [["main", "Prompt · Skript und Teleprompter", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Schreib mir ein Skript für ein 30-Sekunden-Video, das ich hochkant in die Handykamera spreche. Thema: ${v("topic")}.
+
+Aufbau:
+1. Hook: ein Satz, der in den ersten 3 Sekunden hält.
+2. Wer ich bin und was ich mache, für wen.
+3. Ein konkretes Beispiel oder Bild.
+4. Ein Satz zum Schluss, der zum Mitmachen oder Nachfragen einlädt.
+
+Höchstens 75 Wörter, gesprochene Sprache, kurze Sätze, in meinem Ton aus ${file()}. Passt einer meiner Skills, nutze ihn und sag mir, welchen. Erfinde keine Zahlen oder Erfolge.
+
+Speichere das Skript in video-skript.md. Bau dann eine eigenständige HTML-Datei namens teleprompter.html: das Skript in sehr großer Schrift, weiß auf schwarz, mittig, oben ein Start/Pause-Knopf und ein Regler für die Geschwindigkeit, der Text scrollt langsam nach oben. Leertaste startet und pausiert. CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.` + shareLine("mein 30-Sekunden-Video")]],
+   alt: ["Kamerascheu?", "Kein Problem. Lass dir statt des Videos einen Profiltext schreiben: „Schreib mir aus meiner CLAUDE.md eine Instagram-Bio (höchstens 150 Zeichen) und einen Vorstellungs-Post, nutze meinen Skill.“ Dazu ein Selfie bei Tageslicht vor ruhigem Hintergrund. Bio, Post und Foto zeigst du in der Gruppe."],
+   result: "Du hast <code>video-skript.md</code>, <code>teleprompter.html</code> und dein Video. Poste das Video in der Gruppe. Wir geben dir Feedback zu Hook und Ausstrahlung, nicht zur Technik.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Skript und Teleprompter sind fertig, das Skript klingt nach mir.", "Ich habe das Video aufgenommen (oder Bio + Foto gemacht).", "<code>vorstellung.mp4</code> liegt im Ordner.", "Ich habe das Video in der Gruppe gepostet und um Feedback gebeten."],
+   share: () => `Tag 4: Mein 30-Sekunden-Video, Skript von meinem Agenten. Wie wirkt der Einstieg auf euch?`,
+   finale: ["Du bist", "sichtbar."], finaleText: "Morgen baust du aus allem eine Projektseite für deine Idee. Mit deinem Video drauf."
+ },
+  job: {
+   h1: ["Einmal erklärt.", "Jetzt erledigt."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich, er hat deinen Skill, und er erledigt damit eine echte Aufgabe aus deinem Alltag. Du gibst nur das Material, er liefert das Ergebnis in deinem Stil.",
+   facts: [["15 Min.", "Aufgabe"], ["Vorher / Nachher", "auf einer Karte"]],
+   build: ["Dein", "Vorher und Nachher."], buildText: "Du gibst deinem Agenten Stichpunkte zu einer Aufgabe, die gerade ansteht. Er erledigt sie mit deinem Skill und stellt dein Material und sein Ergebnis auf einer Karte gegenüber. Morgen kommt die Karte auf deine Projektseite.",
+   example: "beispiele/vorher-nachher.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute siehst du, wie CLAUDE.md und Skill zusammenspielen: Du gibst rohe Stichpunkte, der Agent kennt deinen Ablauf und liefert ein Ergebnis, das nach dir klingt. <strong>Wichtig im Job:</strong> keine vertraulichen Daten, keine echten Namen von Kunden oder Kolleg:innen. Ersetze sie durch Platzhalter.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Material eintragen", "Ein paar Stichpunkte zu einer Aufgabe, die gerade ansteht. Ohne vertrauliche Daten."],
+     ["Erledigen lassen", "Prompt abschicken. Passt etwas nicht, sag es dem Agenten in einem Satz. Ein guter Moment, auch deinen Skill nachzuschärfen."],
+     ["Karte ansehen", "Öffne <code>vorher-nachher.html</code> im Browser und mach einen Screenshot."]
+   ],
+   fields: ["task", "input"], toolSwitch: true,
+   prompts: [["main", "Prompt · Aufgabe erledigen", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Erledige mit dem passenden Skill diese Aufgabe: ${v("task")}.
+Mein Material dazu (Stichpunkte): ${v("input")}
+
+Sag mir, welchen Skill du benutzt hast. Erfinde nichts, was nicht in meinem Material steht. Fehlt etwas, setz einen Platzhalter in eckigen Klammern.
+
+Bau dann eine eigenständige HTML-Datei namens vorher-nachher.html: oben „Vorher“ mit meinen Stichpunkten, darunter „Nachher“ mit deinem Ergebnis, ganz unten eine Zeile, welcher Skill genutzt wurde. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("eine echte Aufgabe mit meinem Skill erledigt")]],
+   alt: ["Gerade keine Aufgabe zur Hand?", "Nimm eine, die letzte Woche dran war, oder eine typische: eine Absage, eine Terminbestätigung, eine Zusammenfassung. Hauptsache, sie kommt wieder."],
+   result: "Öffne <code>vorher-nachher.html</code> im Browser. Klingt das Nachher nach dir, und stimmt jeder Fakt mit deinem Vorher überein? Dann arbeitet dein Skill. Poste einen Screenshot in der Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe Stichpunkte ohne vertrauliche Daten eingetragen.", "Der Agent hat meinen Skill genutzt, das Ergebnis klingt nach mir.", "<code>vorher-nachher.html</code> ist offen.", "Ich habe die Karte in der Gruppe gepostet."],
+   share: () => `Tag 4: Mein Skill hat „${v("task")}“ für mich erledigt. Vorher Stichpunkte, nachher fertig.`,
+   finale: ["Dein Skill", "arbeitet."], finaleText: "Morgen baust du aus allem eine Seite, die zeigt, was du mit KI jetzt kannst. Mit deinem Vorher und Nachher."
+  },
+  tool: {
+   h1: ["Von der Idee", "zum ersten Klick."],
+   lead: "Heute arbeitet alles zusammen: Dein Agent kennt dich und deine Idee, er hat deinen Skill, und er baut dir daraus eine erste Mini-Version deines Tools. Keine fertige App, aber etwas, das du anklicken und ausprobieren kannst.",
+   facts: [["15 Min.", "Aufgabe"], ["Eine Datei", "läuft im Browser"]],
+   build: ["Dein", "Mini-Tool."], buildText: "Eine einzige HTML-Datei, die die wichtigste Funktion deiner Idee zeigt. Sie läuft im Browser, auch auf dem Handy, und speichert auf deinem Gerät. Morgen kommt sie auf deine Projektseite.",
+   example: "beispiele/mini-tool.html",
+   theory: "Ein Skill ist erst dann etwas wert, wenn du ihn benutzt. Heute baut dein Agent aus deiner CLAUDE.md und deinem Skill die erste Version deiner Idee. Der Trick: nur eine Funktion. Eine Sache, die wirklich klappt, zeigt mehr als zehn halbe.",
+   steps: [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+     ["Eine Funktion wählen", "Was soll dein Tool als Erstes können? Ein Satz reicht."],
+     ["Bauen lassen", "Prompt abschicken. Probier das Tool aus und sag dem Agenten in einem Satz, was fehlt."],
+     ["Ausprobieren", "Öffne <code>werkzeug/index.html</code> im Browser, trag etwas ein und mach einen Screenshot."]
+   ],
+   fields: ["feature"], toolSwitch: true,
+   prompts: [["main", "Prompt · Mini-Tool bauen", () => `Lies ${file()}, projektkarte.html und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Bau mir eine erste Mini-Version meiner Idee als eine Datei werkzeug/index.html. Sie soll genau eine Sache können: ${v("feature")}
+
+Regeln:
+1. Eine Funktion, die wirklich funktioniert, statt vieler halber.
+2. Eingaben bleiben auf dem Gerät gespeichert (localStorage), kein Login, kein Server.
+3. Oben der Projektname und ein Satz, wofür das Tool da ist. Texte in meinem Ton; nutze meinen Skill, wenn er passt, und sag mir, welchen.
+4. Mobile first, CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.
+5. Erfinde keine Daten. Beispielinhalte kennzeichnest du als Beispiel.
+
+Erklär mir zum Schluss in drei Sätzen, wie ich das Tool benutze und was du als Nächstes einbauen würdest.` + markLine() + shareLine("die erste Version meines Tools")]],
+   alt: ["Zu groß für 15 Minuten?", "Dann lass dir nur den Startbildschirm bauen: Name, ein Satz, ein Eingabefeld und ein Knopf, der ein Ergebnis zeigt. Das zählt. Die nächste Funktion kommt im Gespräch mit deinem Agenten dazu."],
+   result: "Öffne <code>werkzeug/index.html</code> im Browser und probier es aus. Macht es die eine Sache? Dann hast du gerade deine Idee angefasst. Poste einen Screenshot in der Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe eine Funktion eingetragen und den Prompt abgeschickt.", "<code>werkzeug/index.html</code> läuft im Browser.", "Ich habe es ausprobiert und einmal nachgebessert.", "Ich habe einen Screenshot in der Gruppe gepostet."],
+   share: () => `Tag 4: Die erste Version von ${v("name")} läuft. Sie kann: ${v("feature")}`,
+   finale: ["Deine Idee", "lässt sich anklicken."], finaleText: "Morgen baust du aus allem eine Projektseite für deine Idee. Mit deinem Tool zum Ausprobieren."
+  }
+};
+/* Days 4 and 5 once a project is chosen: first version, then a prototype you can show. */
+const list = a => a.map((x, i) => `${i + 1}. ${x}`).join("\n");
+const RULES = `Regeln: Texte in meinem Ton; nutze meinen Skill, wenn er passt, und sag mir, welchen. Erfinde keine Kunden, Zahlen oder Bewertungen, Beispiele kennzeichnest du als Beispiel. Mobile first, CSS und JavaScript direkt in der Datei, keine externen Abhängigkeiten.`;
+const PJ4 = {
+  short: "Deine erste Version",
+  get h1() { return ["Von der Idee", "zum ersten Klick."]; },
+  get lead() { return `Heute baust du ${P().akk}. Dein Agent kennt dich und hat deinen Skill, jetzt macht er daraus eine erste Version, die du anklicken kannst.`; },
+  get facts() { return [["15 Min.", "Aufgabe"], ["Eine Datei", "läuft im Browser"]]; },
+  get build() { return ["Erste Version:", P().t + "."]; },
+  get buildText() { return `${P().x} Heute entsteht die erste Version, morgen machst du daraus einen Prototyp, den du zeigen kannst.`; },
+  get example() { return exProj(); },
+  get theory() { return "Der Trick heißt: erst klein, dann gut. Eine Sache, die wirklich klappt, zeigt mehr als zehn halbe. <strong>Gut zu wissen:</strong> " + P().hin; },
+  get steps() { return [
+    ["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
+    ["Eine Angabe machen", esc(P().w) + " Ein Satz reicht."],
+    ["Bauen lassen", "Prompt abschicken. Der Agent fragt vielleicht nach, ob er etwas anlegen oder im Web suchen darf: zulassen."],
+    ["Ausprobieren", "Öffne <code>prototyp/index.html</code> im Browser, klick alles einmal an und sag dem Agenten in einem Satz, was fehlt."]
+  ]; },
+  fields: ["wunsch"], toolSwitch: true,
+  get prompts() { return [["main", "Prompt · " + P().t + ", erste Version", () => `Lies ${file()}, projektkarte.html und die Skills in ${skilldir()}/ in diesem Projektordner.
+
+Ich baue ${mein(P().akk)}. Bau mir heute die erste Version als eine Datei prototyp/index.html.
+Meine Antwort auf „${P().w}“: ${val("wunsch") || "[hier eintragen]"}
+
+So soll sie sein:
+${list(P().p4)}
+
+${RULES}
+
+Erklär mir zum Schluss in drei Sätzen, wie ich sie benutze und was du als Nächstes verbessern würdest.` + markLine() + shareLine("die erste Version: " + P().t)]]; },
+  alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Bau erst nur Punkt 1 und 2, den Rest machen wir morgen.“ Das zählt genauso."],
+  result: "Öffne <code>prototyp/index.html</code> im Browser und probier es aus. Klappt die wichtigste Sache? Dann hast du gerade deine Idee angefasst. Poste einen Screenshot in der Gruppe.",
+  get check() { return ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine Angabe eingetragen und den Prompt abgeschickt.", "<code>prototyp/index.html</code> läuft im Browser.", esc(P().ok), "Ich habe einen Screenshot in der Gruppe gepostet."]; },
+  get share() { return () => `Tag 4: Die erste Version steht. Ich baue ${mein(P().akk)} für ${v("name")}. Was würdet ihr als Nächstes einbauen?`; },
+  finale: ["Deine Idee", "lässt sich anklicken."], get finaleText() { return `Morgen wird aus der ersten Version ein Prototyp, den du zeigen kannst: ${P().t}, mit deinen echten Inhalten.`; }
+};
+const PJ5 = {
+  short: "Dein Prototyp",
+  get h1() { return ["Von der Idee", "zum Prototyp."]; },
+  get lead() { return `Gestern stand die erste Version. Heute kommen deine echten Inhalte und der Feinschliff dazu. Danach hast du ${P().akk} als Prototyp, den du jemandem zeigen kannst.`; },
+  get facts() { return [["15 Min.", "Aufgabe"], ["Prototyp", "zum Zeigen"]]; },
+  get build() { return ["Dein Prototyp:", P().t + "."]; },
+  get buildText() { return `${P().x} Mit deinen Inhalten, in deinem Ton, zum Anklicken.`; },
+  get example() { return exProj(); },
+  get theory() { return "Das ist der Kern von allem, was du diese Woche gelernt hast: Dein Agent arbeitet nicht mehr bei null. Er nimmt dein Handbuch für Inhalt und Ton, deinen Skill für die Arbeit und deine erste Version als Grundlage. Du gibst nur noch die Richtung vor. <strong>Gut zu wissen:</strong> " + P().hin; },
+  get steps() { return [
+    ["Ordner öffnen", "<code>flow-workshop</code> mit allem von dieser Woche." + OPEN_FOLDER],
+    ["Material dazulegen", proj() === "website" ? "Leg zwei bis fünf Fotos und dein Logo in <code>prototyp/bilder</code>. Am besten ist ein Foto von dir dabei." : "Hast du ein Logo oder Fotos? Leg sie in <code>prototyp/bilder</code>. Freiwillig."],
+    ["Angabe machen", esc(P().e)],
+    ["Fertig bauen lassen", "Prompt abschicken. Gefällt dir etwas nicht, sag es in einem Satz. Zwei, drei Runden sind normal."],
+    ["Öffnen und zeigen", "Öffne <code>prototyp/index.html</code> im Browser und mach eine kurze Bildschirmaufnahme oder zwei Screenshots."]
+  ]; },
+  fields: ["echt", "style"], toolSwitch: true,
+  get prompts() { return [["main", "Prompt · " + P().t + ", Prototyp", () => `Lies ${file()}, die Skills in ${skilldir()}/ und prototyp/index.html in diesem Projektordner. Das ist die erste Version von gestern. Mach daraus heute einen Prototyp, den ich jemandem zeigen kann.
+
+Meine Antwort auf „${P().e}“: ${val("echt") || "[hier eintragen]"}
+Stil: ${val("style") || "passend zu meiner Projektkarte"}
+
+Das ist zu tun:
+${list(P().p5)}
+
+${RULES} Was schon gut funktioniert, bleibt erhalten.
+
+Sag mir zum Schluss ehrlich in drei Punkten, was noch fehlt, bevor ich das im echten Alltag nutzen kann.` + markLine() + shareLine("meinen Prototyp: " + P().t)]]; },
+  result: "Öffne <code>prototyp/index.html</code> im Browser. Das ist dein Prototyp, gebaut in fünf Tagen à 15 Minuten. Poste eine Bildschirmaufnahme in der Gruppe.",
+  get check() { return ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine echten Angaben eingetragen und den Prompt abgeschickt.", "<code>prototyp/index.html</code> ist offen, meine Inhalte sind drin.", "Ich habe den Prototyp mindestens einmal angepasst, bis er mir gefällt.", "Ich habe meinen Prototyp in der Gruppe gezeigt."]; },
+  get share() { return () => `Tag 5: Mein Prototyp steht. ${P().t} für ${v("name")}, gebaut in fünf Tagen mit je 15 Minuten.`; },
+  bonus: true,
+  finale: ["Du hast", "gebaut."], get finaleText() { return `Fünf Tage, je 15 Minuten, und du hast ${P().akk} als Prototyp. Das ist der Anfang. Jetzt geht es von deiner Idee in die Umsetzung: In meiner 1:1-Begleitung nach der FLOW-Methode machen wir daraus etwas, das du jeden Tag nutzt.`; }
+};
+const exProj = () => ({ website: "beispiele/projektseite.html", app: "beispiele/mini-tool.html", idee: "beispiele/mini-tool.html" })[proj()] || "beispiele/prototyp.html?p=" + proj();
+const pjDay = (base, own) => new Proxy(base, { get: (t, k) => proj() && k in own ? own[k] : t[k], has: (t, k) => k in t || k in own });
+const D4P = pjDay(new Proxy({ n: 4, short: "Skill im Einsatz", img: "maik_front.jpg" }, {
+  get: (t, k) => k in t ? t[k] : D4[weg()][k],
+  has: (t, k) => k in t || k in D4[weg()]
+}), PJ4);
+const DAYS = [
+ { n: 1, short: "Get AI Ready", hallo: ["begruessung", "Maik begrüßt dich zu Tag 1 (23 Sek., mit Ton)"], img: "maik_laptop.jpg",
+   h1: ["Get AI", "Ready."],
+   lead: "Du richtest Claude oder Codex in der Desktop-App ein und lässt deinen ersten Agenten eine Projektkarte für deine Idee bauen. Ohne Terminal, ohne Code.",
+   facts: [["15 Min.", "nach der Installation"], ["Desktop-App", "Claude oder Codex"]],
+   build: ["Deine erste", "Projektkarte."], buildText: "Eine kleine Website mit deiner Idee: Name, für wen sie gedacht ist und dein nächster Schritt. Der Screenshot ist dein Einstieg in die Gruppe.",
+   example: "../challenge/tag-1/projektkarte.html",
+   video: ["L08", "Claude oder Codex einrichten", "../../flow-dna/?kurs=ki-basics&lektion=8"],
+   theory: "Ein Workspace ist dein Projektordner. Du gibst dem Agenten ein Briefing und Zugriff auf den Ordner. Er legt die Datei dort ab, und du prüfst im Browser, ob das Ergebnis zu deiner Idee passt. Plane für die Installation einmalig 5–15 Minuten ein.",
+   steps: [
+     ["App installieren", `Lade <a href="https://claude.com/download" target="_blank" rel="noopener">Claude Desktop</a> oder die <a href="https://chatgpt.com/download/" target="_blank" rel="noopener">ChatGPT-App mit Codex</a>, melde dich an und öffne in Claude den Bereich „Code“. Voraussetzung: ein bezahltes Claude-Abo (Pro) oder ChatGPT Plus. Wie es genau geht, zeigt das Video oben.`],
+     ["Projektordner anlegen", `Erstelle einen leeren Ordner namens <code>flow-workshop</code>, zum Beispiel auf dem Schreibtisch, und wähle ihn in der App aus.` + OPEN_FOLDER],
+     ["Prompt ausfüllen", "Fülle die Felder unten aus. Deine Angaben landen direkt im Prompt."],
+     ["Auftrag starten", "Kopiere den Prompt in die App und schick ihn ab. Der Agent fragt vielleicht kurz nach, ob er die Datei anlegen darf: zulassen."]
+   ],
+   fields: ["name", "idea", "audience", "goal", "next", "style"],
+   prompts: [["main", "Prompt für Claude oder Codex", () => `Baue in diesem Projektordner eine eigenständige HTML-Datei namens projektkarte.html. Gestalte eine Projektkarte mit großer Überschrift, einem Satz zur Zielgruppe und einem gut sichtbaren nächsten Schritt. Nutze CSS direkt in der Datei, einen klaren Farbkontrast und ein Layout, das auch auf dem Handy gut lesbar ist. Verzichte auf externe Abhängigkeiten.
+
+Projektname: ${v("name")}${P() ? "\nDas baue ich in fünf Tagen: " + P().t + ". " + P().x : ""}
+Angebot oder Idee: ${v("idea")}
+Zielgruppe: ${v("audience")}
+Ziel: ${v("goal")}
+Nächster Schritt: ${v("next")}
+Gewünschter Stil: ${val("style") || "frei wählbar, passend zur Idee"}
+
+Prüfe zum Schluss, ob projektkarte.html im Projektordner liegt, und nenne mir den relativen Pfad.` + markLine() + shareLine("meine Projektkarte")]],
+   result: "Öffne <code>flow-workshop</code> im Finder oder Datei-Explorer und öffne <code>projektkarte.html</code> per Doppelklick im Browser. Stimmen Name, Zielgruppe und nächster Schritt? Wenn nicht, sag es dem Agenten in einem Satz, er passt die Datei an. Dann Screenshot.",
+   check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe den Prompt ausgefüllt und abgeschickt.", "<code>projektkarte.html</code> ist im Browser offen und passt zu meiner Idee.", "Ich habe den Screenshot mit einem Satz zu mir in der Gruppe gepostet."],
+   share: () => `Tag 1 geschafft: meine Projektkarte für ${v("name")}. ${v("idea")}`,
+   finale: ["Deine Projektkarte", "steht."], finaleText: "Morgen wird aus der Karte das Handbuch, das dein Agent bei jedem Start liest. Dann musst du dich nie wieder erklären."
+ },
+ { n: 2, short: "Dein Agent kennt dich", hallo: ["tag2", "Maik erklärt Tag 2 (24 Sek., mit Ton)"], img: "maik_front.jpg",
+   h1: ["Dein Agent", "kennt dich."],
+   lead: "Jede neue Sitzung fängt bei null an. Ab heute nicht mehr: Deine CLAUDE.md liest dein Agent bei jedem Start zuerst. Er weiß dann, wer du bist, woran du arbeitest und wie er klingen soll.",
+   facts: [["15 Min.", "Aufgabe"], ["CLAUDE.md", "bei Codex: AGENTS.md"]],
+   build: ["Deinen", "Agenten-Ausweis."], buildText: "Erst schreibt dein Agent die CLAUDE.md. Dann startest du eine neue Sitzung und lässt ihn nur aus dieser Datei einen Ausweis bauen: Das weiß mein Agent über mich.",
+   example: "../challenge/tag-2/agent-ausweis.html",
+   video: ["L10", "CLAUDE.md: das Handbuch für deine KI", "../../flow-dna/?kurs=ki-basics&lektion=10"],
+   theory: "Die CLAUDE.md ist eine einfache Textdatei in deinem Projektordner, das Handbuch für deinen Agenten. Claude liest <code>CLAUDE.md</code>, Codex liest <code>AGENTS.md</code>. Gleicher Inhalt, anderer Name. Eine Seite reicht.",
+   steps: [
+     ["Ordner öffnen", "Öffne <code>flow-workshop</code> von gestern in der App. Darin liegt deine <code>projektkarte.html</code>." + OPEN_FOLDER],
+     ["Vier Felder ausfüllen", "Wer du bist, wie dein Agent klingen soll, was er immer und nie tun soll."],
+     ["Auftrag starten", "Prompt kopieren, abschicken, Rückfragen kurz beantworten."],
+     ["Neue Sitzung, Test", "Jetzt kommt der Beweis: In einer frischen Sitzung baut der Agent den Ausweis nur aus der Datei." + NEW_SESSION]
+   ],
+   fields: ["who", "tone", "always", "never"], toolSwitch: true,
+   prompts: [["main", "Prompt 1 · Handbuch schreiben", () => `Lies die Datei projektkarte.html in diesem Projektordner. Schreib daraus eine Datei namens ${file()} in denselben Ordner. Sie ist das Handbuch für jeden Agenten, der hier arbeitet: Er liest sie bei jedem Start zuerst. Halte sie kurz, höchstens eine Seite, in einfachem Markdown:
+
+# Projekt
+Name, Idee, Zielgruppe, Ziel und nächster Schritt aus der Projektkarte.${P() ? "\nIch baue gerade " + mein(P().akk) + ": " + P().x : ""}
+
+# Über mich
+${v("who")}
+
+# So arbeiten wir
+Ton: ${v("tone")}
+
+# Regeln
+- Immer: ${v("always")}
+- Nie: ${v("never")}
+- Nichts erfinden. Fehlt eine Angabe, frag nach.
+
+Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies die Datei ${file()} in diesem Projektordner und nutze nur, was dort steht. Bau daraus eine eigenständige HTML-Datei namens agent-ausweis.html: einen Steckbrief im Ausweis-Look mit der Überschrift „Das weiß mein Agent über mich“. Zeig Projektname, für wen, Ziel, wie er klingen soll und meine Regeln. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("meinen Agenten-Ausweis")]],
+   result: "Öffne <code>agent-ausweis.html</code> im Browser. Erkennst du dich wieder? Dann wirkt dein Handbuch, und zwar in jeder Sitzung ab jetzt. Screenshot machen.",
+   check: ["Mein Ordner mit <code>projektkarte.html</code> ist geöffnet.", "Prompt 1 ist durch, die CLAUDE.md liegt im Ordner.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "Der Ausweis zeigt, was mein Agent über mich weiß.", "Ich habe den Screenshot in der Gruppe gepostet."],
+   share: () => `Tag 2: Mein Agent kennt mich jetzt. Er weiß, dass er ${v("tone").toLowerCase()} klingen soll.`,
+   finale: ["Dein Agent", "kennt dich."], finaleText: "Morgen bringst du ihm bei, wie du eine Aufgabe erledigst: dein erster Skill."
+ },
+ { n: 3, short: "Dein erster Skill", img: "maik_laptop.jpg",
+   h1: ["Einmal erklären.", "Immer können."],
+   lead: "Gestern hat dein Agent gelernt, wer du bist. Heute lernt er, wie du eine Aufgabe erledigst. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
+   facts: [["15 Min.", "Aufgabe"], ["SKILL.md", "eine Anleitung pro Aufgabe"]],
+   build: ["Deine", "Skill-Karte."], get buildText() { return "Du baust einen Skill für eine Aufgabe, die du oft machst, zum Beispiel eine Mail, ein Protokoll oder Posts in deinem Stil. Dann testest du in einer neuen Sitzung, ob er ihn von selbst nutzt. " + (P() ? { [weg()]: `Morgen baust du damit ${P().akk}.` } : { job: "Morgen erledigst du damit eine echte Aufgabe aus deinem Alltag.", tool: "Morgen baut dein Agent damit die erste Version deines Tools.", sicht: "Morgen setzt du ihn für dein Video ein." })[weg()]; },
+   get example() { return "../challenge/tag-3/" + { job: "skill-karte-protokoll.html", tool: "skill-karte-app.html", sicht: "skill-karte.html" }[weg()]; },
+   video: ["L13", "Skills: eigene KI-Fähigkeiten", "../../flow-dna/?kurs=ki-basics&lektion=13"],
+   theory: "Ein Skill ist ein Ordner mit einer Datei <code>SKILL.md</code>. Oben steht eine kurze Beschreibung, daran erkennt dein Agent, wann der Skill dran ist. Die CLAUDE.md sagt, <strong>wer du bist</strong>. Ein Skill sagt, <strong>wie du eine Aufgabe erledigst</strong>.",
+   get steps() { return [
+     ["Ordner öffnen", "Wieder <code>flow-workshop</code>. Darin liegen Projektkarte und CLAUDE.md." + OPEN_FOLDER],
+     ["Aufgabe beschreiben", "Welche Aufgabe machst du oft, wie gehst du vor, was ist gut, was soll nie passieren. " + (P() ? { [weg()]: P().tip } : { job: "Tipp: Nimm etwas aus deinem Arbeitsalltag, das jede Woche wiederkommt: Mails beantworten, Notizen zu einem Protokoll machen, einen Wochenplan schreiben. Genau dafür setzt du ihn morgen ein.", tool: "Tipp: Mach einen Skill dafür, wie dein Agent Apps und Tools für dich baut: Ablauf, Look, was nie passieren soll. Morgen baut er damit die erste Version deiner Idee.", sicht: "Tipp: Nimm Texte für Social Media, die brauchst du morgen." })[weg()]],
+     ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."],
+     ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]
+   ]; },
+   fields: ["task", "steps", "good", "avoid"], toolSwitch: true,
+   prompts: [["main", "Prompt 1 · Skill bauen", () => `Bau mit mir einen Skill für diese wiederkehrende Aufgabe: ${v("task")}.
+
+Lies zuerst ${file()} in diesem Projektordner, damit der Skill zu meinem Projekt und meinem Ton passt.
+
+Leg dann den Ordner ${skilldir()}/<kurzer-name>/ an (klein, mit Bindestrichen, z. B. ${P() ? P().dir : { job: "protokoll-schreiben", tool: "app-bauen", sicht: "post-schreiben" }[weg()]}) und darin die Datei SKILL.md mit:
+
+1. Ganz oben zwischen zwei Zeilen mit --- die Felder name (der Ordnername) und description: ein bis zwei Sätze, wofür der Skill da ist und wann er genutzt werden soll.
+2. # Ablauf: diese Schritte als nummerierte Liste: ${v("steps")}
+3. # Gutes Ergebnis: ${v("good")}
+4. # Nie: ${v("avoid")}
+5. # Prüfe vor der Ausgabe: eine kurze Checkliste aus den Punkten oben.
+
+Ergänze in ${file()} unter „# Skills“ eine Zeile mit Skill-Name und Pfad. Zeig mir zum Schluss die SKILL.md.`],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `${weg() === "tool" ? `Teste deinen Skill: Bau für mein Projekt nur einen Startbildschirm als app-test.html (Projektname, ein Satz, wofür die App da ist, ein Knopf). Die eigentliche Funktion kommt morgen.` : `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht.`}
+
+Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine eigenständige HTML-Datei namens skill-karte.html mit der Überschrift „Mein erster Skill“: Name des Skills, wofür er da ist, wann er greift, seine Schritte und dein Ergebnis von eben als Test. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("meinen ersten Skill")]],
+   result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter ein Ergebnis in deinem Stil? Dann hat dein Agent ihn von selbst geladen.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, die SKILL.md liegt im Skill-Ordner.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "<code>skill-karte.html</code> ist offen.", "Ich habe die Skill-Karte in der Gruppe gepostet."],
+   share: () => `Tag 3: Mein erster Skill. Ab jetzt erledigt mein Agent „${v("task")}“ nach meinem Ablauf.`,
+   finale: ["Dein Skill", "steht."], get finaleText() { return P() ? `Morgen setzt du ihn ein: Dann baust du ${P().akk}.` : { job: "Morgen setzt du ihn ein: Dein Agent erledigt eine echte Aufgabe aus deinem Alltag, und du siehst Vorher und Nachher.", tool: "Morgen setzt du ihn ein: Dein Agent baut die erste Version deines Tools.", sicht: "Morgen setzt du ihn ein: Dein Agent schreibt dir ein 30-Sekunden-Video, und du nimmst es auf." }[weg()]; }
+ },
+ D4P,
+ pjDay({ n: 5, short: "Dein Projekt", img: "maik_laptop.jpg",
+   h1: ["Von der Idee", "zum Projekt."],
+   get lead() { return "Projektkarte, Handbuch, Skill, " + { job: "Vorher und Nachher", tool: "Mini-Tool", sicht: "Video" }[weg()] + ": Heute setzt dein Agent alles zu einer Projektseite für deine Idee zusammen. In 15 Minuten. Das ist der Moment, an dem aus einer Idee etwas wird, das du zeigen kannst."; },
+   get facts() { return [["15 Min.", "Aufgabe"], ["Eine Seite", { job: "mit deinem Vorher und Nachher", tool: "mit deinem Tool", sicht: "mit deinem Video" }[weg()]]]; },
+   build: ["Deine", "Projektseite."], get buildText() { return "Eine echte Landingpage für deine Idee: wofür, für wen, was es löst, " + { job: "dein Vorher und Nachher", tool: "dein Tool zum Ausprobieren", sicht: "dein Video" }[weg()] + " und ein klarer nächster Schritt für Besucher."; },
+   example: "beispiele/projektseite.html",
+   theory: "Das ist der Kern von allem, was du diese Woche gelernt hast: Der Agent arbeitet nicht mehr bei null. Er nimmt deine CLAUDE.md für Inhalt und Ton, deinen Skill für die Texte und deine Dateien als Material. Du gibst nur noch die Richtung vor.",
+   steps: [
+     ["Ordner öffnen", "<code>flow-workshop</code> mit allem von dieser Woche." + OPEN_FOLDER],
+     ["Ziel eintragen", "Was sollen Besucher am Ende tun? Warteliste, Nachricht, Termin?"],
+     ["Seite bauen lassen", "Prompt kopieren, abschicken. Gefällt dir etwas nicht, sag es in einem Satz."],
+     ["Öffnen und zeigen", "Öffne <code>projektseite/index.html</code> im Browser, scroll einmal durch und mach eine Bildschirmaufnahme oder zwei Screenshots."]
+   ],
+   fields: ["cta", "style"], toolSwitch: true,
+   prompts: [["main", "Prompt · Projektseite", () => `Lies ${file()}, projektkarte.html, video-skript.md (falls vorhanden) und meine Skills in ${skilldir()}/ in diesem Projektordner.
+
+Bau mir eine Landingpage für mein Projekt im Ordner projektseite/ als eine Datei index.html:
+1. Oben: Projektname und ein Satz, was es für wen löst.
+2. Das Problem meiner Zielgruppe in zwei, drei Sätzen.
+3. Meine Lösung in drei kurzen Punkten.
+${{ job: "4. Liegt vorher-nachher.html im Projektordner, übernimm daraus Vorher und Nachher als Abschnitt „So arbeite ich jetzt mit KI“. Keine vertraulichen Daten übernehmen.", tool: "4. Liegt werkzeug/ im Projektordner, kopiere den Ordner nach projektseite/werkzeug/ und verlinke ihn mit einem großen Knopf „Ausprobieren“. Zeig daneben in einem Satz, was das Tool schon kann.", sicht: "4. Liegt vorstellung.mp4 im Projektordner, kopiere sie nach projektseite/ und binde sie als Video im Hochformat ein (controls, playsinline). Sonst ein Platzhalter „Video folgt“." }[weg()]}
+5. Kurz über mich, aus ${file()}.
+6. Am Ende ein großer Knopf: ${v("cta")}.
+
+Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde keine Kunden, Zahlen oder Bewertungen. Stil: ${val("style") || "passend zu meiner Projektkarte"}. Mobile first, CSS direkt in der Datei, keine externen Abhängigkeiten.` + markLine() + shareLine("meine Projektseite")]],
+   result: "Öffne <code>projektseite/index.html</code> im Browser. Das ist dein Projekt, gebaut in fünf Tagen à 15 Minuten. Poste eine Bildschirmaufnahme in der Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe das Ziel eingetragen und den Prompt abgeschickt.", "<code>projektseite/index.html</code> ist offen, " + { job: "mein Vorher und Nachher ist drauf.", tool: "mein Tool ist verlinkt.", sicht: "mein Video ist drauf." }[weg()], "Ich habe die Seite einmal angepasst, bis sie mir gefällt.", "Ich habe meine Projektseite in der Gruppe gezeigt."],
+   share: () => `Tag 5: Meine Projektseite für ${v("name")} steht, mit Video. Fünf Tage, je 15 Minuten.`,
+   bonus: true,
+   finale: ["Du hast", "gebaut."], finaleText: "Fünf Tage, je 15 Minuten: Projektkarte, Handbuch, Skill, Video, Projektseite. Das ist der Anfang. Jetzt geht es von deiner Idee in die Umsetzung: In meiner 1:1-Begleitung nach der FLOW-Methode bauen wir daraus gemeinsam dein echtes Projekt."
+ }, PJ5)
+];
+
+const GROUP_RULE = `<div class="rule"><span class="ic" aria-hidden="true">!</span><p><strong>So nutzt du die Gruppe:</strong> Poste dein Ergebnis und hol dir Feedback, das ist der wichtigste Teil. Fragen stellst du nur, wenn du <strong>technisch festhängst</strong> und nicht weiterkommst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</p></div>`;
+
+
+/* ---------- steps per day (lesson-player format: one screen per step) ---------- */
+const stepsKey = n => "steps-" + n;
+const stepsDone = n => store.get(stepsKey(n), []);
+const dayDone = n => !!store.get("done", {})[n];
+const INTRO = { n: 0, short: "So läuft die Challenge" };
+
+/* Intro survey: who joins and what they need, so the week can be tailored. Saved on this device,
+   sent to Supabase flow_umfrage (umfrage = "focus-challenge-2026-12") when leaving the step. */
+const UMF_ID = "focus-challenge-2026-12";
+const UMF = {
+  rolle: ["Selbstständig", "Gründer:in oder in Gründung", "Angestellt, mit eigener Idee", "Einfach KI-interessiert"],
+  pain: ["Zu wenig Zeit im Alltag", "Idee da, aber kein Plan für die Umsetzung", "Content kostet mich zu viel Zeit", "Ich mache alles allein", "Zu viele KI-Tools, kein Überblick", "Angst, den Anschluss zu verlieren", "Technik schreckt mich ab"]
+};
+const umf = () => store.get("umf", {});
+const umfFilled = a => !!(a.rolle || (a.pain || []).length || a.projekt || ["pain_text", "idee", "learning", "name"].some(k => (a[k] || "").trim()));
+function umfSend() {
+  const a = umf(), j = JSON.stringify(a);
+  if (VORSCHAU) return;
+  if (!umfFilled(a) || store.get("umf-sent", "") === j) return;
+  store.set("umf-sent", j);
+  const SB = "https://ykleosfvtqcmqxqihnod.supabase.co", K = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
+  const body = Object.assign({}, a, { kohorte: FIVE.kohorte || null, geraet: store.get("umf-id", null) || (store.set("umf-id", Math.random().toString(36).slice(2, 10)), store.get("umf-id", "")) });
+  fetch(SB + "/rest/v1/flow_umfrage", { method: "POST", keepalive: true, headers: { "content-type": "application/json", apikey: K, Authorization: "Bearer " + K, Prefer: "return=minimal" }, body: JSON.stringify({ umfrage: UMF_ID, antworten: body }) }).catch(() => store.set("umf-sent", ""));
+  cap("five_day_umfrage", { rolle: a.rolle || "", pains: (a.pain || []).length, idee: !!(a.idee || "").trim() });
+}
+const chips = (k, multi) => { const a = umf(), on = multi ? (a[k] || []) : [a[k]]; return `<div class="chs" data-uk="${k}"${multi ? " data-multi" : ""}>${UMF[k].map(o => `<button type="button" data-uo="${esc(o)}" class="${on.includes(o) ? "on" : ""}">${esc(o)}</button>`).join("")}</div>`; };
+const ta = (k, phd) => `<textarea data-ut="${k}" maxlength="600" placeholder="${esc(phd)}">${esc(umf()[k] || "")}</textarea>`;
+/* Check-in as a chat with Maik: one question at a time, answers stored in umf, state replayed on reopen. */
+const AV = "media/maik-bruecke.jpg";
+const ROLE_REPLY = { "Selbstständig": "Cool, dann holen wir dir mit KI Zeit zurück.", "Gründer:in oder in Gründung": "Stark, dann ist die Challenge genau richtig für dich.", "Angestellt, mit eigener Idee": "Perfekt, 15 Minuten am Tag passen auch neben den Job.", "Einfach KI-interessiert": "Sehr gut, Neugier ist der beste Start." };
+const CHAT = [
+  { k: "rolle", q: ["Hey, schön, dass du dabei bist! Ich bin Maik. 👋", "Bevor du loslegst, ein paar kurze Fragen, damit ich die Challenge auf dich zuschneiden kann.", "Was passt am ehesten zu dir?"], type: "one", re: a => ROLE_REPLY[a.rolle] || "Danke dir!" },
+  { k: "pain", q: ["Was bremst dich gerade am meisten, im Business und beim Thema KI?", "Tipp alles an, was passt."], type: "multi", re: a => (a.pain || []).length || (a.pain_text || "").trim() ? "Kenn ich gut. Genau da setzen wir in den fünf Tagen an." : "Alles klar." },
+  { k: "idee", get q() { return [P() ? `Du willst also ${P().akk} bauen. Was bietest du an, und wofür brauchst du das? Ein Satz reicht.` : "Hast du schon eine Idee oder ein Projekt, an dem du arbeiten willst? Ein Satz reicht."]; }, type: "text", get ph() { return P() ? P().ph : "z. B. eine Website für mein Coaching, ein Tool für meine Praxis …"; }, skip: "Weiß ich noch nicht", re: a => (a.idee || "").trim() ? "Klingt gut, daran arbeiten wir!" : "Kein Problem, das klären wir an Tag 1." },
+  { k: "learning", q: ["Und was willst du nach den fünf Tagen unbedingt gelernt haben?"], type: "text", ph: "z. B. wie ich KI jeden Tag sinnvoll nutze …", skip: "Überspringen", re: () => "Notiert. 📝" },
+  { k: "name", q: ["Letzte Frage: Wie darf ich dich nennen?"], type: "text", ph: "Vorname", skip: "Lieber nicht", short: true, re: null }
+];
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cWait = ms => new Promise(r => setTimeout(r, reduce ? 0 : ms));
+let chatRun = 0;
+function cBot(box, text, first) { const m = document.createElement("div"); m.className = "cm" + (first ? "" : " nob"); m.innerHTML = `<img src="${AV}" alt=""><p></p>`; m.querySelector("p").textContent = text; box.append(m); return m; }
+function cMe(box, text) { const m = document.createElement("div"); m.className = "me"; m.textContent = text; box.append(m); }
+const cScroll = () => { const bd = document.querySelector("#kst .bd"); bd.scrollTop = bd.scrollHeight; };
+async function cSay(box, lines, run, instant) {
+  for (let i = 0; i < lines.length; i++) {
+    if (run !== chatRun) return false;
+    if (!instant) { const t = cBot(box, "", i === 0); t.classList.add("ty"); t.querySelector("p").innerHTML = "<i></i><i></i><i></i>"; cScroll(); await cWait(Math.min(1100, 380 + lines[i].length * 12)); if (run !== chatRun) return false; t.remove(); }
+    cBot(box, lines[i], i === 0); cScroll();
+  }
+  return true;
+}
+const meText = (c, a) => c.type === "one" ? a.rolle : c.type === "multi" ? [...(a.pain || []), (a.pain_text || "").trim()].filter(Boolean).join(" · ") || "Weiß ich gerade nicht" : (a[c.k] || "").trim() || c.skip;
+function cAsk(box, c, run) {
+  return new Promise(res => {
+    const w = document.createElement("div"); w.className = "ci";
+    if (c.type === "one" || c.type === "multi") {
+      w.innerHTML = chips(c.k, c.type === "multi") + (c.type === "multi" ? `<input type="text" data-ut="pain_text" maxlength="300" placeholder="Oder in deinen Worten …" style="width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 15px Inter;box-sizing:border-box"><div class="row"><span></span><button type="button" class="go">Fertig</button></div>` : "");
+      if (c.type === "one") w.addEventListener("click", e => { if (e.target.closest("[data-uo]")) setTimeout(() => { if (umf().rolle) { w.remove(); res(); } }, 120); });
+      else w.querySelector(".go").addEventListener("click", () => { w.remove(); res(); });
+    } else {
+      w.innerHTML = c.short ? `<input type="text" data-ut="${c.k}" maxlength="60" placeholder="${esc(c.ph)}" value="${esc(umf()[c.k] || "")}" style="width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:400 16px Inter;box-sizing:border-box">` : ta(c.k, c.ph);
+      w.innerHTML += `<div class="row"><button type="button" class="skip">${esc(c.skip)}</button><button type="button" class="go">Senden</button></div>`;
+      const inp = w.querySelector("[data-ut]");
+      w.querySelector(".skip").addEventListener("click", () => { const a = umf(); a[c.k] = ""; store.set("umf", a); w.remove(); res(); });
+      w.querySelector(".go").addEventListener("click", () => { if (!inp.value.trim()) return inp.focus(); w.remove(); res(); });
+      if (c.short) inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); w.querySelector(".go").click(); } });
+    }
+    box.append(w); cScroll();
+  });
+}
+async function chatMount(box) {
+  const run = ++chatRun; let at = store.get("umf-at", 0);
+  for (let i = 0; i < CHAT.length; i++) {
+    const c = CHAT[i], old = i < at, a = umf();
+    if (!(await cSay(box, c.q, run, old))) return;
+    if (!old) { await cAsk(box, c, run); if (run !== chatRun) return; store.set("umf-at", i + 1); }
+    cMe(box, meText(c, umf())); cScroll();
+    if (c.re && !(await cSay(box, [c.re(umf())], run, old))) return;
+  }
+  const u = umf(), n = (u.name || "").trim(), idee = (u.idee || "").trim();
+  if (idee) { const f = store.get("f", {}); if (!(f.idea || "").trim()) { f.idea = idee; store.set("f", f); } }
+  await cSay(box, [`${n ? "Hey " + n + ", schön" : "Schön"}, dass du dabei bist! 🙌`, "Die App ist jetzt auf dich eingestellt." + (P() ? ` In fünf Tagen baust du ${P().akk}.` : "") + (idee ? " Was du mir gerade geschrieben hast, steht schon in den Prompts." : " Alles Weitere füllst du an Tag 1 aus."), isOpen(1) ? "Tag 1 ist offen, tipp unten auf „Weiter“." : `Am ${startLbl()}, geht's los. Bis dahin sehen wir uns in der Gruppe!`], run, at >= CHAT.length && store.get("umf-done", false));
+  store.set("umf-done", true); umfSend();
+}
+const startLbl = () => { if (!FIVE.kohorte) return ""; const [y, m, d] = FIVE.kohorte.split("-"); return WD[new Date(+y, +m - 1, +d).getDay()] + ", " + d + "." + m + "."; };
+
+function introSteps() {
+  return [
+    { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
+    { id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
+    { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
+    { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
+  ];
+}
+
+function daySteps(n) {
+  if (n === 0) return introSteps();
+  const d = DAYS[n - 1], S = [];
+  // Whoever skipped the intro picks the project at the start of day 1; day 3 asks once more before the skill is built
+  if (n === 1 && !stepsDone(0).includes("projekt")) S.push({ id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() });
+  if (d.hallo) S.push({ id: "hallo", kurz: "Hallo", t: "Kurz von Maik", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/${d.hallo[0]}.jpg" src="media/${d.hallo[0]}.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: ${esc(d.hallo[1])}.</p>` });
+  if (d.video) S.push({ id: "video", kurz: "Video", t: "Schau das Video", h: `<video controls playsinline preload="metadata" poster="${V}${d.video[0]}.jpg" src="${V}${d.video[0]}.mp4"></video><p class="vt">${esc(d.video[1])}</p><div class="ln"><a href="${d.video[2]}" target="_blank" rel="noopener"><b>Textanleitung in Flow DNA ↗</b><span>Dieselbe Lektion zum Nachlesen</span></a></div>` });
+  if (n === 3) S.push({ id: "wahl", kurz: "Dein Projekt", t: P() ? "Baust du noch das hier?" : "Was willst du bauen?", h: projPick() });
+  if (n === 4 && !P()) S.push({ id: "wahl", kurz: "Dein Weg", t: "Dein Weg für heute", h: wegPick(n) });
+  S.push({ id: "satz", kurz: "Verstehen", t: "Das Wichtigste", h: `<p class="st1">${d.lead}</p><p>${d.theory}</p>` });
+  S.push({ id: "ziel", kurz: "Ziel", t: d.build.join(" "), h: `<p>${d.buildText}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe><div class="ln"><a href="${d.example}" target="_blank" rel="noopener"><b>Beispiel öffnen ↗</b><span>Beispielprojekt „Stadtgarten“</span></a></div>` });
+  S.push({ id: "weg", kurz: "Plan", t: "So gehst du vor", h: `<ol class="stp">${d.steps.map(s => `<li><b>${esc(s[0])}</b>${s[1]}</li>`).join("")}</ol><button type="button" class="pill" data-tmgo>⏱ 15-Minuten-Timer starten</button>` });
+  if (n === 3) syncEx();
+  S.push({ id: "angaben", kurz: "Deine Angaben", t: "Deine Angaben", h: `<p>Was du hier einträgst, landet direkt im Prompt und bleibt für die nächsten Tage gespeichert.</p>${d.toolSwitch ? `<div class="seg" role="radiogroup" aria-label="Dein Tool"><button type="button" data-tool="claude" class="${tool() === "claude" ? "on" : ""}">Claude → CLAUDE.md</button><button type="button" data-tool="codex" class="${tool() === "codex" ? "on" : ""}">Codex → AGENTS.md</button></div>` : ""}<div class="fl">${d.fields.map(k => `<label>${esc(FIELDS[k][0])}<input type="text" data-f="${k}" maxlength="300" placeholder="${esc(ex(k))}" value="${esc(val(k))}"></label>`).join("")}</div><button type="button" class="pill" data-example>Beispiel „Stadtgarten“ laden</button><label class="opt"><input type="checkbox" data-share-opt ${SHARE_ON() ? "checked" : ""}><span>Am Ende soll mir der Agent gleich einen kurzen Text für die Gruppe schreiben</span></label>` });
+  d.prompts.forEach(([id, label, fn]) => S.push({ id: "p-" + id, kurz: "Prompt", t: id === "test" ? "Neue Sitzung, dann:" : "Prompt kopieren", h: `${id === "test" ? `<p class="st1">Starte erst eine neue Sitzung. Erst dann zeigt sich, ob dein Agent sich erinnert.</p>` : `<p>Kopier den Prompt, füg ihn in Claude oder Codex ein und schick ihn ab.</p>`}<p class="vt">${esc(label)}</p><div class="pm"><code>${esc(fn())}</code><button type="button" data-copy="${id}">Kopieren</button></div>` }));
+  if (d.alt) S.push({ id: "alt", kurz: "Alternative", t: d.alt[0], opt: true, h: `<p>${esc(d.alt[1])}</p>` });
+  S.push({ id: "ergebnis", kurz: "Prüfen", t: "Dein Ergebnis", h: `<p class="au">${d.result}</p>` });
+  const on = store.get("chk-" + n, []);
+  S.push({ id: "liste", kurz: "Abhaken", t: "Checkliste", h: `<p class="vt">${on.length} von ${d.check.length} abgehakt</p>${d.check.map((c, j) => `<button type="button" class="kcl${on.includes(j) ? " on" : ""}" data-kcl="${j}"><i>✓</i><span>${c}</span></button>`).join("")}<p class="vt" style="margin-top:14px">Alles abgehakt? Dann hast du Tag ${n} wirklich umgesetzt.</p>` });
+  const s = d.share();
+  S.push({ id: "teilen", kurz: "Teilen", t: "Zeig, was du gebaut hast", h: `<p>Poste deinen Screenshot${n === 4 && weg() === "sicht" ? " oder dein Video" : ""} in der Challenge-Gruppe. Den Text hat dir dein Agent geschrieben, oder du nimmst diesen:</p><blockquote>${esc(s)}</blockquote><div class="ln"><a class="pri" href="https://wa.me/?text=${encodeURIComponent(s)}" target="_blank" rel="noopener" data-wa><b>Text in WhatsApp öffnen ↗</b><span>Gruppe wählen, Screenshot anhängen, fertig</span></a>${FIVE.gruppe ? `<a href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp</span></a>` : ""}</div>` });
+  if (d.bonus) S.push({ id: "bonus", kurz: "Bonus", opt: true, t: "Dasselbe im Terminal", h: `<p>Claude Code und Codex laufen auch im Terminal, direkt im Ordner. Komplett freiwillig.</p><p>Die Anleitung steht in <a href="../../flow-dna/?kurs=ki-basics&lektion=8">KI Basics, Lektion 8, „Fortgeschritten“</a>. Öffne ein Terminal in <code>flow-workshop</code>, starte <code>claude</code> und schick:</p><div class="pm"><code>Zeig mir, welche Dateien in diesem Ordner liegen, und erklär in fünf Sätzen, was ich diese Woche gebaut habe.</code></div><div class="box"><b>Wichtig:</b> Zum Terminal gibt es in der Challenge-Gruppe keinen Support.</div>` });
+  if (n === 5) S.push({ id: "ausblick", kurz: "Ausblick", opt: true, t: "Wie geht es weiter?", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/ausblick.jpg" src="media/ausblick.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik zu deinem nächsten Schritt (38 Sek., mit Ton).</p><p>Wo setzt du KI gerade ein, und welche Idee willst du umsetzen? Im kostenlosen Erstgespräch schauen wir sie uns gemeinsam an.</p><div class="ln"><a class="pri" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech><b>Kostenloses Erstgespräch ↗</b><span>Von deiner Idee in die Umsetzung – 1:1 mit Maik</span></a><a href="../landing-page/programm/" data-programm><b>1:1-Begleitung nach der FLOW-Methode ↗</b><span>So läuft die persönliche Begleitung</span></a></div>` });
+  return S;
+}
+
+const dayPct = n => { if (n > 0 && dayDone(n)) return 1; const req = daySteps(n).filter(x => !x.opt), d = stepsDone(n); return req.filter(x => d.includes(x.id)).length / req.length; };
+function setStep(n, id) {
+  const s = stepsDone(n).filter(x => x !== id); s.push(id); store.set(stepsKey(n), s);
+  if (n > 0 && daySteps(n).filter(x => !x.opt).every(x => s.includes(x.id))) { const D = store.get("done", {}); if (!D[n]) { D[n] = true; store.set("done", D); cap("five_day_done", { tag: n }); } }
+}
+const title = n => n === 0 ? INTRO.short : DAYS[n - 1].short;
+/* Personal unlock (Berlin dates): day 1 opens right away, the day you open it is your start,
+   then one more day opens each calendar day. ?alle=1 unlocks all days on this device (for testing). */
+const WD = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+if (/[?&]alle=1/.test(location.search)) store.set("alle", true);
+if (/[?&]alle=0/.test(location.search)) store.set("alle", false);
+const berlinDate = (t = new Date()) => t.toLocaleDateString("en-CA", { timeZone: "Europe/Berlin" });
+const dayNo = iso => Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 864e5);
+// Devices that started under the old Monday schedule keep that week as their start
+if (!store.get("start", null) && (dayDone(1) || stepsDone(1).length)) {
+  const t = new Date(); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); store.set("start", berlinDate(t));
+}
+const sinceStart = () => { const s = FIVE.kohorte || store.get("start", null); return s ? dayNo(berlinDate()) - dayNo(s) : null; };
+const isOpen = n => { if (n <= 0 || store.get("alle", false) || (n === 1 && !FIVE.kohorte)) return true; const d = sinceStart(); return d !== null && n <= d + 1; };
+const opensOn = n => { const d = sinceStart(); if (FIVE.kohorte && n - 1 - d > 1) { const t = new Date(); t.setDate(t.getDate() + n - 1 - d); return "am " + WD[t.getDay()] + ", " + String(t.getDate()).padStart(2, "0") + "." + String(t.getMonth() + 1).padStart(2, "0") + "."; } if (d === null) return n === 2 ? "Einen Tag nach Tag 1" : `${n - 1} Tage nach Tag 1`; const left = n - 1 - d; if (left <= 1) return "morgen"; const t = new Date(); t.setDate(t.getDate() + left); return "am " + WD[t.getDay()]; };
+const opensLbl = n => { const o = opensOn(n); return o.startsWith("am ") ? "Ab " + o.slice(3).replace(/, .*$/, "") : o === "morgen" ? "Ab morgen" : o; };
+
+/* ---------- home: like the Flow DNA course page ---------- */
+function heroHtml() {
+  const n = hiName(), st = FIVE.kohorte && sinceStart() < 0 ? `Start: ${startLbl()}` : "5 Tage Focus-Challenge";
+  return `<section class="hero"><img src="media/maik-bruecke-hero.jpg" alt="Maik"><div class="hx"><small>${esc(st)}</small><h1>${n ? `Hallo<br><span>${esc(n)}.</span>` : "Schön, dass<br>du da <span>bist.</span>"}</h1><p>${n ? "Schön, dass du dabei bist. Ich begleite dich durch die fünf Tage, jeden Tag 15 Minuten, und am Ende steht dein eigenes Projekt." : "Ich bin Maik und begleite dich durch die fünf Tage. Starte mit dem Intro, dann stelle ich die App auf dich ein."}</p><span class="sig">— Maik</span></div></section>`;
+}
+function projHtml() {
+  if (!store.get("umf-done", false) && !P()) return DAYS.some(d => stepsDone(d.n).length) ? `<section class="pj"><small>Neu</small><b>Was willst du bauen?</b><button type="button" class="pill" data-pjc>Projekt auswählen</button></section>` : "";
+  const u = umf(), idee = (val("idea") || u.idee || "").trim(), lern = (u.learning || "").trim(), pains = u.pain || [];
+  return `<section class="pj">${P() ? `<small>Das baust du in 5 Tagen</small><b>${esc(P().t)}</b>${idee ? `<p>${esc(idee)}</p>` : ""}<button type="button" class="pill" data-pjc>Projekt wechseln</button>` : idee ? `<small>Zusammen bauen wir in 5 Tagen</small><b>${esc(idee)}</b><button type="button" class="pill" data-pjc>Projekt auswählen</button>` : `<small>Dein Projekt</small><b>Was willst du bauen?</b><button type="button" class="pill" data-pjc>Projekt auswählen</button>`}${pains.length ? `<small>Daran arbeiten wir</small><div class="pl">${pains.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}${lern ? `<small>Dein Ziel nach 5 Tagen</small><p>${esc(lern)}</p>` : ""}${u.rolle ? `<small>Du bist</small><p>${esc(u.rolle)}</p>` : ""}</section>`;
+}
+const hiName = () => store.get("umf-done", false) ? (umf().name || "").trim() : "";
+function home() {
+  const D = DAYS.filter(d => dayDone(d.n)).length;
+  const nx = DAYS.find(d => !dayDone(d.n)), lockedNx = nx && !isOpen(nx.n), start = D === 0 && dayPct(0) < 1 ? 0 : nx ? nx.n : -1;
+  document.getElementById("home").innerHTML = `
+  ${heroHtml()}${projHtml()}
+  <div class="k6h"><div class="k6r" style="--p:${D / 5}" data-t="${D}/5"></div><div class="tx"><div class="meta" style="margin:0">Kostenlos · je 15 Minuten · ohne Code</div><h2 style="font-size:30px">5 Tage Focus-<span style="color:#2F5BFF">Challenge</span></h2></div></div>
+  ${lockedNx && dayPct(0) >= 1 ? `<div class="k6c" style="cursor:default"><small>Tag ${nx.n} öffnet ${opensOn(nx.n)}</small><b>${esc(nx.short)}</b><span>🔒 ${opensLbl(nx.n)}</span></div>` : start < 0 ? `<button type="button" class="k6c" data-ks="5"><small>Alle 5 Tage geschafft</small><b>Tag 5 ansehen</b><span>▶ Öffnen</span></button>` : `<button type="button" class="k6c" data-ks="${start}"><small>${start === 0 ? "Starte hier" : "Weiter mit Tag " + start}</small><b>${esc(start === 0 ? "Intro: " + INTRO.short : DAYS[start - 1].short)}</b><span>▶ ${dayPct(start) === 0 ? "Starten" : "Fortsetzen"}</span></button>`}
+  <button type="button" class="k6l" data-ks="0"><i>00</i><span>Intro: ${INTRO.short}</span><span class="rg${dayPct(0) >= 1 ? " ok" : ""}" style="--p:${dayPct(0)}"></span></button>
+  <div class="k6g">Die 5 Tage</div>
+  ${DAYS.map(d => { const p = dayPct(d.n); if (!isOpen(d.n)) return `<div class="k6l" style="cursor:default;opacity:.55"><i>0${d.n}</i><span><small>${opensLbl(d.n)}</small>${esc(d.short)}</span><span class="lk">🔒</span></div>`; return `<button type="button" class="k6l" data-ks="${d.n}"><i>0${d.n}</i><span><small>${esc(d.build.join(" "))}</small>${esc(d.short)}</span><span class="rg${p >= 1 ? " ok" : ""}" style="--p:${p}"></span></button>`; }).join("")}
+  <h3>Hilfe</h3>
+  <div class="tk"><small>Festgehangen?</small>Technische Fragen stellst du in der Challenge-Gruppe. Poste dort auch jedes Ergebnis, dafür ist sie da.${FIVE.gruppe ? `<br><a class="btnx b" href="${FIVE.gruppe}" target="_blank" rel="noopener">Zur Challenge-Gruppe</a>` : ""}</div>
+  <div class="end"><span class="tag">${D === 5 ? "✓ Challenge geschafft" : "Von deiner Idee in die Umsetzung"}</span><h4>Nach der <span>Challenge.</span></h4><div class="av" data-av><video playsinline preload="metadata" poster="media/ausblick.jpg" src="media/ausblick.mp4"></video><b></b></div><p class="vt">Tippe auf den Kreis: Maik zu deinem nächsten Schritt (38 Sek., mit Ton).</p><a class="btnx b" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech>Kostenloses Erstgespräch buchen</a> <a class="btnx" href="../landing-page/programm/" data-programm>1:1-Begleitung ansehen</a></div>`;
+}
+
+/* ---------- story player ---------- */
+const theme = () => { try { const t = localStorage.getItem("dna-theme"); return t === '"dark"' || t === "dark" ? "dark" : "light"; } catch { return "light"; } };
+let kS = { n: 0, s: 0, S: [] };
+function story(n, at) {
+  if (!isOpen(n)) { kClose(); return; }
+  if (n === 1 && !store.get("start", null)) { store.set("start", berlinDate()); cap("five_day_start", {}); }
+  const S = daySteps(n), d = stepsDone(n);
+  let s = typeof at === "string" ? S.findIndex(x => x.id === at) : S.findIndex(x => !d.includes(x.id) && !x.opt);
+  if (s < 0 || (n > 0 && dayDone(n) && typeof at !== "string")) s = 0;
+  kS = { n, s, S };
+  const el = document.getElementById("kst"); el.dataset.th = theme(); el.classList.add("on"); document.body.classList.add("k6lock");
+  if (location.hash !== "#tag-" + n) history.replaceState(null, "", "#tag-" + n);
+  store.set("last", n); show(); if (n > 0) cap("five_day_view", { tag: n });
+}
+function show() {
+  const { n, S, s } = kS, el = document.getElementById("kst"), fin = s >= S.length;
+  el.querySelectorAll("video").forEach(v => v.pause());
+  el.querySelector(".sg").innerHTML = S.map((x, j) => `<i class="${j < s ? "ok" : j === s ? "on" : ""}"></i>`).join("");
+  const req = S.filter(x => !x.opt), d = stepsDone(n), dn = n > 0 && dayDone(n) ? req.length : req.filter(x => d.includes(x.id)).length, mr = el.querySelector(".mr");
+  mr.style.setProperty("--p", fin ? 1 : dn / req.length); mr.dataset.t = fin ? "✓" : dn + "/" + req.length;
+  el.querySelector(".cp").textContent = (n === 0 ? "Intro" : "Tag " + n) + (fin ? " · geschafft" : ` · ${s + 1}/${S.length}`);
+  el.querySelector("[data-sth]").textContent = el.dataset.th === "dark" ? "☀" : "☾";
+  const d5 = n > 0 ? DAYS[n - 1] : null;
+  el.querySelector(".bd").innerHTML = fin
+    ? `<div class="fin"><div class="ca">${n === 0 ? "Intro" : "Tag " + n}</div><h2>Geschafft.</h2><p style="color:var(--mut)">${n === 0 ? (isOpen(1) ? "Los geht's mit Tag 1." : "Danke! Tag 1 öffnet " + opensOn(1) + " Bis dahin sehen wir uns in der Gruppe.") : esc(d5.finale.join(" ")) + " " + d5.finaleText}</p>${n === 5 ? `<div class="ln" style="text-align:left;margin-top:22px"><a class="pri" href="https://calendly.com/flow_media_ai/1-kennenlernen" target="_blank" rel="noopener" data-erstgespraech><b>Kostenloses Erstgespräch ↗</b><span>Von deiner Idee in die Umsetzung – 1:1 mit Maik</span></a><a href="../landing-page/programm/" data-programm><b>1:1-Begleitung nach der FLOW-Methode ↗</b><span>So läuft die persönliche Begleitung</span></a></div>` : ""}</div>`
+    : `<div><div class="ca">${esc(S[s].kurz)}${S[s].opt ? " · optional" : ""}</div><h2>${esc(S[s].t)}</h2><div class="c">${S[s].h}</div></div>`;
+  el.querySelector(".bd").scrollTop = 0;
+  chatRun++; const cb = !fin && el.querySelector("[data-chat]"); if (cb) chatMount(cb);
+  el.querySelector("[data-sbk]").style.visibility = s > 0 ? "visible" : "hidden";
+  el.querySelector("[data-sfw]").textContent = fin ? (n < 5 ? (isOpen(n + 1) ? `Weiter: Tag ${n + 1} →` : `Tag ${n + 1} öffnet ${opensOn(n + 1)}`) : "Zur Übersicht") : s === S.length - 1 ? (n === 0 ? "Los geht's" : "Tag abschließen") : S[s].opt ? "Überspringen" : "Weiter";
+}
+function kClose() {
+  const el = document.getElementById("kst"); el.querySelectorAll("video").forEach(v => v.pause());
+  el.classList.remove("on"); document.body.classList.remove("k6lock");
+  history.replaceState(null, "", location.pathname + location.search); home();
+}
+/* re-render the current step without moving (fields keep focus by updating only the prompt text) */
+function refreshPrompts() { const d = DAYS[kS.n - 1]; if (!d) return; kS.S = daySteps(kS.n); }
+
+/* ---------- 15-minute timer (header pill) ---------- */
+const T = 900000; let rem = T, dl = 0, tick;
+function tmDraw() {
+  if (dl) rem = Math.max(0, dl - Date.now());
+  const b = document.querySelector("[data-tm]"), sec = Math.ceil(rem / 1000);
+  b.textContent = (rem ? "⏱ " : "✓ ") + Math.floor(sec / 60) + ":" + String(sec % 60).padStart(2, "0");
+  b.classList.toggle("run", !!dl); b.classList.toggle("end", !rem);
+  if (!rem && dl) { clearInterval(tick); dl = 0; }
+}
+function tmToggle() { if (dl) { rem = Math.max(0, dl - Date.now()); clearInterval(tick); dl = 0; } else { if (!rem) rem = T; dl = Date.now() + rem; tick = setInterval(tmDraw, 250); } tmDraw(); }
+
+/* ---------- events ---------- */
+document.addEventListener("click", async e => {
+  const ks = e.target.closest("[data-ks]"); if (ks) return story(+ks.dataset.ks);
+  if (e.target.closest("[data-pjc]")) return story(0, "projekt");
+  if (e.target.closest("[data-erstgespraech]")) cap("five_day_erstgespraech_click", {});
+  if (e.target.closest("[data-programm]")) cap("five_day_programm_click", {});
+  const el = document.getElementById("kst"); if (!el.classList.contains("on")) return;
+  if (e.target.closest("[data-sx]")) return kClose();
+  if (e.target.closest("[data-tm]") || e.target.closest("[data-tmgo]")) { if (e.target.closest("[data-tmgo]") && dl) return; return tmToggle(); }
+  if (e.target.closest("[data-sth]")) { el.dataset.th = el.dataset.th === "dark" ? "light" : "dark"; try { localStorage.setItem("dna-theme", JSON.stringify(el.dataset.th)); } catch {} el.querySelector("[data-sth]").textContent = el.dataset.th === "dark" ? "☀" : "☾"; return; }
+  const cl = e.target.closest("[data-kcl]");
+  if (cl) { const n = kS.n, j = +cl.dataset.kcl, a = store.get("chk-" + n, []).filter(x => x !== j); if (!cl.classList.contains("on")) a.push(j); store.set("chk-" + n, a); cl.classList.toggle("on"); const v = el.querySelector("#kst .c .vt"); if (v) v.textContent = a.length + " von " + DAYS[n - 1].check.length + " abgehakt"; kS.S = daySteps(n); return; }
+  const uo = e.target.closest("[data-uo]");
+  if (uo) { const box = uo.parentElement, k = box.dataset.uk, a = umf(); if (box.hasAttribute("data-multi")) { const l = (a[k] || []).filter(x => x !== uo.dataset.uo); if (!uo.classList.contains("on")) l.push(uo.dataset.uo); a[k] = l; uo.classList.toggle("on"); } else { a[k] = uo.classList.contains("on") ? "" : uo.dataset.uo; box.querySelectorAll("button").forEach(b => b.classList.toggle("on", b === uo && !!a[k])); } store.set("umf", a); kS.S = daySteps(kS.n); return; }
+  const pj = e.target.closest("[data-proj]"); if (pj) { if (proj() !== pj.dataset.proj) { const f = store.get("f", {}); delete f.wunsch; delete f.echt; store.set("f", f); } store.set("proj", pj.dataset.proj); const a = umf(); a.projekt = P().t; store.set("umf", a); syncEx(); cap("five_day_projekt", { tag: kS.n, projekt: pj.dataset.proj }); kS.S = daySteps(kS.n); el.querySelectorAll("[data-proj]").forEach(b => { b.classList.toggle("on", b === pj); b.setAttribute("aria-checked", b === pj); }); return; }
+  const wg = e.target.closest("[data-weg]"); if (wg) { store.set("weg", wg.dataset.weg); cap("five_day_weg", { tag: kS.n, weg: wg.dataset.weg }); kS.S = daySteps(kS.n); show(); return; }
+  const tl = e.target.closest("[data-tool]"); if (tl) { store.set("tool", tl.dataset.tool); el.querySelectorAll("[data-tool]").forEach(b => b.classList.toggle("on", b === tl)); refreshPrompts(); return; }
+  if (e.target.closest("[data-example]")) { const d = DAYS[kS.n - 1], f = store.get("f", {}); d.fields.forEach(k => { f[k] = ex(k); }); store.set("f", f); el.querySelectorAll("[data-f]").forEach(i => { i.value = f[i.dataset.f] || ""; }); refreshPrompts(); return; }
+  const cp = e.target.closest("[data-copy]");
+  if (cp) { const t = cp.previousElementSibling.textContent; try { await navigator.clipboard.writeText(t); cp.textContent = "✓ Kopiert"; } catch { const r = document.createRange(); r.selectNodeContents(cp.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); cp.textContent = "Markiert – jetzt kopieren"; } cap("five_day_copy", { tag: kS.n, prompt: "p-" + cp.dataset.copy }); return; }
+  if (e.target.closest("[data-wa]")) cap("five_day_share", { tag: kS.n });
+  if (e.target.closest("[data-sbk]")) { if (kS.s > 0) { kS.s--; show(); } return; }
+  if (e.target.closest("[data-sfw]")) {
+    const { n, S, s } = kS;
+    if (s >= S.length) { if (n < 5 && isOpen(n + 1)) story(n + 1); else kClose(); return; }
+    if (S[s].id === "projekt" && !proj()) { const g = el.querySelector(".pjg"); g.classList.remove("noe"); void g.offsetWidth; g.classList.add("noe"); return; }
+    if (S[s].id === "umfrage" || (S[s].id === "projekt" && store.get("umf-done", false))) umfSend();
+    if (!S[s].opt) setStep(n, S[s].id); kS.s++; show();
+  }
+});
+document.addEventListener("input", e => { const u = e.target.closest("[data-ut]"); if (u) { const a = umf(); a[u.dataset.ut] = u.value; store.set("umf", a); return; } const i = e.target.closest("[data-f]"); if (!i) return; const f = store.get("f", {}); f[i.dataset.f] = i.value; store.set("f", f); refreshPrompts(); });
+document.addEventListener("change", e => { if (e.target.matches("[data-share-opt]")) { store.set("share", e.target.checked); refreshPrompts(); } });
+{ let x0 = null; const bd = document.querySelector("#kst .bd");
+  bd.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+  bd.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) < 70 || e.target.closest("video,.pm,iframe,input,label,textarea,.chs,.chat")) return; document.querySelector(dx < 0 ? "[data-sfw]" : "[data-sbk]").click(); }); }
+
+{ const p = new URLSearchParams(location.search).get("projekt"); if (PROJ[p] && !proj()) { store.set("proj", p); const a = umf(); a.projekt = PROJ[p].t; store.set("umf", a); } }
+home(); tmDraw();
+{ const m = location.hash.match(/^#tag-([0-5])$/); if (m) story(+m[1]); }
+addEventListener("hashchange", () => { const m = location.hash.match(/^#tag-([0-5])$/); if (m && +m[1] !== kS.n) story(+m[1]); });
+document.addEventListener("click", e => { const a = e.target.closest("[data-av]"); if (!a) return; const v = a.querySelector("video"); if (v.paused) { v.play(); } else v.pause(); });
+document.addEventListener("play", e => { const a = e.target.closest && e.target.closest("[data-av]"); if (a) a.classList.add("pl"); }, true);
+document.addEventListener("pause", e => { const a = e.target.closest && e.target.closest("[data-av]"); if (a) a.classList.remove("pl"); }, true);
+document.addEventListener("timeupdate", e => { const a = e.target.closest && e.target.closest("[data-av]"); if (a && e.target.duration) a.style.setProperty("--p", e.target.currentTime / e.target.duration); }, true);
+</script>
+</body>
+</html>
