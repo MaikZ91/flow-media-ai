@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T01:15+00:00",
+ "stand": "2026-12-26T10:11+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,99 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
+   "s": "Mit Hy4.1 Flash bringt Tencent ein neues Open-Weight-Modell für Büroarbeit und Computerbedienung heraus. Der Artikel Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek erschien …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/tencents-open-weight-modell-hy4-1-flash-soll-bueroarbeit-viel-guenstiger-erledigen-als-deepseek/",
+   "d": "2026-12-26T09:48:43+00:00",
+   "lang": "de",
+   "tags": [
+    "DeepSeek & China"
+   ],
+   "n": 1,
+   "r": 11.9
+  },
+  {
+   "t": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
+   "s": "Ein Update von Mistrals Agentensoftware Vibe hebt das Modell Mistral 5 Nano im Coding Agent Index von Artificial Analysis von 31 auf 42 Punkte. Der Artikel Mistrals aktuelle Modelle programmieren nach Harness-Update …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/",
+   "d": "2026-12-26T09:34:13+00:00",
+   "lang": "de",
+   "tags": [
+    "Mistral & Europa",
+    "KI-Agenten",
+    "Coding mit KI"
+   ],
+   "n": 1,
+   "r": 19.9
+  },
+  {
+   "t": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
+   "s": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-26T09:00:00+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Video & Bild"
+   ],
+   "n": 1,
+   "r": 9.8
+  },
+  {
+   "t": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
+   "s": "Forscher Fang Wu berichtet, Claude Opus 5.6 habe wegen Sicherheitsbestimmungen stillschweigend Proteinsequenzen aus Trainingsdaten entfernt. Anthropic-Forscher Sholto Douglas stimmt zu: Das Modell sei \"zu paranoid über …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/",
+   "d": "2026-12-26T08:49:32+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.8
+  },
+  {
+   "t": "Einfach ausprobieren und nachbauen: Wie gut KI heute schon bekannte Software kopiert",
+   "s": "Im Benchmark ProgramBench Pro mussten elf KI-Modelle in acht Stunden 37 Open-Source-Programme wie Audacity ohne Quellcode nachbauen. Claude Sonnet 5.5 bewältigte 69 Prozent der Anwendungsfälle für durchschnittlich 580 …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/einfach-ausprobieren-und-nachbauen-wie-gut-ki-heute-schon-bekannte-software-kopiert/",
+   "d": "2026-12-26T07:51:33+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic"
+   ],
+   "n": 1,
+   "r": 13.6
+  },
+  {
+   "t": "Projekt Cale extrahiert reinen Denkkern aus Alibabas 35-Milliarden-Parameter-Modell",
+   "s": "Das Projekt Cale hat aus Alibabas Qwen-Modell mit 35 Milliarden Parametern einen \"Denk-Kern\" von nur rund 3 Milliarden Parametern herausgelöst, ganz ohne Neutraining. 97 Prozent der MoE-Neuronen wurden entfernt, Logik …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/projekt-cale-extrahiert-reinen-denkkern-aus-alibabas-35-milliarden-parameter-modell/",
+   "d": "2026-12-26T07:39:37+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Blase & Geld"
+   ],
+   "n": 1,
+   "r": 9.6
+  },
+  {
+   "t": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
+   "s": "KI-generierte Meeting-Notizen sind enorm praktisch. Wirklich fehlerfrei arbeiten diese Systeme allerdings nicht. Das ist ein Problem.Egal ob Microsofts Teams, G",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-meeting-notizen-fehler-1757464",
+   "d": "2026-12-26T07:00:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 9.5
+  },
   {
    "t": "FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive",
    "s": "Forscher der Carnegie Mellon University haben mit FlashCUA einen Open-Source-Baukasten vorgestellt, der offene KI-Modelle ohne spezielles Training zu Echtzeit-Computer-Agenten macht. Qwen4-35B-A3B reagiert damit auf …",
@@ -19,7 +112,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 13.0
+   "r": 11.5
   },
   {
    "t": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
@@ -35,7 +128,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 20.9
+   "r": 19.4
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -49,7 +142,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 14.3
+   "r": 12.8
   },
   {
    "t": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
@@ -63,7 +156,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 14.2
+   "r": 12.7
   },
   {
    "t": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
@@ -76,7 +169,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.1
+   "r": 10.7
   },
   {
    "t": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
@@ -89,18 +182,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 19.5
-  },
-  {
-   "t": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
-   "s": "Slashy Labs und EcoGPT heizen das Wettrüsten um KI-Texte an: Drei neue Modelle sollen maschinelle Entwürfe vermenschlichen oder KI-Texte aufspüren. EcoGPT liefert mit EcoHuman-1 und EcoSlop-9B sogar Verschleierung und …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/",
-   "d": "2026-12-25T09:20:41+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.3
+   "r": 18.0
   },
   {
    "t": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
@@ -114,21 +196,7 @@
     "Regulierung & AI Act"
    ],
    "n": 2,
-   "r": 25.3
-  },
-  {
-   "t": "Selbst die besten KI-Assistenten scheitern laut neuem Deepmind-Benchmark an fast jeder dritten Alltagsaufgabe",
-   "s": "Google Deepminds neuer Benchmark MultiVerse lässt zwölf KI-Modelle in nachgebauten Versionen von Gmail, Slack und 33 weiteren Diensten Alltagsaufgaben erledigen. GPT-6 Astra schneidet mit rund 70 Prozent am besten ab, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/",
-   "d": "2026-12-25T08:00:10+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Google Gemini"
-   ],
-   "n": 1,
-   "r": 17.1
+   "r": 23.8
   },
   {
    "t": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
@@ -139,7 +207,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.0
+   "r": 3.5
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -150,22 +218,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.2
-  },
-  {
-   "t": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
-   "s": "Claude-Code-Erfinder Boris Cherny nutzt die Kommandozeile kaum noch und verteilt 95 Prozent seiner Arbeit auf Cloud-Projekte. Statt kleinteiliger Einzelschritte delegiert er ganze Arbeitsblöcke an selbstständige …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
-   "d": "2026-12-24T13:45:33+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "Coding mit KI",
-    "Jobs & Arbeit"
-   ],
-   "n": 2,
-   "r": 24.1
+   "r": 0.7
   },
   {
    "t": "Die Offenheit gegenüber KI-Inhalten nimmt zu – die Ablehnung wächst allerdings noch stärker",
@@ -176,7 +229,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.0
+   "r": 0.5
   },
   {
    "t": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
@@ -191,33 +244,7 @@
     "Regulierung & AI Act"
    ],
    "n": 2,
-   "r": 25.9
-  },
-  {
-   "t": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr",
-   "s": "Google veröffentlicht mit Gemini Helium for cyber ein neues KI-Modell für die Cyberabwehr, das mehrere Unteragenten parallel steuern soll. Beim Patchen von Sicherheitslücken erreicht es im CWE-Bench v2 fast das Niveau …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
-   "d": "2026-12-24T11:37:27+00:00",
-   "lang": "de",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 1,
-   "r": 7.7
-  },
-  {
-   "t": "Anthropics Claude-Forschungsförderung befeuert Vertrauensdebatte zwischen Wissenschaft und KI-Laboren",
-   "s": "Anthropics Exploration Grant Program verlangt von Bewerbern, auf Ansprüche zu verzichten, falls das Unternehmen ähnliche Forschung eigenständig verfolgt. Eingereichte Versuchspläne sind laut Teilnahmebedingungen nicht …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/anthropics-claude-forschungsfoerderung-befeuert-vertrauensdebatte-zwischen-wissenschaft-und-ki-laboren/",
-   "d": "2026-12-24T10:57:16+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 7.6
+   "r": 24.4
   },
   {
    "t": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
@@ -426,19 +453,6 @@
    "r": 6.0
   },
   {
-   "t": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
-   "s": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
-   "q": "heise",
-   "l": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-22T11:45:00+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
-  },
-  {
    "t": "Opening an OpenAI Office in Canada",
    "s": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
    "q": "OpenAI",
@@ -513,20 +527,6 @@
    ],
    "n": 1,
    "r": 6.0
-  },
-  {
-   "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "s": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "q": "OpenAI",
-   "l": "https://openai.com/index/human-oversight-of-ai-research",
-   "d": "2026-12-18T11:30:00+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI",
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 10.0
   }
  ],
  "kanaele": [
@@ -541,6 +541,30 @@
  ],
  "videos": [
   {
+   "id": "i7cGwjQCk64",
+   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "q": "Two Minute Papers",
+   "d": "2026-12-26T09:19:22+00:00",
+   "lang": "en",
+   "tags": [
+    "Google Gemini"
+   ],
+   "n": 1,
+   "r": 13.9
+  },
+  {
+   "id": "gizPI5W0L4g",
+   "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "q": "Two Minute Papers",
+   "d": "2026-12-26T07:06:07+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 2,
+   "r": 23.5
+  },
+  {
    "id": "pNVSE3zpe2o",
    "t": "Jürgen Schmidhuber: Unser Universum könnte ein COMPUTERPROGRAMM sein!",
    "q": "Everlast AI Clips",
@@ -548,7 +572,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 4.0
   },
   {
    "id": "0m_ksWy_J9c",
@@ -560,7 +584,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 7.1
+   "r": 5.6
   },
   {
    "id": "0R96QvzoPfI",
@@ -572,7 +596,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 18.6
+   "r": 17.1
   },
   {
    "id": "sv32lXG0BRQ",
@@ -584,7 +608,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 8.6
+   "r": 7.1
   },
   {
    "id": "eoweBWfIiv4",
@@ -594,7 +618,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.5
+   "r": 0.1
   },
   {
    "id": "oKmW5ngSxiQ",
@@ -604,7 +628,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.5
+   "r": 0.0
   },
   {
    "id": "wEkJ3qe5adM",
@@ -694,8 +718,8 @@
     "Robotik",
     "Jobs & Arbeit"
    ],
-   "n": 3,
-   "r": 38.0
+   "n": 2,
+   "r": 28.0
   },
   {
    "id": "dtoIt3YlWLI",
@@ -848,18 +872,6 @@
    "r": 6.0
   },
   {
-   "id": "WsdgTvE8N4A",
-   "t": "DeepSeek’s New AI: This Is Where It Gets Insane",
-   "q": "Two Minute Papers",
-   "d": "2026-12-16T10:26:22+00:00",
-   "lang": "en",
-   "tags": [
-    "DeepSeek & China"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
    "id": "4zusa36h4W8",
    "t": "Die Ära der Ein-Personen-Firma hat offiziell begonnen",
    "q": "Everlast AI",
@@ -868,18 +880,6 @@
    "tags": [],
    "n": 1,
    "r": 0.0
-  },
-  {
-   "id": "OvlxQGTuwow",
-   "t": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-   "q": "Two Minute Papers",
-   "d": "2026-12-15T12:39:27+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 16.0
   },
   {
    "id": "y0w5VCRSnDg",
@@ -990,7 +990,7 @@
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 5,
+   "meldungen": 6,
    "quellen": 3
   },
   {
@@ -999,8 +999,13 @@
    "quellen": 3
   },
   {
+   "name": "DeepSeek & China",
+   "meldungen": 3,
+   "quellen": 3
+  },
+  {
    "name": "Coding mit KI",
-   "meldungen": 4,
+   "meldungen": 3,
    "quellen": 2
   },
   {
@@ -1009,12 +1014,7 @@
    "quellen": 2
   },
   {
-   "name": "Nvidia & Chips",
-   "meldungen": 2,
-   "quellen": 2
-  },
-  {
-   "name": "DeepSeek & China",
+   "name": "KI-Video & Bild",
    "meldungen": 2,
    "quellen": 2
   },
