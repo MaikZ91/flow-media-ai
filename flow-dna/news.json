@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T17:43+00:00",
+ "stand": "2026-12-26T21:58+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,31 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
+   "s": "Anthropics noch unveröffentlichtes Model 7 löst schwierige Matheaufgaben und schreibt Angriffscode unter 320 Zeichen und zwar ohne ausgeschriebene Gedankenkette. Weil es komplexe Aufgaben verdeckt \"im Kopf\" erledigt, …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/",
+   "d": "2026-12-26T18:46:36+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.5
+  },
+  {
+   "t": "58 Jahre unentdeckt: Claude findet in Apollo-8-Fotos Hinweise auf chinesischen Atomwaffentest",
+   "s": "Anthropics KI-Modell Claude hat in historischen Aufnahmen der Apollo-8-Mission Hinweise auf einen Atomwaffentest gefunden, den China im Jahr 1968 durchgeführt hat. Rund 58 Jahre war dies zuvor unentdeckt geblieben.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/claude-apollo-8-atomwaffentest-1780011",
+   "d": "2026-12-26T18:06:03+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "DeepSeek & China"
+   ],
+   "n": 1,
+   "r": 17.4
+  },
   {
    "t": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
    "s": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
@@ -16,7 +41,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.6
+   "r": 6.9
   },
   {
    "t": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
@@ -29,7 +54,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 11.4
+   "r": 10.7
   },
   {
    "t": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
@@ -44,7 +69,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 34.9
+   "r": 34.2
   },
   {
    "t": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
@@ -55,7 +80,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 6.1
   },
   {
    "t": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
@@ -68,7 +93,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.7
+   "r": 8.0
   },
   {
    "t": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
@@ -81,7 +106,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 10.7
+   "r": 10.0
   },
   {
    "t": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
@@ -96,7 +121,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 18.6
+   "r": 17.9
   },
   {
    "t": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
@@ -109,7 +134,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.5
+   "r": 7.8
   },
   {
    "t": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
@@ -122,7 +147,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.5
+   "r": 11.8
   },
   {
    "t": "Einfach ausprobieren und nachbauen: Wie gut KI heute schon bekannte Software kopiert",
@@ -135,7 +160,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 12.4
+   "r": 11.6
   },
   {
    "t": "Projekt Cale extrahiert reinen Denkkern aus Alibabas 35-Milliarden-Parameter-Modell",
@@ -148,7 +173,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 8.3
+   "r": 7.6
   },
   {
    "t": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
@@ -161,7 +186,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 7.5
   },
   {
    "t": "FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive",
@@ -175,23 +200,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 10.2
-  },
-  {
-   "t": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
-   "s": "Das Nvidia-Nanolize-Team hat den Code-zu-Video-Agenten \"nano-code2video\" als Open Source veröffentlicht. Der Agent erzeugt bearbeitbare 3D-Szenen in Blender: eine Rallye-Demo mit Reifenphysik kostete 515 Agenten, 33 …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/nvidia-veroeffentlicht-open-source-ki-tool-das-realistische-3d-videos-direkt-aus-programmcode-erzeugt/",
-   "d": "2026-12-25T18:27:28+00:00",
-   "lang": "de",
-   "tags": [
-    "Nvidia & Chips",
-    "KI-Agenten",
-    "Coding mit KI",
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 18.1
+   "r": 9.5
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -205,7 +214,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 11.5
+   "r": 10.8
   },
   {
    "t": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
@@ -219,7 +228,7 @@
     "Regulierung & AI Act"
    ],
    "n": 2,
-   "r": 22.6
+   "r": 21.9
   },
   {
    "t": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
@@ -230,7 +239,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.2
+   "r": 1.5
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -296,19 +305,6 @@
    ],
    "n": 1,
    "r": 8.0
-  },
-  {
-   "t": "Easter Egg in ChatGPT Skydive entdeckt: So wird es ausgelöst",
-   "s": "Nutzer:innen von ChatGPT Skydive haben ein besonderes Easter Egg in dem KI-Tool entdeckt. Damit kannst du die weihnachtlichen Feiertage auch über das Programm von OpenAI gebührend begehen.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/easter-egg-in-chatgpt-skydive-entdeckt-so-wird-es-ausgeloest-1779951",
-   "d": "2026-12-23T14:00:25+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
   },
   {
    "t": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
@@ -551,19 +547,17 @@
     "Robotik"
    ],
    "n": 2,
-   "r": 20.8
+   "r": 20.0
   },
   {
    "id": "i7cGwjQCk64",
-   "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "t": "This is what AI should be doing",
    "q": "Two Minute Papers",
    "d": "2026-12-26T09:19:22+00:00",
    "lang": "en",
-   "tags": [
-    "Google Gemini"
-   ],
+   "tags": [],
    "n": 1,
-   "r": 12.6
+   "r": 5.9
   },
   {
    "id": "gizPI5W0L4g",
@@ -575,7 +569,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 22.2
+   "r": 21.5
   },
   {
    "id": "pNVSE3zpe2o",
@@ -585,7 +579,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.8
+   "r": 2.0
   },
   {
    "id": "0m_ksWy_J9c",
@@ -597,7 +591,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 4.4
+   "r": 4.0
   },
   {
    "id": "0R96QvzoPfI",
@@ -991,22 +985,12 @@
   },
   {
    "name": "DeepSeek & China",
-   "meldungen": 3,
-   "quellen": 3
+   "meldungen": 4,
+   "quellen": 4
   },
   {
    "name": "Claude / Anthropic",
    "meldungen": 4,
-   "quellen": 2
-  },
-  {
-   "name": "KI-Agenten",
-   "meldungen": 4,
-   "quellen": 2
-  },
-  {
-   "name": "Coding mit KI",
-   "meldungen": 3,
    "quellen": 2
   },
   {
@@ -1015,14 +999,24 @@
    "quellen": 2
   },
   {
-   "name": "Google Gemini",
+   "name": "Jobs & Arbeit",
    "meldungen": 2,
    "quellen": 2
   },
   {
-   "name": "Jobs & Arbeit",
+   "name": "Coding mit KI",
    "meldungen": 2,
    "quellen": 2
+  },
+  {
+   "name": "Regulierung & AI Act",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "KI-Agenten",
+   "meldungen": 2,
+   "quellen": 1
   }
  ],
  "aktien": [
