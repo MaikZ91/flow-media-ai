@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T10:11+00:00",
+ "stand": "2026-12-26T17:43+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,69 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
+   "s": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+   "q": "heise",
+   "l": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "d": "2026-12-26T15:07:00+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.6
+  },
+  {
+   "t": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
+   "s": "Wer im Alltag einer Kamerabrille begegnet, soll Aufnahmen bislang an einem kleinen weißen Lämpchen am Gestell erkennen. Doch unabhängige Tests stellen diesen Schutz infrage und bringen den Anbieter in Europa nun in …",
+   "q": "t3n",
+   "l": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005",
+   "d": "2026-12-26T14:20:17+00:00",
+   "lang": "de",
+   "tags": [
+    "Mistral & Europa"
+   ],
+   "n": 1,
+   "r": 11.4
+  },
+  {
+   "t": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
+   "s": "GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 antworten auf erste Gesundheitsfragen fast immer korrekt, knicken bei Patientenwiderstand aber massiv ein. Laut einer Science-Studie blieben nur 16,7 Prozent der Gespräche …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/studie-warnt-diskutiert-eure-gesundheitsprobleme-nicht-zu-hartnaeckig-mit-chatgpt-und-co/",
+   "d": "2026-12-26T11:19:24+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic",
+    "Google Gemini"
+   ],
+   "n": 2,
+   "r": 34.9
+  },
+  {
+   "t": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
+   "s": "Mit HappyShrimp 2.0 hat Alibaba ein KI-Musikmodell veröffentlicht, das Singstimmen aus Referenzaufnahmen nachahmt und bis zu zehn Minuten lange Songs erzeugt. Der Artikel Alibabas KI-Musikmodell HappyShrimp 2.0 soll …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/alibabas-ki-musikmodell-happyshrimp-2-0-soll-singstimmen-samt-akzent-kopieren/",
+   "d": "2026-12-26T10:19:36+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 6.8
+  },
+  {
+   "t": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
+   "s": "KI-Sprachmodelle schleusen laut einer Nature-Studie massenhaft erfundene Quellenangaben in wissenschaftliche Arbeiten ein, allein 2025 schätzungsweise über 100.000. Das Peer-Review übersieht laut UC Berkeley fast die …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/",
+   "d": "2026-12-26T10:12:25+00:00",
+   "lang": "de",
+   "tags": [
+    "Jobs & Arbeit"
+   ],
+   "n": 1,
+   "r": 8.7
+  },
   {
    "t": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
    "s": "Mit Hy4.1 Flash bringt Tencent ein neues Open-Weight-Modell für Büroarbeit und Computerbedienung heraus. Der Artikel Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek erschien …",
@@ -18,7 +81,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 11.9
+   "r": 10.7
   },
   {
    "t": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
@@ -33,7 +96,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 19.9
+   "r": 18.6
   },
   {
    "t": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
@@ -46,7 +109,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 9.8
+   "r": 8.5
   },
   {
    "t": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
@@ -59,7 +122,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.8
+   "r": 12.5
   },
   {
    "t": "Einfach ausprobieren und nachbauen: Wie gut KI heute schon bekannte Software kopiert",
@@ -72,7 +135,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.6
+   "r": 12.4
   },
   {
    "t": "Projekt Cale extrahiert reinen Denkkern aus Alibabas 35-Milliarden-Parameter-Modell",
@@ -85,7 +148,7 @@
     "KI-Blase & Geld"
    ],
    "n": 1,
-   "r": 9.6
+   "r": 8.3
   },
   {
    "t": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
@@ -98,7 +161,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 8.2
   },
   {
    "t": "FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive",
@@ -112,7 +175,7 @@
     "Bildung & Schule"
    ],
    "n": 1,
-   "r": 11.5
+   "r": 10.2
   },
   {
    "t": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
@@ -128,7 +191,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 19.4
+   "r": 18.1
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -142,47 +205,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 12.8
-  },
-  {
-   "t": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
-   "s": "Ein niederländisches Gericht verbietet Meta mit sofortiger Wirkung den Verkauf seiner KI-Kamerabrillen und untersagt die Verarbeitung von Aufnahmen für KI‑Training. Das unauffällige Design erleichtere heimliches Filmen, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/",
-   "d": "2026-12-25T14:25:23+00:00",
-   "lang": "de",
-   "tags": [
-    "Meta / Llama",
-    "Regulierung & AI Act"
-   ],
-   "n": 1,
-   "r": 12.7
-  },
-  {
-   "t": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
-   "s": "OpenAI legt offen, wie die ChatGPT-Suche Ergebnisse rankt und personalisiert – von Relevanz über Standort bis zur Memory-Funktion. Selbst bei deaktivierter Erinnerung bleiben Suchergebnisse personalisiert. Wer neutrale …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/",
-   "d": "2026-12-25T14:05:20+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 10.7
-  },
-  {
-   "t": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
-   "s": "Alibaba-Forscher haben mit Omni-CoWork getestet, ob KI-Agenten nach dem Ansehen einer Besprechung eigenständig die besprochenen Dateiänderungen umsetzen können. Selbst die besten getesteten Modelle scheitern fast …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/",
-   "d": "2026-12-25T10:15:53+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten"
-   ],
-   "n": 2,
-   "r": 18.0
+   "r": 11.5
   },
   {
    "t": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
@@ -196,7 +219,7 @@
     "Regulierung & AI Act"
    ],
    "n": 2,
-   "r": 23.8
+   "r": 22.6
   },
   {
    "t": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
@@ -207,7 +230,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.5
+   "r": 2.2
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -218,7 +241,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.7
+   "r": 0.0
   },
   {
    "t": "Die Offenheit gegenüber KI-Inhalten nimmt zu – die Ablehnung wächst allerdings noch stärker",
@@ -229,7 +252,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.5
+   "r": 0.0
   },
   {
    "t": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
@@ -244,7 +267,7 @@
     "Regulierung & AI Act"
    ],
    "n": 2,
-   "r": 24.4
+   "r": 24.0
   },
   {
    "t": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
@@ -257,8 +280,8 @@
     "Claude / Anthropic",
     "KI-Agenten"
    ],
-   "n": 2,
-   "r": 20.0
+   "n": 1,
+   "r": 10.0
   },
   {
    "t": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
@@ -299,28 +322,6 @@
    ],
    "n": 1,
    "r": 2.0
-  },
-  {
-   "t": "Wie solltest du deinen Kaffeebecher halten, um nichts zu verschütten? Diese KI-Simulation zeigt es dir",
-   "s": "Wer schon einmal den Kaffeebecher versehentlich verschüttet hat, will diesen Fehler sicherlich nicht noch einmal machen. Eine KI-Simulation kann dir jetzt dabei helfen.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/kaffeebecher-simulation-richtig-halten-1779896",
-   "d": "2026-12-23T13:00:21+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "t": "Vom Lärm der Drohnen bis zu extrem gefährlicher KI: Auf diese Technologien hätten wir 2026 gern verzichtet",
-   "s": "Zum Abschluss küren wir die Technologien, die sich das Jahr 2026 hätte sparen können. Davon gab es so einige. Hier kommen unsere Top 6.Pünktlich zum Jahresende",
-   "q": "t3n",
-   "l": "https://t3n.de/news/vom-laerm-der-drohnen-bis-zu-extrem-gefaehrlicher-ki-auf-diese-technologien-haetten-wir-dieses-jahr-gern-verzichtet-1779660",
-   "d": "2026-12-23T11:00:46+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "t": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
@@ -426,20 +427,6 @@
    "r": 8.0
   },
   {
-   "t": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
-   "s": "Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?",
-   "q": "heise",
-   "l": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "d": "2026-12-22T12:35:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Apple",
-    "Regulierung & AI Act"
-   ],
-   "n": 1,
-   "r": 8.0
-  },
-  {
    "t": "An update on OpenAI’s approach to safety cases",
    "s": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "q": "OpenAI",
@@ -527,6 +514,20 @@
    ],
    "n": 1,
    "r": 6.0
+  },
+  {
+   "t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "s": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/human-oversight-of-ai-research",
+   "d": "2026-12-18T11:30:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI",
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 10.0
   }
  ],
  "kanaele": [
@@ -541,6 +542,18 @@
  ],
  "videos": [
   {
+   "id": "ftiyqBmvpMs",
+   "t": "Astronaut: „Was gerade bei KI passiert, ist DRAMATISCH!“ Roboter erobern den Weltraum",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-26T10:15:07+00:00",
+   "lang": "de",
+   "tags": [
+    "Robotik"
+   ],
+   "n": 2,
+   "r": 20.8
+  },
+  {
    "id": "i7cGwjQCk64",
    "t": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
    "q": "Two Minute Papers",
@@ -550,7 +563,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 13.9
+   "r": 12.6
   },
   {
    "id": "gizPI5W0L4g",
@@ -562,7 +575,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 23.5
+   "r": 22.2
   },
   {
    "id": "pNVSE3zpe2o",
@@ -572,7 +585,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.0
+   "r": 2.8
   },
   {
    "id": "0m_ksWy_J9c",
@@ -584,7 +597,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 5.6
+   "r": 4.4
   },
   {
    "id": "0R96QvzoPfI",
@@ -596,7 +609,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 17.1
+   "r": 16.0
   },
   {
    "id": "sv32lXG0BRQ",
@@ -608,7 +621,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 7.1
+   "r": 6.0
   },
   {
    "id": "eoweBWfIiv4",
@@ -618,7 +631,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 0.1
+   "r": 0.0
   },
   {
    "id": "oKmW5ngSxiQ",
@@ -718,8 +731,8 @@
     "Robotik",
     "Jobs & Arbeit"
    ],
-   "n": 2,
-   "r": 28.0
+   "n": 4,
+   "r": 48.0
   },
   {
    "id": "dtoIt3YlWLI",
@@ -742,18 +755,6 @@
    ],
    "n": 2,
    "r": 14.0
-  },
-  {
-   "id": "n959__SVV4E",
-   "t": "Jürgen Schmidhuber: „Jeder Agent will reich werden!“ So funktioniert eine Wirtschaft aus KIs",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-21T10:15:17+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Agenten"
-   ],
-   "n": 1,
-   "r": 4.0
   },
   {
    "id": "JPN7SjBo-9g",
@@ -985,18 +986,8 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 7,
-   "quellen": 5
-  },
-  {
-   "name": "KI-Agenten",
    "meldungen": 6,
-   "quellen": 3
-  },
-  {
-   "name": "Regulierung & AI Act",
-   "meldungen": 4,
-   "quellen": 3
+   "quellen": 5
   },
   {
    "name": "DeepSeek & China",
@@ -1004,17 +995,27 @@
    "quellen": 3
   },
   {
+   "name": "Claude / Anthropic",
+   "meldungen": 4,
+   "quellen": 2
+  },
+  {
+   "name": "KI-Agenten",
+   "meldungen": 4,
+   "quellen": 2
+  },
+  {
    "name": "Coding mit KI",
    "meldungen": 3,
    "quellen": 2
   },
   {
-   "name": "Claude / Anthropic",
-   "meldungen": 3,
+   "name": "Mistral & Europa",
+   "meldungen": 2,
    "quellen": 2
   },
   {
-   "name": "KI-Video & Bild",
+   "name": "Google Gemini",
    "meldungen": 2,
    "quellen": 2
   },
