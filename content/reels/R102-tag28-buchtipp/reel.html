@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B radial-gradient(900px 800px at 50% 56%,#56565c,#1b1b1e 62%,#0B0B0B);color:#fff;font-family:Inter}
+h1{font:700 132px/1.08 Oswald;text-transform:uppercase;letter-spacing:-.01em}.q{font-size:108px;white-space:nowrap}.b{color:#6C8CFF}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:2}
+.t{position:absolute;left:72px;top:205px;width:940px;z-index:4}.t div{font:700 30px Montserrat;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px;color:#bbb}.t p{font:600 44px/1.35 Inter;margin-top:18px;color:#ddd}
+#ph{position:absolute;left:0;top:760px;width:1080px;height:1160px;overflow:hidden;z-index:3}#ph img{width:1080px;display:block;filter:grayscale(1) contrast(1.1)}#ph:after{content:"";position:absolute;inset:0;background:linear-gradient(#0B0B0B 0,#0B0B0B00 14%,#0000 70%,#0B0B0Bcc)}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<div class="t"></div><div id="ph"><img src="maik.jpg"></div><canvas></canvas>
+<script type="module">
+import * as T from 'three';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+await Promise.all(['700 60px Oswald','600 40px Inter','700 30px Montserrat'].map(f=>document.fonts.load(f)));
+const Q=await(await fetch('takt.json')).json(),B=Q.beat,$=q=>document.querySelector(q);
+const c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),io=x=>{x=c(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},bk=x=>{x=c(x);return 1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2)},mix=(a,b,p)=>a+(b-a)*p;
+const cv=$('canvas'),x2=(cv.width=1080,cv.height=1920,cv.getContext('2d')),gl=document.createElement('canvas');
+const R=new T.WebGLRenderer({canvas:gl,alpha:true,antialias:true,preserveDrawingBuffer:true});R.setSize(1080,1920,false);R.setClearColor(0,0);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+const S=new T.Scene();S.environment=new T.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.45;
+const l=new T.DirectionalLight('#fff',1.9);l.position.set(-2,3,6);l.castShadow=true;l.shadow.mapSize.set(1024,1024);Object.assign(l.shadow.camera,{left:-3,right:3,top:3,bottom:-3});l.shadow.radius=6;l.shadow.normalBias=.02;S.add(l);
+const C=new T.PerspectiveCamera(28,1080/1920,.1,50),W=1,H=1.4166,L=new T.TextureLoader(),tx=async(n,f)=>{const t=await L.loadAsync(`s/p${n}.jpg`);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;if(f){t.wrapS=T.RepeatWrapping;t.repeat.x=-1;t.offset.x=1}return t};
+const g=new T.Group();S.add(g);
+const box=(w,h,d,col,x,z)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshStandardMaterial({color:col,roughness:.6}));m.position.set(x,0,z);m.castShadow=m.receiveShadow=true;g.add(m);return m};
+box(W*.985,H*.985,.11,'#efeee9',W*.492,-.075);box(W*1.015,H*1.015,.014,'#101012',W*.5,-.14);const sp=box(.016,H*1.015,.15,'#101012',-.006,-.07);
+const leaf=(ft,bt,hard)=>{const G=new T.PlaneGeometry(W*(hard?1.015:.985),H*(hard?1.015:.985),24,1);const mk=(o,s)=>{const m=new T.Mesh(G,new T.MeshStandardMaterial({roughness:hard?.8:.9,envMapIntensity:hard?.12:.45,side:s,...o}));m.castShadow=s==T.FrontSide;m.receiveShadow=true;g.add(m);return m};
+ const a=mk({map:ft},T.FrontSide),b=mk(bt?{map:bt}:{color:'#141416'},T.BackSide),w=W*(hard?1.015:.985),n=25;
+ return{set(p,zr,zl){const e=io(p),A=e*Math.PI,k=hard?0:Math.sin(Math.PI*e)*1.0,P=G.attributes.position;let x=0,z=0;const xs=[0],zs=[0];for(let i=1;i<n;i++){const t=A-k*(i/n)+k*.35,d=w/(n-1);x+=Math.cos(t)*d;z+=Math.sin(t)*d;xs.push(x);zs.push(z)}const o=mix(zr,zl,e);for(let r=0;r<2;r++)for(let i=0;i<n;i++)P.setXYZ(r*n+i,xs[i],(r?-.5:.5)*H*(hard?1.015:.985),zs[i]+o);P.needsUpdate=true;G.computeVertexNormals()}}};
+const base=new T.Mesh(new T.PlaneGeometry(W*.985,H*.985),new T.MeshStandardMaterial({map:await tx(11),roughness:.85}));base.position.set(W*.492,0,-.018);base.receiveShadow=true;g.add(base);
+const Lf=[leaf(await tx(1),null,1),leaf(await tx(3),await tx(4,1)),leaf(await tx(6),await tx(7,1)),leaf(await tx(8),await tx(9,1))];
+// beats: hook 0-4, open 4, flips
+const TT=[[0,'<div>Tag 28 · Buchtipp</div><h1>Mein Buchtipp?<br><span class="b">Mein eigenes.</span></h1>'],[4,'<h1>26 Kapitel.</h1><p>Für alle, die bei KI bisher<br>eher zugeschaut haben.</p>'],[8.5,'<h1>Inhalte: ich.<br>Text: mit KI.</h1><p>Steht auch so auf Seite 2.</p>'],[13,'<div>Ein Satz daraus</div><h1 class="q">Wer nur liest,<br>weiß danach mehr.</h1>'],[17,'<div>Ein Satz daraus</div><h1 class="q">Wer mitmacht,<br><span class="b">kann danach mehr.</span></h1>'],[21.5,'<h1>Also: <span class="b">Mach mit.</span></h1><p>5-Tage Focus-Challenge · kostenlos<br>15 Min. am Tag · Link in der Bio</p><p style="color:#fff">Welches Buch hat dich weitergebracht?</p>']];
+const F=[4,8.5,13,17];window.DUR=27*B;
+window.setT=t=>{const b=t/B,i=TT.findLastIndex(x=>x[0]<=b),u=(b-TT[i][0])*B,e=i==5,p=i?eo(u/.3):1;const el=$('.t');if(el.dataset.i!=i){el.dataset.i=i;el.innerHTML=TT[i][1]}el.style.opacity=i?c(u/.12):1;el.style.transform=`translateY(${(1-p)*46}px)`;
+ $('#ph').style.display=e?'block':'none';$('#ph img').style.transform=`scale(${1.04+.02*u})`;cv.style.display=e?'none':'block';if(e)return;
+ Lf.forEach((f,k)=>f.set(c((b-F[k])*B/.75),-.002-k*.004,.004+k*.004));
+ const op=io((b-4)*B/.8),dr=bk((t+.16)/.55),spin=(1-eo((t+.12)/1.1));
+ g.rotation.set(-.16+.03*Math.sin(t*1.3)+.5*spin,mix(-.34+.16*Math.sin(t*1.7),.03*Math.sin(t*1.2),op)+-Math.PI*.42*spin,.03*Math.sin(t)*(1-op)+.25*spin);
+ const off=new T.Vector3(mix(-W/2,0,op),0,.05).applyEuler(g.rotation);g.position.copy(off).add(new T.Vector3(0,-(1-dr)*1.3,0));
+ const q=(b%4.25)/4.25;C.position.set(0,0,mix(5.75,7.75,op)-.1*q);C.lookAt(0,0,0);C.setViewOffset(1080,1920,0,-Q.off-50*(1-op),1080,1920);C.updateProjectionMatrix();
+ R.render(S,C);x2.clearRect(0,0,1080,1920);x2.drawImage(gl,0,0)};window.ready=1;
+</script>

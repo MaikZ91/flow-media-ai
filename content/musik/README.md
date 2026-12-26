@@ -57,3 +57,4 @@ Energieverläufe (eine Stelle = 1 s, `@` = am lautesten):
 | `simon-says.mp3` | „Simon Says“, Michael Ramir C. · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | funky, locker, Alltag (R099, ab 79,5 s) |
 | `funky-triplets.mp3` | „Funky Triplets“, Michael Ramir C. · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | funky, kräftig, Aufzählungen; 99,4 BPM, stark ab 85,1 s (R100) |
 | `disco-aint-old-school.mp3` | „Disco Ain't Old School“, Michael Ramir C. · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | tanzbar, gut gelaunt, Vorstellungen; 126 BPM, stark ab 28,8 s (R101) |
+| `mixkit-766.mp3` | Mixkit Nr. 766 (mood/inspiring), https://assets.mixkit.co/music/766/766.mp3 · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | 108 BPM, stark ab 138,6 s (R102) |
