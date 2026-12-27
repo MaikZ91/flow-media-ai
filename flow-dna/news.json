@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T13:28+00:00",
+ "stand": "2026-12-27T19:51+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,32 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein",
+   "s": "Google Deepmind rollt für seine neuesten Gemini-Modelle Carbon und Neon Sperren gegen Kryptoanalyse-Angriffe aus und will die Nutzungsrichtlinien anpassen. Laut dem Unternehmen treibt KI das Hcaking-Risiko für …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/",
+   "d": "2026-12-27T18:12:03+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini"
+   ],
+   "n": 1,
+   "r": 13.7
+  },
+  {
+   "t": "KI wird nicht besser in Humor, finden Menschen - KI sieht das anders",
+   "s": "In einer Mercor-Studie verliert GPT-6.2 Astra beim Cartoon-Wettbewerb des New Yorker in 74 Prozent der Fälle gegen menschliche Finalisten. Bei Originalität und Wortwitz liegen die Modelle zwar tendenziell vorn, …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-wird-nicht-besser-in-humor-finden-menschen-ki-sieht-das-anders/",
+   "d": "2026-12-27T14:01:44+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 13.0
+  },
   {
    "t": "„Gedankenlose“ KI-Nutzung: Wie Mitarbeiter bei McKinsey zum Modelmaxxing motiviert werden sollen",
    "s": "Zwischen Januar und September 2026 sei der Token-Verbrauch der Unternehmensberatung um das Dreißigfache gestiegen. Jetzt versucht McKinsey, die dadurch verursachten Kosten wieder drastisch zu senken.",
@@ -16,7 +42,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.8
+   "r": 6.7
   },
   {
    "t": "Vergiftung ohne Gift: Neue Angriffsmethode pflanzt Hintertüren in Sprachmodelle",
@@ -29,7 +55,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 10.6
   },
   {
    "t": "KI schickt immer mehr Menschen zum Giftnotruf",
@@ -40,7 +66,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.5
   },
   {
    "t": "OpenAI will ein Millennium-Problem nun auch in der stärkeren Version mit KI gelöst haben",
@@ -53,7 +79,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.5
+   "r": 12.4
   },
   {
    "t": "In Tencents neuen KI-Welten lassen sich einzelne Möbel verrücken",
@@ -67,7 +93,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 15.4
+   "r": 14.3
   },
   {
    "t": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
@@ -80,7 +106,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 11.4
+   "r": 10.3
   },
   {
    "t": "Wochenlanger Test zeigt: KI-Detektor Pangram bleibt deutlich hinter den eigenen Versprechen zurück",
@@ -93,7 +119,7 @@
     "Apple"
    ],
    "n": 1,
-   "r": 11.3
+   "r": 10.3
   },
   {
    "t": "Methan-Lecks: Das unterschätzte Klimaproblem hinter dem KI-Boom",
@@ -104,7 +130,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.0
+   "r": 5.9
   },
   {
    "t": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
@@ -115,7 +141,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.9
+   "r": 3.8
   },
   {
    "t": "58 Jahre unentdeckt: Claude findet in Apollo-8-Fotos Hinweise auf chinesischen Atomwaffentest",
@@ -129,7 +155,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 14.8
+   "r": 13.7
   },
   {
    "t": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
@@ -140,7 +166,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.3
+   "r": 3.2
   },
   {
    "t": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
@@ -153,7 +179,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 8.1
+   "r": 7.1
   },
   {
    "t": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
@@ -168,7 +194,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 31.6
+   "r": 30.6
   },
   {
    "t": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
@@ -179,7 +205,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.5
+   "r": 2.4
   },
   {
    "t": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
@@ -192,35 +218,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 5.5
-  },
-  {
-   "t": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
-   "s": "Mit Hy4.1 Flash bringt Tencent ein neues Open-Weight-Modell für Büroarbeit und Computerbedienung heraus. Der Artikel Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek erschien …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/tencents-open-weight-modell-hy4-1-flash-soll-bueroarbeit-viel-guenstiger-erledigen-als-deepseek/",
-   "d": "2026-12-26T09:48:43+00:00",
-   "lang": "de",
-   "tags": [
-    "DeepSeek & China"
-   ],
-   "n": 1,
-   "r": 7.4
-  },
-  {
-   "t": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
-   "s": "Ein Update von Mistrals Agentensoftware Vibe hebt das Modell Mistral 5 Nano im Coding Agent Index von Artificial Analysis von 31 auf 42 Punkte. Der Artikel Mistrals aktuelle Modelle programmieren nach Harness-Update …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/",
-   "d": "2026-12-26T09:34:13+00:00",
-   "lang": "de",
-   "tags": [
-    "Mistral & Europa",
-    "KI-Agenten",
-    "Coding mit KI"
-   ],
-   "n": 1,
-   "r": 15.3
+   "r": 4.4
   },
   {
    "t": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
@@ -233,7 +231,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 5.3
+   "r": 4.2
   },
   {
    "t": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
@@ -246,7 +244,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 4.9
+   "r": 3.9
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -260,7 +258,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 8.2
+   "r": 8.0
   },
   {
    "t": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
@@ -275,17 +273,6 @@
    ],
    "n": 2,
    "r": 20.0
-  },
-  {
-   "t": "Model-Routing erklärt: Wie automatisierte KI-Wahl bares Geld einspart",
-   "s": "Welche Aufgabe ein teures Top-Modell erledigen soll, und welche an günstigere KI vergeben werden kann, wird beim Model-Routing automatisiert getroffen. Wir erkl",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-model-routing-ai-1753742",
-   "d": "2026-12-25T07:00:00+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -518,6 +505,19 @@
    ],
    "n": 1,
    "r": 10.0
+  },
+  {
+   "t": "How we built Intelligent UI in ChatGPT",
+   "s": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "q": "OpenAI",
+   "l": "https://openai.com/index/how-we-built-intelligent-ui",
+   "d": "2026-12-18T08:00:00+00:00",
+   "lang": "en",
+   "tags": [
+    "OpenAI"
+   ],
+   "n": 1,
+   "r": 6.0
   }
  ],
  "kanaele": [
@@ -539,7 +539,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.4
   },
   {
    "id": "6a35f4UunOE",
@@ -551,7 +551,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 9.4
+   "r": 8.4
   },
   {
    "id": "O69fLZxdf-s",
@@ -563,7 +563,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 23.3
+   "r": 22.2
   },
   {
    "id": "ftiyqBmvpMs",
@@ -575,7 +575,7 @@
     "Robotik"
    ],
    "n": 2,
-   "r": 17.5
+   "r": 16.4
   },
   {
    "id": "i7cGwjQCk64",
@@ -585,7 +585,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 3.3
+   "r": 2.2
   },
   {
    "id": "gizPI5W0L4g",
@@ -597,7 +597,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 18.9
+   "r": 17.9
   },
   {
    "id": "pNVSE3zpe2o",
@@ -978,13 +978,8 @@
  "themen": [
   {
    "name": "OpenAI",
-   "meldungen": 6,
-   "quellen": 4
-  },
-  {
-   "name": "DeepSeek & China",
-   "meldungen": 4,
-   "quellen": 4
+   "meldungen": 5,
+   "quellen": 3
   },
   {
    "name": "Claude / Anthropic",
@@ -992,12 +987,12 @@
    "quellen": 3
   },
   {
-   "name": "KI-Agenten",
+   "name": "DeepSeek & China",
    "meldungen": 3,
-   "quellen": 2
+   "quellen": 3
   },
   {
-   "name": "Mistral & Europa",
+   "name": "KI-Agenten",
    "meldungen": 2,
    "quellen": 2
   },
@@ -1012,8 +1007,13 @@
    "quellen": 2
   },
   {
-   "name": "Coding mit KI",
+   "name": "Google Gemini",
    "meldungen": 2,
+   "quellen": 1
+  },
+  {
+   "name": "Meta / Llama",
+   "meldungen": 1,
    "quellen": 1
   }
  ],
