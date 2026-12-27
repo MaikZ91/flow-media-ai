@@ -2,6 +2,7 @@ import cv2,numpy as np,os,sys,glob
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
 from post import load,grade
+from zwi import mid
 W,H=1080,1920;FPS=24;BT=.3947
 CUT=[('A',0,8),('B',8,14),('C',14,21),('D',21,27),('E',27,36)]
 END=36*BT;N=round(END*FPS)
@@ -43,9 +44,12 @@ def frame(i,test=False):
     if s=='E':
         im,mi=load(sorted(glob.glob('film/D*.exr'))[-1]); im=cv2.GaussianBlur(im,(0,0),9)*.42
     else:
-        p=f'film/{s}{f:04d}.exr'
-        while not os.path.exists(p) and f>0: f-=1; p=f'film/{s}{f:04d}.exr'
-        im,mi=load(p)
+        q=lambda k:f'film/{s}{k:04d}.exr'
+        if os.path.exists(q(f)): im,mi=load(q(f))
+        elif os.path.exists(q(f-1)) and os.path.exists(q(f+1)): im,mi=mid(load(q(f-1)),load(q(f+1)))
+        else:
+            while not os.path.exists(q(f)) and f>0: f-=1
+            im,mi=load(q(f))
     fr=grade(im,mi,t,(W,H),seed=i,ra=.8).astype(np.float32)/255
     if b>=8 and f<3 and s!='E': fr=fr+(1-fr)*(.35*(1-f/3))
     if s!='E': yy=np.clip(1-np.arange(H)/1000,0,1)[:,None,None]; fr*=1-.30*yy
@@ -60,4 +64,4 @@ if __name__=='__main__':
     if len(sys.argv)>1 and sys.argv[1]=='t':
         cv2.imwrite('kt.jpg',np.hstack([cv2.resize(frame(round(float(b)*BT*FPS)),(432,768),interpolation=cv2.INTER_AREA) for b in sys.argv[2:]]))
     else:
-        with ProcessPoolExecutor(4) as ex: print(len(list(ex.map(job,range(N),chunksize=6))),'frames')
+        with ProcessPoolExecutor(4,mp_context=__import__('multiprocessing').get_context('spawn')) as ex: print(len(list(ex.map(job,range(N),chunksize=6))),'frames')

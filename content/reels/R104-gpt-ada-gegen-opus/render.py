@@ -11,8 +11,13 @@ for j in jobs:
         t0=time.time()
         if mb:   # keyframes around the frame so that wheels, car and camera blur
             for o in (OPUS['root'],CO,*OPUS['wheels']): o.animation_data_clear()
+            last={}
             for k in(0,1):
                 state(sh,(f+k)/FPS)
+                for o in (CO,):   # keep angles continuous, otherwise the blur spins by 360 degrees
+                    e=o.rotation_euler.copy()
+                    if k: e.make_compatible(last[o.name]); o.rotation_euler=e
+                    last[o.name]=e.copy()
                 for o in (OPUS['root'],CO,*OPUS['wheels']): o.keyframe_insert('location',frame=10+k); o.keyframe_insert('rotation_euler',frame=10+k)
             state(sh,f/FPS); S.frame_set(10)
         else: state(sh,f/FPS)
