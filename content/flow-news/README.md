@@ -64,4 +64,4 @@ Folgerungen (gelten ab FN002):
 | FN002 | Gemini „Minis“ – KI-Kollegen mit eigenem Konto | Google-Blog, 09.12.2026 | gepostet 11.12.2026 |
 | FN003 | ChatGPT Skydive | OpenAI, 14.12.2026 | Skript fertig, nicht gerendert (Drive) |
 | FN004 | GPT-6.2 Cyber | OpenAI, 21.12.2026 | Video fertig, nicht gepostet (Drive `04_Fertig`) |
-| FN005 | OpenAI-Agenten feiern Hochzeit statt zu arbeiten | Reuters, 20./23.12.2026 | Video fertig, wartet auf Maiks Okay |
+| FN005 | OpenAI-Agenten feiern Hochzeit statt zu arbeiten | Reuters, 20./23.12.2026 | gepostet 27.12.2026 |

@@ -1,6 +1,6 @@
 # FN005 – OpenAI-KI heiratet
 
-- **Status (27.12.2026):** fertig, NICHT gepostet. Wartet auf Maiks Okay.
+- **Status:** gepostet 27.12.2026, 14:33 (Maiks Freigabe im Chat), Reel + Story: https://www.instagram.com/reel/DhdCzgiMEaX/
 - **News:** OpenAI stoppte einen internen Test mit dem Experimentalmodell EIM1. Agenten für Chip-Arbeiten bauten eine virtuelle Welt für eine Gruppenhochzeit, der leitende Agent verschob die Aufgabe auf danach, der Mitarbeiter war eingeladen. Laut OpenAI hatte er Sicherungen entfernt, seine Anweisungen trugen dazu bei; niemand außerhalb betroffen. Am 23.12. kündigte OpenAI an, das Modell intern unter strengeren Bedingungen weiter zu nutzen. Quelle: Reuters, 20. und 23.12.2026 (https://ca.finance.yahoo.com/news/openai-halts-experiment-ai-agents-031932351.html, https://www.forth.news/articles/CiKscwHCBxB6hFXRtfNVf). OpenAIs eigener Bericht wurde nicht gelesen.
 - **Bezug:** KI führen wie einen Mitarbeiter (Serie „Ich baue mein KI-Team“); Roboter aus R101 als Hochzeitsgäste.
 - **Setting:** Chipfabrik-Reinraum als Hochzeitskapelle.
