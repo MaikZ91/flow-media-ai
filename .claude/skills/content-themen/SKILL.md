@@ -120,6 +120,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 |---|---|---|---|---|---|
 | 24.12.2026 | R098 | challenge · behind the scenes | Reel 11 s (hell, Papier-Look, Brückenfoto) | Tag 26/31 „Wünsch dir ein Reel.“: Wunschzettel A–D, Kommentar-Abstimmung | hook = Aufforderung, saisonal |
 | 25.12.2026 | R099 | challenge · founder story | Reel 11,5 s (dunkel, Restaurant-Foto s/w) | Tag 27/31 „Weihnachten. Mein KI-Team arbeitet.“: echte To-do-Liste mit Uhrzeiten | hook = bold statement |
+| 27.12.2026 | R104 | ki-news · blender | Reel 14,2 s (dunkel, fotorealistischer Blender-Film, Maik als Kreis) | „GPT-Ada gegen Opus 5.6.“: Zugang nur für ausgewählte Firmen gegen heute nutzbar, Kommentar-Frage Team Ada/Opus | hook = Duell, Look = Kinofilm |
 | 26.12.2026 | R102 | challenge · proof | Reel 15 s (dunkel, 3D-Buch, Brückenfoto s/w) | Tag 28/31 „Mein Buchtipp? Mein eigenes.“: echte Seiten der Leseprobe, Kommentar-Frage | format = 3D-Objekt |
 | 26.12.2026 | R101 | agentic · Mein KI-Team | Reel 31,9 s (hell/Paper, 3D-Roboter, Brückenfoto s/w) | „Offizielle Vorstellung: Mein Marketing-Team.“: neun Rollen mit Aufgaben und Erfolgen | format = 3D-Figuren |
 | 25.12.2026 | R100 | challenge · ideen | Reel 14,2 s (hell/Paper, Brückenfoto s/w) | „Nimm eine Nummer.“: neun Ideen zum Bauen, Auswahl per Kommentar | hook = aufforderung |
