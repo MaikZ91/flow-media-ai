@@ -28,6 +28,9 @@ Unterordner: `01_Agenten` · `02_Referenzen` · `03_Episoden` (Skript + QA je Fo
 |---|---|
 | FN001 | Wohnzimmer, Sofa + Holztischchen |
 | FN002 | Wohnzimmer (Fehler: FN001 als Video-Referenz) |
+| FN003 | Fallschirmsprung (nur Skript) |
+| FN004 | Tresorraum mit Lasergang (3D-Animation) |
+| FN005 | Chipfabrik als Hochzeitskapelle |
 
 ## Lacher wie in der Sitcom (Maik, 11.12.2026)
 „Integrieren wir da auch so Lacher rein? Wie bei der Sitcom.“ Ersetzt im HUMOR_GUIDE „keine Lachspur als Default“.
@@ -59,3 +62,6 @@ Folgerungen (gelten ab FN002):
 |---|---|---|---|
 | FN001 | Nano Banana 3 | Google | gepostet 10.12.2026 |
 | FN002 | Gemini „Minis“ – KI-Kollegen mit eigenem Konto | Google-Blog, 09.12.2026 | gepostet 11.12.2026 |
+| FN003 | ChatGPT Skydive | OpenAI, 14.12.2026 | Skript fertig, nicht gerendert (Drive) |
+| FN004 | GPT-6.2 Cyber | OpenAI, 21.12.2026 | Video fertig, nicht gepostet (Drive `04_Fertig`) |
+| FN005 | OpenAI-Agenten feiern Hochzeit statt zu arbeiten | Reuters, 20./23.12.2026 | Video fertig, wartet auf Maiks Okay |
