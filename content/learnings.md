@@ -2,6 +2,16 @@
 
 Neueste Einträge oben. Format: Datum · Post · Variable/Wert · Zahlen (nach 48 h) · Schluss.
 
+## 27.12.2026 – Auswertung der letzten 50 Posts (28.11.–26.12., Stand 27.12. 14:13, 184 Follower)
+- **3D-Animation mit KI-Thema vorn:** R094 KI-Bauwerke 1.915 Views / 1.386 Reichweite, R093 Domino 304 / 238, R095 Labyrinth 164 / 133. Passt zu R044 „KI zieht ins All“ (650, 3D). n = 4.
+- **KI-Neuigkeiten / neue Modelle:** Nano Banana 3 mit Bertrand 165, MAGI-2 152. Gegenbeispiel: zweites Bertrand-Modell-Reel nur 49.
+- **Persönlich mit klarer Pointe:** Tag 17 „mein Instagram von KI posten lassen“ 154, Tag 27 (25.12.) 121, R101 Marketing-Team 79.
+- **31-Tage-Challenge insgesamt schwach:** 12 Posts, Median rund 29 Views (11 bis 154).
+- **Reine Werbung für die Focus-Challenge („Lost mit KI?“):** meist 21–58 Views.
+- Über alle 50: 9 Likes, 1 Kommentar, 1 Speicherung, 0 Shares. Reichweite führt noch nicht zu Reaktion; nach R094 kamen nur +3 Follower am Tag.
+- Vorsicht: Die 3D-Reels liefen zwischen 23 und 4 Uhr, Challenge-Posts um 15 Uhr. Uhrzeit und Format sind nicht getrennt getestet; ein Ausreißer (R094) trägt das Bild.
+- Schluss: 3D/„staunen“ als Hook, danach auf Selbstständige und die Focus-Challenge führen. Als Nächstes testen: 3D-Reel mit Challenge-Bezug, einmal um 15 Uhr.
+
 ## 11.12.2026 – P030 Karussell „1:1-Begleitung“ (10 Folien, Paper-Look)
 - Link: https://www.instagram.com/p/DgzkvcJjrEs/ (gepostet 11.12.2026, 12:01)
 - Variable: `format = problem-karussell-angebot` (erstes Karussell, das die 1:1-Begleitung direkt verkauft; Aufbau nach einem Mentoring-Karussell als Vorbild: Problem → Dschungel → „kein Tutorial mehr“ → eigene Geschichte → FLOW-Methode → kostenloses Erstgespräch). Maik auf Folie 1, 7 und 10, kein Preis.
