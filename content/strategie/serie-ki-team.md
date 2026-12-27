@@ -19,7 +19,7 @@ Maik ist als Chef des Teams in jedem Reel zu sehen.
 ## Folgen (Reihenfolge änderbar)
 | Folge | Hook | Nutzen | Führungsschritt | Beleg | Status |
 |---|---|---|---|---|---|
-| 1 | „Du machst alles selbst? Stell jemanden ein.“ | Zeit | Rolle geben | Aufgaben meines Teams (R101) | als Tag 29 |
+| 1 | „Du machst alles selbst? Stell jemanden ein.“ | Zeit | Rolle geben | Aufgaben meines Teams (R101) | ✓ 27.12., R103 |
 | 2 | „Mein Lead-Agent: 100 Kontakte an einem Tag.“ | Zeit, Unabhängigkeit | Ergebnis übertragen, Kontrolle behalten (die Nachricht schreibe ich selbst) | R059, 27.11. | offen |
 | 3 | „Von 13,08 $ auf 0,95 $ pro Besucher. Ohne Agentur.“ | Geld, Unabhängigkeit | Feedback geben | Werbekonto, Belege in R101 | offen |
 | 4 | „Mein KI-Mitarbeiter hat Mist gebaut.“ | Kontrolle | Feedback geben | echt, 27.12.: Der Autopilot arbeitete den Plan ab, statt aus den Zahlen zu lernen | offen |
