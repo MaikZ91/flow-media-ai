@@ -41,7 +41,7 @@
 | [26](#tag-26) | Behind the scenes | Story | — | Frage: „Worüber soll ich als Nächstes posten?“ | ✓ 24.12.2026 Reel R098 „Wünsch dir ein Reel.“ (Wunschzettel A–D zu Heiligabend) <https://www.instagram.com/reel/DhVZ8eiOCa3/> + Story |
 | [27](#tag-27) | Founder Story | B-Roll-Reel | „Es ist X Uhr …“, Einblick in deinen Tag | To-do-Liste als Foto | ✓ 25.12.2026 Reel R099 „Weihnachten. Mein KI-Team arbeitet.“ (echte To-do-Liste des Tages mit Uhrzeiten) <https://www.instagram.com/reel/DhX-rtmoLpB/> + Story |
 | [28](#tag-28) | Demonstration / Proof | Story | — | Buch- oder Podcast-Empfehlung zu deinem Thema | ✓ 26.12.2026 Reel R102 „Mein Buchtipp? Mein eigenes.“ (3D-Buch, echte Seiten der Leseprobe) <https://www.instagram.com/reel/DhakC8yC2v5/> + Story <https://www.instagram.com/stories/flow.media.ai/4060716042702675126> |
-| [29](#tag-29) | PAS | Talking-Head-Reel | Problem der Zielgruppe, mit einem Impuls zum Umgang | Reel als Story, Frage „Kennst du das auch?“ | offen |
+| [29](#tag-29) | PAS | Talking-Head-Reel | Problem der Zielgruppe, mit einem Impuls zum Umgang | Reel als Story, Frage „Kennst du das auch?“ | offen · **Vorgabe Maik 27.12.: Folge 1 der Serie „Ich baue mein KI-Team“** (Problem „du machst alles selbst“ → KI wie einen Mitarbeiter führen, 3D-Figuren wie R101), siehe `content/strategie/serie-ki-team.md`; Tag 30 und 31 ebenfalls in dieser Richtung |
 | [30](#tag-30) | Behind the scenes | Story | — | Key Takeaways aus einem Call, Teilnehmer taggen nur mit Absprache | offen |
 | [31](#tag-31) | Behind the scenes | Einzelbild | Emotionale Caption: wie der Monat war, Learnings und Erfolge | Sprech-Story über Erfolge, Learnings und Fails | offen |
 

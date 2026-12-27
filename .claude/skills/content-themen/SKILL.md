@@ -47,6 +47,9 @@ Weitere Säulen nur nach Maiks OK ergänzen.
 Verbrauchte Ideen im Verlauf (§6) markieren; neue Ideen hier anhängen.
 
 
+## Hauptrichtung seit 27.12.2026 · Serie „Ich baue mein KI-Team“ (Maik)
+Geht der Rotation vor. KI führen wie einen Mitarbeiter; Nutzen immer Zeit sparen, Geld sparen oder Unabhängigkeit von Dienstleistern. Folgen, Aufbau und Belege: `content/strategie/serie-ki-team.md`.
+
 ## Priorität seit 09.12.2026 · Mein KI-Team im Business
 
 Maiks bevorzugte Richtung anhand der zwei geteilten Caroline-Preuss-Karussells. Detailregeln und Beleganforderungen im Creative Director unter „Bevorzugte Content-Richtung“.

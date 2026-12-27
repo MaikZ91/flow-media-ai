@@ -101,6 +101,10 @@ Maik hat zwei Karussells von Caroline Preuss als Referenz geteilt und ausdrückl
 - So würde ich meinen ersten KI-Job für ein kleines Business einrichten.
 
 
+## Hauptrichtung · „Ich baue mein KI-Team“ (Maik, 27.12.2026, geht vor)
+
+Maik: „Ich baue mein KI-Team auf, ich baue mir meine Agenten auf, das sind meine Erfolge, so führe ich meine KI … dass du KI führst wie ein Mitarbeiter.“ Jedes Reel zeigt einen KI-Mitarbeiter mit Job, einen Führungsschritt und einen echten Beleg und zahlt auf **Zeit sparen, Geld sparen oder Unabhängigkeit von Dienstleistern** ein. 3D-Animationen sind das Mittel (R093/R094 liefen am besten), nicht das Thema. Vorbild: R101. Aufbau, Folgen und Regeln: `content/strategie/serie-ki-team.md`. Ersparnisse nur mit echten Zahlen.
+
 # Teil B – Themen & Formate
 
 ## Themen = echte eigene Projekte

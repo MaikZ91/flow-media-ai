@@ -10,7 +10,7 @@ Neueste Einträge oben. Format: Datum · Post · Variable/Wert · Zahlen (nach 4
 - **Reine Werbung für die Focus-Challenge („Lost mit KI?“):** meist 21–58 Views.
 - Über alle 50: 9 Likes, 1 Kommentar, 1 Speicherung, 0 Shares. Reichweite führt noch nicht zu Reaktion; nach R094 kamen nur +3 Follower am Tag.
 - Vorsicht: Die 3D-Reels liefen zwischen 23 und 4 Uhr, Challenge-Posts um 15 Uhr. Uhrzeit und Format sind nicht getrennt getestet; ein Ausreißer (R094) trägt das Bild.
-- Schluss: 3D/„staunen“ als Hook, danach auf Selbstständige und die Focus-Challenge führen. Als Nächstes testen: 3D-Reel mit Challenge-Bezug, einmal um 15 Uhr.
+- Schluss (Maik, 27.12.): Hauptthema ist ab jetzt „Ich baue mein KI-Team“ (KI führen wie einen Mitarbeiter; Zeit, Geld, Unabhängigkeit). 3D ist das Mittel dafür, nicht das Thema. Siehe `content/strategie/serie-ki-team.md`.
 
 ## 11.12.2026 – P030 Karussell „1:1-Begleitung“ (10 Folien, Paper-Look)
 - Link: https://www.instagram.com/p/DgzkvcJjrEs/ (gepostet 11.12.2026, 12:01)
