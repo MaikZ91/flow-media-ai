@@ -11,3 +11,4 @@ Quelle: Maiks iPhone-Video (13 s, echte Stimme). Kein KI-Video.
 - Vorgaben Maik: warmer Original-Look (nicht entfärben), Schrift tief auf dem Pulli statt am Hals, Endkarte nicht weiß. Verworfene Musik: Mixkit 1190, 1147, 244, 1069.
 - Handy-Bilder: Beispiele aus `marketing/5-tage/` und eigene Reel-Cover, im Bild als Beispiele gekennzeichnet.
 - iPhone-Umwandlung: HLG als `bt2020-10` lesen, dann nach bt709 (sonst wird die Haut rot oder blass).
+- Anzeige seit 28.12.2026: nur `R107_KI-Mitarbeiter.mp4`, 10 $/Tag, `utm_content=reel_r107`. Die natürliche Fassung wird nicht geschaltet (Maik).
