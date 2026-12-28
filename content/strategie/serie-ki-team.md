@@ -22,7 +22,7 @@ Maik ist als Chef des Teams in jedem Reel zu sehen.
 | 1 | „Du machst alles selbst? Stell jemanden ein.“ | Zeit | Rolle geben | Aufgaben meines Teams (R101) | ✓ 27.12., R103 |
 | 2 | „Mein Lead-Agent: 100 Kontakte an einem Tag.“ | Zeit, Unabhängigkeit | Ergebnis übertragen, Kontrolle behalten (die Nachricht schreibe ich selbst) | R059, 27.11. | offen |
 | 3 | „Von 13,08 $ auf 0,95 $ pro Besucher. Ohne Agentur.“ | Geld, Unabhängigkeit | Feedback geben | Werbekonto, Belege in R101 | offen |
-| 4 | „Mein KI-Mitarbeiter hat Mist gebaut.“ | Kontrolle | Feedback geben | echt, 27.12.: Der Autopilot arbeitete den Plan ab, statt aus den Zahlen zu lernen | offen |
+| 4 | „Mein KI-Mitarbeiter hat Mist gebaut.“ | Kontrolle | Feedback geben | echt, 27.12.: Der Autopilot arbeitete den Plan ab, statt aus den Zahlen zu lernen | ✓ 28.12., R105 |
 | 5 | „Erster Arbeitstag: Was ich meiner KI zuerst erkläre.“ | Zeit | Kontext erklären | eigene CLAUDE.md, gekürzt | offen |
 | 6 | „Teammeeting mit neun KI-Mitarbeitern.“ | Zeit | Kontrolle behalten | tägliche Berichte | offen |
 
