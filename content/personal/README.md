@@ -16,7 +16,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 
 ## Café, 28.12.2026 (`cafe-dezember/`)
 
-Aus Maiks iPhone-Video geschnitten, auf seinen Wunsch auch als B-Roll für Reels. Farben unverändert warm, nicht entfärben (Ausnahme: das S/W-Bild).
+Aus Maiks zwei iPhone-Videos geschnitten, auf seinen Wunsch auch als B-Roll für Reels. Farben unverändert warm, nicht entfärben (Ausnahme: das S/W-Bild).
 
 | Datei | Motiv | passt zu |
 |---|---|---|
@@ -25,6 +25,12 @@ Aus Maiks iPhone-Video geschnitten, auf seinen Wunsch auch als B-Roll für Reels
 | `3_laecheln_querformat.jpg` | Lächeln, 16:9, links viel Platz für Text | Webseite, Cover |
 | `4_ruhig_hochformat.jpg` | ruhiger Blick, 9:16 | Hook, Story |
 | `5_laecheln_schwarzweiss.jpg` | S/W, 4:5 | Flow-Look |
+| `6_lachen_quadrat.jpg` | lacht, 1:1 | Profilbild, nahbar |
+| `7_hand_aufs_herz.jpg` | lacht, Hand auf der Brust, 4:5 | persönliche Geschichte, „Ich auch“ |
+| `8_blick_zur_seite.jpg` | lächelt zur Seite, 4:5 | locker, Hinter den Kulissen |
+| `9_erklaeren_laecheln.jpg` | erklärt lächelnd, 4:5 | Challenge, Einladung |
+| `10_lachen_schwarzweiss.jpg` | lacht, S/W, 4:5 | Flow-Look |
+| `broll_5_geste_laecheln.mp4`, `broll_6_lachen.mp4` | zwei Clips ohne Ton, 1,5–1,7 s, 1080×1920 (etwas weicher) | sympathischer Zwischenschnitt, Ende |
 | `broll_1_erklaeren.mp4` … `broll_4_daumen.mp4` | vier Clips ohne Ton, 1,4–2 s, 1080×1920 | Hook, Zwischenschnitt, CTA |
 
 Die Standbilder sind Videobilder: fürs Handy scharf genug, nicht für Druck. Maik spricht in den Clips, darum nur kurz und mit eigenem Text oder Musik einsetzen, nie mit fremder Stimme.
