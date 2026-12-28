@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Mein Ideen-Labor</title>
+<style>
+:root{--bg:#EDF2EE;--ink:#14211B;--mut:#4d5c54;--card:#fff;--line:#cdd8d0;--acc:#C8321A;--soft:#fbe6e1}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:400 17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:28px 18px 0}
+main{max-width:680px;margin:0 auto}h1{font-size:clamp(32px,9vw,50px);line-height:1.04;letter-spacing:-.025em;font-weight:800;margin-bottom:10px}
+h2{font-size:21px;line-height:1.25;margin-bottom:6px}.lead{color:var(--mut);margin-bottom:22px}.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+.c.on{background:var(--ink);color:#fff;border-color:var(--ink)}ul,ol{padding-left:20px}li{margin:4px 0}.mark{text-align:center;padding:26px 16px 30px;font-size:14px;color:var(--mut)}.mark a{color:inherit}
+.tabs{position:sticky;top:0;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--bg);padding:10px 0;margin-bottom:10px}
+button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;min-height:46px;padding:0 16px;border:1.5px solid var(--ink);border-radius:12px;background:transparent;color:var(--ink);cursor:pointer}
+button.p,.tabs [aria-selected=true]{background:var(--ink);color:#fff}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.new{display:flex;gap:8px;margin-bottom:8px}.new input{flex:1;min-width:0;font:400 17px system-ui,sans-serif;padding:0 14px;min-height:48px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.note{font-size:15px;color:var(--mut);margin:0 0 16px}
+.idea{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}.idea>.x{grid-column:1/-1}.sum{font-weight:800;font-size:34px;line-height:1;text-align:right}.sum small{display:block;font-size:13px;font-weight:500;color:var(--mut);margin-top:3px}
+.idea.best{border:2px solid var(--acc)}.lab{font-size:14px;font-weight:700;color:var(--acc)}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 4px}.bar span{font-size:13px;color:var(--mut)}.bar i{display:block;height:8px;border-radius:4px;margin-bottom:4px;background:linear-gradient(90deg,var(--ink) var(--w),#dfe6e1 var(--w))}.best .bar i{background:linear-gradient(90deg,var(--acc) var(--w),#f3dcd7 var(--w))}
+summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px}details p{margin:6px 0}
+label.s{display:grid;grid-template-columns:90px 1fr 24px;gap:12px;align-items:center;min-height:44px}label.s input{width:100%;accent-color:var(--acc)}label.s b{text-align:right}
+.am{padding:12px 0;border-top:1px solid var(--line)}.am:first-of-type{border:0}.pill{display:inline-block;margin-bottom:6px;font-size:13px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}.g{background:#d8efdf;color:#12512a}.y{background:#fcebc0;color:#614400}.r{background:#f8d5ce;color:#7d1c0c}
+.t{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}.t:first-of-type{border:0}.t input{width:24px;height:24px;accent-color:var(--acc)}.t.done strong{text-decoration:line-through}.t small{display:block;font-size:15px;color:var(--mut)}
+.risk{background:var(--acc);border-color:var(--acc);color:#fff}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}h2.h{margin:24px 0 10px}[hidden]{display:none!important}
+</style></head>
+<body><main>
+<h1>Mein Ideen-Labor</h1><p class="lead">Hier landen alle meine Ideen. Eine davon teste ich diese Woche.</p>
+<div class="tabs" role="tablist"><button role="tab" id="t1" aria-controls="ideen" aria-selected="true">Ideen</button><button role="tab" id="t2" aria-controls="test" aria-selected="false">Nächster Test</button></div>
+<section id="ideen" role="tabpanel" aria-labelledby="t1"><form class="new"><input id="neu" maxlength="90" placeholder="Neue Idee" aria-label="Neue Idee"><button class="p">Dazu</button></form><p class="note" id="msg" aria-live="polite">Die Punkte sind eine erste Einschätzung und kein Beweis. Du kannst sie ändern.</p><div id="liste"></div></section>
+<section id="test" role="tabpanel" aria-labelledby="t2" hidden>
+<div class="c"><h2>Meal-Prep-Kurs fürs Büro</h2><p>Für Berufstätige, die mittags gut essen wollen, aber abends nicht kochen mögen: ein Abend, an dem wir zusammen für die ganze Woche vorkochen.</p></div>
+<div class="c risk"><h2>Die riskanteste Annahme</h2><p>Kollegen geben für so einen Abend Geld aus. Das wissen wir noch nicht. Stimmt es nicht, bleibt es ein Hobby.</p></div>
+<h2 class="h">Drei kleine Tests</h2><p class="note">Zusammen etwa fünf Stunden. <span id="fort"></span></p><div class="c" id="tests"></div>
+<h2 class="h">Fünf Fragen fürs Gespräch</h2><div class="c"><ol><li>Was hast du diese Woche mittags gegessen?</li><li>Was hat dich daran gestört?</li><li>Was hast du schon versucht, um das zu ändern?</li><li>Warum hast du damit wieder aufgehört?</li><li>Wie viel gibst du in einer Woche fürs Mittagessen aus?</li></ol><div class="row"><button id="cp">Fragen kopieren</button></div></div>
+<h2 class="h">Sieben Fragen an die Idee</h2><div class="c" id="ampel"></div>
+<div class="c on"><h2>Wann ich die Idee parke</h2><p>Wenn nach den drei Tests niemand einen Platz fest zusagt. Dann schaue ich mir als Nächstes die Online-Variante an.</p></div></section>
+</main>
+<p class="mark" style="padding-bottom:0">Beispiel aus der 5-Tage Focus-Challenge. Jonas, seine Ideen und alle Punkte sind frei erfunden.</p>
+<p class="mark">Prototyp · <a href="https://maikz91.github.io/flow-media-ai/marketing/5-tage/?utm_source=wasserzeichen&utm_medium=app" target="_blank" rel="noopener">gebaut mit Flow Media AI</a><br>Du willst deinen Prototyp weiterentwickeln? <a href="https://calendly.com/flow_media_ai/1-kennenlernen?utm_source=wasserzeichen&utm_medium=prototyp" target="_blank" rel="noopener"><strong>Melde dich zum kostenlosen Erstgespräch</strong></a></p>
+<script>
+const K=["Freude","Bedarf","Machbar","Verdienst"],KEY="ideen-labor-v1";
+const START=[
+{id:"mp",t:"Meal-Prep-Kurs fürs Büro",x:"Ein Abend, an dem Berufstätige ihr Essen für die Woche vorkochen.",n:[5,4,4,3],p:"Du kochst und erklärst gern, und vier Leute reichen für den Anfang.",c:"Du brauchst eine Küche, in der mehrere kochen können.",f:"Würde jemand dafür bezahlen, und wie viel?"},
+{id:"ka",t:"Kochabende für Neue in der Stadt",x:"Zusammen kochen und dabei Leute kennenlernen.",n:[5,3,4,2],p:"Viel Kontakt mit Menschen, genau dein Ding.",c:"Die Leute kommen fürs Kennenlernen. Dafür gibt es auch kostenlose Treffen.",f:"Kämen sie auch, wenn es etwas kostet?"},
+{id:"wt",t:"Wandertouren für Anfänger",x:"Kurze Touren mit Anleitung für Leute, die sonst nie wandern.",n:[3,3,4,2],p:"Kostet dich fast nichts zum Start.",c:"Du hast Wandern nicht unter deinen Stärken genannt.",f:"Was bekommt man bei dir, das eine Wander-App nicht kann?"},
+{id:"hh",t:"Vorlagen fürs Haushaltsbuch",x:"Einfache Tabellen für alle, die den Überblick verlieren.",n:[2,3,5,2],p:"Einmal gebaut, oft verkauft.",c:"Du arbeitest dabei allein am Rechner. Du bist aber gern mit Menschen zusammen.",f:"Hättest du nach vier Wochen noch Lust darauf?"},
+{id:"ap",t:"App für Reste-Rezepte",x:"Zeigt, was man aus den Resten im Kühlschrank kochen kann.",n:[3,3,1,2],p:"Passt zum Kochen, und das Problem kennt fast jeder.",c:"Mit fünf Stunden pro Woche dauert das sehr lange. Vermutlich gibt es schon ähnliche Apps.",f:"Was wäre an deiner anders?"},
+{id:"on",v:1,t:"Meal-Prep online",x:"Jeder kocht in seiner eigenen Küche, du leitest per Video an.",n:[4,3,5,3],p:"Du brauchst keine große Küche und keinen Raum.",c:"Weniger Begegnung, und die Technik muss klappen.",f:"Macht dir das vor der Kamera genauso viel Spaß?"},
+{id:"so",v:1,t:"Koch-Sonntag mit fester Gruppe",x:"Dieselben Leute kochen jeden zweiten Sonntag zusammen vor.",n:[5,3,4,3],p:"Du musst nicht für jeden Termin neue Leute finden.",c:"Du bist an feste Sonntage gebunden.",f:"Würden sich vier Leute für drei Monate festlegen?"},
+{id:"te",v:1,t:"Meal-Prep als Team-Event",x:"Eine Firma bucht den Abend für ihr Team.",n:[4,3,3,4],p:"Die Firma zahlt, nicht der einzelne Kollege.",c:"Du brauchst einen Raum und musst Firmen überzeugen.",f:"Wer entscheidet in deiner Firma über Team-Events?"}];
+const TESTS=[["Mit fünf Kollegen sprechen","Je zehn Minuten in der Mittagspause, mit den fünf Fragen.","Geklappt, wenn drei von sich aus sagen, dass sie ihr Mittagessen nervt."],["Einen Termin mit Preis anbieten","Eine kurze Nachricht an Kollegen: Datum, vier Plätze, Preis pro Person.","Geklappt, wenn zwei nachfragen."],["Probeabend mit vier Plätzen","Bei dir zu Hause, die Zutaten werden geteilt.","Geklappt, wenn zwei vorher bezahlen."]];
+const AMPEL=[["y","Vermutung","Gibt es das Problem wirklich?","Du kennst es von dir selbst. Ob es deine Kollegen stört, zeigt Test 1."],["g","Klar","Wer hat es, und wo findest du die Leute?","Berufstätige ohne gute Kantine. Du triffst sie jeden Tag im Büro."],["y","Vermutung","Wie lösen sie es heute?","Bäcker, Lieferdienst, Reste. Frag nach."],["y","Vermutung","Warum ist dein Weg besser?","Man lernt es einmal richtig, und das Essen für die Woche ist danach fertig."],["r","Offen","Würden sie zahlen?","Weißt du noch nicht. Das ist die wichtigste Frage dieser Woche."],["y","Noch prüfen","Wer bietet Ähnliches an?","Noch nicht recherchiert. Such nach Kochkursen in deiner Stadt."],["y","Noch klären","Kannst du es liefern?","Zeit und Können passen. Kläre vorher, ob du die Nebentätigkeit in deiner Firma melden musst und welche Regeln fürs Kochen mit Gästen gelten."]];
+let S;try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{S={}}S.n=S.n||{};S.own=S.own||[];S.done=S.done||[];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const $=q=>document.querySelector(q),esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pts=o=>S.n[o.id]||o.n,sum=o=>pts(o).reduce((a,b)=>a+b,0);let open=new Set();
+function copy(b,t){const o=b.textContent;const ok=()=>{b.textContent="Kopiert";setTimeout(()=>b.textContent=o,1500)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,()=>prompt("Kopieren:",t));else prompt("Kopieren:",t)}
+function draw(){const L=[...START,...S.own].sort((a,b)=>sum(b)-sum(a)||pts(b)[0]-pts(a)[0]);
+$("#liste").innerHTML=L.map((o,i)=>{const n=pts(o);return `<article class="c idea${i?"":" best"}"><div><span class="lab">${i?"":"Vorn"}${o.v?(i?"":" · ")+"Neue Variante":""}${o.own?(i?"":" · ")+"Neu, noch nicht geprüft":""}</span><h2>${esc(o.t)}</h2></div><div class="sum">${sum(o)}<small>von 20</small></div><div class="x">${o.x?`<p>${o.x}</p>`:""}<div class="bar">${K.map((k,j)=>`<span><i style="--w:${n[j]*20}%"></i>${k} ${n[j]}</span>`).join("")}</div><details data-d="${o.id}"${open.has(o.id)?" open":""}><summary>Warum, und Punkte ändern</summary>${o.p?`<p><strong>Dafür:</strong> ${o.p}</p><p><strong>Dagegen:</strong> ${o.c}</p><p><strong>Offen:</strong> ${o.f}</p>`:`<p>Kopier den Auftrag und schick ihn deinem Agenten. Er prüft die Idee mit deinem Skill.</p><div class="row"><button data-cp="${o.id}">Prüfauftrag kopieren</button><button data-del="${o.id}">Löschen</button></div>`}${K.map((k,j)=>`<label class="s">${k}<input type="range" min="1" max="5" value="${n[j]}" data-i="${o.id}" data-j="${j}"><b>${n[j]}</b></label>`).join("")}</details></div></article>`}).join("")}
+function tests(){$("#tests").innerHTML=TESTS.map((t,i)=>`<label class="t${S.done.includes(i)?" done":""}"><input type="checkbox" data-t="${i}"${S.done.includes(i)?" checked":""}><span><strong>${t[0]}</strong><small>${t[1]}</small><small>${t[2]}</small></span></label>`).join("");$("#fort").textContent=S.done.length?`${S.done.length} von 3 erledigt.`:""}
+$("#ampel").innerHTML=AMPEL.map(a=>`<div class="am"><span class="pill ${a[0]}">${a[1]}</span><div><strong>${a[2]}</strong><p>${a[3]}</p></div></div>`).join("");
+$(".new").onsubmit=e=>{e.preventDefault();const v=$("#neu").value.trim();if(!v)return $("#neu").focus();const id="n"+Date.now();S.own.push({id,own:1,t:v,n:[3,3,3,3]});open.add(id);save();$("#neu").value="";draw();$("#msg").textContent="Gespeichert. Die Idee startet mit 3 Punkten je Kriterium, bis du sie prüfst."};
+$("#liste").addEventListener("input",e=>{if(e.target.dataset.i)e.target.nextElementSibling.textContent=e.target.value});
+$("#liste").addEventListener("change",e=>{const d=e.target.dataset;if(!d.i)return;const o=[...START,...S.own].find(o=>o.id===d.i);const n=[...pts(o)];n[d.j]=+e.target.value;S.n[d.i]=n;save();draw();const q=document.querySelector(`[data-i="${d.i}"][data-j="${d.j}"]`);q.focus({preventScroll:true});q.closest("article").scrollIntoView({block:"nearest"})});
+$("#liste").addEventListener("click",e=>{const m=e.target.closest("summary");if(m){const d=m.parentNode;d.open?open.delete(d.dataset.d):open.add(d.dataset.d)}});
+$("#liste").addEventListener("click",e=>{const d=e.target.dataset;if(d.cp)copy(e.target,"Prüf diese Idee: "+S.own.find(o=>o.id===d.cp).t+". Trag das Ergebnis danach in ideen.md und in mein Ideen-Labor ein.");if(d.del&&confirm("Diese Idee löschen?")){S.own=S.own.filter(o=>o.id!==d.del);delete S.n[d.del];save();draw()}});
+$("#tests").addEventListener("change",e=>{const i=+e.target.dataset.t;S.done=e.target.checked?[...S.done,i]:S.done.filter(x=>x!==i);save();tests()});
+$("#cp").onclick=e=>copy(e.target,[...document.querySelectorAll("#test ol li")].map((l,i)=>i+1+". "+l.textContent).join("\n"));
+const tab=n=>{["ideen","test"].forEach((id,i)=>{$("#"+id).hidden=i!==n;$("#t"+(i+1)).setAttribute("aria-selected",i===n)});scrollTo(0,0)};$("#t1").onclick=()=>tab(0);$("#t2").onclick=()=>tab(1);
+draw();tests();
+</script>
+</body></html>

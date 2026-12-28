@@ -205,7 +205,7 @@ const PROJ = {
   ideen: { t: "Ideen-Labor", akk: "dein Ideen-Labor", x: "Sortiert deine Ideen und zeigt dir, welche du als Nächstes testest.", px: "Viele Ideen, noch kein Produkt? Hier findest du heraus, welche zu dir passt, und testest sie im echten Leben.", weg: "job", ph: "z. B. Kochkurse, eine Wander-App, irgendwas mit Vorlagen …",
     q: "Ab ins Ideen-Labor! Welche Ideen schwirren dir gerade im Kopf herum? Stichworte reichen.", beispiel: "Jonas",
     hin: "Die Punkte helfen dir beim Entscheiden, sie sagen keinen Erfolg voraus.", ok: "Ich habe die Punkte geprüft und mindestens eine Bewertung selbst geändert.",
-    ex: { ideas: "Meal-Prep-Kurs fürs Büro, Kochabende für Leute, die neu in der Stadt sind, App für Reste-Rezepte, Wandertouren für Anfänger, Vorlagen fürs Haushaltsbuch",
+    ex: { ideas: "Meal-Prep-Kurs fürs Büro, Kochabende für Neue in der Stadt, App für Reste-Rezepte, Wandertouren für Anfänger, Vorlagen fürs Haushaltsbuch",
       kann: "Kochen, erklären, Dinge organisieren. Ich bin gern mit Menschen zusammen.", will: "300 bis 500 € im Monat nebenbei, mit etwas, das mir Spaß macht.", zeit: "Fünf Stunden pro Woche und höchstens 200 € zum Start.", nogo: "Kredit aufnehmen, jeden Abend arbeiten, kalt telefonieren.",
       krit: "Macht mir Freude, jemand braucht es wirklich, ich schaffe es in fünf Stunden pro Woche, man kann damit Geld verdienen", raus: "Es kostet mehr als 200 € zum Start oder klappt nur, wenn ich kündige.", testidee: "Meal-Prep-Kurs fürs Büro",
       wahl: "Meal-Prep-Kurs fürs Büro", offen: "Ob Kollegen dafür bezahlen würden und wie viel." } },
@@ -692,8 +692,8 @@ Meine Ideen: ${v("ideas")}
 So soll sie sein:
 1. Gibt es einen Ordner material/ mit Notizen, lies ihn und ergänze die Ideen, die du darin findest. Speichere alle Ideen als ideen.md.
 2. Prüf jede Idee mit meinem Skill. Die Seite zeigt sie als Karten, die beste oben: ein Satz, für wen, Punkte je Kriterium, was dafür und was dagegen spricht, die wichtigste offene Frage.
-3. Die Punkte sind nur deine erste Einschätzung, schreib das dazu. Ich kann sie auf jeder Karte ändern, danach sortiert sich alles neu.
-4. Oben ein Feld „Neue Idee“. Was ich eintrage und ändere, bleibt auf dem Gerät gespeichert.
+3. Die Punkte sind nur deine erste Einschätzung, schreib das dazu. Ich kann sie auf jeder Karte ändern, danach sortiert sich alles neu und die Karte bleibt offen.
+4. Oben ein Feld „Neue Idee“. Eine neue Idee startet mit 3 Punkten je Kriterium und hat einen Knopf, der „Prüf diese Idee: …“ kopiert, damit ich sie dir schicken kann. Was ich eintrage und ändere, bleibt auf dem Gerät gespeichert.
 
 ${RULES}
 
@@ -731,7 +731,7 @@ ${RULES} Was schon gut funktioniert, bleibt erhalten, auch meine Änderungen an 
 
 Sag mir zum Schluss, bei welchem Ergebnis ich die Idee lieber wieder parken sollte.` + markLine() + shareLine("meinen Prototyp: Ideen-Labor")]],
    alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Mach erst nur Punkt 2 und 3.“ Die neuen Varianten holst du dir an einem anderen Tag."],
-   result: "Öffne <code>prototyp/index.html</code> im Browser. Das ist dein fertiges Ideen-Labor. Kommt dir morgen eine neue Idee, gibst du sie ein und lässt sie prüfen. Der wichtigste Schritt kommt jetzt: dein erstes Gespräch.",
+   result: "Öffne <code>prototyp/index.html</code> im Browser. Das ist dein fertiges Ideen-Labor. Kommt dir morgen eine neue Idee, trägst du sie ein, kopierst den Prüfauftrag und schickst ihn deinem Agenten. Der wichtigste Schritt kommt jetzt: dein erstes Gespräch.",
    check: ["Beide Skills aus der Flow-DNA-App liegen in meinem Skill-Ordner.", "Ich habe mich für eine Idee entschieden.", "<code>prototyp/index.html</code> zeigt neue Varianten und meinen nächsten Test.", "Mein erster Test steht im Kalender.", "Ich habe mein Ideen-Labor in der Gruppe gezeigt."],
    share: () => `Tag 5: Mein Ideen-Labor ist fertig. Diese Idee teste ich als Nächstes: ${v("wahl")}. Wäre das etwas für euch?` }
 };
