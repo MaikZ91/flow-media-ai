@@ -87,7 +87,6 @@ footer{max-width:680px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:#6
 #kst .kcl{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:14px 16px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 #kst .kcl i{flex:0 0 24px;height:24px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font:700 14px Inter;font-style:normal;color:transparent;margin-top:1px}
 #kst .kcl.on i{background:var(--acc);border-color:var(--acc);color:#fff}#kst .kcl.on span{color:var(--mut);text-decoration:line-through}
-#kst .mo{border-top:1px solid var(--line)}#kst .mo summary{cursor:pointer;padding:14px 0;font:600 15px Inter}#kst .mo+*:not(.mo){margin-top:14px}#kst .pm.kz code{max-height:150px}#kst .pm.kz button{background:var(--acc);color:#fff;padding:16px;font-size:14px}
 #kst .ex{width:100%;height:440px;border:1px solid var(--line);border-radius:16px;background:#fff;display:block;margin:4px 0 8px}
 #kst .stp{counter-reset:s;list-style:none;padding:0!important}#kst .stp li{counter-increment:s;position:relative;padding:12px 14px 12px 52px;margin:0 0 8px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
 #kst .stp li::before{content:counter(s);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 14px Oswald;display:grid;place-items:center}
@@ -839,28 +838,7 @@ function introSteps() {
   ];
 }
 
-/* Preview of a shorter flow (Maik, 28.12.2026), only with ?kurz=1 (?kurz=0 switches back): same days, same results,
-   but three screens and ONE prompt per day. Empty fields are asked by the agent in the chat. */
-if (/[?&]kurz=1/.test(location.search)) store.set("kurz", true);
-if (/[?&]kurz=0/.test(location.search)) store.set("kurz", false);
-const kurz = () => store.get("kurz", false);
-const kurzPrompt = d => d.prompts.map(x => x[2]()).join("\n\n==========\nWenn das fertig ist, mach direkt weiter:\n\n") + "\n\nSteht oben noch etwas in eckigen Klammern, das ich ausfüllen sollte, frag mich zuerst danach, immer nur eine Frage auf einmal.";
-const more = (t, h) => `<details class="mo"><summary>${t}</summary>${h}</details>`;
-function kurzSteps(n) {
-  const d = DAYS[n - 1], A = fullSteps(n), g = id => A.find(x => x.id === id), S = [];
-  if (g("projekt")) S.push(g("projekt"));
-  if (n === 4 && g("wahl")) S.push(g("wahl"));
-  S.push({ id: "k-heute", kurz: "Heute baust du", t: d.build.join(" "), h: `${g("hallo") ? g("hallo").h : ""}<p class="st1">${d.lead}</p>${g("video") ? g("video").h : ""}<p class="vt" style="margin-top:26px">So sieht es am Ende aus:</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe>${more("Warum das wichtig ist", `<p>${d.theory}</p>`)}` });
-  const st = g("weg").h.replace(/<button[^]*$/, "").replace("zeigt das Video oben", "zeigt die Lektion auf der Seite davor");
-  const frei = g("angaben") ? g("angaben").h.replace(/^<p>[^]*?<\/p>/, "<p>Füll aus, was du schon weißt. Den Rest fragt dich dein Agent.</p>") : "";
-  S.push({ id: "k-machen", kurz: "Machen", t: n === 1 ? "Installieren und abschicken" : "Kopieren und abschicken", h: `${n === 1 ? st : `<p class="st1">Öffne <code>flow-workshop</code> in einer neuen Sitzung.</p>`}${frei}<div class="pm kz"><code data-kp>${esc(kurzPrompt(d))}</code><button type="button" data-copy="kurz">Prompt kopieren</button></div>${n === 1 ? "" : more("Schritt für Schritt", st)}${g("alt") ? more(d.alt[0], g("alt").h) : ""}` });
-  const on = store.get("chk-" + n, []), ck = d.check.map((c, j) => [c, j]).filter(([c]) => !/neuen? Sitzung/.test(c));
-  S.push({ id: "k-fertig", kurz: "Zeigen", t: "Dein Ergebnis", h: `<p class="au">${d.result}</p>${g("teilen").h}${more("Checkliste", ck.map(([c, j]) => `<button type="button" class="kcl${on.includes(j) ? " on" : ""}" data-kcl="${j}"><i>✓</i><span>${c}</span></button>`).join(""))}` });
-  ["ausblick"].forEach(id => g(id) && S.push(g(id)));
-  return S;
-}
-const daySteps = n => n > 0 && kurz() ? kurzSteps(n) : fullSteps(n);
-function fullSteps(n) {
+function daySteps(n) {
   if (n === 0) return introSteps();
   const d = DAYS[n - 1], S = [];
   // Whoever skipped the intro picks the project at the start of day 1; day 3 asks once more before the skill is built
@@ -971,7 +949,7 @@ function kClose() {
   history.replaceState(null, "", location.pathname + location.search); home();
 }
 /* re-render the current step without moving (fields keep focus by updating only the prompt text) */
-function refreshPrompts() { const d = DAYS[kS.n - 1]; if (!d) return; kS.S = daySteps(kS.n); const k = document.querySelector("#kst [data-kp]"); if (k) k.textContent = kurzPrompt(d); }
+function refreshPrompts() { const d = DAYS[kS.n - 1]; if (!d) return; kS.S = daySteps(kS.n); }
 
 /* ---------- 15-minute timer (header pill) ---------- */
 const T = 900000; let rem = T, dl = 0, tick;
@@ -995,7 +973,7 @@ document.addEventListener("click", async e => {
   if (e.target.closest("[data-tm]") || e.target.closest("[data-tmgo]")) { if (e.target.closest("[data-tmgo]") && dl) return; return tmToggle(); }
   if (e.target.closest("[data-sth]")) { el.dataset.th = el.dataset.th === "dark" ? "light" : "dark"; try { localStorage.setItem("dna-theme", JSON.stringify(el.dataset.th)); } catch {} el.querySelector("[data-sth]").textContent = el.dataset.th === "dark" ? "☀" : "☾"; return; }
   const cl = e.target.closest("[data-kcl]");
-  if (cl) { const n = kS.n, j = +cl.dataset.kcl, a = store.get("chk-" + n, []).filter(x => x !== j); if (!cl.classList.contains("on")) a.push(j); store.set("chk-" + n, a); cl.classList.toggle("on"); const v = !kurz() && el.querySelector("#kst .c .vt"); if (v) v.textContent = a.length + " von " + DAYS[n - 1].check.length + " abgehakt"; kS.S = daySteps(n); return; }
+  if (cl) { const n = kS.n, j = +cl.dataset.kcl, a = store.get("chk-" + n, []).filter(x => x !== j); if (!cl.classList.contains("on")) a.push(j); store.set("chk-" + n, a); cl.classList.toggle("on"); const v = el.querySelector("#kst .c .vt"); if (v) v.textContent = a.length + " von " + DAYS[n - 1].check.length + " abgehakt"; kS.S = daySteps(n); return; }
   const uo = e.target.closest("[data-uo]");
   if (uo) { const box = uo.parentElement, k = box.dataset.uk, a = umf(); if (box.hasAttribute("data-multi")) { const l = (a[k] || []).filter(x => x !== uo.dataset.uo); if (!uo.classList.contains("on")) l.push(uo.dataset.uo); a[k] = l; uo.classList.toggle("on"); } else { a[k] = uo.classList.contains("on") ? "" : uo.dataset.uo; box.querySelectorAll("button").forEach(b => b.classList.toggle("on", b === uo && !!a[k])); } store.set("umf", a); kS.S = daySteps(kS.n); return; }
   const pj = e.target.closest("[data-proj]"); if (pj) { if (proj() !== pj.dataset.proj) { const f = store.get("f", {}); delete f.wunsch; delete f.echt; store.set("f", f); } store.set("proj", pj.dataset.proj); const a = umf(); a.projekt = P().t; store.set("umf", a); syncEx(); cap("five_day_projekt", { tag: kS.n, projekt: pj.dataset.proj }); kS.S = daySteps(kS.n); pj.parentElement.classList.remove("noe"); kS.S = daySteps(kS.n); el.querySelectorAll("[data-proj]").forEach(b => { b.classList.toggle("on", b === pj); b.setAttribute("aria-checked", b === pj); }); return; }
