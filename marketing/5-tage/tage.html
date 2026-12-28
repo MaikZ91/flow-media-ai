@@ -678,11 +678,12 @@ Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine
    result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter eine geprüfte Idee? Überrascht dich eine Bewertung, sag dem Agenten, was du anders siehst, und lass ihn den Skill anpassen.",
    share: () => "Tag 3: Mein erster Skill. Ab jetzt prüft mein Agent jede Idee nach meinen Kriterien. Woran erkennt ihr eine gute Idee?" },
  4: { example: LAB_EX(4),
-   theory: "Der Trick heißt: erst klein, dann gut. Heute kommen deine Ideen ins Labor, dein Skill prüft sie, und du siehst sie sortiert nebeneinander. <strong>Gut zu wissen:</strong> " + PROJ.ideen.hin,
+   theory: "Der Trick heißt: erst klein, dann gut. Heute kommen deine Ideen ins Labor, dein Skill prüft sie, und du siehst sie sortiert nebeneinander. <strong>Claude oder Codex ist das Gehirn, die Seite ist die Pinnwand.</strong> Die KI prüft deine Ideen und baut die Seite. Auf der Seite schaust du sie an und änderst Punkte. " + PROJ.ideen.hin,
    steps: [["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
      ["Ideen eintragen", "Schreib unten alle Ideen auf, auch halbe Gedanken. Hast du schon Notizen? Leg sie als Text in einen Ordner <code>material</code> in <code>flow-workshop</code>, dein Agent liest sie mit."],
      ["Bauen lassen", "Prompt abschicken. Das dauert ein paar Minuten, dein Agent prüft jede Idee einzeln."],
-     ["Ausprobieren", "Öffne <code>prototyp/index.html</code> im Browser, ändere ein paar Punkte und schau, was passiert."]],
+     ["Ausprobieren", "Öffne <code>prototyp/index.html</code> im Browser, ändere ein paar Punkte und schau, was passiert."],
+     ["Später: neue Idee prüfen", "Schreib deinem Agenten einfach: „Prüf diese Idee: …“ Er prüft sie mit deinem Skill und trägt sie auf der Seite ein. Fällt dir unterwegs etwas ein, notier es auf der Seite und kopier den Prüfauftrag später in die KI."]],
    fields: ["ideas"],
    prompts: [["main", "Prompt · Ideen-Labor, erste Version", () => `Lies ${file()} und den Skill ideen-pruefen in ${skilldir()}/ in diesem Projektordner.
 
@@ -694,6 +695,7 @@ So soll sie sein:
 2. Prüf jede Idee mit meinem Skill. Die Seite zeigt sie als Karten, die beste oben: ein Satz, für wen, Punkte je Kriterium, was dafür und was dagegen spricht, die wichtigste offene Frage.
 3. Die Punkte sind nur deine erste Einschätzung, schreib das dazu. Ich kann sie auf jeder Karte ändern, danach sortiert sich alles neu und die Karte bleibt offen.
 4. Oben ein Feld „Neue Idee“. Eine neue Idee startet mit 3 Punkten je Kriterium und hat einen Knopf, der „Prüf diese Idee: …“ kopiert, damit ich sie dir schicken kann. Was ich eintrage und ändere, bleibt auf dem Gerät gespeichert.
+5. Ergänze in ${file()}: Wenn ich „Prüf diese Idee: …“ schreibe, prüfst du sie mit ideen-pruefen und trägst das Ergebnis in ideen.md und in prototyp/index.html ein.
 
 ${RULES}
 
@@ -731,7 +733,7 @@ ${RULES} Was schon gut funktioniert, bleibt erhalten, auch meine Änderungen an 
 
 Sag mir zum Schluss, bei welchem Ergebnis ich die Idee lieber wieder parken sollte.` + markLine() + shareLine("meinen Prototyp: Ideen-Labor")]],
    alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Mach erst nur Punkt 2 und 3.“ Die neuen Varianten holst du dir an einem anderen Tag."],
-   result: "Öffne <code>prototyp/index.html</code> im Browser. Das ist dein fertiges Ideen-Labor. Kommt dir morgen eine neue Idee, trägst du sie ein, kopierst den Prüfauftrag und schickst ihn deinem Agenten. Der wichtigste Schritt kommt jetzt: dein erstes Gespräch.",
+   result: "Öffne <code>prototyp/index.html</code> im Browser. Das ist dein fertiges Ideen-Labor. Kommt dir morgen eine neue Idee, schreib deinem Agenten: „Prüf diese Idee: …“ Er trägt sie auf der Seite ein. Der wichtigste Schritt kommt jetzt: dein erstes Gespräch.",
    check: ["Beide Skills aus der Flow-DNA-App liegen in meinem Skill-Ordner.", "Ich habe mich für eine Idee entschieden.", "<code>prototyp/index.html</code> zeigt neue Varianten und meinen nächsten Test.", "Mein erster Test steht im Kalender.", "Ich habe mein Ideen-Labor in der Gruppe gezeigt."],
    share: () => `Tag 5: Mein Ideen-Labor ist fertig. Diese Idee teste ich als Nächstes: ${v("wahl")}. Wäre das etwas für euch?` }
 };
