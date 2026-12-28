@@ -19,7 +19,8 @@ Ein Lauf = **ein** Post. Es gibt drei Läufe am Tag, die als geplante Aufgabe �
     - `url <pfad>` gibt die sofort erreichbare öffentliche URL einer committeten, gepushten Datei aus.
     - `reel`, `carousel`, `image` und `story` veröffentlichen. Sie nehmen direkt lokale Repo-Pfade.
     - `wait-url` wartet, bis eine Datei auf GitHub Pages online ist (nur noch für Dateien über 20 MB, läuft dann automatisch).
-- **Öffentliche URLs (schneller seit 18.12.2026):** Medien müssen öffentlich erreichbar sein. Ins Repo committen und pushen, dann `ig.py` einfach den **lokalen Pfad** geben. Das Skript liefert die Datei über jsDelivr am genauen Commit aus (`cdn.jsdelivr.net/gh/MaikZ91/flow-media-ai@<sha>/<pfad>`), online nach wenigen Sekunden statt 1–3 Minuten Pages-Deploy. Über 20 MB nimmt es automatisch GitHub Pages und wartet.
+- **Dateiserver (28.12.2026):** jsDelivr sperrt das Repo, weil es über 50 MB ist. `ig.py` nimmt darum nur noch GitHub Pages und wartet selbst auf den Deploy; nach dem Push kann das Posten darum 2–8 Minuten warten. Instagram-Fehler `2207076` heißt meist: Datei war nicht abrufbar.
+- **Öffentliche URLs:** Medien müssen öffentlich erreichbar sein. Ins Repo committen und pushen, dann `ig.py` einfach den **lokalen Pfad** geben. Das Skript wartet auf den Pages-Deploy und prüft die Dateigröße.
 - **Bauen:** HTML + Playwright + ffmpeg, wie bisher (R044, R045, R053 `reel.html`/`render.js`). Chromium unter `/opt/pw-browsers`, ohne `playwright install`.
 - **Schnell rendern (18.12.2026):** PIL-Reels über `tools/render/fastframes.py` (`render(frame, total, out, …)`): Bilder parallel auf allen Kernen, roh per Pipe direkt in ffmpeg (preset veryfast), keine PNG-Zwischendateien. R089: 108 s → 33 s bei gleicher Qualität (PSNR 50,6 dB). Vorlage: `content/reels/R089-werbung-mit-ki/build.py` (`def frame(i)` statt Schleife mit `base.save`).
 - **Video Cutter:** nur, wenn neues Rohmaterial von Maik da ist.

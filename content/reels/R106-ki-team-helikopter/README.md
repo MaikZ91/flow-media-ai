@@ -1,4 +1,4 @@
-# R106 · KI-Team im Helikopter (zwei Versionen, seit 28.12.2026 als Anzeigen, organisch nicht gepostet)
+# R106 · KI-Team im Helikopter (zwei Versionen, seit 28.12.2026 als Anzeigen und organisch gepostet)
 
 Wunsch Maik, 28.12.2026: starker Hook, Vorschau wie auf der Landingpage, als KI-Team gerahmt. Je 17 s, 1080 × 1920.
 

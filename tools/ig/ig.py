@@ -8,13 +8,13 @@ the environment it is used instead (local runs).
   ig.py insights                 refresh content/autopilot/insights.json, print table
   ig.py today                    posts published today (Europe/Berlin)
   ig.py wait-url URL [secs]      wait until a public URL answers 200 (Pages deploy)
-  ig.py url PATH                 public URL of a committed + pushed repo file (jsDelivr, sofort online)
+  ig.py url PATH                 public URL of a committed + pushed repo file (GitHub Pages, wartet auf den Deploy)
   ig.py reel VIDEO CAPTION_FILE [COVER] [--raster] [--story]
                                  Reels nur im Reels-Tab; --raster = auch ins Hauptraster (Maik, 05.12.2026)
                                  --story = dasselbe Video gleichzeitig als Story posten
 
 VIDEO/COVER/MEDIA may be URLs or local repo paths. A local path must be committed and
-pushed; it is served via jsDelivr at the exact commit (online in seconds, no Pages wait).
+pushed; it is served via GitHub Pages; the script waits until the deploy is online.
 Files over 20 MB fall back to GitHub Pages (then wait-url is called automatically).
   ig.py carousel CAPTION_FILE IMG_URL [IMG_URL ...]   (2-10 JPEG)
   ig.py image CAPTION_FILE IMG_URL
@@ -117,7 +117,6 @@ def wait_url(url, secs=600):
 
 REPO_SLUG = "MaikZ91/flow-media-ai"
 PAGES = "https://maikz91.github.io/flow-media-ai/"
-CDN_MAX = 20 * 1024 * 1024  # jsDelivr serves GitHub files up to 20 MB
 
 
 def git(*args):
@@ -138,20 +137,23 @@ def public_url(path):
     if not sha or not git("branch", "-r", "--contains", sha):
         sys.exit("nicht gepusht: " + rel)
     rel = rel.replace(os.sep, "/")
-    if os.path.getsize(ab) > CDN_MAX:
-        url = PAGES + urllib.parse.quote(rel)
-        wait_url(url)
-        return url
-    url = f"https://cdn.jsdelivr.net/gh/{REPO_SLUG}@{sha}/{urllib.parse.quote(rel)}"
-    for _ in range(10):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
-                if r.status == 200:
-                    return url
-        except Exception:
-            pass
-        time.sleep(3)
-    sys.exit("CDN antwortet nicht: " + url)
+    size, quoted = os.path.getsize(ab), urllib.parse.quote(rel)
+    # Only GitHub Pages: jsDelivr refuses repos over 50 MB, on some servers only (403, seit 28.12.2026)
+    url, t0 = PAGES + quoted, time.time()
+    while time.time() - t0 < 480:
+        if served(url, size):
+            return url
+        time.sleep(10)
+    sys.exit("nicht erreichbar: " + url)
+
+
+def served(url, size):
+    """True if a real GET  delivers the file with the local size."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url), timeout=30) as r:
+            return r.status == 200 and len(r.read()) == size
+    except Exception:
+        return False
 
 
 def finish(*cids):
