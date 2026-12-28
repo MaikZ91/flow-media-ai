@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;color:#fff}
+#v{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 34%}#sh{position:absolute;inset:0;background:linear-gradient(#0000 46%,#000a 66%,#000d)}
+.s{position:absolute;left:64px;right:64px;display:none}.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:-.01em;white-space:nowrap;text-shadow:0 4px 30px #000a}
+.bx{background:#2F5BFF;padding:0 .16em .04em;display:inline-block;text-shadow:none}.l{font:700 36px Montserrat;letter-spacing:.06em;text-transform:uppercase;text-shadow:0 2px 14px #000}
+.b{font:600 42px/1.3 Inter;text-shadow:0 2px 14px #000;margin-top:14px}
+.c{position:absolute;right:0;width:292px;height:519px;border-radius:26px;overflow:hidden;border:5px solid #fff;box-shadow:0 40px 70px -10px #000c}.c img{width:100%;height:100%;object-fit:cover}
+#g{display:grid;grid-template-columns:repeat(11,1fr);gap:10px;margin-top:26px}#g i{height:72px;border-radius:12px;border:3px solid #fff7;font:700 28px/66px Montserrat;text-align:center;color:#fffa}#g i.y{background:#fff;border-color:#fff;color:#0B0B0B}
+#fl{position:absolute;inset:0;background:#fff;opacity:0}#fu{display:flex;align-items:flex-start;justify-content:space-between;margin-top:22px}#fu p{width:284px;height:318px;border-radius:24px;overflow:hidden;border:5px solid #fff;position:relative;box-shadow:0 30px 60px -10px #000c}#fu img{width:100%;position:absolute;left:0;top:0}#fu b{display:block;text-align:center;font:700 34px Montserrat;margin-top:18px;text-shadow:0 2px 12px #000}#fu em{font:800 64px/318px Inter;color:#fff;width:50px;text-align:center;text-shadow:0 0 14px #2F5BFF,0 0 6px #2F5BFF}
+#ba{height:26px;border-radius:13px;background:#fff3;margin-top:10px;overflow:hidden}#ba i{display:block;height:100%;background:#2F5BFF;border-radius:13px}</style>
+<img id="v"><div id="sh"></div>
+<div class="s" style="top:1110px"><div class="o" style="font-size:200px">30 Tage.</div><span class="o bx" style="font-size:98px;margin-top:10px">Mein Funnel läuft an.</span></div>
+<div class="s" style="top:1000px"><div class="o" style="font-size:92px">Selbst gebaut:</div><div id="fu"><div><p><img src="ad.jpg" style="top:-88px"></p><b>Anzeige</b></div><em>→</em><div><p><img src="s/landing0.jpg"></p><b>Landingpage</b></div><em>→</em><div><p><img src="s/tage0.jpg"></p><b>Challenge</b></div></div></div>
+<div class="s" style="top:1060px"><div class="l">Kosten pro Klick auf meine Anzeigen</div><div class="o" id="pr" style="font-size:250px"></div><div id="ba"><i></i></div><div class="b" id="wo" style="margin-top:18px"></div></div>
+<div class="s" style="top:1020px"><div class="c"><img src="heli.jpg"><div style="position:absolute;left:0;right:0;bottom:0;background:#0B0B0B;font:700 24px/54px Montserrat;text-align:center">KI-Video</div></div><div style="padding-top:120px"><div class="l">Und ich zeige mich</div><div class="o" style="font-size:134px;margin-top:10px">Weniger<br>KI-Video.</div></div></div>
+<div class="s" style="top:1110px"><div class="o" style="font-size:206px"><span class="bx">Mehr ich.</span></div></div>
+<div class="s" style="top:1090px"><div class="o" style="font-size:150px">Die Ersten<br>machen mit.</div></div>
+<div class="s" style="top:1090px"><div class="o" style="font-size:180px"><span class="bx">Komm dazu.</span></div><div class="b" style="font-size:48px;font-weight:700">5-Tage Focus-Challenge · kostenlos</div><div class="b" id="cta" style="font-size:46px;font-weight:700;display:inline-block;background:#fff;color:#0B0B0B;text-shadow:none;padding:12px 28px;border-radius:50px;margin-top:22px;transform-origin:0 50%">Link in der Bio</div></div>
+<div id="fl"></div><script>
+const B=window.BEAT=0.4290,T=[0,5,13,19,23,27,31,36].map(x=>x*B);window.DUR=T[7];const $=q=>document.querySelector(q),c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return 1+2*Math.pow(x-1,3)+Math.pow(x-1,2)};
+const CL=[['1',61],['7',110],['8',82],null,['6',52],['5',45],['4',44]],Z=[1.12,1,1,1,1,1,1.12],OFF=[6,0,0,0,0,0,0];
+const S=[...document.querySelectorAll('.s')];
+window.setT=async t=>{let k=0;while(k<6&&t>=T[k+1]-1e-4)k++;const u=t-T[k],d=T[k+1]-T[k],im=$('#v');S.forEach((e,i)=>e.style.display=i==k?'block':'none');
+im.src=CL[k]?`c/${CL[k][0]}_${String(Math.min(CL[k][1],1+Math.floor(Math.min(1,u*30/CL[k][1])*CL[k][1]*.999*1))).padStart(3,'0')}.jpg`:'10_lachen_schwarzweiss.jpg';
+if(CL[k]){const F=OFF[k],N=CL[k][1]-F,r=Math.min(1,N/(d*30));im.src=`c/${CL[k][0]}_${String(F+Math.min(N,1+Math.floor(u*30*r))).padStart(3,'0')}.jpg`}
+const bp=(t%B)/B;im.style.transform=`scale(${Z[k]+.03*u+.05*Math.exp(-u*10)+.008*Math.exp(-bp*5)})`;$('#fl').style.opacity=k?.55*Math.exp(-u*16):0;
+const e=S[k];e.style.transform=k?`translateY(${70*(1-bk(u/.28))}px)`:`scale(${1+.05*Math.exp(-t*9)})`;e.style.transformOrigin='0 0';
+if(k==0)e.querySelector('.bx').style.clipPath=`inset(0 ${100-100*eo((t-.12)/.28)}% 0 0)`;
+if(k==1){[...$('#fu').children].forEach((x,i)=>{const q=bk((u-.25-i*.3)/.3);x.style.opacity=c((u-.25-i*.3)*9);x.style.transform=i%2?`scale(${q})`:`translateY(${120*(1-q)}px) rotate(${[-3,0,0,0,3][i]*q}deg)`})}
+if(k==2){const q=eo((u-.75)/.8),v=3.05-(3.05-1.24)*q;$('#pr').textContent=v.toFixed(2).replace('.',',')+' $';$('#ba i').style.width=v/3.05*100+'%';$('#wo').textContent=u<.75?'Woche ab 7. Dezember':'Woche ab 21. Dezember'}
+if(k==3)e.querySelector('.c').style.transform=`rotate(${4*bk(u/.3)}deg) scale(${.7+.3*bk(u/.3)})`;
+if(k==6){$('#cta').style.transform=`scale(${bk((u-.4)/.3)*(1+.02*Math.sin(u*7))})`}
+await im.decode().catch(()=>{})};
+Promise.all(['700 60px Oswald','700 40px Montserrat','600 40px Inter','700 40px Inter'].map(f=>document.fonts.load(f))).then(()=>window.ready=1);
+</script>
