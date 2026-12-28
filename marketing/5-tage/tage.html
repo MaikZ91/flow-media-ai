@@ -150,8 +150,6 @@ const FIELDS = {
   feature:  ["Was soll dein Tool als Erstes können? (ein Satz)", "Zeigen, welche Pflanze auf meinem Balkon heute gegossen werden muss."],
   // Ideen-Labor ("lang" = multi-line)
   ideas:    ["Welche Ideen hast du? (alles, auch halbe Gedanken)", "", "lang"],
-  why:      ["Warum willst du etwas Eigenes aufbauen?", ""],
-  block:    ["Was hat dich bisher gebremst?", ""],
   kann:     ["Was kannst du gut, und was macht dir Spaß?", "", "lang"],
   will:     ["Was soll sich durch deine Idee ändern?", ""],
   zeit:     ["Wie viel Zeit und Geld kannst du einsetzen?", ""],
@@ -159,7 +157,6 @@ const FIELDS = {
   krit:     ["Woran erkennst du eine gute Idee? (3 bis 5 Kriterien)", "", "lang"],
   raus:     ["Wann ist eine Idee sofort raus?", ""],
   testidee: ["Mit welcher Idee testest du deinen Prüfer?", ""],
-  neu:      ["Ist dir noch eine Idee gekommen? (freiwillig)", ""],
   wahl:     ["Welche Idee willst du testen?", ""],
   offen:    ["Was weißt du über sie noch nicht?", ""],
   get wunsch() { return P() ? [P().w, P().ex.wunsch] : ["Was soll es als Erstes können?", ""]; },
@@ -207,11 +204,11 @@ const PROJ = {
   /* Ideas track: its days live in LAB below, not in p4/p5. */
   ideen: { t: "Ideen-Labor", akk: "dein Ideen-Labor", x: "Sortiert deine Ideen und zeigt dir, welche du als Nächstes testest.", px: "Viele Ideen, noch kein Produkt? Hier findest du heraus, welche zu dir passt, und testest sie im echten Leben.", weg: "job", ph: "z. B. Kochkurse, eine Wander-App, irgendwas mit Vorlagen …",
     q: "Ab ins Ideen-Labor! Welche Ideen schwirren dir gerade im Kopf herum? Stichworte reichen.", beispiel: "Jonas",
-    tage: [["Alles auf den Tisch", "Claude oder Codex einrichten und alle Ideen sammeln. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus)."], ["Dein Agent kennt dich", "Dein Handbuch wird zum Kompass: was du kannst, was du willst, wie viel Zeit du hast."], ["Dein erster Skill", "Du baust einen Ideen-Prüfer mit deinen Kriterien."], ["Skill im Einsatz", "Alle Ideen geprüft und sortiert: die erste Version deines Labors."], ["Dein fertiges Ideen-Labor", "Du holst zwei kostenlose Skills aus der Flow-DNA-App dazu und planst den ersten Test."]], ende: "Am Ende weißt du, welche Idee du als Nächstes testest und wie.",
-    ex: { ideas: "Meal-Prep-Kurs fürs Büro, Kochabende für Leute, die neu in der Stadt sind, App für Reste-Rezepte, Wandertouren für Anfänger, Vorlagen fürs Haushaltsbuch", why: "Ich will etwas Eigenes aufbauen und irgendwann nur noch vier Tage angestellt sein.", block: "Ich fange alles an, vergleiche ständig und entscheide mich nie.",
+    hin: "Die Punkte helfen dir beim Entscheiden, sie sagen keinen Erfolg voraus.", ok: "Ich habe die Punkte geprüft und mindestens eine Bewertung selbst geändert.",
+    ex: { ideas: "Meal-Prep-Kurs fürs Büro, Kochabende für Leute, die neu in der Stadt sind, App für Reste-Rezepte, Wandertouren für Anfänger, Vorlagen fürs Haushaltsbuch",
       kann: "Kochen, erklären, Dinge organisieren. Ich bin gern mit Menschen zusammen.", will: "300 bis 500 € im Monat nebenbei, mit etwas, das mir Spaß macht.", zeit: "Fünf Stunden pro Woche und höchstens 200 € zum Start.", nogo: "Kredit aufnehmen, jeden Abend arbeiten, kalt telefonieren.",
       krit: "Macht mir Freude, jemand braucht es wirklich, ich schaffe es in fünf Stunden pro Woche, man kann damit Geld verdienen", raus: "Es kostet mehr als 200 € zum Start oder klappt nur, wenn ich kündige.", testidee: "Meal-Prep-Kurs fürs Büro",
-      neu: "Rezeptkarten für die Mittagspause", wahl: "Meal-Prep-Kurs fürs Büro", offen: "Ob Kollegen dafür bezahlen würden und wie viel." } },
+      wahl: "Meal-Prep-Kurs fürs Büro", offen: "Ob Kollegen dafür bezahlen würden und wie viel." } },
   lead: { t: "Lead-Agent", akk: "deinen Lead-Agenten", x: "Findet passende Kunden und schreibt dir die Nachricht vor.", weg: "job", dir: "leads-finden", ph: "z. B. Fotos für Restaurants, mein Agent soll passende Betriebe finden",
     w: "Wen soll dein Agent suchen? (Branche, Ort)", e: "Wann passt ein Kontakt zu dir, und wann nicht?",
     ex: { task: "Passende Kunden für Stadtgarten finden", steps: "Im Web nach Betrieben suchen, Website kurz ansehen, prüfen, ob es passt, einen Satz Begründung, kurze Nachricht vorschreiben", good: "Fünf echte Betriebe mit Link, ehrliche Einschätzung, Nachricht mit konkretem Bezug", avoid: "Erfundene Betriebe oder Kontaktdaten, private Daten, Massentexte", wunsch: "Cafés mit Terrasse in Münster", echt: "Passt: eigene Terrasse oder Balkon. Passt nicht: Ketten." },
@@ -606,152 +603,136 @@ Schreib alle Texte in meinem Ton, nutze meinen Skill, wenn er passt, und erfinde
  }, PJ5)
 ];
 
-/* ---------- Ideen-Labor (Maik, 28.12.2026): own five days for people with many ideas and no product yet.
-   install + collect -> CLAUDE.md -> own skill -> use it -> finished lab plus two free Flow DNA skills. No project card, own example (Jonas, invented). ---------- */
+/* ---------- Ideen-Labor (Maik, 28.12.2026): SAME days, names and results as every other project (Get AI Ready, Dein Agent
+   kennt dich, Dein erster Skill, Deine erste Version, Dein Prototyp). Only the content fits people without a product yet:
+   day 1 is installing only (no fields), the ideas come in on day 4. Do not override "short" or "build" here. ---------- */
 const LAB_EX = d => "beispiele/ideen-labor.html?tag=" + d;
-const NOTE = "Hast du schon Notizen, Listen oder Links? Leg sie als Text in einen Ordner <code>material</code> in <code>flow-workshop</code>. Dein Agent liest sie mit.";
-const HTML_RULE = "CSS und JavaScript direkt in der Datei, Handy zuerst, gut lesbar, keine externen Abhängigkeiten.";
 const LAB = {
- 1: { short: "Alles auf den Tisch", build: ["Dein", "Ideen-Speicher."],
-   buildText: "Alle deine Ideen an einem Ort, nach Themen geordnet. Dein Agent zeigt dir dazu, welche Ideen zusammengehören.",
-   example: LAB_EX(1),
-   lead: "Heute musst du noch nichts entscheiden. Du richtest Claude oder Codex ein und kippst alles aus, was dir im Kopf herumschwirrt. Dein Agent macht daraus deinen Ideen-Speicher.",
-   theory: "Solange Ideen nur im Kopf sind, fühlen sie sich alle gleich wichtig an. Liegen sie nebeneinander, siehst du Muster: Was taucht immer wieder auf? Was lässt sich verbinden? <strong>Unfertig ist heute genau richtig.</strong> Plane für die Installation einmalig 5–15 Minuten extra ein.",
-   get steps() { return [DAYS_BASE[0].steps[0], DAYS_BASE[0].steps[1],
-     ["Ideen auskippen", "Schreib unten alles auf, auch halbe Gedanken. " + NOTE],
-     ["Auftrag starten", "Prompt kopieren und abschicken. Der Agent fragt vielleicht nach, ob er Dateien anlegen darf: zulassen."]]; },
-   fields: ["ideas", "why", "block"], toolSwitch: true,
-   prompts: [["main", "Prompt · Ideen sammeln und ordnen", () => `Ich habe viele Ideen und noch kein fertiges Produkt. Hilf mir, sie zu sammeln und zu ordnen. Bewerte heute noch nichts.
+ 1: { example: LAB_EX(1),
+   buildText: "Eine kleine Karte für dein Ideen-Labor. Sie zeigt dir, dass alles richtig eingerichtet ist. Mehr brauchst du heute nicht.",
+   lead: "Heute geht es nur ums Einrichten. Du installierst Claude oder Codex und schickst deinen ersten Auftrag ab. Der Prompt ist fertig, du musst nichts ausfüllen.",
+   theory: "Ein Workspace ist dein Projektordner. Dein Agent darf darin Dateien anlegen, und du öffnest sie im Browser. Plane für die Installation einmalig 5–15 Minuten extra ein. <strong>Deine Ideen brauchst du heute noch nicht,</strong> die kommen an Tag 4 dran.",
+   get steps() { const b = DAYS_BASE[0].steps; return [b[0], b[1], ["Auftrag starten", "Kopier den fertigen Prompt in die App und schick ihn ab. Der Agent fragt vielleicht kurz nach, ob er die Datei anlegen darf: zulassen."]]; },
+   fields: [],
+   prompts: [["main", "Prompt für Claude oder Codex", () => `Baue in diesem Projektordner eine eigenständige HTML-Datei namens projektkarte.html. Gestalte eine Projektkarte mit großer Überschrift und diesen Angaben:
 
-Meine Ideen: ${v("ideas")}
-Warum ich etwas Eigenes aufbauen will: ${v("why")}
-Was mich bisher gebremst hat: ${v("block")}
+Projektname: Mein Ideen-Labor
+Worum es geht: Ich habe viele Ideen und finde heraus, welche ich als Nächstes teste.
+Für wen: Erst mal für mich.
+Nächster Schritt: Meinem Agenten erzählen, wer ich bin.
 
-1. Gibt es im Projektordner einen Ordner material/, lies alles darin und ergänze die Ideen, die du findest. Schreib dazu, aus welcher Datei sie kommen.
-2. Fass jede Idee in einem Satz: Was ist es, und für wen? Was du nicht weißt, bleibt eine offene Frage. Leg mir keine neuen Ideen unter.
-3. Ordne die Ideen nach Themen und zeig mir, welche zusammengehören oder sich verbinden lassen, mit je einem Satz Begründung.
-4. Speichere alles als ideen.md. Mit dieser Datei arbeiten wir die ganze Woche.
-5. Bau daraus ideen-speicher.html: jede Idee als Karte, gruppiert nach Thema, verbundene Ideen sichtbar markiert. ${HTML_RULE}
+Nutze CSS direkt in der Datei, einen klaren Farbkontrast und ein Layout, das auch auf dem Handy gut lesbar ist. Verzichte auf externe Abhängigkeiten. Prüfe zum Schluss, ob projektkarte.html im Projektordner liegt, und nenne mir den relativen Pfad.` + markLine() + shareLine("meine Projektkarte")]],
+   result: "Öffne <code>flow-workshop</code> im Finder oder Datei-Explorer und öffne <code>projektkarte.html</code> per Doppelklick im Browser. Siehst du deine Karte? Dann läuft alles, und der schwierigste Teil ist geschafft.",
+   check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe den Prompt abgeschickt.", "<code>projektkarte.html</code> ist im Browser offen.", "Ich habe einen Screenshot mit einem Satz zu mir in der Gruppe gepostet."],
+   share: () => "Tag 1 geschafft: Alles ist eingerichtet, und mein Agent hat seinen ersten Auftrag erledigt. Ich baue mir ein Ideen-Labor." },
+ 2: { example: LAB_EX(2),
+   steps: [["Ordner öffnen", "Öffne <code>flow-workshop</code> von gestern in der App. Darin liegt deine <code>projektkarte.html</code>." + OPEN_FOLDER],
+     ["Vier Felder ausfüllen", "Was du kannst, was sich ändern soll, was du einsetzen kannst, was nicht infrage kommt. Daran misst dein Agent später deine Ideen."],
+     ["Auftrag starten", "Prompt 1 kopieren, abschicken, Rückfragen kurz beantworten."],
+     ["Neue Sitzung, Test", "Jetzt kommt der Beweis: In einer frischen Sitzung baut der Agent den Ausweis nur aus der Datei." + NEW_SESSION]],
+   fields: ["kann", "will", "zeit", "nogo"],
+   prompts: [["main", "Prompt 1 · Handbuch schreiben", () => `Lies die Datei projektkarte.html in diesem Projektordner. Schreib daraus eine Datei namens ${file()} in denselben Ordner. Sie ist das Handbuch für jeden Agenten, der hier arbeitet: Er liest sie bei jedem Start zuerst. Halte sie kurz, höchstens eine Seite, in einfachem Markdown:
 
-Stell mir zum Schluss die eine Frage, die mir beim Sortieren am meisten weiterhilft.` + markLine() + shareLine("meinen Ideen-Speicher")]],
-   result: "Öffne <code>ideen-speicher.html</code> im Browser. Sind alle Ideen da? Fehlt eine, sag es dem Agenten in einem Satz. Schau dir an, welche Ideen er verbunden hat. Oft steckt da schon etwas drin.",
-   check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe alle Ideen aufgeschrieben, auch die halben.", "<code>ideen-speicher.html</code> ist offen, alle Ideen sind drin.", "Ich habe einen Screenshot in der Gruppe gepostet."],
-   share: () => "Tag 1: Alle meine Ideen liegen jetzt an einem Ort statt nur in meinem Kopf. Welche würde euch interessieren?" },
- 2: { short: "Dein Agent kennt dich", build: ["Dein", "Kompass."],
-   buildText: "Eine Seite, die zeigt, was zu dir passt: was du kannst, was du willst, wie viel Zeit du hast und was für dich nicht infrage kommt.",
-   example: LAB_EX(2),
-   lead: "Welche Idee gut ist, hängt von dir ab. Heute lernt dein Agent dich kennen: deine Stärken, dein Ziel, deine Zeit und deine Grenzen. Ab dann denkt er bei jeder Idee mit.",
-   theory: "Das Ganze steht in einer Textdatei, dem Handbuch für deinen Agenten. Claude liest <code>CLAUDE.md</code>, Codex liest <code>AGENTS.md</code>, und zwar bei jedem Start. <strong>Sei ehrlich bei der Zeit.</strong> Eine Idee, die 30 Stunden pro Woche braucht, hilft dir nicht, wenn du fünf hast.",
-   steps: [["Ordner öffnen", "Öffne <code>flow-workshop</code> von gestern. Darin liegt deine <code>ideen.md</code>." + OPEN_FOLDER],
-     ["Vier Fragen beantworten", "Was du kannst, was sich ändern soll, was du einsetzen kannst, was nicht infrage kommt."],
-     ["Kompass schreiben lassen", "Prompt 1 kopieren, abschicken, Rückfragen kurz beantworten."],
-     ["Neue Sitzung, Test", "In einer frischen Sitzung zeigt sich, ob dein Agent dich jetzt kennt." + NEW_SESSION]],
-   fields: ["kann", "will", "zeit", "nogo"], toolSwitch: true,
-   prompts: [["main", "Prompt 1 · Kompass schreiben", () => `Lies ideen.md in diesem Projektordner. Schreib dann eine Datei namens ${file()} in denselben Ordner. Sie ist das Handbuch für jeden Agenten, der hier arbeitet: Er liest sie bei jedem Start zuerst. Höchstens eine Seite, einfaches Markdown:
+# Projekt
+Ich baue gerade mein Ideen-Labor: Ich habe viele Ideen und suche die eine, die ich als Nächstes teste.
 
-# Worum es geht
-Ich habe viele Ideen und suche die eine, die ich als Nächstes teste. Alle Ideen stehen in ideen.md.
-
-# Mein Kompass
+# Über mich
 - Das kann ich, und das macht mir Spaß: ${v("kann")}
 - Das soll sich ändern: ${v("will")}
 - Das kann ich einsetzen: ${v("zeit")}
 - Kommt nicht infrage: ${v("nogo")}
 
 # So arbeiten wir
-- Du bist mein ehrlicher Sparringspartner. Sag mir auch, was gegen eine Idee spricht.
+Per Du, kurze Sätze, ehrlich. Sag mir auch, was gegen eine Idee spricht.
+
+# Regeln
 - Trenn klar, was du weißt und was du nur vermutest.
-- Erfinde keine Zahlen, Kunden oder Studien. Fehlt eine Angabe, frag nach.
-- Kurze Sätze, per Du, keine Fachwörter.
+- Nichts erfinden. Fehlt eine Angabe, frag nach.
 
-Stell mir danach höchstens zwei Fragen, falls dir für den Kompass etwas Wichtiges fehlt, und ergänze meine Antworten. Zeig mir zum Schluss den Inhalt der Datei.`],
-    ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies ${file()} in diesem Projektordner und nutze nur, was dort steht. Bau daraus kompass.html mit der Überschrift „Mein Kompass“: was ich kann, was ich will, was ich einsetzen kann, was nicht infrage kommt. Darunter drei Fragen, die sich jede meiner Ideen gefallen lassen muss. Leite sie aus meinem Kompass ab. ${HTML_RULE}` + markLine() + shareLine("meinen Kompass")]],
-   result: "Öffne <code>kompass.html</code> im Browser. Erkennst du dich wieder? Schau dir die drei Fragen unten an: Morgen wird daraus dein Maßstab für alle Ideen.",
-   check: ["Mein Ordner mit <code>ideen.md</code> ist geöffnet.", "Ich habe die vier Fragen ehrlich beantwortet.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "<code>kompass.html</code> zeigt, was zu mir passt.", "Ich habe einen Screenshot in der Gruppe gepostet."],
-   share: () => "Tag 2: Mein Agent kennt jetzt meinen Kompass. Er weiß, was ich kann, was ich will und was für mich nicht infrage kommt." },
- 3: { short: "Dein erster Skill", build: ["Deine erste", "Ideen-Karte."],
-   buildText: "Du baust deinen ersten Skill. Er prüft jede Idee nach deinen Kriterien. Heute testest du ihn an einer Idee, morgen kommen alle dran.",
-   example: LAB_EX(3),
-   lead: "Heute legst du fest, woran du eine gute Idee erkennst. Daraus baut dein Agent einen Skill, der jede Idee gleich streng prüft, auch deine Lieblingsidee.",
-   theory: "Ein Skill ist eine Anleitung, die dein Agent von selbst lädt, sobald die Aufgabe dran ist: <strong>einmal erklären, immer können.</strong> Der Kompass sagt, wer du bist. Der Skill sagt, wie eine Idee geprüft wird. Kommt dir im Sommer eine neue Idee, prüft er sie genauso.",
-   steps: [["Ordner öffnen", "Wieder <code>flow-workshop</code>. Darin liegen deine Ideen und dein Kompass." + OPEN_FOLDER],
-     ["Maßstab festlegen", "Drei bis fünf Kriterien reichen. Und überleg dir, wann eine Idee sofort raus ist."],
+Zeig mir zum Schluss den Inhalt der Datei. Lass projektkarte.html unverändert.`],
+    ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies die Datei ${file()} in diesem Projektordner und nutze nur, was dort steht. Bau daraus eine eigenständige HTML-Datei namens agent-ausweis.html: einen Steckbrief im Ausweis-Look mit der Überschrift „Das weiß mein Agent über mich“. Zeig, was ich kann, was ich will, was ich einsetzen kann, was nicht infrage kommt und meine Regeln. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("meinen Agenten-Ausweis")]],
+   share: () => "Tag 2: Mein Agent kennt mich jetzt. Er weiß, was ich kann, was ich will und was für mich nicht infrage kommt." },
+ 3: { example: LAB_EX(3),
+   buildText: "Du baust einen Skill, der eine Idee nach deinen Kriterien prüft. Dann testest du in einer neuen Sitzung, ob er ihn von selbst nutzt. Morgen kommen alle deine Ideen dran.",
+   steps: [["Ordner öffnen", "Wieder <code>flow-workshop</code>. Darin liegen Projektkarte und CLAUDE.md." + OPEN_FOLDER],
+     ["Kriterien festlegen", "Woran erkennst du eine gute Idee? Drei bis fünf Kriterien reichen. Und wann ist eine Idee sofort raus?"],
      ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."],
-     ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nimm eine Idee, bei der du selbst unsicher bist." + NEW_SESSION]],
-   fields: ["krit", "raus", "testidee"], toolSwitch: true,
-   prompts: [["main", "Prompt 1 · Ideen-Prüfer bauen", () => `Bau mit mir einen Skill, der meine Ideen prüft. Lies zuerst ${file()} und ideen.md in diesem Projektordner.
+     ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung, mit einer deiner Ideen. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]],
+   fields: ["krit", "raus", "testidee"],
+   prompts: [["main", "Prompt 1 · Skill bauen", () => `Bau mit mir einen Skill für diese wiederkehrende Aufgabe: Ideen prüfen.
 
-Leg die Datei ${skilldir()}/ideen-pruefen/SKILL.md an mit:
+Lies zuerst ${file()} in diesem Projektordner, damit der Skill zu mir passt.
+
+Leg dann den Ordner ${skilldir()}/ideen-pruefen/ an und darin die Datei SKILL.md mit:
 
 1. Ganz oben zwischen zwei Zeilen mit --- die Felder name (ideen-pruefen) und description: ein bis zwei Sätze, wofür der Skill da ist und wann er genutzt werden soll, zum Beispiel bei „Prüf diese Idee“.
 2. # Kriterien: ${v("krit")}. Je Kriterium 1 bis 5 Punkte. Beschreib kurz, was 1, 3 und 5 Punkte bedeuten.
 3. # Sofort raus, wenn: ${v("raus")}
-4. # Ablauf: Idee in einem Satz fassen, für wen und welches Problem, mit meinem Kompass abgleichen, Punkte mit je einem Satz Begründung, was dafür spricht, was dagegen spricht, die wichtigste offene Frage.
-5. # Regeln: Punkte sind eine Einschätzung und kein Beweis. Nichts schönreden, keine erfundenen Zahlen. Weißt du zu wenig, frag nach, statt zu raten.
+4. # Ablauf: Idee in einem Satz fassen, für wen und welches Problem, mit „Über mich“ aus ${file()} abgleichen, Punkte mit je einem Satz Begründung, was dafür und was dagegen spricht, die wichtigste offene Frage.
+5. # Nie: schönreden, Zahlen erfinden, raten statt nachfragen. Punkte sind eine Einschätzung und kein Beweis.
 
 Ergänze in ${file()} unter „# Skills“ eine Zeile mit Skill-Name und Pfad. Zeig mir zum Schluss die SKILL.md.`],
     ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Prüf diese Idee: ${v("testidee")}
 
-Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann ideen-karte.html: die Idee als eine Karte mit dem Satz dazu, für wen sie ist, den Punkten je Kriterium als Balken, was dafür und was dagegen spricht und der wichtigsten offenen Frage. ${HTML_RULE}` + markLine() + shareLine("meine erste Ideen-Karte")]],
-   result: "Öffne <code>ideen-karte.html</code> im Browser. Überrascht dich eine Bewertung? Sag dem Agenten, was du anders siehst, und lass ihn den Skill anpassen. Es ist dein Maßstab.",
-   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine Kriterien festgelegt.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "<code>ideen-karte.html</code> ist offen, und ich finde die Bewertung nachvollziehbar.", "Ich habe die Ideen-Karte in der Gruppe gepostet."],
-   share: () => "Tag 3: Mein Agent prüft Ideen jetzt nach meinen Kriterien. Die erste Ideen-Karte ist fertig. Woran erkennt ihr eine gute Idee?" },
- 4: { short: "Skill im Einsatz", build: ["Erste Version:", "Ideen-Labor."],
-   buildText: "Alle Ideen nebeneinander, geprüft und sortiert. Du änderst die Punkte, die Reihenfolge ändert sich mit.",
-   example: LAB_EX(4),
-   lead: "Heute kommen alle Ideen ins Labor. Dein Agent prüft sie mit deinem Skill und baut dir ein Board zum Anklicken. Du siehst sofort, was vorne liegt und warum.",
-   theory: "Manchmal ist nicht eine einzelne Idee die beste, sondern zwei zusammen. Darum schlägt dein Agent dir auch Kombinationen vor. <strong>Gut zu wissen:</strong> Die Punkte helfen dir beim Entscheiden, sie sagen keinen Erfolg voraus. Fühlt sich Platz 1 falsch an, ist das auch ein Ergebnis.",
+Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. Bau dann eine eigenständige HTML-Datei namens skill-karte.html mit der Überschrift „Mein erster Skill“: Name des Skills, wofür er da ist, wann er greift, seine Kriterien und dein Ergebnis von eben als Test. CSS direkt in der Datei, gut lesbar auf dem Handy, keine externen Abhängigkeiten.` + markLine() + shareLine("meinen ersten Skill")]],
+   result: "Öffne <code>skill-karte.html</code> im Browser. Steht oben der Name deines Skills und darunter eine geprüfte Idee? Überrascht dich eine Bewertung, sag dem Agenten, was du anders siehst, und lass ihn den Skill anpassen.",
+   share: () => "Tag 3: Mein erster Skill. Ab jetzt prüft mein Agent jede Idee nach meinen Kriterien. Woran erkennt ihr eine gute Idee?" },
+ 4: { example: LAB_EX(4),
+   theory: "Der Trick heißt: erst klein, dann gut. Heute kommen deine Ideen ins Labor, dein Skill prüft sie, und du siehst sie sortiert nebeneinander. <strong>Gut zu wissen:</strong> " + PROJ.ideen.hin,
    steps: [["Ordner öffnen", "Wieder <code>flow-workshop</code>." + OPEN_FOLDER],
-     ["Nachlegen", "Ist dir seit Tag 1 etwas eingefallen? Trag es unten ein."],
-     ["Labor bauen lassen", "Prompt abschicken. Das dauert ein paar Minuten, dein Agent prüft jede Idee einzeln."],
-     ["Ausprobieren", "Öffne <code>ideen-labor/index.html</code>, ändere ein paar Punkte und schau, was passiert."]],
-   fields: ["neu"], toolSwitch: true,
-   prompts: [["main", "Prompt · Ideen-Labor bauen", () => `Lies ${file()}, ideen.md und den Skill ideen-pruefen in ${skilldir()}/ in diesem Projektordner. Fehlt ideen.md, frag mich zuerst nach meinen Ideen.
+     ["Ideen eintragen", "Schreib unten alle Ideen auf, auch halbe Gedanken. Hast du schon Notizen? Leg sie als Text in einen Ordner <code>material</code> in <code>flow-workshop</code>, dein Agent liest sie mit."],
+     ["Bauen lassen", "Prompt abschicken. Das dauert ein paar Minuten, dein Agent prüft jede Idee einzeln."],
+     ["Ausprobieren", "Öffne <code>prototyp/index.html</code> im Browser, ändere ein paar Punkte und schau, was passiert."]],
+   fields: ["ideas"],
+   prompts: [["main", "Prompt · Ideen-Labor, erste Version", () => `Lies ${file()} und den Skill ideen-pruefen in ${skilldir()}/ in diesem Projektordner.
 
-Neu dazugekommen: ${val("neu") || "nichts"}
+Ich baue mein Ideen-Labor. Bau mir heute die erste Version als eine Datei prototyp/index.html.
+Meine Ideen: ${v("ideas")}
 
-1. Ergänze neue Ideen in ideen.md. Prüf dann jede Idee mit meinem Skill.
-2. Schlag mir bis zu zwei Kombinationen vor, bei denen zwei Ideen zusammen stärker sind, und prüf sie genauso. Kennzeichne sie als Kombination.
-3. Bau ideen-labor/index.html: jede Idee als Karte, die beste oben, mit Punkten je Kriterium, was dafür und was dagegen spricht und der wichtigsten offenen Frage. Schreib dazu, dass die Punkte eine erste Einschätzung sind.
-4. Ich kann die Punkte auf jeder Karte ändern, danach sortiert sich alles neu. Jede Karte hat drei Knöpfe: Testen, Parken, Weg damit.
-5. Oben ein Feld „Neue Idee“. Alles, was ich ändere, bleibt auf dem Gerät gespeichert.
+So soll sie sein:
+1. Gibt es einen Ordner material/ mit Notizen, lies ihn und ergänze die Ideen, die du darin findest. Speichere alle Ideen als ideen.md.
+2. Prüf jede Idee mit meinem Skill. Die Seite zeigt sie als Karten, die beste oben: ein Satz, für wen, Punkte je Kriterium, was dafür und was dagegen spricht, die wichtigste offene Frage.
+3. Die Punkte sind nur deine erste Einschätzung, schreib das dazu. Ich kann sie auf jeder Karte ändern, danach sortiert sich alles neu.
+4. Oben ein Feld „Neue Idee“. Was ich eintrage und ändere, bleibt auf dem Gerät gespeichert.
 
-${HTML_RULE} Geh zum Schluss jeden Knopf durch und reparier, was nicht funktioniert. Sag mir dann ehrlich, bei welcher Idee du dir am unsichersten bist.` + markLine() + shareLine("mein Ideen-Labor")]],
-   alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Nimm erst nur meine drei wichtigsten Ideen.“ Den Rest ergänzt du später, das Labor bleibt ja."],
-   result: "Öffne <code>ideen-labor/index.html</code> im Browser. Welche Idee steht oben? Freust du dich darüber, oder hättest du lieber eine andere gesehen? Beides hilft dir morgen bei der Wahl.",
-   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Die erste Version von <code>ideen-labor/index.html</code> läuft im Browser, alle Ideen sind drin.", "Ich habe die Punkte geprüft und mindestens eine Bewertung selbst geändert.", "Ich habe eine Idee zum Testen im Blick.", "Ich habe einen Screenshot in der Gruppe gepostet."],
+${RULES}
+
+Erklär mir zum Schluss in drei Sätzen, wie ich sie benutze und bei welcher Idee du dir am unsichersten bist.` + markLine() + shareLine("die erste Version: Ideen-Labor")]],
+   alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Nimm erst nur meine drei wichtigsten Ideen.“ Das zählt genauso."],
    share: () => "Tag 4: Die erste Version von meinem Ideen-Labor läuft. Alle Ideen geprüft und sortiert. Welche würdet ihr zuerst testen?" },
- 5: { short: "Dein fertiges Ideen-Labor", build: ["Dein fertiges", "Ideen-Labor."],
-   buildText: "Dein Labor sammelt und sortiert jetzt nicht nur. Es entwickelt deine beste Idee weiter, stellt ihr kritische Fragen und plant mit dir den ersten Test.",
-   example: LAB_EX(5),
-   lead: "Deinen ersten Skill hast du selbst gebaut. Heute lernst du, fertige Skills dazuzuholen. Du lädst zwei kostenlose aus meiner Flow-DNA-App und machst damit dein Ideen-Labor fertig.",
-   theory: "Einen Skill kannst du selbst schreiben oder von jemandem übernehmen, wie einen neuen Mitarbeiter, der seinen Job schon kann. <strong>Brainstorming</strong> findet neue Richtungen für deine Idee. Der <strong>Business Idea Validator</strong> prüft, was stimmen müsste, damit sie funktioniert. Ob jemand sie wirklich will, sagen dir danach echte Menschen.",
+ 5: { example: LAB_EX(5),
+   lead: "Gestern stand die erste Version. Heute holst du zwei fertige Skills aus meiner Flow-DNA-App dazu und machst damit dein Ideen-Labor fertig.",
+   buildText: "Dein Ideen-Labor sammelt und sortiert jetzt nicht nur. Es entwickelt deine beste Idee weiter, stellt ihr kritische Fragen und plant mit dir den ersten Test.",
+   theory: "Einen Skill kannst du selbst schreiben, das hast du an Tag 3 gemacht. Oder du übernimmst einen fertigen. <strong>Brainstorming</strong> findet neue Richtungen für deine Idee. Der <strong>Business Idea Validator</strong> prüft, was stimmen müsste, damit sie funktioniert. Ob jemand sie wirklich will, sagen dir danach echte Menschen.",
    steps: [["Ordner öffnen", "<code>flow-workshop</code> mit allem von dieser Woche." + OPEN_FOLDER],
      ["Zwei Skills herunterladen", `Öffne in der Flow-DNA-App <a href="${DNA_APP}brainstorming" target="_blank" rel="noopener">Brainstorming</a> und <a href="${DNA_APP}idea-validator" target="_blank" rel="noopener">Business Idea Validator</a> und tipp jeweils auf „Kostenlos herunterladen“. Leg beide Dateien in <code>flow-workshop</code>.`],
      ["Eine Idee wählen", "Nimm die, auf die du am meisten Lust hast, wenn sie auch im Labor weit oben steht. Du legst dich nicht fürs Leben fest."],
      ["Skills einsetzen", "Prompt 1 packt die beiden Skills an die richtige Stelle."],
-     ["Labor fertig bauen", "Prompt 2 abschicken und die Rückfragen beantworten."]],
-   fields: ["wahl", "offen"], toolSwitch: true,
+     ["Fertig bauen lassen", "Prompt 2 abschicken und die Rückfragen beantworten."]],
+   fields: ["wahl", "offen"],
    prompts: [["skill", "Prompt 1 · Skills aus Flow DNA einsetzen", () => `In diesem Projektordner liegen zwei Skills, die ich aus der Flow-DNA-App heruntergeladen habe: brainstorming.zip und idea-validator.zip (vielleicht schon entpackt als Ordner brainstorming und business-idea-validator). Findest du sie nicht, sag mir Bescheid, statt sie nachzubauen.
 
 1. Entpack sie und leg die beiden Skill-Ordner nach ${skilldir()}/, sodass dort brainstorming/SKILL.md und business-idea-validator/SKILL.md liegen.
 2. Lies beide SKILL.md und erklär mir in je einem Satz, was der Skill macht.
 3. Ergänze in ${file()} unter „# Skills“ je eine Zeile mit Name und Pfad. Mein eigener Skill ideen-pruefen bleibt, wie er ist.`],
-    ["main", "Prompt 2 · Ideen-Labor fertig bauen", () => `Lies ${file()}, ideen.md, ideen-labor/index.html und die drei Skills ideen-pruefen, brainstorming und business-idea-validator in ${skilldir()}/ in diesem Projektordner. Mach aus der ersten Version von gestern heute mein fertiges Ideen-Labor.
+    ["main", "Prompt 2 · Ideen-Labor, Prototyp", () => `Lies ${file()}, ideen.md, prototyp/index.html und die drei Skills ideen-pruefen, brainstorming und business-idea-validator in ${skilldir()}/ in diesem Projektordner. Mach aus der ersten Version von gestern heute mein fertiges Ideen-Labor.
 
 Mit dieser Idee arbeite ich weiter: ${v("wahl")}
 Das weiß ich noch nicht: ${v("offen")}
 
-1. Entwickle mit dem Skill brainstorming drei Varianten dieser Idee, die sich deutlich unterscheiden. Prüf sie mit meinem Skill ideen-pruefen und nimm sie als neue Karten ins Labor auf.
+Das ist zu tun:
+1. Entwickle mit dem Skill brainstorming drei Varianten dieser Idee, die sich deutlich unterscheiden. Prüf sie mit meinem Skill ideen-pruefen und nimm sie als neue Karten auf.
 2. Prüf meine Idee mit dem Skill business-idea-validator: die sieben Fragen mit Ampel und die riskanteste Annahme. Was du nicht weißt, bleibt eine offene Frage. Stell mir höchstens drei Rückfragen.
-3. Bau im Labor den Bereich „Mein nächster Test“: die Idee in einem Satz, die Ampel, die riskanteste Annahme und drei kleine Tests zum Abhaken, die in sieben Tage und zu meinem Kompass passen. Bei jedem steht, woran ich erkenne, ob er geklappt hat.
+3. Bau den Bereich „Mein nächster Test“: die Idee in einem Satz, die Ampel, die riskanteste Annahme und drei kleine Tests zum Abhaken, die in sieben Tage und zu meiner Zeit passen. Bei jedem steht, woran ich erkenne, ob er geklappt hat.
 4. Schreib dazu fünf Fragen für ein Gespräch mit möglichen Kunden. Keine Fragen, bei denen man nur aus Höflichkeit Ja sagt.
-5. Was gestern schon gut funktioniert hat, bleibt erhalten, auch meine Änderungen an den Punkten. Geh zum Schluss jeden Knopf durch und reparier, was nicht funktioniert.
+5. Geh jeden Knopf durch und reparier, was nicht funktioniert.
 
-${HTML_RULE} Erfinde keine Kunden, Zahlen oder Bewertungen. Sag mir zum Schluss, bei welchem Ergebnis ich die Idee lieber wieder parken sollte.` + markLine() + shareLine("mein fertiges Ideen-Labor")]],
+${RULES} Was schon gut funktioniert, bleibt erhalten, auch meine Änderungen an den Punkten.
+
+Sag mir zum Schluss, bei welchem Ergebnis ich die Idee lieber wieder parken sollte.` + markLine() + shareLine("meinen Prototyp: Ideen-Labor")]],
    alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Mach erst nur Punkt 2 und 3.“ Die neuen Varianten holst du dir an einem anderen Tag."],
-   result: "Öffne <code>ideen-labor/index.html</code> im Browser. Das ist dein fertiges Ideen-Labor. Kommt dir morgen eine neue Idee, gibst du sie ein und lässt sie prüfen. Der wichtigste Schritt kommt jetzt: dein erstes Gespräch.",
-   check: ["Beide Skills aus der Flow-DNA-App liegen in meinem Skill-Ordner.", "Ich habe mich für eine Idee entschieden.", "<code>ideen-labor/index.html</code> zeigt neue Varianten und meinen nächsten Test.", "Die Tests passen zu meiner Zeit, der erste steht im Kalender.", "Ich habe mein Ideen-Labor in der Gruppe gezeigt."],
+   result: "Öffne <code>prototyp/index.html</code> im Browser. Das ist dein fertiges Ideen-Labor. Kommt dir morgen eine neue Idee, gibst du sie ein und lässt sie prüfen. Der wichtigste Schritt kommt jetzt: dein erstes Gespräch.",
+   check: ["Beide Skills aus der Flow-DNA-App liegen in meinem Skill-Ordner.", "Ich habe mich für eine Idee entschieden.", "<code>prototyp/index.html</code> zeigt neue Varianten und meinen nächsten Test.", "Mein erster Test steht im Kalender.", "Ich habe mein Ideen-Labor in der Gruppe gezeigt."],
    share: () => `Tag 5: Mein Ideen-Labor ist fertig. Diese Idee teste ich als Nächstes: ${v("wahl")}. Wäre das etwas für euch?` }
 };
 const DAYS_BASE = DAYS.slice();
@@ -849,7 +830,7 @@ function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
     { id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() },
-    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? P().ende || `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p>${P() && P().tage ? `<ol class="stp">${P().tage.map((x, i) => `<li><b>Tag ${i + 1} · ${x[0]}</b>${x[1]}</li>`).join("")}</ol>` : `<ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>`}${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
     { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ];
@@ -868,7 +849,7 @@ function daySteps(n) {
   S.push({ id: "ziel", kurz: "Ziel", t: d.build.join(" "), h: `<p>${d.buildText}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe><div class="ln"><a href="${d.example}" target="_blank" rel="noopener"><b>Beispiel öffnen ↗</b><span>${P() && P().beispiel ? `Beispiel „${P().beispiel}“, frei erfunden` : "Beispielprojekt „Stadtgarten“"}</span></a></div>` });
   S.push({ id: "weg", kurz: "Plan", t: "So gehst du vor", h: `<ol class="stp">${d.steps.map(s => `<li><b>${esc(s[0])}</b>${s[1]}</li>`).join("")}</ol><button type="button" class="pill" data-tmgo>⏱ 15-Minuten-Timer starten</button>` });
   if (n === 3) syncEx();
-  S.push({ id: "angaben", kurz: "Deine Angaben", t: "Deine Angaben", h: `<p>Was du hier einträgst, landet direkt im Prompt und bleibt für die nächsten Tage gespeichert.</p>${d.toolSwitch ? `<div class="seg" role="radiogroup" aria-label="Dein Tool"><button type="button" data-tool="claude" class="${tool() === "claude" ? "on" : ""}">Claude → CLAUDE.md</button><button type="button" data-tool="codex" class="${tool() === "codex" ? "on" : ""}">Codex → AGENTS.md</button></div>` : ""}<div class="fl">${d.fields.map(k => `<label>${esc(FIELDS[k][0])}${FIELDS[k][2] === "lang" ? `<textarea data-f="${k}" maxlength="1500" placeholder="${esc(ex(k))}">${esc(val(k))}</textarea>` : `<input type="text" data-f="${k}" maxlength="300" placeholder="${esc(ex(k))}" value="${esc(val(k))}">`}</label>`).join("")}</div><button type="button" class="pill" data-example>Beispiel „${P() && P().beispiel || "Stadtgarten"}“ laden</button><label class="opt"><input type="checkbox" data-share-opt ${SHARE_ON() ? "checked" : ""}><span>Am Ende soll mir der Agent gleich einen kurzen Text für die Gruppe schreiben</span></label>` });
+  if (d.fields.length) S.push({ id: "angaben", kurz: "Deine Angaben", t: "Deine Angaben", h: `<p>Was du hier einträgst, landet direkt im Prompt und bleibt für die nächsten Tage gespeichert.</p>${d.toolSwitch ? `<div class="seg" role="radiogroup" aria-label="Dein Tool"><button type="button" data-tool="claude" class="${tool() === "claude" ? "on" : ""}">Claude → CLAUDE.md</button><button type="button" data-tool="codex" class="${tool() === "codex" ? "on" : ""}">Codex → AGENTS.md</button></div>` : ""}<div class="fl">${d.fields.map(k => `<label>${esc(FIELDS[k][0])}${FIELDS[k][2] === "lang" ? `<textarea data-f="${k}" maxlength="1500" placeholder="${esc(ex(k))}">${esc(val(k))}</textarea>` : `<input type="text" data-f="${k}" maxlength="300" placeholder="${esc(ex(k))}" value="${esc(val(k))}">`}</label>`).join("")}</div><button type="button" class="pill" data-example>Beispiel „${P() && P().beispiel || "Stadtgarten"}“ laden</button><label class="opt"><input type="checkbox" data-share-opt ${SHARE_ON() ? "checked" : ""}><span>Am Ende soll mir der Agent gleich einen kurzen Text für die Gruppe schreiben</span></label>` });
   d.prompts.forEach(([id, label, fn]) => S.push({ id: "p-" + id, kurz: "Prompt", t: id === "test" ? "Neue Sitzung, dann:" : "Prompt kopieren", h: `${id === "test" ? `<p class="st1">Starte erst eine neue Sitzung. Erst dann zeigt sich, ob dein Agent sich erinnert.</p>` : `<p>Kopier den Prompt, füg ihn in Claude oder Codex ein und schick ihn ab.</p>`}<p class="vt">${esc(label)}</p><div class="pm"><code>${esc(fn())}</code><button type="button" data-copy="${id}">Kopieren</button></div>` }));
   if (d.alt) S.push({ id: "alt", kurz: "Alternative", t: d.alt[0], opt: true, h: `<p>${esc(d.alt[1])}</p>` });
   S.push({ id: "ergebnis", kurz: "Prüfen", t: "Dein Ergebnis", h: `<p class="au">${d.result}</p>` });
