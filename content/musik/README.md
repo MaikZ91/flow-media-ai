@@ -60,3 +60,4 @@ Energieverläufe (eine Stelle = 1 s, `@` = am lautesten):
 | `mixkit-766.mp3` | Mixkit Nr. 766 (mood/inspiring), https://assets.mixkit.co/music/766/766.mp3 · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | 108 BPM, stark ab 138,6 s (R102) |
 | `epical-drums-05.mp3` | „Epical Drums 05“, Grigoriy Nuzhny · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | treibende Trommeln, Film; 152 BPM, stark ab 65 s (R104) |
 | `sounds-good.mp3` | „Sounds Good“, Michael Ramir C. · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | funky, freundlich, Erklärer; 120 BPM, stark ab 46 s (R103) |
+| `mixkit-505.mp3` | Mixkit-Track 505 (Titel nicht ermittelt) · Mixkit – [Stock Music Free License](https://mixkit.co/license/#musicFree) | 107,7 BPM, stark ab 79,5 s (R105) |
