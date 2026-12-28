@@ -1,0 +1,9 @@
+const {chromium}=require('playwright');const only=process.argv[2];(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});
+const mk=async()=>{const c=await b.newContext({viewport:{width:520,height:900},deviceScaleFactor:2.4});await c.route(/posthog|facebook|supabase/,r=>r.abort());const p=await c.newPage();await p.goto('file:///home/user/flow-media-ai/marketing/5-tage/index.html');await p.waitForTimeout(1500);
+await p.evaluate(()=>{for(let i=1;i<99999;i++){clearInterval(i)}document.head.insertAdjacentHTML('beforeend','<style>.vn,.tag,.dock,.ich{display:none!important}.x{will-change:auto}</style>')});return p};
+const agent=async(i,name)=>{const p=await mk();await p.evaluate(i=>{to(i);szT.forEach(clearTimeout);const x=its[i].querySelector('.sz');x.dataset.s=0},i);await p.waitForTimeout(700);let n=0;const el=p.locator('.it').nth(i).locator('.sc');
+ for(const [s,ms] of [[1,900],[2,900],[3,1500],[4,700]]){await p.evaluate(([i,s])=>{const x=its[i].querySelector('.sz');x.dataset.s=s;x.offsetWidth;window.A=x.getAnimations({subtree:true}).filter(a=>a.constructor.name=='CSSTransition');A.forEach(a=>a.pause())},[i,s]);
+  for(let t=0;t<ms;t+=50){await p.evaluate(t=>A.forEach(a=>{a.currentTime=t}),t);await el.screenshot({path:`scr/${name}${String(n++).padStart(3,'0')}.jpg`,type:'jpeg',quality:92})}
+  await p.evaluate(()=>A.forEach(a=>a.finish()))}console.log(name,n)};
+const still=async(i,name)=>{const p=await mk();await p.evaluate(i=>to(i),i);await p.waitForTimeout(2300);if(i==3)await p.evaluate(()=>{const m=its[3].querySelector('.long');m.style.transition='none';m.style.transform='none'});await p.locator('.it').nth(i).locator('.sc').screenshot({path:`scr/${name}.jpg`,type:'jpeg',quality:93});console.log(name)};
+await Promise.all([agent(0,'lead'),agent(1,'content'),(async()=>{await still(2,'app');await still(3,'web');await still(5,'anfrage');await still(7,'termin')})()]);await b.close()})()

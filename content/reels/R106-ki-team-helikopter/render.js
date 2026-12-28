@@ -1,0 +1,4 @@
+const {chromium}=require('playwright'),fs=require('fs');(async()=>{const V=process.argv[2],only=process.argv[3],b=await chromium.launch(),K=only?1:3;
+const pg=async()=>{const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/reel.html?v='+V);await p.waitForFunction('window.ready');return p};
+const p0=await pg(),fps=await p0.evaluate('FPS'),L=only?only.split(',').map((t,i)=>[+t,`still/${V}${i}.jpg`]):[...Array(17*fps).keys()].map(i=>[i/fps,`f${V}/${String(i).padStart(4,'0')}.jpg`]);
+await Promise.all([...Array(K)].map(async(_,k)=>{const p=k?await pg():p0;for(const [t,f] of L.filter((_,i)=>i%K==k)){await p.evaluate(t=>setT(t),t);await p.screenshot({path:f,type:'jpeg',quality:94})}}));await b.close();console.log(V,L.length)})()

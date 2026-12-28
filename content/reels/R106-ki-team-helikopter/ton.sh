@@ -1,0 +1,2 @@
+# $1 video $2 music $3 start $4 out ; voice untouched in timing (lip sync), music ducked under it
+ffmpeg -v error -y -i ../heli/$1.mp4 -ss $3 -i ../$2 -filter_complex "[0:a]aresample=48000,loudnorm=I=-15:TP=-2:LRA=9,aresample=48000,apad,atrim=0:17,asplit=2[v][k];[1:a]atrim=0:17,aresample=48000,loudnorm=I=-24:TP=-6,aresample=48000[m];[m][k]sidechaincompress=threshold=0.05:ratio=4:attack=15:release=250[d];[v][d]amix=inputs=2:normalize=0,afade=t=out:st=16.7:d=0.3,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000" $4
