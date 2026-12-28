@@ -12,4 +12,4 @@ Wunsch Maik, 28.12.2026: starker Hook, Vorschau wie auf der Landingpage, als KI-
 - Musik: Mixkit-Track 1095 (Magi, ab 113,302 s) und 473 (Seedance, ab 79,232 s), Stock Music Free License.
 
 ## Anzeigen (28.12.2026)
-Beide mit je 10 $/Tag, Details in `content/strategie/ads-tracking.md`. Sphere-Video (Las Vegas, Fassungen 1 und 2) gefiel Maik nicht und wird nicht verwendet.
+Beide mit je 10 $/Tag gestartet, am selben Tag von Maik pausiert. Details in `content/strategie/ads-tracking.md`. Sphere-Video (Las Vegas, Fassungen 1 und 2) gefiel Maik nicht und wird nicht verwendet.
