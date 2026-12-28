@@ -9,6 +9,8 @@ Der Creative Director wählt hier das Thema, `creative-director` regelt Inhalt/H
 
 > **Zuerst lesen (Maik, 11.11.2026):** `content/strategie/problem-zu-loesung.md` – jeder Post startet beim Problem des Menschen (fünf Problem-Säulen `zeit` · `idee` · `content` · `allein` · `anschluss`), Formel Problem → Aha → Lösung → CTA. Die Themen-Säulen unten sagen, *woraus* Maik Material hat; die Problem-Säulen sagen, *wofür* der Post steht. Im Verlauf beides notieren.
 
+> **Seit 28.12.2026 gilt zuerst `content/strategie/themen-dynamisch.md`** (Maik: kein fester Posting-Plan, der Creative Director passt Themen und Machart täglich an die Zahlen an). Rotation (§3) und „Eingeplant“ (§5) sind nur noch Ideensammlung.
+
 ## 1. Themen-Säulen (Maik, 23.10.2026)
 
 | Kürzel | Säule | Worum es geht | Echtes Material, das es schon gibt |

@@ -9,6 +9,8 @@ Einziger Skill für alle kreativen Instagram-Aufgaben von Flow Media AI. Neue Vo
 
 Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `content-themen`) · C = Virale Reels · D = Ablauf je Post · E = Daily-Content-Routine.
 
+> **Themenwahl seit 28.12.2026 (Maik):** dynamisch nach Zahlen, siehe `content/strategie/themen-dynamisch.md`. Roter Faden: Zeit sparen, Kosten sparen, unabhängig von Dienstleistern. Vor jedem Reel `tools/ig/lernen.py` lesen. Echte Clips von Maik vor KI-Videos.
+
 # Teil A – Überblick & Regeln
 
 ## 1. Grundlage

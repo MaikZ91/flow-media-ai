@@ -1,5 +1,7 @@
 # Instagram-Autopilot @flow.media.ai
 
+> **Seit 28.12.2026:** ein Reel plus Story pro Tag, Thema und Machart dynamisch nach `content/strategie/themen-dynamisch.md`. Wo diese Datei etwas anderes sagt (Takt, Säulen), gilt die neue Datei.
+
 **Auftrag von Maik, 23.11.2026:** „Du sollst halt 3 mal am Tag posten, dabei sowohl die richtige Zeit, Thema, Format etc. auswählen, ohne dass ich was sage – data driven, was am besten geht.“
 Damit ist automatisches Posten auf @flow.media.ai freigegeben. Der Autopilot entscheidet selbst und meldet danach kurz, was gepostet wurde.
 
