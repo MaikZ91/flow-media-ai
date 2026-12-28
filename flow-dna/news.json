@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T19:51+00:00",
+ "stand": "2026-12-28T01:16+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,19 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Trotz Kritik an Nudifier-Apps: Wie Andreessen Horowitz an KI-Nacktbildern mitverdient",
+   "s": "Unzählige Frauen wurden in diesem Jahr gegen ihren Willen mithilfe von KI nackt und in entwürdigenden Posen dargestellt. Innerhalb der EU drohen Anbietern solcher Nudifier-Apps inzwischen hohe Strafen.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/trotz-kritik-an-nudifier-apps-wie-andreessen-horowitz-an-ki-nacktbildern-mitverdient-1780055",
+   "d": "2026-12-27T20:34:39+00:00",
+   "lang": "de",
+   "tags": [
+    "Mistral & Europa"
+   ],
+   "n": 1,
+   "r": 11.2
+  },
   {
    "t": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein",
    "s": "Google Deepmind rollt für seine neuesten Gemini-Modelle Carbon und Neon Sperren gegen Kryptoanalyse-Angriffe aus und will die Nutzungsrichtlinien anpassen. Laut dem Unternehmen treibt KI das Hcaking-Risiko für …",
@@ -18,7 +31,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 13.7
+   "r": 12.8
   },
   {
    "t": "KI wird nicht besser in Humor, finden Menschen - KI sieht das anders",
@@ -31,7 +44,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 13.0
+   "r": 12.1
   },
   {
    "t": "„Gedankenlose“ KI-Nutzung: Wie Mitarbeiter bei McKinsey zum Modelmaxxing motiviert werden sollen",
@@ -42,7 +55,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.8
   },
   {
    "t": "Vergiftung ohne Gift: Neue Angriffsmethode pflanzt Hintertüren in Sprachmodelle",
@@ -55,7 +68,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 10.6
+   "r": 9.7
   },
   {
    "t": "KI schickt immer mehr Menschen zum Giftnotruf",
@@ -66,7 +79,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.5
+   "r": 5.6
   },
   {
    "t": "OpenAI will ein Millennium-Problem nun auch in der stärkeren Version mit KI gelöst haben",
@@ -79,7 +92,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.4
+   "r": 11.5
   },
   {
    "t": "In Tencents neuen KI-Welten lassen sich einzelne Möbel verrücken",
@@ -93,7 +106,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 14.3
+   "r": 13.4
   },
   {
    "t": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
@@ -106,7 +119,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 10.3
+   "r": 9.4
   },
   {
    "t": "Wochenlanger Test zeigt: KI-Detektor Pangram bleibt deutlich hinter den eigenen Versprechen zurück",
@@ -119,7 +132,7 @@
     "Apple"
    ],
    "n": 1,
-   "r": 10.3
+   "r": 9.4
   },
   {
    "t": "Methan-Lecks: Das unterschätzte Klimaproblem hinter dem KI-Boom",
@@ -130,7 +143,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.9
+   "r": 5.0
   },
   {
    "t": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
@@ -141,7 +154,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.8
+   "r": 2.9
   },
   {
    "t": "58 Jahre unentdeckt: Claude findet in Apollo-8-Fotos Hinweise auf chinesischen Atomwaffentest",
@@ -155,7 +168,7 @@
     "DeepSeek & China"
    ],
    "n": 1,
-   "r": 13.7
+   "r": 12.8
   },
   {
    "t": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
@@ -166,7 +179,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.2
+   "r": 2.3
   },
   {
    "t": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
@@ -179,7 +192,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 7.1
+   "r": 6.2
   },
   {
    "t": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
@@ -194,7 +207,7 @@
     "Google Gemini"
    ],
    "n": 2,
-   "r": 30.6
+   "r": 29.7
   },
   {
    "t": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
@@ -205,7 +218,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.4
+   "r": 1.5
   },
   {
    "t": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
@@ -218,7 +231,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 4.4
+   "r": 3.5
   },
   {
    "t": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
@@ -231,7 +244,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 4.2
+   "r": 3.3
   },
   {
    "t": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
@@ -244,7 +257,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 3.9
+   "r": 3.0
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -259,20 +272,6 @@
    ],
    "n": 1,
    "r": 8.0
-  },
-  {
-   "t": "Zur Überwachung von KI: OpenAI-CEO Sam Altman schlägt neue Bundesbehörde vor",
-   "s": "Lange hat sich OpenAI gegen eine staatliche Regulierung der KI-Entwicklung gesträubt. Das hat sich inzwischen geändert. Aber wie ernst meint der ChatGPT-Anbieter seine Sicherheitsbestrebungen wirklich?",
-   "q": "t3n",
-   "l": "https://t3n.de/news/zur-ueberwachung-von-ki-openai-ceo-sam-altman-schlaegt-neue-bundesbehoerde-vor-1779983",
-   "d": "2026-12-25T09:12:43+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Regulierung & AI Act"
-   ],
-   "n": 2,
-   "r": 20.0
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -297,8 +296,8 @@
     "Coding mit KI",
     "Regulierung & AI Act"
    ],
-   "n": 2,
-   "r": 24.0
+   "n": 1,
+   "r": 14.0
   },
   {
    "t": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
@@ -539,7 +538,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.4
+   "r": 5.5
   },
   {
    "id": "6a35f4UunOE",
@@ -551,7 +550,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.4
+   "r": 7.5
   },
   {
    "id": "O69fLZxdf-s",
@@ -563,7 +562,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 22.2
+   "r": 21.3
   },
   {
    "id": "ftiyqBmvpMs",
@@ -575,7 +574,7 @@
     "Robotik"
    ],
    "n": 2,
-   "r": 16.4
+   "r": 15.5
   },
   {
    "id": "i7cGwjQCk64",
@@ -585,7 +584,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 2.2
+   "r": 1.3
   },
   {
    "id": "gizPI5W0L4g",
@@ -597,7 +596,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 17.9
+   "r": 17.0
   },
   {
    "id": "pNVSE3zpe2o",
@@ -977,22 +976,22 @@
  ],
  "themen": [
   {
-   "name": "OpenAI",
-   "meldungen": 5,
-   "quellen": 3
-  },
-  {
    "name": "Claude / Anthropic",
    "meldungen": 3,
    "quellen": 3
   },
   {
-   "name": "DeepSeek & China",
-   "meldungen": 3,
-   "quellen": 3
+   "name": "OpenAI",
+   "meldungen": 4,
+   "quellen": 2
   },
   {
    "name": "KI-Agenten",
+   "meldungen": 2,
+   "quellen": 2
+  },
+  {
+   "name": "DeepSeek & China",
    "meldungen": 2,
    "quellen": 2
   },
@@ -1007,13 +1006,13 @@
    "quellen": 2
   },
   {
-   "name": "Google Gemini",
+   "name": "Mistral & Europa",
    "meldungen": 2,
    "quellen": 1
   },
   {
-   "name": "Meta / Llama",
-   "meldungen": 1,
+   "name": "Google Gemini",
+   "meldungen": 2,
    "quellen": 1
   }
  ],
@@ -1055,12 +1054,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 79.1,
+   "preis": 79.0,
    "cur": "HKD",
-   "d1": 7.84,
-   "m1": 25.8,
+   "d1": 0.83,
+   "m1": 25.6,
    "spark": [
-    55.55,
     53.6,
     59.35,
     66.35,
@@ -1081,9 +1079,10 @@
     78.5,
     76.55,
     73.35,
-    78.35
+    78.35,
+    79.0
    ],
-   "t": "2026-12-24T04:08+00:00"
+   "t": "2026-12-28T01:16+00:00"
   },
   {
    "name": "Tesla",
