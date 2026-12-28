@@ -14,6 +14,21 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 | `restaurant-lachen.jpg` | Restaurant, lacht (Partyhut) | Humor, „Einblick in mein Leben“ |
 | `restaurant-essen.jpg` | Restaurant, Essen | Alltag, „Tag in meinem Leben“ |
 
+## Café, 28.12.2026 (`cafe-dezember/`)
+
+Aus Maiks iPhone-Video geschnitten, auf seinen Wunsch auch als B-Roll für Reels. Farben unverändert warm, nicht entfärben (Ausnahme: das S/W-Bild).
+
+| Datei | Motiv | passt zu |
+|---|---|---|
+| `1_erklaeren_haende.jpg` | erklärt mit beiden Händen, 4:5 | Challenge, Anleitung |
+| `2_daumen_hoch.jpg` | Daumen halb hoch, 4:5 | CTA, Ergebnis |
+| `3_laecheln_querformat.jpg` | Lächeln, 16:9, links viel Platz für Text | Webseite, Cover |
+| `4_ruhig_hochformat.jpg` | ruhiger Blick, 9:16 | Hook, Story |
+| `5_laecheln_schwarzweiss.jpg` | S/W, 4:5 | Flow-Look |
+| `broll_1_erklaeren.mp4` … `broll_4_daumen.mp4` | vier Clips ohne Ton, 1,4–2 s, 1080×1920 | Hook, Zwischenschnitt, CTA |
+
+Die Standbilder sind Videobilder: fürs Handy scharf genug, nicht für Druck. Maik spricht in den Clips, darum nur kurz und mit eigenem Text oder Musik einsetzen, nie mit fremder Stimme.
+
 ## Nicht übernommen (Absicht)
 - **Screenshots von Instagram-Beiträgen** (`IMG_1108–1111`, `1113`, `1136–1139`, `0447`): zeigen Fremd-Accounts, Namen und Kommentare anderer Personen.
 - **`IMG_0448`:** Shirt „THE TRIBE.BI“. THE TRIBE gehört nicht in dieses Repo.
