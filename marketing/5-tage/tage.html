@@ -850,7 +850,7 @@ function kurzSteps(n) {
   const d = DAYS[n - 1], A = fullSteps(n), g = id => A.find(x => x.id === id), S = [];
   if (g("projekt")) S.push(g("projekt"));
   if (n === 4 && g("wahl")) S.push(g("wahl"));
-  S.push({ id: "k-heute", kurz: "Heute", t: d.build.join(" "), h: `<p class="st1">${d.lead}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe>${g("hallo") ? more("Maik erklärt es kurz (Video)", g("hallo").h) : ""}${more("Warum das wichtig ist", `<p>${d.theory}</p>`)}${g("video") ? more("Ausführliche Lektion", g("video").h) : ""}` });
+  S.push({ id: "k-heute", kurz: "Heute baust du", t: d.build.join(" "), h: `${g("hallo") ? g("hallo").h : ""}<p class="st1">${d.lead}</p>${g("video") ? g("video").h : ""}<p class="vt" style="margin-top:26px">So sieht es am Ende aus:</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe>${more("Warum das wichtig ist", `<p>${d.theory}</p>`)}` });
   const st = g("weg").h.replace(/<button[^]*$/, "").replace("zeigt das Video oben", "zeigt die Lektion auf der Seite davor");
   const frei = g("angaben") ? g("angaben").h.replace(/^<p>[^]*?<\/p>/, "<p>Füll aus, was du schon weißt. Den Rest fragt dich dein Agent.</p>") : "";
   S.push({ id: "k-machen", kurz: "Machen", t: n === 1 ? "Installieren und abschicken" : "Kopieren und abschicken", h: `${n === 1 ? st : `<p class="st1">Öffne <code>flow-workshop</code> in einer neuen Sitzung.</p>`}${frei}<div class="pm kz"><code data-kp>${esc(kurzPrompt(d))}</code><button type="button" data-copy="kurz">Prompt kopieren</button></div>${n === 1 ? "" : more("Schritt für Schritt", st)}${g("alt") ? more(d.alt[0], g("alt").h) : ""}` });
