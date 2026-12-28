@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T01:16+00:00",
+ "stand": "2026-12-28T11:42+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -7,6 +7,123 @@
   "OpenAI"
  ],
  "items": [
+  {
+   "t": "Google schränkt ab Januar 2027 den Zugriff durch KI-Agenten auf Werbeplattformen ein",
+   "s": "Google verbietet ab Januar 2027 den unbefugten Zugriff durch KI-Agenten und autonome Browser auf seine Werbeplattformen. Wer bisher Drittanbieter-Tools, Cloud-VMs oder eigene Skripte auf der Web-Oberfläche von Google Ad …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/",
+   "d": "2026-12-28T11:33:23+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini",
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 18.0
+  },
+  {
+   "t": "Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails",
+   "s": "Nach Anthropic und OpenAI: Jetzt hat auch Google seinen KI-Modellen freiwillig Sicherheitsrichtlinien auferlegt. Dabei geht es vor allem um Verschlüsselung.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/gemini-google-ki-guardrails-1780078",
+   "d": "2026-12-28T11:30:53+00:00",
+   "lang": "de",
+   "tags": [
+    "OpenAI",
+    "Claude / Anthropic",
+    "Google Gemini"
+   ],
+   "n": 2,
+   "r": 36.0
+  },
+  {
+   "t": "Deepmind-Forscher: Warum erst bessere KI-Koordination die Wirtschaft umkrempeln könnte",
+   "s": "Ein theoretisches Modell von Google-Deepmind-Forschern erklärt, warum der große wirtschaftliche KI-Umbruch bisher ausbleibt: Aktuelle Modelle überzeugen zwar in Einzelaufgaben, sind aber noch schwach in der …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/deepmind-forscher-warum-erst-bessere-ki-koordination-die-wirtschaft-umkrempeln-koennte/",
+   "d": "2026-12-28T10:16:06+00:00",
+   "lang": "de",
+   "tags": [
+    "Google Gemini"
+   ],
+   "n": 1,
+   "r": 13.8
+  },
+  {
+   "t": "KI bei medizinischen Fragen: Chatbots können richtige Antworten geben – und trotzdem gefährlich werden",
+   "s": "Laut ihren Anbietern verfügen Chatbots über Sicherheitsvorkehrungen, um medizinische Fehlinformationen zu vermeiden und so die Nutzer:innen zu schützen. Dass diese nicht ausreichen, legt eine neue Studie nahe.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-bei-medizinischen-fragen-chatbots-koennen-richtige-antworten-geben-und-trotzdem-gefaehrlich-werden-1780085",
+   "d": "2026-12-28T09:40:04+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.7
+  },
+  {
+   "t": "Berlinale-Chefin über KI im Film: „Man fühlt sich, als wäre man in einem Videospiel\"",
+   "s": "Künstliche Intelligenz im Film, ja oder nein? Bei der Berlinale ist das kein Ausschlusskriterium. Festivalchefin Tuttle hat aber schon „einige schlechte Beispiele“ gesehen, wenn KI zum Einsatz kommt.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/berlinale-chefin-ueber-ki-im-film-man-fuehlt-sich-als-waere-man-in-einem-videospiel-1780071",
+   "d": "2026-12-28T09:15:40+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.6
+  },
+  {
+   "t": "KI-Agenten bestimmen zunehmend, welche statistischen Methoden Forscher verwenden",
+   "s": "KI-Agenten beeinflussen zunehmend, welche statistischen Methoden in wissenschaftlichen Studien zum Einsatz kommen. Eine Großstudie mit 1,4 Millionen Preprints zeigt: Bestimmte Verfahren nahmen 2026 auf arXiv um das bis …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/ki-agenten-bestimmen-zunehmend-welche-statistischen-methoden-forscher-verwenden/",
+   "d": "2026-12-28T09:14:36+00:00",
+   "lang": "de",
+   "tags": [
+    "KI-Agenten"
+   ],
+   "n": 1,
+   "r": 11.6
+  },
+  {
+   "t": "Streit um strengere US-Chipregeln: Trump warnt vor Konflikt mit China und Gefahr für Taiwan",
+   "s": "Donald Trump warnt laut Axios vor einem Dritten Weltkrieg durch verschärfte US-Exportkontrollen für Chips. Den Export-Controls-Modernization-Act will er nicht unterschreiben: Das Gesetz mache einen Angriff auf Taiwan …",
+   "q": "The Decoder",
+   "l": "https://the-decoder.de/streit-um-strengere-us-chipregeln-trump-warnt-vor-konflikt-mit-china-und-gefahr-fuer-taiwan/",
+   "d": "2026-12-28T08:45:37+00:00",
+   "lang": "de",
+   "tags": [
+    "Nvidia & Chips",
+    "DeepSeek & China",
+    "Regulierung & AI Act"
+   ],
+   "n": 2,
+   "r": 29.5
+  },
+  {
+   "t": "Vom Chatfenster zum Workflow: So richtest du deinen ersten Claude-Skill im Job ein",
+   "s": "Recherchen nach festen Kriterien auswerten, wiederkehrende Berichte in Form bringen: Was Claude über das Chatfenster hinaus übernimmt – und was der Einstieg voraussetzt.",
+   "q": "t3n",
+   "l": "https://t3n.de/news/claude-skills-erstellen-workflows-automatisieren-job-1759940",
+   "d": "2026-12-28T08:25:00+00:00",
+   "lang": "de",
+   "tags": [
+    "Claude / Anthropic",
+    "Jobs & Arbeit"
+   ],
+   "n": 2,
+   "r": 25.5
+  },
+  {
+   "t": "\"KI ist ein Geschichtenerzähler\": Worauf Freelancer 2027 achten sollten, um an Projekte zu kommen",
+   "s": "Besonders wenn bei der Vorauswahl von Freelancern KI mit im Spiel ist, müssen Freiberufler einige Punkte beachten. Sherin Kharabish von der Plattform freelancer",
+   "q": "t3n",
+   "l": "https://t3n.de/news/ki-ist-ein-geschichtenerzaehler-worauf-freelancer-2027-achten-sollten-um-an-projekte-zu-kommen-1779511",
+   "d": "2026-12-28T06:30:07+00:00",
+   "lang": "de",
+   "tags": [],
+   "n": 1,
+   "r": 7.1
+  },
   {
    "t": "Trotz Kritik an Nudifier-Apps: Wie Andreessen Horowitz an KI-Nacktbildern mitverdient",
    "s": "Unzählige Frauen wurden in diesem Jahr gegen ihren Willen mithilfe von KI nackt und in entwürdigenden Posen dargestellt. Innerhalb der EU drohen Anbietern solcher Nudifier-Apps inzwischen hohe Strafen.",
@@ -18,7 +135,7 @@
     "Mistral & Europa"
    ],
    "n": 1,
-   "r": 11.2
+   "r": 9.5
   },
   {
    "t": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein",
@@ -31,7 +148,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 12.8
+   "r": 11.1
   },
   {
    "t": "KI wird nicht besser in Humor, finden Menschen - KI sieht das anders",
@@ -44,18 +161,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 12.1
-  },
-  {
-   "t": "„Gedankenlose“ KI-Nutzung: Wie Mitarbeiter bei McKinsey zum Modelmaxxing motiviert werden sollen",
-   "s": "Zwischen Januar und September 2026 sei der Token-Verbrauch der Unternehmensberatung um das Dreißigfache gestiegen. Jetzt versucht McKinsey, die dadurch verursachten Kosten wieder drastisch zu senken.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/gedankenlose-ki-nutzung-wie-mitarbeiter-bei-mckinsey-zum-modelmaxxing-motiviert-werden-sollen-1780037",
-   "d": "2026-12-27T12:10:19+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.8
+   "r": 10.4
   },
   {
    "t": "Vergiftung ohne Gift: Neue Angriffsmethode pflanzt Hintertüren in Sprachmodelle",
@@ -68,7 +174,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 9.7
+   "r": 7.9
   },
   {
    "t": "KI schickt immer mehr Menschen zum Giftnotruf",
@@ -79,7 +185,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.6
+   "r": 3.8
   },
   {
    "t": "OpenAI will ein Millennium-Problem nun auch in der stärkeren Version mit KI gelöst haben",
@@ -92,7 +198,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 11.5
+   "r": 9.8
   },
   {
    "t": "In Tencents neuen KI-Welten lassen sich einzelne Möbel verrücken",
@@ -106,7 +212,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 13.4
+   "r": 11.7
   },
   {
    "t": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
@@ -119,7 +225,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 9.4
+   "r": 7.7
   },
   {
    "t": "Wochenlanger Test zeigt: KI-Detektor Pangram bleibt deutlich hinter den eigenen Versprechen zurück",
@@ -132,43 +238,7 @@
     "Apple"
    ],
    "n": 1,
-   "r": 9.4
-  },
-  {
-   "t": "Methan-Lecks: Das unterschätzte Klimaproblem hinter dem KI-Boom",
-   "s": "Zahlreiche Rechenzentrums-Pläne in den USA sehen vor, die Anlagen netzunabhängig mit Strom zu versorgen – mithilfe spezieller Gasmotoren. Und genau das könnte e",
-   "q": "t3n",
-   "l": "https://t3n.de/news/methan-lecks-das-unterschaetzte-klimaproblem-hinter-dem-ki-boom-1779661",
-   "d": "2026-12-27T07:30:41+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.0
-  },
-  {
-   "t": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
-   "s": "Anthropics noch unveröffentlichtes Model 7 löst schwierige Matheaufgaben und schreibt Angriffscode unter 320 Zeichen und zwar ohne ausgeschriebene Gedankenkette. Weil es komplexe Aufgaben verdeckt \"im Kopf\" erledigt, …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/",
-   "d": "2026-12-26T18:46:36+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 2.9
-  },
-  {
-   "t": "58 Jahre unentdeckt: Claude findet in Apollo-8-Fotos Hinweise auf chinesischen Atomwaffentest",
-   "s": "Anthropics KI-Modell Claude hat in historischen Aufnahmen der Apollo-8-Mission Hinweise auf einen Atomwaffentest gefunden, den China im Jahr 1968 durchgeführt hat. Rund 58 Jahre war dies zuvor unentdeckt geblieben.",
-   "q": "t3n",
-   "l": "https://t3n.de/news/claude-apollo-8-atomwaffentest-1780011",
-   "d": "2026-12-26T18:06:03+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic",
-    "DeepSeek & China"
-   ],
-   "n": 1,
-   "r": 12.8
+   "r": 7.6
   },
   {
    "t": "Industrie: Lage spitzt sich zu, KI ist eine Chance",
@@ -179,59 +249,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.3
-  },
-  {
-   "t": "Verkaufsstopp für Metas KI-Brillen in den Niederlanden: Warum ein Verbot auch in Deutschland möglich wäre",
-   "s": "Wer im Alltag einer Kamerabrille begegnet, soll Aufnahmen bislang an einem kleinen weißen Lämpchen am Gestell erkennen. Doch unabhängige Tests stellen diesen Schutz infrage und bringen den Anbieter in Europa nun in …",
-   "q": "t3n",
-   "l": "https://t3n.de/news/meta-ki-brillen-verkaufsverbot-deutschland-1780005",
-   "d": "2026-12-26T14:20:17+00:00",
-   "lang": "de",
-   "tags": [
-    "Mistral & Europa"
-   ],
-   "n": 1,
-   "r": 6.2
-  },
-  {
-   "t": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
-   "s": "GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 antworten auf erste Gesundheitsfragen fast immer korrekt, knicken bei Patientenwiderstand aber massiv ein. Laut einer Science-Studie blieben nur 16,7 Prozent der Gespräche …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/studie-warnt-diskutiert-eure-gesundheitsprobleme-nicht-zu-hartnaeckig-mit-chatgpt-und-co/",
-   "d": "2026-12-26T11:19:24+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic",
-    "Google Gemini"
-   ],
-   "n": 2,
-   "r": 29.7
-  },
-  {
-   "t": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
-   "s": "Mit HappyShrimp 2.0 hat Alibaba ein KI-Musikmodell veröffentlicht, das Singstimmen aus Referenzaufnahmen nachahmt und bis zu zehn Minuten lange Songs erzeugt. Der Artikel Alibabas KI-Musikmodell HappyShrimp 2.0 soll …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/alibabas-ki-musikmodell-happyshrimp-2-0-soll-singstimmen-samt-akzent-kopieren/",
-   "d": "2026-12-26T10:19:36+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 1.5
-  },
-  {
-   "t": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
-   "s": "KI-Sprachmodelle schleusen laut einer Nature-Studie massenhaft erfundene Quellenangaben in wissenschaftliche Arbeiten ein, allein 2025 schätzungsweise über 100.000. Das Peer-Review übersieht laut UC Berkeley fast die …",
-   "q": "The Decoder",
-   "l": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/",
-   "d": "2026-12-26T10:12:25+00:00",
-   "lang": "de",
-   "tags": [
-    "Jobs & Arbeit"
-   ],
-   "n": 1,
-   "r": 3.5
+   "r": 0.6
   },
   {
    "t": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
@@ -244,20 +262,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 3.3
-  },
-  {
-   "t": "Meeting-Notizen: Warum die KI so oft falsch liegen – und wie ihr es vermeidet",
-   "s": "KI-generierte Meeting-Notizen sind enorm praktisch. Wirklich fehlerfrei arbeiten diese Systeme allerdings nicht. Das ist ein Problem.Egal ob Microsofts Teams, G",
-   "q": "t3n",
-   "l": "https://t3n.de/news/ki-meeting-notizen-fehler-1757464",
-   "d": "2026-12-26T07:00:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Jobs & Arbeit"
-   ],
-   "n": 1,
-   "r": 3.0
+   "r": 2.0
   },
   {
    "t": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
@@ -270,8 +275,8 @@
     "Nvidia & Chips",
     "DeepSeek & China"
    ],
-   "n": 1,
-   "r": 8.0
+   "n": 2,
+   "r": 18.0
   },
   {
    "t": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
@@ -531,14 +536,26 @@
  ],
  "videos": [
   {
+   "id": "7DUD8eIh2yA",
+   "t": "Jürgen Schmidhuber: „Die Chinesen haben BESSER zugehört als die Deutschen!“",
+   "q": "Everlast AI Clips",
+   "d": "2026-12-28T10:15:14+00:00",
+   "lang": "de",
+   "tags": [
+    "DeepSeek & China"
+   ],
+   "n": 1,
+   "r": 11.8
+  },
+  {
    "id": "20n8gbGwA_I",
-   "t": "Deutschland verschenkt seine KLÜGSTEN Köpfe! Eine Botschaft an junge Leute (Prof. Klaus Mainzer)",
+   "t": "„Mit technischer HALBBILDUNG steuern sie die Welt!“ Abrechnung mit Tech-Bossen (Prof. Klaus Mainzer)",
    "q": "Everlast AI Clips",
    "d": "2026-12-27T10:15:23+00:00",
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 5.5
+   "r": 3.8
   },
   {
    "id": "6a35f4UunOE",
@@ -550,7 +567,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 7.5
+   "r": 5.7
   },
   {
    "id": "O69fLZxdf-s",
@@ -562,7 +579,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 21.3
+   "r": 19.6
   },
   {
    "id": "ftiyqBmvpMs",
@@ -574,7 +591,7 @@
     "Robotik"
    ],
    "n": 2,
-   "r": 15.5
+   "r": 14.0
   },
   {
    "id": "i7cGwjQCk64",
@@ -584,7 +601,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 1.3
+   "r": 0.0
   },
   {
    "id": "gizPI5W0L4g",
@@ -596,7 +613,7 @@
     "OpenAI"
    ],
    "n": 2,
-   "r": 17.0
+   "r": 16.0
   },
   {
    "id": "pNVSE3zpe2o",
@@ -695,16 +712,6 @@
    ],
    "n": 1,
    "r": 4.0
-  },
-  {
-   "id": "cdADcf8bpTM",
-   "t": "„Das ist nicht aufhaltbar!“ KI breitet sich ins ganze UNIVERSUM aus (Jürgen Schmidhuber)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-23T10:15:02+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
   },
   {
    "id": "Ja10jidCRf8",
@@ -976,27 +983,32 @@
  ],
  "themen": [
   {
-   "name": "Claude / Anthropic",
+   "name": "OpenAI",
+   "meldungen": 4,
+   "quellen": 3
+  },
+  {
+   "name": "DeepSeek & China",
    "meldungen": 3,
    "quellen": 3
   },
   {
-   "name": "OpenAI",
+   "name": "Google Gemini",
    "meldungen": 4,
    "quellen": 2
   },
   {
    "name": "KI-Agenten",
-   "meldungen": 2,
+   "meldungen": 4,
    "quellen": 2
   },
   {
-   "name": "DeepSeek & China",
-   "meldungen": 2,
+   "name": "Claude / Anthropic",
+   "meldungen": 3,
    "quellen": 2
   },
   {
-   "name": "Jobs & Arbeit",
+   "name": "Nvidia & Chips",
    "meldungen": 2,
    "quellen": 2
   },
@@ -1006,13 +1018,8 @@
    "quellen": 2
   },
   {
-   "name": "Mistral & Europa",
-   "meldungen": 2,
-   "quellen": 1
-  },
-  {
-   "name": "Google Gemini",
-   "meldungen": 2,
+   "name": "Regulierung & AI Act",
+   "meldungen": 1,
    "quellen": 1
   }
  ],
@@ -1054,13 +1061,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 79.0,
+   "preis": 72.45,
    "cur": "HKD",
-   "d1": 0.83,
-   "m1": 25.6,
+   "d1": -7.53,
+   "m1": 9.2,
    "spark": [
-    53.6,
-    59.35,
     66.35,
     64.1,
     64.5,
@@ -1080,9 +1085,9 @@
     76.55,
     73.35,
     78.35,
-    79.0
+    72.45
    ],
-   "t": "2026-12-28T01:16+00:00"
+   "t": "2026-12-28T08:08+00:00"
   },
   {
    "name": "Tesla",
