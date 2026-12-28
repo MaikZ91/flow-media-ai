@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;color:#fff}
+#v{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 34%}#sh{position:absolute;inset:0;background:linear-gradient(#0000 46%,#000a 66%,#000d)}
+.s{position:absolute;left:64px;right:64px;display:none}.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:-.01em;white-space:nowrap;text-shadow:0 4px 30px #000a}
+.bx{background:#2F5BFF;padding:0 .16em .04em;display:inline-block;text-shadow:none}.l{font:700 36px Montserrat;letter-spacing:.06em;text-transform:uppercase;text-shadow:0 2px 14px #000}
+.b{font:600 42px/1.3 Inter;text-shadow:0 2px 14px #000;margin-top:14px}
+.c{position:absolute;right:0;width:292px;height:519px;border-radius:26px;overflow:hidden;border:5px solid #fff;box-shadow:0 40px 70px -10px #000c}.c img{width:100%;height:100%;object-fit:cover}
+#g{display:grid;grid-template-columns:repeat(11,1fr);gap:10px;margin-top:26px}#g i{height:72px;border-radius:12px;border:3px solid #fff7;font:700 28px/66px Montserrat;text-align:center;color:#fffa}#g i.y{background:#fff;border-color:#fff;color:#0B0B0B}
+#fl{position:absolute;inset:0;background:#fff;opacity:0}</style>
+<img id="v"><div id="sh"></div>
+<div class="s" style="top:1130px"><div class="o" style="font-size:112px">31 Tage Instagram.</div><span class="o bx" style="font-size:86px;margin-top:14px">Die ehrliche Bilanz.</span></div>
+<div class="s" style="top:1020px"><div class="c"><img src="best.jpg"></div><div style="padding-top:130px"><div class="l">Mein bestes Reel</div><div class="o" id="n1" style="font-size:230px"></div><div class="b" style="margin:0">Views</div></div></div>
+<div class="s" style="top:1020px"><div class="c"><img src="low.jpg"></div><div style="padding-top:130px"><div class="l">Mein Flop</div><div class="o" style="font-size:230px">11</div><div class="b" style="margin:0">Views. Ja, elf.</div></div></div>
+<div class="s" style="top:1090px"><div class="o" id="pt" style="font-size:112px"></div><div id="g"></div></div>
+<div class="s" style="top:1020px"><div class="c"><img src="heli.jpg"><div style="position:absolute;left:0;right:0;bottom:0;background:#0B0B0B;font:700 24px/54px Montserrat;text-align:center">KI-Video</div></div><div style="padding-top:120px"><div class="l">Mein bester Moment</div><div class="o" style="font-size:134px;margin-top:10px">Weg vom<br>KI-Video.</div></div></div>
+<div class="s" style="top:1110px"><div class="o" style="font-size:174px"><span class="bx">Hin zu echt.</span></div></div>
+<div class="s" style="top:1110px"><div class="l">Und jetzt?</div><div class="o" style="font-size:124px;margin-top:10px">Die Ersten sind<br>schon dabei.</div></div>
+<div class="s" style="top:1090px"><div class="o" style="font-size:180px"><span class="bx">Komm dazu.</span></div><div class="b" style="font-size:48px;font-weight:700">5-Tage Focus-Challenge · kostenlos</div><div class="b" id="cta" style="font-size:46px;font-weight:700;display:inline-block;background:#fff;color:#0B0B0B;text-shadow:none;padding:12px 28px;border-radius:50px;margin-top:22px;transform-origin:0 50%">Link in der Bio</div></div>
+<div id="fl"></div><script>
+const B=window.BEAT=0.4290,T=[0,5,9,13,18,23,27,31,36].map(x=>x*B);window.DUR=T[8];const $=q=>document.querySelector(q),c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return 1+2*Math.pow(x-1,3)+Math.pow(x-1,2)};
+const CL=[['1',61],['2',48],['5',45],['3',42],null,['6',52],null,['4',44]],Z=[1.12,1,1,1.1,1,1,1,1.12],OFF=[6,0,0,0,0,0,0,0];
+$('#g').innerHTML=[...Array(31)].map((_,i)=>`<i>${i+1}</i>`).join('');const S=[...document.querySelectorAll('.s')];
+window.setT=async t=>{let k=0;while(k<7&&t>=T[k+1]-1e-4)k++;const u=t-T[k],d=T[k+1]-T[k],im=$('#v');S.forEach((e,i)=>e.style.display=i==k?'block':'none');
+im.src=CL[k]?`c/${CL[k][0]}_${String(Math.min(CL[k][1],1+Math.floor(Math.min(1,u*30/CL[k][1])*CL[k][1]*.999*1))).padStart(3,'0')}.jpg`:k==4?'10_lachen_schwarzweiss.jpg':'7_hand_aufs_herz.jpg';
+if(CL[k]){const F=OFF[k],N=CL[k][1]-F,r=Math.min(1,N/(d*30));im.src=`c/${CL[k][0]}_${String(F+Math.min(N,1+Math.floor(u*30*r))).padStart(3,'0')}.jpg`}
+const bp=(t%B)/B;im.style.transform=`scale(${Z[k]+.03*u+.05*Math.exp(-u*10)+.008*Math.exp(-bp*5)})`;$('#fl').style.opacity=k?.55*Math.exp(-u*16):0;
+const e=S[k];e.style.transform=k?`translateY(${70*(1-bk(u/.28))}px)`:`scale(${1+.05*Math.exp(-t*9)})`;e.style.transformOrigin='0 0';
+if(k==0)e.querySelector('.bx').style.clipPath=`inset(0 ${100-100*eo((t-.12)/.28)}% 0 0)`;
+if(k==1)$('#n1').textContent=Math.round(1915*eo(u/.9)).toLocaleString('de-DE');
+if(k==1||k==2||k==4)e.querySelector('.c').style.transform=`rotate(${(k==2?-4:4)*bk(u/.3)}deg) scale(${.7+.3*bk(u/.3)})`;
+if(k==3){const n=u<.55?Math.floor(8*c(u/.5)):u<1.25?8:8+Math.floor(23*c((u-1.25)/.5));[...$('#g').children].forEach((x,i)=>x.className=i<n&&i!=3&&i!=13?'y':'');$('#pt').innerHTML=u<.55?'Tag für Tag.':u<1.25?'<span class="bx">3 Tage Pause.</span>':'Dann weiter.'}
+
+if(k==7){$('#cta').style.transform=`scale(${bk((u-.4)/.3)*(1+.02*Math.sin(u*7))})`}
+await im.decode().catch(()=>{})};
+Promise.all(['700 60px Oswald','700 40px Montserrat','600 40px Inter','700 40px Inter'].map(f=>document.fonts.load(f))).then(()=>window.ready=1);
+</script>
