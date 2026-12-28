@@ -43,7 +43,7 @@
 | [28](#tag-28) | Demonstration / Proof | Story | — | Buch- oder Podcast-Empfehlung zu deinem Thema | ✓ 26.12.2026 Reel R102 „Mein Buchtipp? Mein eigenes.“ (3D-Buch, echte Seiten der Leseprobe) <https://www.instagram.com/reel/DhakC8yC2v5/> + Story <https://www.instagram.com/stories/flow.media.ai/4060716042702675126> |
 | [29](#tag-29) | PAS | Talking-Head-Reel | Problem der Zielgruppe, mit einem Impuls zum Umgang | Reel als Story, Frage „Kennst du das auch?“ | ✓ 27.12.2026 Reel „Du machst alles selbst? Stell jemanden ein.“ (R103, Folge 1 „Ich baue mein KI-Team“) https://www.instagram.com/reel/DhdIbT8pdLq/ + Story · Tag 30 und 31 in derselben Richtung, siehe `content/strategie/serie-ki-team.md` |
 | [30](#tag-30) | Behind the scenes | Story | — | Key Takeaways aus einem Call, Teilnehmer taggen nur mit Absprache | ✓ 28.12.2026 Reel „Mein KI-Mitarbeiter hat Mist gebaut.“ (R105, Folge 4 „Ich baue mein KI-Team“) https://www.instagram.com/reel/Dhft290xAsw/ + Story |
-| [31](#tag-31) | Behind the scenes | Einzelbild | Emotionale Caption: wie der Monat war, Learnings und Erfolge | Sprech-Story über Erfolge, Learnings und Fails | offen |
+| [31](#tag-31) | Behind the scenes | Einzelbild | Emotionale Caption: wie der Monat war, Learnings und Erfolge | Sprech-Story über Erfolge, Learnings und Fails | ✓ 28.12.2026 Reel R108 „31 Tage Instagram. Die ehrliche Bilanz.“ <https://www.instagram.com/reel/DhgenH-yEXL/> + Story |
 
 ## Beschreibung je Tag (aus der Notion-Vorlage, sinngemäß)
 
