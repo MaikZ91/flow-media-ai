@@ -69,11 +69,14 @@ Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und au
 „Immer wenn ich da was Neues hochlade, sollte es eigentlich daher kommen.“ Dieser Ordner im Repo ist nur eine Kopie.
 
 1. Drive-Ordner `01_Marketing/Content/Personal` (ID in `CLAUDE.md`) mit allen Unterordnern auflisten (`search_files`, `'<ID>' in ancestors`, alle Seiten bis kein `nextPageToken` mehr kommt).
-2. Mit der Liste unten vergleichen. **Neu** in Drive: herunterladen, ansehen, in den Pool übernehmen und bevorzugt als Nächstes nutzen. **Weg** aus Drive: hier als gesperrt markieren. Die Café-Bilder (`cafe-dezember/`) stammen aus Maiks Videos und stehen nicht in Drive, sie bleiben erlaubt.
+2. Mit der Liste unten vergleichen. **Neu** in Drive: herunterladen, ansehen, in den Pool übernehmen und bevorzugt als Nächstes nutzen. **Weg** aus Drive: hier als gesperrt markieren. Auch die Café-Bilder und -Clips liegen dort (Unterordner `Café Dezember 2026`).
 3. Liste aktualisieren. Screenshots von Beiträgen auf das Foto zuschneiden, ohne Namen und Kommentare. Fotos mit erkennbaren anderen Personen nicht nutzen.
 4. Ist Drive nicht erreichbar: nur Fotos aus der letzten Liste nehmen und Maik das im Bericht sagen.
 
 **Stand 29.12.2026, 15:35 Uhr**
 - `Portraits`: IMG_0726, 0756, 0762, 0981, 1049, 1052, 1108, 1109, 1110, 1111, 1137, 1139, 1241, `1 (1).JPG` (Brücke), 4 weitere Dateien: AD4204D1 (Profil S/W), 903C64B3 (Kreis mit Wellen), copy_52D1B322 (Flow-Plakat lila), copy_399AAA5E (Video)
 - `Arbeitsplatz`: copy_98206B52, copy_E3D7030F, 5B3F234F
+- `Café Dezember 2026`: 10 Bilder und 6 Clips, gleiche Namen wie in `cafe-dezember/`
 - `Kreativität und Hobbys`: IMG_0447, 0448, 1113, 1136, 1138
+
+**Neues Material immer auch nach Drive (Maik, 29.12.2026):** Schneidet Claude aus Maiks Videos Bilder oder B-Roll, kommen sie sofort in einen eigenen Unterordner unter `Content/Personal` (Name = Anlass + Monat) und in die Liste oben.
