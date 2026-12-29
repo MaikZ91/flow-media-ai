@@ -1184,6 +1184,8 @@ function introSteps() {
   ].filter(x => !HANDY || x.id !== "projekt");
 }
 
+/* Small way B under the install video, lead agent only (Maik, 29.12.2026) */
+const WEG_B = `<p style="font-size:13.5px;line-height:1.5;margin:16px 0 0;opacity:.8"><b>Kein Laptop da?</b> Weg B: <a href="tage.html?geraet=handy" data-wegb style="font-weight:600;text-decoration:underline">denselben Lead-Agenten am Handy bauen</a>. Du nimmst dabei weniger KI-Basics mit, und dein Fortschritt beginnt dort neu.</p>`;
 const sysOn = () => ["lead", "content"].includes(proj());
 const sysFrame = q => `<iframe class="ex" style="height:4500px;background:#0A0A0A;width:calc(100% + 40px);max-width:none;margin:4px -20px 18px;border:0;border-radius:0" src="beispiele/kundensystem.html${q}" title="Vorschau auf das fertige Kundensystem" loading="lazy"></iframe>`;
 function daySteps(n) {
@@ -1194,7 +1196,7 @@ function daySteps(n) {
   // Day 1 starts with the finished system, then says which part the participant builds (Maik, 29.12.2026)
   if (n === 1 && sysOn()) S.push({ id: "ganzes", kurz: "Vorschau", t: "Da geht es hin", h: `<p class="st1">Das ist mein fertiges System, um Kunden zu gewinnen. Einen Teil davon baust du in den nächsten fünf Tagen selbst, als Prototyp: ${proj() === "lead" ? "den Lead-Agenten" : "den Content-Agenten"}.</p>${sysFrame("?start=" + proj())}` });
   if (d.hallo) S.push({ id: "hallo", kurz: "Hallo", t: "Kurz von Maik", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/${d.hallo[0]}.jpg" src="media/${d.hallo[0]}.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: ${esc(d.hallo[1])}.</p>` });
-  if (d.video) S.push({ id: "video", kurz: "Video", t: "Schau das Video", h: `<video controls playsinline preload="metadata" poster="${V}${d.video[0]}.jpg" src="${V}${d.video[0]}.mp4"></video><p class="vt">${esc(d.video[1])}</p><div class="ln"><a href="${d.video[2]}" target="_blank" rel="noopener"><b>Textanleitung in Flow DNA ↗</b><span>Dieselbe Lektion zum Nachlesen</span></a></div>` });
+  if (d.video) S.push({ id: "video", kurz: "Video", t: "Schau das Video", h: `<video controls playsinline preload="metadata" poster="${V}${d.video[0]}.jpg" src="${V}${d.video[0]}.mp4"></video><p class="vt">${esc(d.video[1])}</p><div class="ln"><a href="${d.video[2]}" target="_blank" rel="noopener"><b>Textanleitung in Flow DNA ↗</b><span>Dieselbe Lektion zum Nachlesen</span></a></div>${n === 1 && proj() === "lead" ? WEG_B : ""}` });
   if (n === 3 && !HANDY) S.push({ id: "wahl", kurz: "Dein Projekt", t: P() ? "Baust du noch das hier?" : "Was willst du bauen?", h: projPick() });
   if (n === 4 && !P()) S.push({ id: "wahl", kurz: "Dein Weg", t: "Dein Weg für heute", h: wegPick(n) });
   S.push({ id: "satz", kurz: "Verstehen", t: "Das Wichtigste", h: `<p class="st1">${d.lead}</p><p>${d.theory}</p>` });
@@ -1332,6 +1334,7 @@ document.addEventListener("click", async e => {
   const wg = e.target.closest("[data-weg]"); if (wg) { store.set("weg", wg.dataset.weg); cap("five_day_weg", { tag: kS.n, weg: wg.dataset.weg }); kS.S = daySteps(kS.n); show(); return; }
   const tl = e.target.closest("[data-tool]"); if (tl) { store.set("tool", tl.dataset.tool); el.querySelectorAll("[data-tool]").forEach(b => b.classList.toggle("on", b === tl)); refreshPrompts(); return; }
   if (e.target.closest("[data-example]")) { const d = DAYS[kS.n - 1], f = store.get("f", {}); d.fields.forEach(k => { f[k] = ex(k); }); store.set("f", f); el.querySelectorAll("[data-f]").forEach(i => { i.value = f[i.dataset.f] || ""; }); refreshPrompts(); return; }
+  if (e.target.closest("[data-wegb]")) cap("five_day_weg_b", {});
   const cp = e.target.closest("[data-copy]");
   if (cp) { const t = cp.previousElementSibling.textContent; try { await navigator.clipboard.writeText(t); cp.textContent = "✓ Kopiert"; } catch { const r = document.createRange(); r.selectNodeContents(cp.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); cp.textContent = "Markiert – jetzt kopieren"; } cap("five_day_copy", { tag: kS.n, prompt: "p-" + cp.dataset.copy }); return; }
   if (e.target.closest("[data-wa]")) cap("five_day_share", { tag: kS.n });
