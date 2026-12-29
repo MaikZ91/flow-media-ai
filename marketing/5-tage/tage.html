@@ -121,12 +121,14 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "ht
 <script>
 const V = "../../flow-dna/kurse/ki-basics/videos/";
 const FIVE = window.FIVE || {};
+/* Test version "on the phone" (Maik, 29.12.2026): only with ?geraet=handy, lead agent + Claude app. Own storage; no funnel events, no survey is sent. */
+const HANDY = /[?&]geraet=handy/.test(location.search);
 const store = {
-  get(k, d) { try { const v = localStorage.getItem("flow5-" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("flow5-" + k, JSON.stringify(v)); } catch {} }
+  get(k, d) { try { const v = localStorage.getItem((HANDY ? "flow5h-" : "flow5-") + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem((HANDY ? "flow5h-" : "flow5-") + k, JSON.stringify(v)); } catch {} }
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const cap = (e, p) => { try { posthog.capture(e, p); } catch {} };
+const cap = (e, p) => { if (HANDY) return; try { posthog.capture(e, p); } catch {} };
 
 /* Shared project fields: what you type on one day is reused on later days. */
 const FIELDS = {
@@ -179,7 +181,7 @@ const syncEx = () => { const f = store.get("f", {}); let ch = false;
   if (ch) store.set("f", f); };
 const ph = k => "[" + FIELDS[k][0].replace(/\?.*$/, "").replace(/ \(.*\)$/, "") + "]";
 const v = k => val(k) || ph(k);
-const tool = () => store.get("tool", "claude");
+const tool = () => HANDY ? "claude" : store.get("tool", "claude");
 const file = () => tool() === "codex" ? "AGENTS.md" : "CLAUDE.md";
 const skilldir = () => tool() === "codex" ? ".agents/skills" : ".claude/skills";
 const SHARE_ON = () => store.get("share", true);
@@ -278,7 +280,7 @@ const PROJ = {
     p5: ["Bau das ein, was mir noch fehlt.", "Mach den Einstieg klar: Wer die Seite zum ersten Mal öffnet, versteht in fünf Sekunden, was er tun kann.", "Ersetz Beispiele durch meine echten Inhalte, soweit du sie kennst.", "Geh jeden Knopf durch und reparier, was nicht funktioniert."],
     hin: "Dein Prototyp läuft auf deinem Gerät. Login, Datenbank und Onlinestellen kommen danach.", ok: "Ich habe die Funktion selbst ausprobiert." }
 };
-const proj = () => { const p = store.get("proj", null); return PROJ[p] ? p : null; };
+const proj = () => { if (HANDY) return "lead"; const p = store.get("proj", null); return PROJ[p] ? p : null; };
 const P = () => PROJ[proj()];
 const mein = s => s.replace(/^dein/, "mein");
 /* Suggestion for people who already told us their idea before this step existed */
@@ -963,7 +965,125 @@ Sag mir zum Schluss ehrlich in drei Punkten, was noch fehlt, bevor ich das im ec
    share: () => "Tag 5: Der Prototyp von meinem Content-Agenten ist fertig, gebaut in fünf Tagen mit je 15 Minuten.",
    finaleText: "Dein Content-Agent schreibt jetzt in deinem Ton. Damit er auch von selbst auf Instagram postet, verbinden wir ihn gemeinsam mit deinem Konto, auf Wunsch mit einem Lead-Agenten dazu. Im kostenlosen Erstgespräch schauen wir, was bei dir zuerst Sinn ergibt." }
 };
-const OVER = { ideen: LAB, lead: LEAD, content: CONT };
+/* Phone version of LEAD. Same five days, but the project instructions in the Claude app replace the folder:
+   handbook (day 2) and skill (day 3) are pasted there, the page is an artifact that grows in one fixed chat.
+   Link sharing and own skills are not relied on: the app can't change sharing, own skills on the phone are unconfirmed. */
+const H_CHAT = ["Haupt-Chat öffnen", "Claude-App → <strong>Projekte</strong> → „Mein Lead-Agent“ → den Chat von Tag 1. Dort wächst deine Seite."];
+const H_NEW = "Geh zurück ins Projekt „Mein Lead-Agent“ und starte dort einen <strong>neuen Chat</strong>. Wichtig: im Projekt, nicht über die Startseite der App.";
+const H_MAIN = "Schick das in deinen <strong>Haupt-Chat</strong>, den von Tag 1.";
+const H_ANW = "Projekt „Mein Lead-Agent“ öffnen → <strong>Anweisungen</strong> (je nach App-Version hinter den drei Punkten oder dem Zahnrad) → einfügen → speichern.";
+const hPage = n => `Aktualisiere meine Seite „Mein Lead-Agent“, die du hier in diesem Chat als Artefakt gebaut hast. Aufbau und Aussehen bleiben, du ergänzt nur. Hak in der Leiste die ersten ${n} Stationen ab. Gibt es die Seite in diesem Chat nicht, leg sie neu als Artefakt an: ${LEAD_AREAS}`;
+const H_RULES = `Regeln: Texte in meinem Ton, erste Nachrichten nach meiner Anleitung „nachricht-schreiben“. Erfinde keine Kunden, Zahlen oder Bewertungen, Beispiele kennzeichnest du als Beispiel. Die Seite ist fürs Handy gemacht und braucht nichts von außen.`;
+const H_OPEN = "Tippe im Haupt-Chat auf die Seite „Mein Lead-Agent“. ";
+const LEAD_H = {
+ 1: {
+   lead: "Heute geht es ums Einrichten, komplett am Handy. Du installierst die Claude-App, legst ein Projekt an und schickst deinen ersten Auftrag ab. Danach steht die Seite, auf der dein Lead-Agent wächst.",
+   theory: "Das Projekt ist das Zuhause deines Agenten. Alles, was du darin anlegst, bleibt zusammen. <strong>Der Lead-Agent kann heute noch nichts,</strong> er ist nur eingerichtet. Jeden Tag kommt ein Teil dazu.",
+   steps: [["App installieren", "Such im App Store oder bei Google Play nach „Claude“ von Anthropic, installier die App und melde dich an."], ["Projekt anlegen", "In der App links oben das Menü öffnen → <strong>Projekte</strong> → neues Projekt. Name: <code>Mein Lead-Agent</code>."], ["Chat im Projekt starten", "Öffne im Projekt einen neuen Chat. Das ist dein <strong>Haupt-Chat</strong>, hier arbeitest du alle fünf Tage."], ["Prompt abschicken", "Felder ausfüllen, kopieren, einfügen, abschicken."]],
+   prompts: [["main", "Prompt für den Haupt-Chat", () => `Ich baue in fünf Tagen einen Lead-Agenten als Prototyp, komplett am Handy. Heute richte ich ihn nur ein. Bau mir dafür hier im Chat eine HTML-Seite als Artefakt mit dem Namen „Mein Lead-Agent“:
+
+${LEAD_AREAS}
+
+In der Leiste ist nur „Eingerichtet“ abgehakt. Nur „Mein Angebot“ ist ausgefüllt. In den anderen Bereichen steht: „Kommt an Tag 2“, „Kommt an Tag 3“ und bei Kontakte „0 von 5 · kommt an Tag 4“. Erfinde keine Inhalte dafür und such noch nichts.
+
+Projektname: ${v("name")}
+Mein Angebot: ${v("idea")}
+Für wen: ${v("audience")}
+Stil: ${val("style") || "frei wählbar, passend zum Angebot"}
+
+Die Seite ist fürs Handy gemacht: große Schrift, klarer Farbkontrast, nichts läuft seitlich raus. Diese Seite erweitern wir in den nächsten Tagen in genau diesem Chat.` + markLine() + shareLine("die Startseite meines Lead-Agenten"), "Prompt kopieren", "Schick das in den neuen Chat <strong>in deinem Projekt</strong>. Er wird dein Haupt-Chat."]],
+   result: "Tippe im Chat auf die Seite. Steht dein Angebot drin und ist „Eingerichtet“ abgehakt? Dann läuft alles. Benenn den Chat noch in <strong>Haupt-Chat</strong> um, damit du ihn morgen wiederfindest, und mach einen Screenshot.",
+   check: ["Die Claude-App ist installiert und ich bin angemeldet.", "Mein Projekt „Mein Lead-Agent“ ist angelegt.", "Der Prompt ist in einem Chat <strong>im Projekt</strong> abgeschickt.", "Die Seite ist offen, mein Angebot steht drin.", "Ich habe den Screenshot mit einem Satz zu mir in der Gruppe gepostet."] },
+ 2: {
+   lead: "Ein guter Lead-Agent muss zuerst dich kennen. Heute schreibt er sein Handbuch: was du anbietest, wie du klingst und wer deine Kunden sind. Die Zielgruppe leitet er selbst ab.",
+   theory: "Am Rechner heißt dieses Handbuch CLAUDE.md. Am Handy kommt es in die <strong>Anweisungen deines Projekts</strong>. Claude liest sie bei jedem Chat in diesem Projekt zuerst.",
+   buildText: "Erst entsteht das Handbuch. Dann prüfst du in einem neuen Chat, ob dein Agent dich kennt, und trägst alles auf der Seite ein.",
+   steps: [H_CHAT, ["Handbuch schreiben lassen", "Vier Felder ausfüllen, Prompt 1 in den Haupt-Chat schicken."], ["In die Anweisungen einfügen", "Handbuch kopieren. " + H_ANW], ["Testen und eintragen", "Prompt 2 in einem neuen Chat im Projekt, Prompt 3 wieder im Haupt-Chat."]],
+   prompts: [["main", "Prompt 1 · Handbuch schreiben", () => `Schreib mir das Handbuch für meinen Lead-Agenten. Ich füge es gleich in die Anweisungen dieses Projekts ein, damit du es in jedem Chat zuerst liest. Nimm mein Angebot aus der Seite „Mein Lead-Agent“ in diesem Chat. Halte es kurz und gib es mir in einem einzigen Textblock zum Kopieren:
+
+# Projekt
+Name, Angebot und für wen es ist. Ich baue gerade meinen Lead-Agenten als Prototyp.
+
+# Über mich
+${v("who")}
+
+# Meine Zielgruppe
+Leite sie selbst aus meinem Angebot ab, in drei Zeilen: wer meine Kunden sind (Unternehmen oder Privatpersonen), woran man erkennt, dass jemand passt, und wen mein Lead-Agent suchen soll. Bei Privatpersonen sind das niemals einzelne Menschen, sondern Stellen, die mit ihnen zu tun haben und mich empfehlen könnten.
+
+# So arbeiten wir
+Ton: ${v("tone")}
+
+# Regeln
+- Immer: ${v("always")}
+- Nie: ${v("never")}
+- Nichts erfinden. Fehlt eine Angabe, frag nach.
+
+Such noch keine Kontakte und ändere die Seite noch nicht.`, "Handbuch schreiben", H_MAIN + " Danach das Handbuch kopieren und einfügen: " + H_ANW],
+   ["test", "Prompt 2 · in einem NEUEN Chat im Projekt", () => `Was weißt du über mich? Antworte nur mit dem, was in den Anweisungen dieses Projekts steht: was ich anbiete, wer meine Kunden sind, wen mein Lead-Agent suchen wird und wie er klingen soll. Steht dort nichts, sag mir das ehrlich.`, "Neuer Chat, dann:", H_NEW + " Kennt er dich, obwohl der Chat ganz leer ist? Dann wirkt dein Handbuch."],
+   ["seite", "Prompt 3 · wieder im Haupt-Chat", () => `Mein Handbuch steht jetzt in den Anweisungen dieses Projekts. ${hPage(2)}
+
+Füll den Bereich „Meine Zielgruppe“ nur mit dem, was im Handbuch steht: wer meine Kunden sind, wen mein Lead-Agent suchen wird und warum. Zeig darunter klein, wie er klingen soll und was er nie tut. Such noch keine Kontakte.` + shareLine("mein Lead-Agent kennt mich und meine Zielgruppe"), "Zurück in den Haupt-Chat", H_MAIN]],
+   result: H_OPEN + "Stimmt deine Zielgruppe, und sind das die richtigen Kontakte für dich? Wenn nicht, sag es in einem Satz und ändere es auch in den Anweisungen. Dann Screenshot machen.",
+   check: ["Das Handbuch steht in den Anweisungen meines Projekts.", "Im neuen Chat wusste Claude, was ich anbiete.", "Meine Zielgruppe steht auf der Seite, und sie stimmt.", "Ich habe den Screenshot in der Gruppe gepostet."] },
+ 3: {
+   lead: "Dein Agent weiß, wer zu dir passt. Heute lernt er, wie du jemanden zum ersten Mal anschreibst. Ein Skill ist eine Anleitung, die er benutzt, sobald die Aufgabe dran ist.",
+   theory: "Am Rechner ist ein Skill eine eigene Datei. Am Handy kommt er als eigener Abschnitt <strong>unter dein Handbuch in die Anweisungen</strong>. Die Wirkung ist dieselbe: einmal erklären, immer können.",
+   get steps() { return [H_CHAT, ["Skill schreiben lassen", "Vier Felder ausfüllen, Prompt 1 in den Haupt-Chat schicken. " + P().tip], ["Unter das Handbuch setzen", "Skill kopieren und in den Anweisungen <strong>unter</strong> das Handbuch einfügen. Das Handbuch bleibt stehen."], ["Testen und eintragen", "Prompt 2 in einem neuen Chat im Projekt, Prompt 3 wieder im Haupt-Chat."]]; },
+   prompts: [["main", "Prompt 1 · Skill schreiben", () => `Schreib mir einen Skill für diese wiederkehrende Aufgabe: ${v("task")}. Ich füge ihn unter mein Handbuch in die Anweisungen dieses Projekts ein. Er soll zu meinem Handbuch und meinem Ton passen. Gib ihn mir in einem einzigen Textblock zum Kopieren:
+
+# Skill: nachricht-schreiben
+Ein Satz, wann er benutzt wird: immer, wenn ich jemanden zum ersten Mal anschreiben will, auch wenn ich den Skill nicht nenne.
+## Ablauf
+Diese Schritte als nummerierte Liste: ${v("steps")}
+## Gutes Ergebnis
+${v("good")}
+## Nie
+${v("avoid")}
+## Prüfe vor der Ausgabe
+Eine kurze Checkliste aus den Punkten oben.
+
+Ändere die Seite noch nicht.`, "Skill schreiben", H_MAIN + " Danach den Skill kopieren und unter dein Handbuch setzen: " + H_ANW],
+   ["test", "Prompt 2 · in einem NEUEN Chat im Projekt", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht. Der Empfänger ist erfunden: Denk dir eine Stelle aus, die zu meiner Zielgruppe passt, nenn sie „Beispiel-Kontakt“ und gib ihr ein erfundenes Detail, auf das du dich beziehst. Für dieses eine Beispiel ist das erlaubt. Schreib die Nachricht vollständig aus, ohne Platzhalter, und unterschreib mit meinem Projektnamen. Such noch keine echten Kontakte.
+
+Sag mir danach, ob du dafür einen Skill aus den Anweisungen benutzt hast und welchen.`, "Neuer Chat, dann:", H_NEW + " Nutzt er deinen Skill, ohne dass du ihn nennst? Dann kopier die Nachricht, du brauchst sie gleich."],
+   ["seite", "Prompt 3 · wieder im Haupt-Chat", () => `Mein Skill „nachricht-schreiben“ steht jetzt in den Anweisungen dieses Projekts. ${hPage(3)}
+
+Zeig im Bereich „Meine erste Nachricht“ die Nachricht, die ich unten einfüge, gekennzeichnet als Beispiel. Darunter: Name des Skills und seine Schritte in Kurzform. Habe ich unten nichts eingefügt, schreib mit dem Skill selbst ein Beispiel an einen erfundenen „Beispiel-Kontakt“.` + shareLine("mein erster Skill: Mein Lead-Agent schreibt wie ich") + `
+
+Meine Nachricht aus dem Test:
+`, "Zurück in den Haupt-Chat", H_MAIN + " Häng ganz unten die Nachricht aus dem Test an."]],
+   result: H_OPEN + "Klingt die Beispiel-Nachricht nach dir, und steht dein Skill darunter? Wenn etwas nicht passt, sag es in einem Satz.",
+   check: ["Der Skill steht unter dem Handbuch in den Anweisungen.", "Im neuen Chat hat Claude den Skill von selbst benutzt.", "Die Beispiel-Nachricht auf der Seite klingt nach mir.", "Ich habe den Screenshot in der Gruppe gepostet."] },
+ 4: {
+   get steps() { return [H_CHAT, ["Eine Angabe machen", esc(P().w) + " Ein Satz reicht."], ["Probelauf starten", "Prompt abschicken. Ist die <strong>Websuche</strong> aus, schalte sie über das Plus neben dem Textfeld ein. Lass die App offen, bis er fertig ist."], ["Ausprobieren", "Öffne die Seite, prüf die Links und sag in einem Satz, was fehlt."]]; },
+   prompts: [["main", "Prompt · Skill anwenden, Probelauf", () => `Heute macht mein Lead-Agent einen Probelauf. Nutze die Websuche. Meine Antwort auf „${P().w}“: ${val("wunsch") || "[hier eintragen]"}
+
+${list(P().p4)}
+
+${hPage(4)}
+
+${H_RULES}
+
+Erklär mir zum Schluss in drei Sätzen, wen du gefunden hast und bei wem du dir unsicher bist.` + shareLine("mein Lead-Agent hat seinen ersten Probelauf gemacht"), "Prompt kopieren", H_MAIN]],
+   result: H_OPEN + "Siehst du bis zu fünf Kontakte mit Link und Einschätzung? Dann hat dein Lead-Agent zum ersten Mal gearbeitet. Mach einen Screenshot, Namen von Kontakten deckst du für die Gruppe besser ab.",
+   get check() { return ["Ich habe den Prompt im Haupt-Chat abgeschickt.", "Auf meiner Seite stehen echte Kontakte mit Link.", esc(P().ok), "Ich habe einen Screenshot in der Gruppe gepostet."]; } },
+ 5: {
+   get steps() { return [H_CHAT, ["Angabe machen", esc(P().e)], ["Fertig bauen lassen", "Prompt abschicken. Gefällt dir etwas nicht, sag es in einem Satz. Zwei, drei Runden sind normal."], ["Öffnen und zeigen", "Öffne die Seite und mach zwei Screenshots."]]; },
+   prompts: [["main", "Prompt · Prototyp fertig machen", () => `Heute machen wir meinen Prototyp fertig. Meine Antwort auf „${P().e}“: ${val("echt") || "[hier eintragen]"}
+
+Das ist zu tun:
+${list(P().p5.map(x => x.replace(" Er bleibt auf dem Gerät gespeichert.", "")))}
+
+${hPage(5)}
+
+${H_RULES} Was schon gut funktioniert, bleibt erhalten.
+
+Sag mir zum Schluss ehrlich in drei Punkten, was noch fehlt, bevor ich das im echten Alltag nutzen kann.` + markLine() + shareLine("meinen Prototyp: Lead-Agent"), "Prompt kopieren", H_MAIN]],
+   result: H_OPEN + "Das ist dein Prototyp, gebaut am Handy in fünf Tagen à 15 Minuten. Mach zwei Screenshots, Namen von Kontakten deckst du für die Gruppe besser ab.",
+   check: ["Ich habe den Prompt im Haupt-Chat abgeschickt.", "Auf der Seite sind alle fünf Stationen abgehakt.", "Mindestens eine Nachricht würde ich so abschicken.", "Ich habe meinen Prototyp in der Gruppe gezeigt."] }
+};
+[1, 2, 3, 4, 5].forEach(n => Object.setPrototypeOf(Object.assign(LEAD_H[n], { video: null, hallo: null, bonus: null, toolSwitch: false }), LEAD[n]));
+const OVER = { ideen: LAB, lead: HANDY ? LEAD_H : LEAD, content: CONT };
 DAYS_BASE.forEach((d, i) => { DAYS[i] = new Proxy(d, { get: (t, k) => { const o = OVER[proj()]; return o && k in o[i + 1] ? o[i + 1][k] : t[k]; } }); });
 
 const GROUP_RULE = `<div class="rule"><span class="ic" aria-hidden="true">!</span><p><strong>So nutzt du die Gruppe:</strong> Poste dein Ergebnis und hol dir Feedback, das ist der wichtigste Teil. Fragen stellst du nur, wenn du <strong>technisch festhängst</strong> und nicht weiterkommst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</p></div>`;
@@ -986,7 +1106,7 @@ const umf = () => store.get("umf", {});
 const umfFilled = a => !!(a.rolle || (a.pain || []).length || a.projekt || ["pain_text", "idee", "learning", "name"].some(k => (a[k] || "").trim()));
 function umfSend() {
   const a = umf(), j = JSON.stringify(a);
-  if (!umfFilled(a) || store.get("umf-sent", "") === j) return;
+  if (HANDY || !umfFilled(a) || store.get("umf-sent", "") === j) return;
   store.set("umf-sent", j);
   const SB = "https://ykleosfvtqcmqxqihnod.supabase.co", K = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
   const body = Object.assign({}, a, { kohorte: FIVE.kohorte || null, geraet: store.get("umf-id", null) || (store.set("umf-id", Math.random().toString(36).slice(2, 10)), store.get("umf-id", "")) });
@@ -1058,10 +1178,10 @@ function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
     { id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() },
-    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, ${sysOn() ? "die Startseite " + P().akk.replace("deinen", "deines") : "erste Projektkarte"}. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>${HANDY ? "Claude-App" : "Claude oder Codex"} einrichten, ${sysOn() ? "die Startseite " + P().akk.replace("deinen", "deines") : "erste Projektkarte"}. ${HANDY ? "Du brauchst nur dein Handy und die Claude-App." : "Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus)."}</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
     { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
-  ];
+  ].filter(x => !HANDY || x.id !== "projekt");
 }
 
 const sysOn = () => ["lead", "content"].includes(proj());
@@ -1070,19 +1190,19 @@ function daySteps(n) {
   if (n === 0) return introSteps();
   const d = DAYS[n - 1], S = [];
   // Whoever skipped the intro picks the project at the start of day 1; day 3 asks once more before the skill is built
-  if (n === 1 && !stepsDone(0).includes("projekt")) S.push({ id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() });
+  if (n === 1 && !HANDY && !stepsDone(0).includes("projekt")) S.push({ id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() });
   // Day 1 starts with the finished system, then says which part the participant builds (Maik, 29.12.2026)
   if (n === 1 && sysOn()) S.push({ id: "ganzes", kurz: "Vorschau", t: "Da geht es hin", h: `<p class="st1">Das ist mein fertiges System, um Kunden zu gewinnen. Einen Teil davon baust du in den nächsten fünf Tagen selbst, als Prototyp: ${proj() === "lead" ? "den Lead-Agenten" : "den Content-Agenten"}.</p>${sysFrame("?start=" + proj())}` });
   if (d.hallo) S.push({ id: "hallo", kurz: "Hallo", t: "Kurz von Maik", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/${d.hallo[0]}.jpg" src="media/${d.hallo[0]}.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: ${esc(d.hallo[1])}.</p>` });
   if (d.video) S.push({ id: "video", kurz: "Video", t: "Schau das Video", h: `<video controls playsinline preload="metadata" poster="${V}${d.video[0]}.jpg" src="${V}${d.video[0]}.mp4"></video><p class="vt">${esc(d.video[1])}</p><div class="ln"><a href="${d.video[2]}" target="_blank" rel="noopener"><b>Textanleitung in Flow DNA ↗</b><span>Dieselbe Lektion zum Nachlesen</span></a></div>` });
-  if (n === 3) S.push({ id: "wahl", kurz: "Dein Projekt", t: P() ? "Baust du noch das hier?" : "Was willst du bauen?", h: projPick() });
+  if (n === 3 && !HANDY) S.push({ id: "wahl", kurz: "Dein Projekt", t: P() ? "Baust du noch das hier?" : "Was willst du bauen?", h: projPick() });
   if (n === 4 && !P()) S.push({ id: "wahl", kurz: "Dein Weg", t: "Dein Weg für heute", h: wegPick(n) });
   S.push({ id: "satz", kurz: "Verstehen", t: "Das Wichtigste", h: `<p class="st1">${d.lead}</p><p>${d.theory}</p>` });
   S.push({ id: "ziel", kurz: "Ziel", t: d.build.join(" "), h: `<p>${d.buildText}</p><iframe class="ex" src="${d.example}" title="Beispiel" loading="lazy"></iframe><div class="ln"><a href="${d.example}" target="_blank" rel="noopener"><b>Beispiel öffnen ↗</b><span>${P() && P().beispiel ? `Beispiel „${P().beispiel}“, frei erfunden` : "Beispielprojekt „Stadtgarten“"}</span></a></div>` });
   S.push({ id: "weg", kurz: "Plan", t: "So gehst du vor", h: `<ol class="stp">${d.steps.map(s => `<li><b>${esc(s[0])}</b>${s[1]}</li>`).join("")}</ol><button type="button" class="pill" data-tmgo>⏱ 15-Minuten-Timer starten</button>` });
   if (n === 3) syncEx();
   if (d.fields.length) S.push({ id: "angaben", kurz: "Deine Angaben", t: "Deine Angaben", h: `<p>Was du hier einträgst, landet direkt im Prompt und bleibt für die nächsten Tage gespeichert.</p>${d.toolSwitch ? `<div class="seg" role="radiogroup" aria-label="Dein Tool"><button type="button" data-tool="claude" class="${tool() === "claude" ? "on" : ""}">Claude → CLAUDE.md</button><button type="button" data-tool="codex" class="${tool() === "codex" ? "on" : ""}">Codex → AGENTS.md</button></div>` : ""}<div class="fl">${d.fields.map(k => `<label>${esc(FIELDS[k][0])}${FIELDS[k][2] === "lang" ? `<textarea data-f="${k}" maxlength="1500" placeholder="${esc(ex(k))}">${esc(val(k))}</textarea>` : `<input type="text" data-f="${k}" maxlength="300" placeholder="${esc(ex(k))}" value="${esc(val(k))}">`}</label>`).join("")}</div><button type="button" class="pill" data-example>Beispiel „${P() && P().beispiel || "Stadtgarten"}“ laden</button><label class="opt"><input type="checkbox" data-share-opt ${SHARE_ON() ? "checked" : ""}><span>Am Ende soll mir der Agent gleich einen kurzen Text für die Gruppe schreiben</span></label>` });
-  d.prompts.forEach(([id, label, fn]) => S.push({ id: "p-" + id, kurz: "Prompt", t: id === "test" ? "Neue Sitzung, dann:" : "Prompt kopieren", h: `${id === "test" ? `<p class="st1">Starte erst eine neue Sitzung. Erst dann zeigt sich, ob dein Agent sich erinnert.</p>` : `<p>Kopier den Prompt, füg ihn in Claude oder Codex ein und schick ihn ab.</p>`}<p class="vt">${esc(label)}</p><div class="pm"><code>${esc(fn())}</code><button type="button" data-copy="${id}">Kopieren</button></div>` }));
+  d.prompts.forEach(([id, label, fn, kopf, wo]) => S.push({ id: "p-" + id, kurz: "Prompt", t: kopf || (id === "test" ? "Neue Sitzung, dann:" : "Prompt kopieren"), h: `${wo ? `<p class="st1">${wo}</p>` : id === "test" ? `<p class="st1">Starte erst eine neue Sitzung. Erst dann zeigt sich, ob dein Agent sich erinnert.</p>` : `<p>Kopier den Prompt, füg ihn in Claude oder Codex ein und schick ihn ab.</p>`}<p class="vt">${esc(label)}</p><div class="pm"><code>${esc(fn())}</code><button type="button" data-copy="${id}">Kopieren</button></div>` }));
   if (d.alt) S.push({ id: "alt", kurz: "Alternative", t: d.alt[0], opt: true, h: `<p>${esc(d.alt[1])}</p>` });
   S.push({ id: "ergebnis", kurz: "Prüfen", t: "Dein Ergebnis", h: `<p class="au">${d.result}</p>` });
   const on = store.get("chk-" + n, []);
