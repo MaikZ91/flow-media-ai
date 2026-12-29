@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;color:#fff}
+.sc{position:absolute;inset:0;overflow:hidden;visibility:hidden}.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.1;letter-spacing:-.01em;white-space:nowrap}
+.bx{background:#2F5BFF;padding:.02em .16em .08em;display:inline-block}.l{font:700 34px Montserrat;letter-spacing:.1em;text-transform:uppercase}.p{font:600 46px/1.35 Inter}
+.ph{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;transform-origin:50% 35%}
+.dk{position:absolute;left:0;right:0;bottom:0;height:1250px;background:linear-gradient(#0B0B0B00,#0B0B0BE0 45%,#0B0B0B)}
+.tx{position:absolute;left:70px;right:70px}
+#lines{position:absolute;inset:0}
+.num{position:absolute;left:70px;top:270px}.h{position:absolute;left:70px;top:330px;font-size:132px}
+.card{position:absolute;left:70px;right:70px;top:680px;height:720px;border-radius:44px;background:#17181cee;border:2px solid #ffffff2e;padding:56px;box-shadow:0 40px 90px #000a}
+.bar{display:flex;align-items:center;gap:26px;height:180px}.bar b{font:700 46px Inter;width:215px}.bar i{display:block;height:92px;border-radius:16px;background:#ffffff38}.bar span{font:700 84px/1 Oswald}
+.chip{display:block;font:700 54px/1 Oswald;text-transform:uppercase;padding:26px 36px 28px;border-radius:26px;background:#ffffff14;margin-bottom:16px;color:#ffffffb0}
+#dots{position:absolute;left:70px;right:70px;top:205px;display:flex;gap:14px}#dots i{flex:1;height:8px;border-radius:9px;background:#ffffff30;overflow:hidden}#dots i b{display:block;height:100%;background:#fff}
+.gr{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.gr img{width:100%;height:296px;object-fit:cover;border-radius:18px;display:block}
+</style>
+<div class="sc" id="s1"><img class="ph" id="p1" src="../../personal/draussen-pulli.jpg"><div class="dk"></div><div class="tx" style="top:1010px"><div class="o" id="a1" style="font-size:138px">Dieses Reel<br>hat meine KI<br><span class="bx">gemacht.</span></div><div class="p" id="a2" style="font-size:54px;margin-top:26px">Ich war nicht dabei.</div></div></div>
+<canvas id="lines" width="1080" height="1920"></canvas>
+<div class="sc" id="s2"><div id="dots"></div>
+ <div class="st"><div class="l num">Schritt 1 · heute</div><div class="o h">Die KI legt los.</div><div class="card" style="display:grid;place-items:center;text-align:center"><div><div class="o" id="clk" style="font-size:330px;line-height:1">15:18</div><div class="p" style="margin-top:34px">Meine KI fängt an.<br>Jeden Tag, von allein.</div></div></div></div>
+ <div class="st"><div class="l num">Schritt 2</div><div class="o h">Zahlen lesen.</div><div class="card"><div class="bar"><b>3D</b><i data-w="440"></i><span>133</span></div><div class="bar"><b>Echt ich</b><i data-w="232"></i><span>70</span></div><div class="bar"><b>Nur Text</b><i data-w="83"></i><span>25</span></div><div style="font:500 32px/1.3 Inter;color:#ffffffb0;margin-top:14px">So viele Leute sehen im Mittel meine letzten Reels.</div></div></div>
+ <div class="st"><div class="l num">Schritt 3</div><div class="o h">Thema wählen.</div><div class="card"><span class="chip">Kunden finden</span><span class="chip">Apps bauen</span><span class="chip" id="win">Content automatisch</span><span class="chip">Werbung</span><span class="chip" style="margin:0">KI-Team</span></div></div>
+ <div class="st"><div class="l num">Schritt 4</div><div class="o h">Bauen, prüfen.</div><div class="card" style="padding:44px"><div class="gr" id="gr"></div></div></div>
+ <div class="st"><div class="l num">Schritt 5</div><div class="o h">Posten.</div><div class="card" style="display:grid;place-items:center;text-align:center"><div><svg id="ok" width="270" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="46" fill="#2F5BFF"/><path d="M29 52l15 15 28-32" stroke="#fff" stroke-width="9" pathLength="1" stroke-dasharray="1"/></svg><div class="p" style="margin-top:44px;font-size:54px">Als Reel und als Story.<br>Du siehst es gerade.</div></div></div></div>
+</div>
+<div class="sc" id="s3"><img class="ph" id="p3" src="../../personal/cafe-dezember/8_blick_zur_seite.jpg"><div class="dk"></div><div class="tx" style="top:1140px"><div class="l" id="c0">Und mein Job?</div><div class="o" style="font-size:116px;margin-top:20px"><div id="c1">Themen vorgeben.</div><div id="c2"><span class="bx">Nein sagen.</span></div></div></div></div>
+<div class="sc" id="s4"><img class="ph" id="p4" src="../../personal/cafe-dezember/9_erklaeren_laecheln.jpg"><div class="dk"></div><div class="tx" style="top:1000px"><div class="o" id="d1" style="font-size:124px">Fang klein an.<br><span class="bx">In 5 Tagen.</span></div><div class="p" id="d2" style="margin-top:32px">Kostenlose 5-Tage Focus-Challenge.<br>15 Minuten am Tag, ohne Code.</div><div class="l" id="d3" style="margin-top:34px">Link in der Bio</div></div></div>
+<script>
+const B=60/122,T=[0,5*B,8*B,11*B,14*B,17*B,20*B,24*B],DUR=29*B;const $=i=>document.getElementById(i),c=x=>Math.max(0,Math.min(1,x)),e=x=>1-Math.pow(1-c(x),3);
+const st=[...document.querySelectorAll('.st')];$('dots').innerHTML='<i><b></b></i>'.repeat(5);
+$('gr').innerHTML=[0,1,2,3,4,5,6,7].map(i=>`<img src="self/0${i}.jpg">`).join('');
+const cx=$('lines').getContext('2d');
+const pop=(el,t,d=0)=>{const k=e((t-d)/.28);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*50}px)`};
+function setT(t){const s=t<T[1]?1:t<T[6]?2:t<T[7]?3:4;for(let i=1;i<5;i++)$('s'+i).style.visibility=i==s?'visible':'hidden';
+ const beat=Math.exp(-((t%B)/B)*5);
+ cx.clearRect(0,0,1080,1920);if(s==2)for(let i=0;i<14;i++){cx.beginPath();for(let x=0;x<=1080;x+=12){const y=300+i*110+Math.sin(x*.004+t*1.3+i*.35)*130+Math.sin(x*.009-t+i)*30;x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.strokeStyle=i==7?'#2F5BFF':'rgba(255,255,255,.13)';cx.lineWidth=i==7?4:2;cx.stroke()}
+ $('p1').style.transform=`scale(${1.62-.16*e(t/2.4)+.012*beat})`;$('a1').style.transform=`scale(${1+.03*beat})`;$('a1').style.transformOrigin='0 100%';pop($('a2'),t,2*B);
+ if(s==2){st.forEach((x,i)=>{const on=t>=T[i+1]&&t<T[i+2];x.style.display=on?'block':'none';if(on){const u=t-T[i+1],k=e(u/.26);x.style.opacity=.25+.75*k;x.style.transform=`translateX(${(1-k)*140}px)`;x.querySelector('.card').style.transform=`scale(${1+.012*beat})`;
+  if(i==0)$('clk').style.opacity=1; if(i==1)x.querySelectorAll('.bar i').forEach((b,j)=>b.style.width=b.dataset.w*e((u-.08*j)/.5)+'px');
+  if(i==2){const w=u>B;$('win').style.background=w?'#2F5BFF':'#ffffff14';$('win').style.color=w?'#fff':'#ffffffb0';$('win').style.transform=`scale(${w?1+.05*Math.exp(-(u-B)*5)+.02:1})`}
+  if(i==3)[...$('gr').children].forEach((g,j)=>{const q=e((u-.06*j)/.2);g.style.opacity=q;g.style.transform=`scale(${.7+.3*q})`});
+  if(i==4){$('ok').style.transform=`scale(${.6+.4*e(u/.3)})`;$('ok').querySelector('path').style.strokeDashoffset=1-e((u-.15)/.35)}}
+  $('dots').children[i].firstChild.style.width=100*c((t-T[i+1])/(T[i+2]-T[i+1]))+'%'})}
+ $('p3').style.transform=`scale(${1.02+.08*(t-T[6])/2})`;pop($('c0'),t,T[6]-.2);pop($('c1'),t,T[6]);pop($('c2'),t,T[6]+B*1.5);
+ $('p4').style.transform=`scale(${1.12-.08*c((t-T[7])/2.4)})`;pop($('d1'),t,T[7]-.1);pop($('d2'),t,T[7]+.3);pop($('d3'),t,T[7]+.6)}
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>0))]).then(()=>{setT(0);window.ready=true})
+</script>
