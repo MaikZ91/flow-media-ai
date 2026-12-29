@@ -6,7 +6,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 |---|---|---|
 | `profil-sw.jpg` | Profil, Schwarz-Weiß | ernst, Intro, Story-Hook |
 | `sw-gestell.jpg` | S/W, Gerüst-Struktur | Technik, Aufbau, Maker |
-| ~~`strand-sonnenbrille.jpg`~~ | – | **GESPERRT (29.12.2026): liegt nicht mehr in Maiks Drive-Ordner** |
+| `strand-sonnenbrille.jpg` | Strand, Sonnenbrille, Jacke | Sommer, Freiheit; erlaubt, aber nur selten (Maik, 29.12.2026: nicht sein Lieblingsbild) |
 | `muenster-prinzipalmarkt-tag.jpg` | Prinzipalmarkt Münster, Tag | Münster/Region, Stammtisch, Community |
 | `muenster-prinzipalmarkt-nacht.jpg` | Prinzipalmarkt Münster, Abend | Abend-Posts, Persönliches |
 | ~~`draussen-pulli.jpg`~~ | draußen, dunkler Pulli, Blick zur Seite | **GESPERRT (Maik, 29.12.2026): nicht mehr verwenden** |
@@ -16,7 +16,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 | `kueste-sw.jpg` | Küste, S/W, Jeanshemd | Freiheit, Unabhängigkeit, Musik |
 | `cafe-weinglas.jpg` | Café-Terrasse, Weinglas | locker, Feierabend, Real Talk |
 | `restaurant-lachen.jpg` | Restaurant, lacht (Partyhut) | Humor, „Einblick in mein Leben“ |
-| ~~`restaurant-essen.jpg`~~ | – | **GESPERRT (29.12.2026): liegt nicht mehr in Maiks Drive-Ordner** |
+| `restaurant-essen.jpg` | Restaurant, Essen | Alltag, Weihnachten, „Tag in meinem Leben“ (Maik, 29.12.2026: ausdrücklich drin lassen) |
 
 ## Café, 28.12.2026 (`cafe-dezember/`)
 
@@ -74,7 +74,7 @@ Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und au
 4. Ist Drive nicht erreichbar: nur Fotos aus der letzten Liste nehmen und Maik das im Bericht sagen.
 
 **Stand 29.12.2026, 15:35 Uhr**
-- `Portraits`: IMG_0726, 0756, 0762, 0981, 1049, 1052, 1108, 1109, 1110, 1111, 1137, 1139, 1241, `1 (1).JPG` (Brücke), 4 weitere Dateien: AD4204D1 (Profil S/W), 903C64B3 (Kreis mit Wellen), copy_52D1B322 (Flow-Plakat lila), copy_399AAA5E (Video)
+- `Portraits`: strand-sonnenbrille.jpg, restaurant-essen.jpg (am 29.12. wieder abgelegt), IMG_0726, 0756, 0762, 0981, 1049, 1052, 1108, 1109, 1110, 1111, 1137, 1139, 1241, `1 (1).JPG` (Brücke), 4 weitere Dateien: AD4204D1 (Profil S/W), 903C64B3 (Kreis mit Wellen), copy_52D1B322 (Flow-Plakat lila), copy_399AAA5E (Video)
 - `Arbeitsplatz`: copy_98206B52, copy_E3D7030F, 5B3F234F
 - `Café Dezember 2026`: 10 Bilder und 6 Clips, gleiche Namen wie in `cafe-dezember/`
 - `Kreativität und Hobbys`: IMG_0447, 0448, 1113, 1136, 1138
