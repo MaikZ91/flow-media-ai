@@ -1,6 +1,6 @@
 # R110 · Zwei neue Hooks fürs Café-Video (29.12.2026)
 
-**Status: beide seit 29.12.2026 als Anzeige freigegeben (je 5 $/Tag, IDs in `content/strategie/ads-tracking.md`), nicht als Reel gepostet.** Ab dem Satz „Du bist Gründer“ läuft R107 unverändert (Zettelsturm: bis 3,7 s mit Zetteln darüber).
+**Status 29.12.2026:** Hologramm (R110a) gepostet: https://www.instagram.com/reel/Dhhf1kkBSal/ · Zettelsturm (R110b) nicht gepostet (abgebrochen). Beide Anzeigen pausiert (Maik), IDs in `content/strategie/ads-tracking.md`. Ab dem Satz „Du bist Gründer“ läuft R107 unverändert (Zettelsturm: bis 3,7 s mit Zetteln darüber).
 
 | Datei | Hook | Länge |
 |---|---|---|
