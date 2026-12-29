@@ -18,10 +18,27 @@ Tägliche Auswertung durch die geplante Aufgabe „Flow: Werbung, Seite & Follow
 
 Regel: Eine Änderung pro Runde, frühestens nach 3 Tagen Daten (Lernphase), und nur mit Zahl begründet.
 
+## Laufender Vergleich: Café gegen Wüste (ab 29.12.2026 abends, Auftrag Maik)
+
+Maik will täglich genau sehen, **von welcher Anzeige die Leute kommen und was für Leute jede Anzeige anzieht.** Im Tagesbericht immer beide nebeneinander, bis Maik es ändert:
+
+| | R107 Café | R110a Wüste (Hologramm, dann Café) |
+|---|---|---|
+| Kampagne / Anzeigengruppe / Anzeige | 52573971763765 / 52573971826565 / 52573971858965 | 52574025929165 / 52574026059365 / 52574026083965 |
+| Kennung | `utm_content=reel_r107` | `utm_content=reel_r110a` |
+| Budget | 10 $/Tag | 5 $/Tag, ohne Enddatum |
+
+- **Zahlen je Anzeige:** Ausgaben, CPM, 3-s-Plays ÷ Impr. (Kampagnenebene), Kosten pro ausgehendem Klick, Besucher, `five_day_chat_open`, `five_day_join_click`, Kosten pro Klick zur Gruppe (eindeutige `distinct_id`, Rechenzentren raus). Wegen der verschiedenen Budgets nur Kosten und Quoten vergleichen, nie die Anzahl.
+- **Was für Leute:** `join_role` aus `five_day_chat_role` je `utm_content` (gruendung, selbststaendig, angestellt, ki_interessiert), dazu Alter und Geschlecht aus Meta (Breakdowns `age`, `gender`). Wichtig ist der Anteil Gründer + Selbstständige, nicht nur der Preis.
+- **Lücke:** Nach dem Klick zu WhatsApp geht die Kennung verloren. Wer die Challenge startet, lässt sich nur über Stadt und Zeit vermuten, nie sicher einer Anzeige zuordnen.
+- **Vergleichszeitraum:** ab 29.12. abends für beide. Stand R107 davor: 12,55 $, 4 Klicks zur Gruppe (3 KI-interessiert, 1 selbstständig). R110a hatte vorher keine Ausgaben.
+- **Urteil** frühestens bei rund 30 $ je Anzeige. Budget ändern nur mit Maiks Ja.
+
 ## Verlauf
 
 | Datum | Follower | Ausgaben | Impr. | Hook-Rate | bis Ende | CTR | Seitenaufr. | Leads (Meta) | Beitritte (PostHog) | Notiz |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 29.12.2026 (R110a Wüste wieder an) | – | – | – | – | – | – | – | – | – | Entscheidung Maik, abends: **R110a läuft mit 5 $/Tag ohne Enddatum neben R107 (10 $/Tag).** Flow damit 15 $/Tag. Zielgruppe, Text und Seite gleich, nur der Einstieg ist verschieden (R110a plus „(Video mit KI erstellt.)“). R110b bleibt aus. Auswertung siehe „Laufender Vergleich“. |
 | 29.12.2026 (R110a + R110b gestoppt, R107 wieder 10 $) | – | – | – | – | – | – | – | – | – | Entscheidung Maik, ca. 8:10 Uhr: **nur noch R107 (Café) mit 10 $/Tag.** R110a und R110b kurz nach dem Start pausiert, keine Bewertung möglich; der geplante Hook-Vergleich am 2.1. entfällt. Wieder einschalten nur auf Maiks Wunsch. Tribe unverändert. |
 | 29.12.2026 (R110a + R110b gestartet, R107 gesenkt) | – | – | – | – | – | – | – | – | – | Entscheidung Maik: **drei Café-Anzeigen mit je 5 $/Tag**, nur der Hook ist verschieden: R107 (Kampagne 52573971763765, von 10 auf 5 $), R110a Hologramm, R110b Zettelsturm. Flow damit 15 statt 10 $/Tag, Tribe unverändert. Zielgruppe, Seite und Text wie R107, bei R110 plus „(Video mit KI erstellt.)“. **R110a:** Kampagne 52574025929165, Anzeigengruppe 52574026059365, Anzeige 52574026083965, Creative 4636421073254050, Video 1676770853347628, `utm_content=reel_r110a`. **R110b:** Kampagne 52574025930965, Anzeigengruppe 52574026063965, Anzeige 52574026084165, Creative 2000659734247388, Video 2387825078424620, `utm_content=reel_r110b`. Stand R107 beim Start: 4,77 $, 254 Impr., Hook-Rate 26 %. Hook-Raten vergleichen ab 2.1., Gewinner ab 6.1. (nur mit Maiks Ja). |
 | 29.12.2026 (für 28.12.) | 184 (+1) | 28.12.: 28,86 $ Konto (R097 8,97 · R106 Seedance 6,42 · R106 Magi 4,36 · **R107 4,35** · Tribe 4,76; Tag in Kontozeit noch nicht ganz zu Ende) · Dezember bisher 931,81 $ | 28.12.: 1.680 (R107 240) | Konto 28.12.: 21,1 % (3-s-Plays) · p25/Impr. R107 20,8 % (R097 am selben Tag 11,8 %, seit Start 12,5 %; Seedance 15,8 %, Magi 13,4 %) | je Abspielung R107 3,7 % (8 von 216; Hälfte 10,2 %) · R097 seit Start 2,4 % | CTR alle Klicks R107 2,50 % · ausgehend 1,67 % · CPM 18,13 $ (R097 25,20 $) · Frequenz 1,06 | 28.12.: 23 (Konto; R107 3 à 1,45 $) | 28.12.: 3 Konto (R107 1 à 4,35 $, Seedance 1, Tribe Bielefeld 1) · **R097 Schlussstand 7 Leads à 8,72 $** (61,02 $) | 28.12.: 22 Anzeigen-Besuche (R097 13, Seedance 4, R107 3, Magi 2) → 3 Chats → **2 Beitritts-Klicks**: 17:34 Stuttgart (Seedance), 20:51 München (Magi) · 29.12. bis 6:50: 2 Besuche über R107 → **1 Beitritts-Klick 1:05 Leverkusen, der erste für R107** (alle drei „ki_interessiert“) | R107 liegt bei Hook, CPM und Kosten pro Lead vor R097, aber erst 240 Impressionen und 1 Lead: noch keine Aussage. R097 Schlussstand 12,20 $ je Beitritts-Klick. Challenge-App 28.12.: Starts Karlsruhe 15:20, Offenburg 22:53 (neu), Bielefeld 23:48 (vermutlich Test). Organisch: R107 78 Views / 74 Reichweite, GPT-Ada-Reel 140 / 118. **Empfehlung: nichts ändern**, erste Einschätzung am 31.12. |
