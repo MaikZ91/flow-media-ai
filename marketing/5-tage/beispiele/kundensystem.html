@@ -386,6 +386,10 @@ new IntersectionObserver(([e])=>{if(e.isIntersecting)runLeads()},{threshold:.12}
 
 }
 
+/* ?start=lead|content: shown before day 1, so it ends with the part the participant builds instead of the call */
+const TEIL={lead:["Lead-Agent",["Dein Agent findet heraus, wer zu dir passt.","Er lernt, wie du Menschen anschreibst.","Er macht einen Probelauf mit fünf echten Kontakten."]],content:["Content-Agent",["Dein Agent lernt, wie du klingst.","Er lernt, wie ein guter Post von dir aussieht.","Er schreibt dir eine Woche Content vor."]]}[new URLSearchParams(location.search).get("start")];
+if(TEIL&&TEIL[0]==="Content-Agent")document.getElementById("leadagent").before(document.getElementById("agent"));
+if(TEIL)document.querySelector(".fin .in").innerHTML=`<span class="kick">In den nächsten fünf Tagen</span><h2>Diesen Teil <span class="hl">baust du.</span></h2><p class="lead" style="margin:0 auto 18px">Deinen ${TEIL[0]}en, als Prototyp:</p><ol>${TEIL[1].map((x,i)=>`<li><b>${i+1}.</b> ${x}</li>`).join("")}</ol><p style="color:#a9a9a9">Das ganze System können wir danach gemeinsam einrichten.</p>`;
 /* inside the challenge app the frame grows with its content, so there is no scrolling inside scrolling */
 if(window.frameElement)new ResizeObserver(()=>{frameElement.style.height=document.body.offsetHeight+"px"}).observe(document.body);
 </script></body></html>
