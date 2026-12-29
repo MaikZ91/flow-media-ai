@@ -121,14 +121,14 @@ posthog.init("phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t", { api_host: "ht
 <script>
 const V = "../../flow-dna/kurse/ki-basics/videos/";
 const FIVE = window.FIVE || {};
-/* Test version "on the phone" (Maik, 29.12.2026): only with ?geraet=handy, lead agent + Claude app. Own storage; no funnel events, no survey is sent. */
+/* Phone path (Maik, 29.12.2026): only with ?geraet=handy, lead agent + project in the Claude app. Own storage; events and survey carry weg = handy. */
 const HANDY = /[?&]geraet=handy/.test(location.search);
 const store = {
   get(k, d) { try { const v = localStorage.getItem((HANDY ? "flow5h-" : "flow5-") + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
   set(k, v) { try { localStorage.setItem((HANDY ? "flow5h-" : "flow5-") + k, JSON.stringify(v)); } catch {} }
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const cap = (e, p) => { if (HANDY) return; try { posthog.capture(e, p); } catch {} };
+const cap = (e, p) => { try { posthog.capture(e, HANDY ? Object.assign({}, p, { weg: "handy" }) : p); } catch {} };
 
 /* Shared project fields: what you type on one day is reused on later days. */
 const FIELDS = {
@@ -1106,10 +1106,10 @@ const umf = () => store.get("umf", {});
 const umfFilled = a => !!(a.rolle || (a.pain || []).length || a.projekt || ["pain_text", "idee", "learning", "name"].some(k => (a[k] || "").trim()));
 function umfSend() {
   const a = umf(), j = JSON.stringify(a);
-  if (HANDY || !umfFilled(a) || store.get("umf-sent", "") === j) return;
+  if (!umfFilled(a) || store.get("umf-sent", "") === j) return;
   store.set("umf-sent", j);
   const SB = "https://ykleosfvtqcmqxqihnod.supabase.co", K = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
-  const body = Object.assign({}, a, { kohorte: FIVE.kohorte || null, geraet: store.get("umf-id", null) || (store.set("umf-id", Math.random().toString(36).slice(2, 10)), store.get("umf-id", "")) });
+  const body = Object.assign({}, a, { kohorte: FIVE.kohorte || null, ...(HANDY ? { weg: "handy" } : {}), geraet: store.get("umf-id", null) || (store.set("umf-id", Math.random().toString(36).slice(2, 10)), store.get("umf-id", "")) });
   fetch(SB + "/rest/v1/flow_umfrage", { method: "POST", keepalive: true, headers: { "content-type": "application/json", apikey: K, Authorization: "Bearer " + K, Prefer: "return=minimal" }, body: JSON.stringify({ umfrage: UMF_ID, antworten: body }) }).catch(() => store.set("umf-sent", ""));
   cap("five_day_umfrage", { rolle: a.rolle || "", pains: (a.pain || []).length, idee: !!(a.idee || "").trim() });
 }
@@ -1178,7 +1178,7 @@ function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
     { id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() },
-    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>${HANDY ? "Claude-App" : "Claude oder Codex"} einrichten, ${sysOn() ? "die Startseite " + P().akk.replace("deinen", "deines") : "erste Projektkarte"}. ${HANDY ? "Du brauchst nur dein Handy und die Claude-App." : "Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus)."}</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>${HANDY ? "Claude-App" : "Claude oder Codex"} einrichten, ${sysOn() ? "die Startseite " + P().akk.replace("deinen", "deines") : "erste Projektkarte"}. ${HANDY ? "Du brauchst nur dein Handy und die Claude-App. Meldet die kostenlose Version ein Limit, machst du später im selben Chat weiter." : "Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus)."}</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
     { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ].filter(x => !HANDY || x.id !== "projekt");
@@ -1246,7 +1246,7 @@ function heroHtml() {
 function projHtml() {
   if (!store.get("umf-done", false) && !P()) return DAYS.some(d => stepsDone(d.n).length) ? `<section class="pj"><small>Neu</small><b>Was willst du bauen?</b><button type="button" class="pill" data-pjc>Projekt auswählen</button></section>` : "";
   const u = umf(), idee = (val("idea") || u.idee || "").trim(), lern = (u.learning || "").trim(), pains = u.pain || [];
-  return `<section class="pj">${P() ? `<small>Das baust du in 5 Tagen</small><b>${esc(P().t)}</b>${idee ? `<p>${esc(idee)}</p>` : ""}<button type="button" class="pill" data-pjc>Projekt wechseln</button>` : idee ? `<small>Zusammen bauen wir in 5 Tagen</small><b>${esc(idee)}</b><button type="button" class="pill" data-pjc>Projekt auswählen</button>` : `<small>Dein Projekt</small><b>Was willst du bauen?</b><button type="button" class="pill" data-pjc>Projekt auswählen</button>`}${pains.length ? `<small>Daran arbeiten wir</small><div class="pl">${pains.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}${lern ? `<small>Dein Ziel nach 5 Tagen</small><p>${esc(lern)}</p>` : ""}${u.rolle ? `<small>Du bist</small><p>${esc(u.rolle)}</p>` : ""}</section>`;
+  return `<section class="pj">${P() ? `<small>Das baust du in 5 Tagen</small><b>${esc(P().t)}</b>${idee ? `<p>${esc(idee)}</p>` : ""}${HANDY ? "" : `<button type="button" class="pill" data-pjc>Projekt wechseln</button>`}` : idee ? `<small>Zusammen bauen wir in 5 Tagen</small><b>${esc(idee)}</b><button type="button" class="pill" data-pjc>Projekt auswählen</button>` : `<small>Dein Projekt</small><b>Was willst du bauen?</b><button type="button" class="pill" data-pjc>Projekt auswählen</button>`}${pains.length ? `<small>Daran arbeiten wir</small><div class="pl">${pains.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}${lern ? `<small>Dein Ziel nach 5 Tagen</small><p>${esc(lern)}</p>` : ""}${u.rolle ? `<small>Du bist</small><p>${esc(u.rolle)}</p>` : ""}</section>`;
 }
 const hiName = () => store.get("umf-done", false) ? (umf().name || "").trim() : "";
 function home() {
@@ -1350,6 +1350,7 @@ document.addEventListener("change", e => { if (e.target.matches("[data-share-opt
   bd.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
   bd.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) < 70 || e.target.closest("video,.pm,iframe,input,label,textarea,.chs,.chat")) return; document.querySelector(dx < 0 ? "[data-sfw]" : "[data-sbk]").click(); }); }
 
+if (HANDY && !umf().projekt) { const a = umf(); a.projekt = PROJ.lead.t; store.set("umf", a); }
 { const p = new URLSearchParams(location.search).get("projekt"); if (PROJ[p] && !proj()) { store.set("proj", p); const a = umf(); a.projekt = PROJ[p].t; store.set("umf", a); } }
 home(); tmDraw();
 { const m = location.hash.match(/^#tag-([0-5])$/); if (m) story(+m[1]); }
