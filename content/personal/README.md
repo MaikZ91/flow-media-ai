@@ -10,6 +10,10 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 | `muenster-prinzipalmarkt-tag.jpg` | Prinzipalmarkt Münster, Tag | Münster/Region, Stammtisch, Community |
 | `muenster-prinzipalmarkt-nacht.jpg` | Prinzipalmarkt Münster, Abend | Abend-Posts, Persönliches |
 | ~~`draussen-pulli.jpg`~~ | draußen, dunkler Pulli, Blick zur Seite | **GESPERRT (Maik, 29.12.2026): nicht mehr verwenden** |
+| `bruecke.jpg` | vor der Brücke, verschränkte Arme, Querformat | Maiks bevorzugtes Titelmotiv |
+| `sommer-lachen.jpg` | Wiese, lacht breit, schwarzes Shirt (2020) | gute Laune, Aha-Moment, nahbar |
+| `halle-jacke.jpg` | Halle, schräger Ausschnitt, Jacke (2021) | Macher, Maker, Neustart |
+| `kueste-sw.jpg` | Küste, S/W, Jeanshemd | Freiheit, Unabhängigkeit, Musik |
 | `cafe-weinglas.jpg` | Café-Terrasse, Weinglas | locker, Feierabend, Real Talk |
 | `restaurant-lachen.jpg` | Restaurant, lacht (Partyhut) | Humor, „Einblick in mein Leben“ |
 | `restaurant-essen.jpg` | Restaurant, Essen | Alltag, „Tag in meinem Leben“ |
@@ -53,3 +57,9 @@ Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und au
 ## Gesperrt am 29.12.2026
 
 `draussen-pulli.jpg` (Porträt draußen, Blick zur Seite, zuletzt im Hook von R113) will Maik nicht mehr sehen. Nicht für neue Reels, Cover, Seiten oder Anzeigen nutzen.
+
+## Fotos abwechseln (Maik, 29.12.2026)
+
+- „Ich habe ja genug andere Bilder drin in dem Ordner. Kannst ja mal ein bisschen variieren.“ Maßgeblich ist, was **gerade** in Drive unter `01_Marketing/Content/Personal` (vor allem `Portraits`) liegt. Was Maik dort entfernt, auch hier nicht mehr nutzen.
+- Dasselbe Porträt frühestens nach fünf anderen Reels wieder als Hauptmotiv. Das genutzte Foto im Log mit Dateinamen nennen.
+- `sommer-lachen`, `halle-jacke` und `kueste-sw` sind Ausschnitte aus Maiks eigenen Beiträgen, ohne Namen und Kommentare. Die Bilder sind älter, nicht als „heute“ ausgeben.
