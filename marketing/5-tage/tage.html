@@ -214,9 +214,10 @@ const PROJ = {
      the message, not the search, and no prompt may create a reusable search skill. */
   lead: { t: "Lead-Agent", akk: "deinen Lead-Agenten", x: "Findet passende Kontakte und schreibt dir die Nachricht vor.", weg: "job", dir: "nachricht-schreiben", ph: "z. B. Fotos für Restaurants, mein Agent soll passende Betriebe finden",
     w: "Wem hilfst du, wobei und wo?", e: "Was sollen die Leute über dich wissen, und was sollen sie als Nächstes tun?",
-    ex: { task: "Erste Nachricht an passende Kontakte für Stadtgarten schreiben", steps: "Mit etwas Konkretem vom Kontakt anfangen, in einem Satz sagen, wobei ich helfe, eine einfache Frage zum Schluss", good: "Höchstens vier Sätze, klingt nach mir, der Bezug stimmt wirklich", avoid: "Druck, Massentexte, erfundene Komplimente", wunsch: "Ich bepflanze Terrassen für Cafés in Münster", echt: "Ich plane pflegeleichte Terrassen. Nächster Schritt: 15 Minuten telefonieren." },
+    ex: { name: "Pilates-Studio Beispiel", idea: "Pilates in kleinen Gruppen, vor allem für Menschen mit Rückenproblemen.", audience: "Berufstätige und Menschen nach der Reha", style: "Dunkel, ruhig, mit einem blauen Akzent.", who: "Ich leite ein kleines Pilates-Studio und mache fast alles selbst.", tone: "Per Du, freundlich, kurze Sätze.", always: "Etwas Konkretes über den Kontakt aufgreifen.", never: "Druck machen oder Heilung versprechen.",
+      task: "Erste Nachricht an passende Kontakte schreiben", steps: "Mit etwas Konkretem vom Kontakt anfangen, in einem Satz sagen, wobei ich helfe, eine einfache Frage zum Schluss", good: "Höchstens vier Sätze, klingt nach mir, der Bezug stimmt wirklich", avoid: "Druck, Massentexte, erfundene Komplimente", wunsch: "Pilates für Menschen mit Rückenproblemen in Bielefeld", echt: "Wir trainieren in kleinen Gruppen. Nächster Schritt: eine kostenlose Probestunde." }, beispiel: "Pilates-Studio",
     tip: "Tipp: Beschreib, wie eine gute erste Nachricht von dir klingt. Morgen siehst du deinen Agenten damit zum ersten Mal in Aktion.",
-    p4: ["Finde zuerst selbst heraus, wer meine Zielgruppe ist: aus meiner Antwort, dem Handbuch und der Projektkarte. Sind es Unternehmen, such passende Betriebe. Sind es Privatpersonen, such niemals nach einzelnen Menschen, sondern nach Stellen, die mit ihnen zu tun haben und mich empfehlen könnten, zum Beispiel Beratungsstellen, Praxen oder Vereine.", "Zeig das Ergebnis ganz oben auf der Seite: meine Zielgruppe, wen der Agent deshalb sucht und warum, jeweils in einem Satz.", "Mach dann einen einmaligen Probelauf: Such im Web genau fünf echte Kontakte. Nutze nur öffentliche Angaben und nenn zu jedem den Link zur Quelle. Findest du weniger, zeig weniger.", "Zeig jeden Kontakt als Karte: Name, Ort, Link, „Passt“ oder „Passt nicht“ mit einem Satz Begründung. Zu jedem passenden eine kurze, persönliche Nachricht in meinem Ton mit einem Knopf „Kopieren“."],
+    p4: ["Finde zuerst selbst heraus, wer meine Zielgruppe ist: aus meiner Antwort und dem Handbuch. Sind es Unternehmen, such passende Betriebe. Sind es Privatpersonen, such niemals nach einzelnen Menschen, sondern nach Stellen, die mit ihnen zu tun haben und mich empfehlen könnten, zum Beispiel Beratungsstellen, Praxen oder Vereine.", "Prüf damit den Bereich „Meine Zielgruppe“ und ergänze ihn: meine Zielgruppe, wen der Agent deshalb sucht und warum, jeweils in einem Satz.", "Mach dann einen einmaligen Probelauf: Such im Web genau fünf echte Kontakte. Nutze nur öffentliche Angaben und nenn zu jedem den Link zur Quelle. Findest du weniger, zeig weniger.", "Zeig im Bereich „Kontakte“ jeden als Karte: Name, Ort, Link, „Passt“ oder „Passt nicht“ mit einem Satz Begründung. Zu jedem passenden eine kurze, persönliche Nachricht in meinem Ton mit einem Knopf „Kopieren“."],
     p5: ["Such keine neuen Kontakte, sondern arbeite mit den fünf aus dem Probelauf. Mach die Nachrichten persönlicher: ein konkreter Bezug, höchstens vier Sätze, eine Frage am Ende.", "Sortier die besten Kontakte nach oben und schreib über die Liste: „Probelauf mit fünf Kontakten“.", "Ergänze pro Kontakt einen Status zum Umschalten: Neu, Angeschrieben, Antwort. Er bleibt auf dem Gerät gespeichert.", `Schreib unter die Liste: „Das war ein Probelauf. Den Agenten, der dauerhaft für mich arbeitet, richte ich gemeinsam mit Maik ein.“ Darunter ein Knopf „Kostenloses Erstgespräch“ mit diesem Link: ${MARK_CALL}&utm_content=lead-agent`, "Es bleibt bei diesem einen Probelauf: Leg keinen Skill und keine Automatik für die Suche an."],
     hin: "Du siehst deinen Agenten in einem Probelauf mit fünf Kontakten. Den Agenten, der dauerhaft für dich sucht, richten wir danach gemeinsam ein. Abschicken tust du selbst: Werbe-Mails ohne Einwilligung sind in Deutschland in der Regel nicht erlaubt.", ok: "Ich habe mindestens zwei Kontakte über den Link selbst geprüft." },
   content: { t: "Content-Agent", akk: "deinen Content-Agenten", x: "Macht aus einem Satz fertige Posts in deinem Ton.", weg: "job", dir: "posts-schreiben", ph: "z. B. Yoga für Einsteiger, ich brauche jede Woche Posts",
@@ -742,33 +743,115 @@ Sag mir zum Schluss, bei welchem Ergebnis ich die Idee lieber wieder parken soll
 };
 const DAYS_BASE = DAYS.slice();
 /* ---------- Lead-Agent (Maik, 29.12.2026): all five days lead to the lead agent. SAME day names as every other project.
-   Day 2 works out the target group, day 3 teaches the message, day 4 is the demo run, day 5 polishes it. No app comes out of it; the end is only a PREVIEW of Maik's finished system. ---------- */
-const LEAD_EX = d => "beispiele/prototyp.html?p=lead" + d;
+   Structure stays: 1 install, 2 CLAUDE.md, 3 create a skill, 4 apply the skill, 5 prototype done. One page (lead-agent.html) grows along. Day 4 is the demo run, day 5 polishes it. No app comes out of it; the end is only a PREVIEW of Maik's finished system. ---------- */
+const LEAD_EX = d => "beispiele/lead-agent.html?tag=" + d;
+/* One page grows over the five days: lead-agent.html. Whoever already built a projektkarte.html on day 1 is picked up by leadPage(). */
+const LEAD_AREAS = `Überschrift „Mein Lead-Agent“ und der Projektname. Darunter eine Leiste mit fünf Stationen: Eingerichtet, Kennt mich, Schreibt wie ich, Probelauf, Prototyp fertig. Dann vier Bereiche untereinander: „Mein Angebot“, „Meine Zielgruppe“, „Meine erste Nachricht“, „Kontakte“.`;
+const leadPage = n => `Meine Seite heißt lead-agent.html. Gibt es sie noch nicht, leg sie zuerst an, mit meinem Angebot aus projektkarte.html oder ${file()}: ${LEAD_AREAS} Aufbau und Aussehen bleiben, du ergänzt nur. Hak in der Leiste die ersten ${n} Stationen ab.`;
+const LEAD_OPEN = "Öffne <code>lead-agent.html</code> per Doppelklick im Browser. ";
+const LEAD_DIR = ["Ordner öffnen", "Wieder <code>flow-workshop</code> von gestern. Darin liegt dein Lead-Agent, <code>lead-agent.html</code>." + OPEN_FOLDER];
 const LEAD = {
  1: { example: LEAD_EX(1),
-   lead: "Du richtest Claude oder Codex in der Desktop-App ein und gibst deinem Agenten den ersten Auftrag: eine Projektkarte mit deinem Angebot. Darauf baut dein Lead-Agent auf. Ohne Terminal, ohne Code.",
-   buildText: "Eine kleine Seite mit deinem Angebot und für wen es ist. Du bist bei der Zielgruppe unsicher? Schreib einfach, was du weißt. Morgen schärft dein Agent sie mit dir.",
-   finaleText: "Morgen findet dein Agent heraus, wer wirklich zu dir passt und wen er deshalb suchen soll." },
+   lead: "Heute geht es ums Einrichten. Du installierst Claude oder Codex und schickst deinen ersten Auftrag ab. Danach steht die Seite, auf der dein Lead-Agent in den nächsten Tagen wächst. Ohne Terminal, ohne Code.",
+   theory: "Ein Workspace ist dein Projektordner. Dein Agent darf darin Dateien anlegen, und du öffnest sie im Browser. Plane für die Installation einmalig 5–15 Minuten ein. <strong>Der Lead-Agent kann heute noch nichts,</strong> er ist nur eingerichtet. Jeden Tag kommt ein Teil dazu.",
+   build: ["Dein Lead-Agent", "ist eingerichtet."], buildText: "Die Startseite deines Lead-Agenten. Dein Angebot steht schon drin, der Rest füllt sich Tag für Tag.",
+   fields: ["name", "idea", "audience", "style"],
+   prompts: [["main", "Prompt für Claude oder Codex", () => `Ich baue in fünf Tagen einen Lead-Agenten als Prototyp. Heute richte ich ihn nur ein. Bau dafür in diesem Projektordner eine eigenständige HTML-Datei namens lead-agent.html:
+
+${LEAD_AREAS}
+
+In der Leiste ist nur „Eingerichtet“ abgehakt. Nur „Mein Angebot“ ist ausgefüllt. In den anderen Bereichen steht: „Kommt an Tag 2“, „Kommt an Tag 3“ und bei Kontakte „0 von 5 · kommt an Tag 4“. Erfinde keine Inhalte dafür und such noch nichts.
+
+Projektname: ${v("name")}
+Mein Angebot: ${v("idea")}
+Für wen: ${v("audience")}
+Stil: ${val("style") || "frei wählbar, passend zum Angebot"}
+
+CSS direkt in der Datei, klarer Farbkontrast, gut lesbar auf dem Handy, keine externen Abhängigkeiten. Prüfe zum Schluss, ob lead-agent.html im Projektordner liegt, und nenne mir den relativen Pfad.` + markLine() + shareLine("die Startseite meines Lead-Agenten")]],
+   result: "Öffne <code>flow-workshop</code> im Finder oder Datei-Explorer und öffne <code>lead-agent.html</code> per Doppelklick im Browser. Steht dein Angebot drin und ist „Eingerichtet“ abgehakt? Dann läuft alles. Mach einen Screenshot.",
+   check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe den Prompt ausgefüllt und abgeschickt.", "<code>lead-agent.html</code> ist im Browser offen, mein Angebot steht drin.", "Ich habe den Screenshot mit einem Satz zu mir in der Gruppe gepostet."],
+   share: () => `Tag 1 geschafft: Mein Lead-Agent ist eingerichtet. Mein Angebot: ${v("idea")}`,
+   finale: ["Dein Lead-Agent", "ist eingerichtet."], finaleText: "Morgen lernt er dich kennen und findet heraus, wer zu dir passt." },
  2: { example: LEAD_EX(2),
-   lead: "Ein guter Lead-Agent muss zuerst dich kennen. Heute schreibt er sein Handbuch: was du anbietest, wie du klingst und wer deine Kunden sind. Die Zielgruppe leitet er selbst aus deiner Projektkarte ab.",
-   buildText: "Erst entsteht das Handbuch mit deiner Zielgruppe. Dann baut dein Agent in einer neuen Sitzung einen Ausweis: Das weiß er über dich, und diese Kontakte sucht er für dich.",
-   get prompts() { const b = DAYS_BASE[1].prompts; return [
-     [b[0][0], b[0][1], () => b[0][2]().replace("# So arbeiten wir", "# Meine Zielgruppe\nLeite sie selbst aus der Projektkarte ab, in drei Zeilen: wer meine Kunden sind (Unternehmen oder Privatpersonen), woran man erkennt, dass jemand passt, und wen mein Lead-Agent suchen soll. Bei Privatpersonen sind das niemals einzelne Menschen, sondern Stellen, die mit ihnen zu tun haben und mich empfehlen könnten.\n\n# So arbeiten wir")],
-     [b[1][0], b[1][1], () => b[1][2]().replace("Zeig Projektname, für wen, Ziel,", "Zeig Projektname, Ziel, meine Zielgruppe, wen mein Lead-Agent suchen soll,")]]; },
-   result: "Öffne <code>agent-ausweis.html</code> im Browser. Stimmt die Zielgruppe, und sind das die richtigen Kontakte für dich? Wenn nicht, sag es deinem Agenten in einem Satz, er passt das Handbuch an. Dann Screenshot machen.",
-   check: ["Mein Ordner mit <code>projektkarte.html</code> ist geöffnet.", "Prompt 1 ist durch, das Handbuch liegt im Ordner.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "Der Ausweis zeigt meine Zielgruppe, und sie stimmt.", "Ich habe den Screenshot in der Gruppe gepostet."],
-   share: () => "Tag 2: Mein Agent kennt mich jetzt und weiß, welche Kontakte zu mir passen.",
+   lead: "Ein guter Lead-Agent muss zuerst dich kennen. Heute schreibt er seine CLAUDE.md, das Handbuch, das er bei jedem Start liest: was du anbietest, wie du klingst und wer deine Kunden sind. Die Zielgruppe leitet er selbst ab.",
+   build: ["Dein Lead-Agent", "kennt dich."], buildText: "Erst entsteht das Handbuch. Dann trägt dein Agent in einer neuen Sitzung ein, was er über dich weiß und wen er für dich suchen wird.",
+   steps: [LEAD_DIR, ["Vier Felder ausfüllen", "Wer du bist, wie dein Agent klingen soll, was er immer und nie tun soll."], ["Auftrag starten", "Prompt 1 kopieren, abschicken, Rückfragen kurz beantworten."], ["Neue Sitzung, Test", "Jetzt kommt der Beweis: In einer frischen Sitzung weiß dein Agent alles nur noch aus dem Handbuch." + NEW_SESSION]],
+   prompts: [["main", "Prompt 1 · Handbuch schreiben", () => `Lies lead-agent.html in diesem Projektordner (gibt es sie nicht: projektkarte.html). Schreib daraus eine Datei namens ${file()} in denselben Ordner. Sie ist das Handbuch für jeden Agenten, der hier arbeitet: Er liest sie bei jedem Start zuerst. Halte sie kurz, höchstens eine Seite, in einfachem Markdown:
+
+# Projekt
+Name, Angebot und für wen es ist. Ich baue gerade meinen Lead-Agenten als Prototyp.
+
+# Über mich
+${v("who")}
+
+# Meine Zielgruppe
+Leite sie selbst aus meinem Angebot ab, in drei Zeilen: wer meine Kunden sind (Unternehmen oder Privatpersonen), woran man erkennt, dass jemand passt, und wen mein Lead-Agent suchen soll. Bei Privatpersonen sind das niemals einzelne Menschen, sondern Stellen, die mit ihnen zu tun haben und mich empfehlen könnten.
+
+# So arbeiten wir
+Ton: ${v("tone")}
+
+# Regeln
+- Immer: ${v("always")}
+- Nie: ${v("never")}
+- Nichts erfinden. Fehlt eine Angabe, frag nach.
+
+Zeig mir zum Schluss den Inhalt der Datei. Such noch keine Kontakte.`],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies ${file()} in diesem Projektordner. ${leadPage(2)}
+
+Füll den Bereich „Meine Zielgruppe“ nur mit dem, was im Handbuch steht: wer meine Kunden sind, wen mein Lead-Agent suchen wird und warum. Zeig darunter klein, wie er klingen soll und was er nie tut. Such noch keine Kontakte.` + shareLine("mein Lead-Agent kennt mich und meine Zielgruppe")]],
+   result: LEAD_OPEN + "Stimmt deine Zielgruppe, und sind das die richtigen Kontakte für dich? Wenn nicht, sag es deinem Agenten in einem Satz, er passt Handbuch und Seite an. Dann Screenshot machen.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, das Handbuch liegt im Ordner.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "Meine Zielgruppe steht auf der Seite, und sie stimmt.", "Ich habe den Screenshot in der Gruppe gepostet."],
+   share: () => "Tag 2: Mein Lead-Agent kennt mich jetzt und weiß, welche Kontakte zu mir passen.",
    finaleText: "Morgen bringst du ihm bei, wie du Menschen anschreibst: dein erster Skill." },
  3: { example: LEAD_EX(3),
    lead: "Dein Agent weiß, wer zu dir passt. Heute lernt er, wie du jemanden zum ersten Mal anschreibst. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
-   buildText: "Ein Skill für die erste Nachricht: persönlich, kurz, in deinem Ton. Morgen nutzt dein Lead-Agent ihn für echte Kontakte.",
-   finaleText: "Morgen siehst du deinen Lead-Agenten zum ersten Mal bei der Arbeit." },
- 4: { lead: "Heute sucht dein Lead-Agent zum ersten Mal: ein Probelauf mit fünf echten Kontakten. Er prüft, wer zu dir passt, und schreibt dir die Nachrichten vor.",
-   buildText: "Eine Seite mit deiner Zielgruppe, fünf geprüften Kontakten und vorgeschriebenen Nachrichten.",
-   finaleText: "Morgen machst du die Nachrichten richtig gut, und ich zeige dir, wie das fertige System aussieht." },
- 5: { lead: "Gestern hat dein Agent fünf Kontakte gefunden. Heute machst du die Nachrichten so gut, dass du sie wirklich abschicken würdest. Danach bekommst du eine Vorschau auf mein fertiges System.",
-   buildText: "Dein fertiger Probelauf: fünf Kontakte, sortiert, mit Nachrichten in deinem Ton.",
-   finaleText: "Du hast deinen Lead-Agenten im Probelauf gesehen. Damit er dauerhaft für dich arbeitet, richten wir ihn gemeinsam ein, auf Wunsch mit einem Content-Agenten dazu. Im kostenlosen Erstgespräch schauen wir, was bei dir zuerst Sinn ergibt." }
+   build: ["Dein Lead-Agent", "schreibt wie du."], buildText: "Ein Skill für die erste Nachricht: persönlich, kurz, in deinem Ton. Morgen wendet dein Lead-Agent ihn bei echten Kontakten an.",
+   get steps() { return [LEAD_DIR, ["Aufgabe beschreiben", "Wie du jemanden zum ersten Mal anschreibst, was gut ist und was nie passieren soll. " + P().tip], ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."], ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]]; },
+   get prompts() { const b = DAYS_BASE[2].prompts; return [b[0], ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht, der Empfänger ist erfunden und heißt „Beispiel-Kontakt“. Such noch keine echten Kontakte.
+
+Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. ${leadPage(3)}
+
+Zeig im Bereich „Meine erste Nachricht“ dein Ergebnis von eben, gekennzeichnet als Beispiel. Darunter: Name des Skills und seine Schritte in Kurzform.` + shareLine("mein erster Skill: Mein Lead-Agent schreibt wie ich")]]; },
+   result: LEAD_OPEN + "Klingt die Beispiel-Nachricht nach dir, und steht der Name deines Skills darunter? Dann hat dein Agent ihn von selbst geladen. Wenn etwas nicht passt, sag es in einem Satz.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, die SKILL.md liegt im Skill-Ordner.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "Die Beispiel-Nachricht auf der Seite klingt nach mir.", "Ich habe den Screenshot in der Gruppe gepostet."],
+   share: () => "Tag 3: Mein Lead-Agent schreibt jetzt wie ich. Mein erster Skill steht.",
+   finaleText: "Morgen wendet er ihn an: ein Probelauf mit echten Kontakten." },
+ 4: { example: LEAD_EX(4),
+   lead: "Heute wendet dein Lead-Agent seinen Skill an: ein Probelauf mit fünf echten Kontakten. Er sucht, prüft, wer zu dir passt, und schreibt dir die Nachrichten vor.",
+   build: ["Dein Lead-Agent", "im Probelauf."], buildText: "Auf deiner Seite erscheinen fünf geprüfte Kontakte mit vorgeschriebenen Nachrichten.",
+   get steps() { return [LEAD_DIR, ["Eine Angabe machen", esc(P().w) + " Ein Satz reicht."], ["Probelauf starten", "Prompt abschicken. Der Agent fragt vielleicht nach, ob er im Web suchen darf: zulassen."], ["Ausprobieren", "Öffne <code>lead-agent.html</code>, prüf die Links und sag dem Agenten in einem Satz, was fehlt."]]; },
+   prompts: [["main", "Prompt · Skill anwenden, Probelauf", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner. ${leadPage(4)}
+
+Heute macht mein Lead-Agent einen Probelauf. Meine Antwort auf „${P().w}“: ${val("wunsch") || "[hier eintragen]"}
+
+${list(P().p4)}
+
+${RULES}
+
+Erklär mir zum Schluss in drei Sätzen, wen du gefunden hast und bei wem du dir unsicher bist.` + shareLine("mein Lead-Agent hat seinen ersten Probelauf gemacht")]],
+   alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Such erst nur zwei Kontakte.“ Das zählt genauso."],
+   result: LEAD_OPEN + "Siehst du bis zu fünf Kontakte mit Link und Einschätzung? Dann hat dein Lead-Agent zum ersten Mal gearbeitet. Mach einen Screenshot, Namen von Kontakten deckst du für die Gruppe besser ab.",
+   get check() { return ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine Angabe eingetragen und den Prompt abgeschickt.", "Auf <code>lead-agent.html</code> stehen meine Kontakte.", esc(P().ok), "Ich habe einen Screenshot in der Gruppe gepostet."]; },
+   share: () => "Tag 4: Mein Lead-Agent hat zum ersten Mal gesucht und mir die Nachrichten vorgeschrieben.",
+   finale: ["Dein Lead-Agent", "hat gearbeitet."], finaleText: "Morgen machst du die Nachrichten richtig gut. Dann ist dein Prototyp fertig." },
+ 5: { example: LEAD_EX(5),
+   lead: "Gestern hat dein Agent bis zu fünf Kontakte gefunden. Heute machst du die Nachrichten so gut, dass du sie wirklich abschicken würdest. Dann ist dein Prototyp fertig.",
+   build: ["Dein Prototyp", "ist fertig."], buildText: "Dein Lead-Agent mit deiner Zielgruppe, sortierten Kontakten und Nachrichten in deinem Ton.",
+   get steps() { return [LEAD_DIR, ["Angabe machen", esc(P().e)], ["Fertig bauen lassen", "Prompt abschicken. Gefällt dir etwas nicht, sag es in einem Satz. Zwei, drei Runden sind normal."], ["Öffnen und zeigen", "Öffne <code>lead-agent.html</code> im Browser und mach zwei Screenshots."]]; },
+   prompts: [["main", "Prompt · Prototyp fertig machen", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner. ${leadPage(5)} Liegen die Kontakte noch in prototyp/index.html, übernimm sie von dort.
+
+Meine Antwort auf „${P().e}“: ${val("echt") || "[hier eintragen]"}
+
+Das ist zu tun:
+${list(P().p5)}
+
+${RULES} Was schon gut funktioniert, bleibt erhalten.
+
+Sag mir zum Schluss ehrlich in drei Punkten, was noch fehlt, bevor ich das im echten Alltag nutzen kann.` + markLine() + shareLine("meinen Prototyp: Lead-Agent")]],
+   result: LEAD_OPEN + "Das ist dein Prototyp, gebaut in fünf Tagen à 15 Minuten. Mach zwei Screenshots, Namen von Kontakten deckst du für die Gruppe besser ab.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine Angabe eingetragen und den Prompt abgeschickt.", "Auf <code>lead-agent.html</code> sind alle fünf Stationen abgehakt.", "Mindestens eine Nachricht würde ich so abschicken.", "Ich habe meinen Prototyp in der Gruppe gezeigt."],
+   share: () => "Tag 5: Der Prototyp von meinem Lead-Agenten ist fertig, gebaut in fünf Tagen mit je 15 Minuten.",
+   finaleText: "Du hast deinen Lead-Agenten als Prototyp gebaut. Damit er dauerhaft für dich arbeitet, richten wir ihn gemeinsam ein, auf Wunsch mit einem Content-Agenten dazu. Im kostenlosen Erstgespräch schauen wir, was bei dir zuerst Sinn ergibt." }
 };
 const OVER = { ideen: LAB, lead: LEAD };
 DAYS_BASE.forEach((d, i) => { DAYS[i] = new Proxy(d, { get: (t, k) => { const o = OVER[proj()]; return o && k in o[i + 1] ? o[i + 1][k] : t[k]; } }); });
@@ -865,7 +948,7 @@ function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
     { id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() },
-    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, erste Projektkarte. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, ${proj() === "lead" ? "die Startseite deines Lead-Agenten" : "erste Projektkarte"}. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
     { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ];
