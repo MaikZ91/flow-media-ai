@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;color:#fff;font-family:Inter}
+#v{position:absolute;inset:0;width:1080px;height:1920px;transform-origin:50% 34%}#sh{position:absolute;inset:0;background:linear-gradient(#0006,#0000 16%,#0000 50%,#0008 70%,#000c)}
+.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:-.01em;white-space:nowrap}.bx{background:#2F5BFF;padding:0 .16em .04em;display:inline-block;margin-top:10px;text-shadow:none!important}
+.h{position:absolute;left:64px;top:1150px;text-shadow:0 4px 30px #000a;transform-origin:0 0}
+#ki{position:absolute;left:64px;top:236px;font:600 27px Inter;padding:11px 20px;border-radius:30px;background:#0b0b0b99}
+#cp{position:absolute;left:0;width:1080px;top:1035px;text-align:center}#cp span{display:inline-block;background:#0B0B0Be8;font:800 48px/1.2 Montserrat;padding:13px 26px;border-radius:16px}
+.k{position:absolute;left:64px;width:800px;height:112px;border-radius:26px;background:#fffffff5;color:#0B0B0B;font:700 60px/108px Oswald;text-transform:uppercase;padding-left:128px}.k i{position:absolute;left:20px;top:20px;width:72px;height:72px;border-radius:50%;background:#0B0B0B;color:#fff;font:800 36px/72px Montserrat;font-style:normal;text-align:center}.k.on{background:#2F5BFF;color:#fff}.k.on i{background:#fff;color:#2F5BFF}
+#c .s{font:700 40px/1.35 Inter;margin-top:26px;white-space:nowrap}</style>
+<img id="v"><div id="sh"></div><div id="ki">Stimme &amp; Lippen mit KI erstellt</div>
+<div class="h o" id="a"><div style="font-size:124px">Neuer Workshop</div><span class="bx" style="font-size:118px">Du entscheidest.</span></div>
+<div id="b"><div class="k" style="top:1140px"><i>1</i>Kunden finden mit KI</div><div class="k" style="top:1270px"><i>2</i>Eigener Content-Agent</div><div class="k" style="top:1400px"><i>3</i>Deine erste App</div></div>
+<div class="h" id="c"><div class="o" style="font-size:150px">Schreib mir.</div><span class="o bx" style="font-size:88px">Worauf hast du Lust?</span><div class="s">Jetzt schon starten? 5-Tage Focus-Challenge,<br>kostenlos · Link in der Bio</div></div>
+<div id="cp"><span></span></div>
+<script>
+const $=q=>document.querySelector(q);window.DUR=15.9;const FPS=25,N=383;
+const CAP=[[0,'Hey, neues Jahr,'],[1.7,'neuer Workshop!'],[2.88,'Und du entscheidest,'],[4.5,'was wir zusammen bauen.'],[6.08,'Willst du mit KI'],[7.35,'Kunden finden?'],[8.68,'Deinen eigenen'],[9.24,'Content-Agenten?'],[10.3,'Oder deine erste App?'],[12.04,'Schreib mir einfach'],[12.5,"kurz 'ne Nachricht,"],[13.92,'worauf du am meisten'],[14.72,'Lust hast.']];
+const c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return 1+2*Math.pow(x-1,3)+Math.pow(x-1,2)},v=(q,o)=>$(q).style.display=o?'block':'none';
+window.setT=async t=>{const im=$('#v');im.src='v/'+String(Math.min(N,Math.floor(t*FPS+.01)+1)).padStart(4,'0')+'.jpg';
+ const A=t<6.05,B=!A&&t<12,C=t>=12;v('#a',A);v('#b',B);v('#c',C);
+ const z=A?1.1-.05*eo(t/1.2)+.004*t:B?1.02+.006*(t-6):1.1+.01*(t-12);im.style.transform=`scale(${z})`;
+ if(A){$('#a').style.transform=`scale(${1+.05*Math.exp(-t*8)})`}
+ if(B)[7.35,8.68,10.6].forEach((s,i)=>{const e=document.querySelectorAll('.k')[i],q=bk((t-6.1-i*.1)/.35);e.style.transform=`translateX(${-900*(1-q)}px)`;const on=t>=s&&t<([8.68,10.6,99][i]);e.className='k'+(on?' on':'');});
+ if(C){const u=t-12;$('#c').style.transform=`translateY(${90*(1-bk(u/.35))}px)`;$('#c .bx').style.clipPath=`inset(0 ${100-100*eo((u-.3)/.35)}% 0 0)`;$('#c .s').style.opacity=c((u-1.2)*4)}
+ let k=CAP.filter(a=>t>=a[0]-.03).pop();v('#cp',t<15.5);$('#cp span').textContent=k[1];$('#cp span').style.transform=`scale(${.92+.08*bk((t-k[0]+.03)/.14)})`;
+ await im.decode().catch(()=>{})};
+document.fonts.ready.then(async()=>{await Promise.all(['700 60px Oswald','800 40px Montserrat','600 27px Inter','700 40px Inter'].map(f=>document.fonts.load(f)));window.ready=1});
+</script>
