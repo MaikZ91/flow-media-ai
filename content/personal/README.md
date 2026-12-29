@@ -79,4 +79,4 @@ Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und au
 - `Café Dezember 2026`: 10 Bilder und 6 Clips, gleiche Namen wie in `cafe-dezember/`
 - `Kreativität und Hobbys`: IMG_0447, 0448, 1113, 1136, 1138
 
-**Neues Material immer auch nach Drive (Maik, 29.12.2026):** Schneidet Claude aus Maiks Videos Bilder oder B-Roll, kommen sie sofort in einen eigenen Unterordner unter `Content/Personal` (Name = Anlass + Monat) und in die Liste oben.
+**Neues Material immer auch nach Drive (Maik, 29.12.2026):** Schneidet Claude aus Maiks Videos Bilder oder B-Roll, kommen sie sofort in einen eigenen Unterordner unter `Content/Personal` (Name = Anlass + Monat) und in die Liste oben. Bilder beim Hochladen immer mit `disableConversionToGoogleType: true`, sonst macht Drive Google-Docs daraus.
