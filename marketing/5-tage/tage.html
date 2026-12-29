@@ -169,7 +169,7 @@ const EX_WEG = {
   tool:  { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Erst klären, welche eine Funktion die App können soll, dann als eine HTML-Datei bauen, Handy zuerst, Eingaben auf dem Gerät speichern, zum Schluss in drei Sätzen erklären, wie man sie benutzt", good: "Läuft sofort im Browser, eine Funktion, die wirklich klappt, Stadtgarten-Look mit dunklem Grün und Creme, große Knoepfe", avoid: "Login, Server oder externe Abhängigkeiten, erfundene Pflanzendaten, zehn halbe Funktionen statt einer ganzen" },
   sicht: { task: "Kurze Texte über Stadtgarten für Social Media schreiben", steps: "Thema klären, ein konkreter Tipp, höchstens vier Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir, keine Werbesprache", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten" }
 };
-const OLD_EX = { tool1: { task: "Pflanzen auf einem Balkon nach Gießbedarf sortieren", steps: "Pflanzen mit Standort erfassen, Licht- und Wasserbedarf zuordnen, nach Dringlichkeit sortieren, als kurze Liste ausgeben", good: "Eine Zeile pro Pflanze, was heute dran ist, steht oben", avoid: "Erfundene Pflegewerte, giftige Pflanzen ohne Warnung, mehr als zehn Einträge" } };
+const OLD_EX = { content1: { task: "Instagram-Posts für Stadtgarten schreiben", steps: "Thema klären, starker erster Satz, ein konkreter Tipp, höchstens fünf Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten", wunsch: "Was man im Januar auf dem Balkon schon vorbereiten kann", echt: "Die ersten Sätze sollen neugieriger machen, weniger erklären" }, tool1: { task: "Pflanzen auf einem Balkon nach Gießbedarf sortieren", steps: "Pflanzen mit Standort erfassen, Licht- und Wasserbedarf zuordnen, nach Dringlichkeit sortieren, als kurze Liste ausgeben", good: "Eine Zeile pro Pflanze, was heute dran ist, steht oben", avoid: "Erfundene Pflegewerte, giftige Pflanzen ohne Warnung, mehr als zehn Einträge" } };
 const ex = k => (P() ? P().ex : EX_WEG[weg()] || {})[k] || FIELDS[k][1];
 /* Fields still holding an untouched example (old Instagram default or another path's) follow the current path. */
 const syncEx = () => { const f = store.get("f", {}); let ch = false;
@@ -221,12 +221,13 @@ const PROJ = {
     p5: ["Such keine neuen Kontakte, sondern arbeite mit den fünf aus dem Probelauf. Mach die Nachrichten persönlicher: ein konkreter Bezug, höchstens vier Sätze, eine Frage am Ende.", "Sortier die besten Kontakte nach oben und schreib über die Liste: „Probelauf mit fünf Kontakten“.", "Ergänze pro Kontakt einen Status zum Umschalten: Neu, Angeschrieben, Antwort. Er bleibt auf dem Gerät gespeichert.", `Schreib unter die Liste: „Das war ein Probelauf. Den Agenten, der dauerhaft für mich arbeitet, richte ich gemeinsam mit Maik ein.“ Darunter ein Knopf „Kostenloses Erstgespräch“ mit diesem Link: ${MARK_CALL}&utm_content=lead-agent`, "Es bleibt bei diesem einen Probelauf: Leg keinen Skill und keine Automatik für die Suche an."],
     hin: "Du siehst deinen Agenten in einem Probelauf mit fünf Kontakten. Den Agenten, der dauerhaft für dich sucht, richten wir danach gemeinsam ein. Abschicken tust du selbst: Werbe-Mails ohne Einwilligung sind in Deutschland in der Regel nicht erlaubt.", ok: "Ich habe mindestens zwei Kontakte über den Link selbst geprüft." },
   content: { t: "Content-Agent", akk: "deinen Content-Agenten", x: "Macht aus einem Satz fertige Posts in deinem Ton.", weg: "job", dir: "posts-schreiben", ph: "z. B. Yoga für Einsteiger, ich brauche jede Woche Posts",
-    w: "Worüber sollen deine nächsten Posts gehen?", e: "Was soll an den Posts noch besser werden?",
-    ex: { task: "Instagram-Posts für Stadtgarten schreiben", steps: "Thema klären, starker erster Satz, ein konkreter Tipp, höchstens fünf Sätze, Frage am Ende", good: "Per Du, ein Tipp mit Licht- und Platzbedarf, klingt nach mir", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten", wunsch: "Was man im Januar auf dem Balkon schon vorbereiten kann", echt: "Die ersten Sätze sollen neugieriger machen, weniger erklären" },
+    w: "Worüber sollen deine nächsten Posts gehen?", e: "Was soll an den Posts noch besser werden, und was sollen die Leute danach tun?",
+    ex: { name: "Pilates-Studio Beispiel", idea: "Pilates in kleinen Gruppen, vor allem für Menschen mit Rückenproblemen.", audience: "Berufstätige und Menschen nach der Reha", style: "Dunkel, ruhig, mit einem blauen Akzent.", who: "Ich leite ein kleines Pilates-Studio und mache fast alles selbst.", tone: "Per Du, freundlich, kurze Sätze.", always: "Einen Tipp geben, den man sofort ausprobieren kann.", never: "Druck machen oder Heilung versprechen.",
+      task: "Instagram-Posts für mein Angebot schreiben", steps: "Thema klären, neugieriger erster Satz, ein konkreter Tipp, höchstens fünf Sätze, eine Frage am Ende", good: "Klingt nach mir, ein Tipp statt fünf, man versteht ihn ohne Vorwissen", avoid: "Hashtag-Wände, mehr als ein Emoji, erfundene Fakten, Heilversprechen", wunsch: "Rückenpausen für Menschen, die viel am Schreibtisch sitzen", echt: "Die ersten Sätze sollen neugieriger machen. Nächster Schritt: eine kostenlose Probestunde." }, beispiel: "Pilates-Studio",
     tip: "Tipp: Beschreib, wie ein guter Post von dir aussieht. Morgen schreibt dein Agent damit eine ganze Woche.",
-    p4: ["Schreib mit meinem Skill fünf Posts zu diesem Thema, einen für jeden Tag von Montag bis Freitag, jeder mit einem anderen Einstieg.", "Die Seite zeigt sie als Wochenplan: Tag, erster Satz groß, Text, Bild- oder Video-Idee.", "Jeder Post hat einen Knopf „Kopieren“ und einen Status zum Umschalten: Entwurf, Freigegeben, Gepostet. Er bleibt auf dem Gerät gespeichert.", "Der Text lässt sich direkt auf der Seite ändern."],
-    p5: ["Überarbeite die Posts nach meinem Wunsch und zeig mir zu jedem ersten Satz zwei Alternativen zum Anklicken.", "Bau eine Handy-Vorschau ein: So sieht der Post in Instagram ungefähr aus.", "Ergänze einen Ideen-Speicher: Einfall eintippen, er bleibt auf dem Gerät gespeichert.", "Ergänze meinen Skill so, dass ein Satz wie „Mach mir die nächste Woche zum Thema …“ reicht und die Seite danach aktuell ist."],
-    hin: "Dein Agent schreibt, du gibst frei und postest selbst.", ok: "Mindestens ein Post klingt so nach mir, dass ich ihn posten würde." },
+    p4: ["Prüf zuerst mit dem Handbuch, ob das Thema zu den Menschen passt, für die ich schreibe. Wenn nicht, sag es mir in einem Satz und nimm den Blickwinkel, der ihnen am meisten hilft.", "Mach dann einen einmaligen Probelauf: Schreib mit meinem Skill fünf Posts, einen für jeden Tag von Montag bis Freitag, jeder mit einem anderen Einstieg.", "Zeig sie im Bereich „Meine Woche“ als Wochenplan: Tag, erster Satz groß, Text, dazu eine Bild- oder Video-Idee, die ich mit dem Handy selbst aufnehmen kann.", "Jeder Post hat einen Knopf „Kopieren“, und der Text lässt sich direkt auf der Seite ändern."],
+    p5: ["Schreib keine neue Woche, sondern überarbeite die fünf Posts aus dem Probelauf nach meinem Wunsch. Gib mir zu jedem ersten Satz zwei Alternativen zum Anklicken.", "Bau eine Handy-Vorschau ein: So sieht der ausgewählte Post in Instagram ungefähr aus. Statt eines Bildes steht dort die Bild- oder Video-Idee.", "Ergänze pro Post einen Status zum Umschalten: Entwurf, Freigegeben, Gepostet. Status und geänderte Texte bleiben auf dem Gerät gespeichert.", `Schreib unter die Woche: „Das war ein Probelauf. Den Agenten, der dauerhaft für mich Content macht, richte ich gemeinsam mit Maik ein.“ Darunter ein Knopf „Kostenloses Erstgespräch“ mit diesem Link: ${MARK_CALL}&utm_content=content-agent`, "Es bleibt bei dieser einen Woche: Leg keinen weiteren Skill und keine Automatik für neue Wochen oder fürs Posten an."],
+    hin: "Du siehst deinen Agenten in einem Probelauf mit einer Woche Content. Den Agenten, der dauerhaft Videos schneidet, Texte schreibt und einplant, richten wir danach gemeinsam ein. Du gibst frei und postest selbst.", ok: "Mindestens ein Post klingt so nach mir, dass ich ihn posten würde." },
   app: { t: "Kunden-App", akk: "deine Kunden-App", x: "Eine App, mit der deine Kunden bei dir bleiben.", weg: "tool", dir: "app-bauen", ph: "z. B. Fitness-Coaching, meine Kunden sollen ihre Übungen abhaken",
     w: "Was sollen deine Kunden in der App als Erstes tun können?", e: "Welche echten Inhalte sollen in die App?",
     ex: { task: "Kleine Web-Apps für Stadtgarten bauen", steps: "Erst klären, welche eine Funktion die App können soll, dann als eine HTML-Datei bauen, Handy zuerst, Eingaben auf dem Gerät speichern, zum Schluss in drei Sätzen erklären, wie man sie benutzt", good: "Läuft sofort im Browser, eine Funktion, die wirklich klappt, Stadtgarten-Look mit dunklem Grün und Creme, große Knoepfe", avoid: "Login, Server oder externe Abhängigkeiten, erfundene Pflanzendaten, zehn halbe Funktionen statt einer ganzen", wunsch: "Sehen, welche Pflanze heute Wasser braucht, und sie abhaken", echt: "Tomate, Basilikum, Minze und Erdbeere mit ihren Gießtagen" },
@@ -853,7 +854,116 @@ Sag mir zum Schluss ehrlich in drei Punkten, was noch fehlt, bevor ich das im ec
    share: () => "Tag 5: Der Prototyp von meinem Lead-Agenten ist fertig, gebaut in fünf Tagen mit je 15 Minuten.",
    finaleText: "Du hast deinen Lead-Agenten als Prototyp gebaut. Damit er dauerhaft für dich arbeitet, richten wir ihn gemeinsam ein, auf Wunsch mit einem Content-Agenten dazu. Im kostenlosen Erstgespräch schauen wir, was bei dir zuerst Sinn ergibt." }
 };
-const OVER = { ideen: LAB, lead: LEAD };
+/* Content agent: same structure as LEAD, its page is content-agent.html (Maik, 29.12.2026). */
+const CONT_EX = d => "beispiele/content-agent.html?tag=" + d;
+const CONT_AREAS = `Überschrift „Mein Content-Agent“ und der Projektname. Darunter eine Leiste mit fünf Stationen: Eingerichtet, Kennt mich, Schreibt wie ich, Probelauf, Prototyp fertig. Dann vier Bereiche untereinander: „Mein Angebot“, „Meine Leute und Themen“, „Mein erster Post“, „Meine Woche“.`;
+const contPage = n => `Meine Seite heißt content-agent.html. Gibt es sie noch nicht, leg sie zuerst an, mit meinem Angebot aus projektkarte.html oder ${file()}: ${CONT_AREAS} Aufbau und Aussehen bleiben, du ergänzt nur. Hak in der Leiste die ersten ${n} Stationen ab.`;
+const CONT_OPEN = "Öffne <code>content-agent.html</code> per Doppelklick im Browser. ";
+const CONT_DIR = ["Ordner öffnen", "Wieder <code>flow-workshop</code> von gestern. Darin liegt dein Content-Agent, <code>content-agent.html</code>." + OPEN_FOLDER];
+const CONT = {
+ 1: { example: CONT_EX(1),
+   lead: "Heute geht es ums Einrichten. Du installierst Claude oder Codex und schickst deinen ersten Auftrag ab. Danach steht die Seite, auf der dein Content-Agent in den nächsten Tagen wächst. Ohne Terminal, ohne Code.",
+   theory: "Ein Workspace ist dein Projektordner. Dein Agent darf darin Dateien anlegen, und du öffnest sie im Browser. Plane für die Installation einmalig 5–15 Minuten ein. <strong>Der Content-Agent kann heute noch nichts,</strong> er ist nur eingerichtet. Jeden Tag kommt ein Teil dazu.",
+   build: ["Dein Content-Agent", "ist eingerichtet."], buildText: "Die Startseite deines Content-Agenten. Dein Angebot steht schon drin, der Rest füllt sich Tag für Tag.",
+   fields: ["name", "idea", "audience", "style"],
+   prompts: [["main", "Prompt für Claude oder Codex", () => `Ich baue in fünf Tagen einen Content-Agenten als Prototyp. Heute richte ich ihn nur ein. Bau dafür in diesem Projektordner eine eigenständige HTML-Datei namens content-agent.html:
+
+${CONT_AREAS}
+
+In der Leiste ist nur „Eingerichtet“ abgehakt. Nur „Mein Angebot“ ist ausgefüllt. In den anderen Bereichen steht: „Kommt an Tag 2“, „Kommt an Tag 3“ und bei Meine Woche „0 von 5 Posts · kommt an Tag 4“. Erfinde keine Inhalte dafür und schreib noch keine Posts.
+
+Projektname: ${v("name")}
+Mein Angebot: ${v("idea")}
+Für wen: ${v("audience")}
+Stil: ${val("style") || "frei wählbar, passend zum Angebot"}
+
+CSS direkt in der Datei, klarer Farbkontrast, gut lesbar auf dem Handy, keine externen Abhängigkeiten. Prüfe zum Schluss, ob content-agent.html im Projektordner liegt, und nenne mir den relativen Pfad.` + markLine() + shareLine("die Startseite meines Content-Agenten")]],
+   result: "Öffne <code>flow-workshop</code> im Finder oder Datei-Explorer und öffne <code>content-agent.html</code> per Doppelklick im Browser. Steht dein Angebot drin und ist „Eingerichtet“ abgehakt? Dann läuft alles. Mach einen Screenshot.",
+   check: ["Claude oder Codex ist installiert und ich bin angemeldet.", "Mein Ordner <code>flow-workshop</code> ist in der App geöffnet.", "Ich habe den Prompt ausgefüllt und abgeschickt.", "<code>content-agent.html</code> ist im Browser offen, mein Angebot steht drin.", "Ich habe den Screenshot mit einem Satz zu mir in der Gruppe gepostet."],
+   share: () => `Tag 1 geschafft: Mein Content-Agent ist eingerichtet. Mein Angebot: ${v("idea")}`,
+   finale: ["Dein Content-Agent", "ist eingerichtet."], finaleText: "Morgen lernt er dich kennen: wie du klingst und für wen du schreibst." },
+ 2: { example: CONT_EX(2),
+   lead: "Ein guter Content-Agent muss zuerst dich kennen. Heute schreibt er seine CLAUDE.md, das Handbuch, das er bei jedem Start liest: was du anbietest, wie du klingst und für wen du schreibst. Passende Themen leitet er selbst ab.",
+   build: ["Dein Content-Agent", "kennt dich."], buildText: "Erst entsteht das Handbuch. Dann trägt dein Agent in einer neuen Sitzung ein, für wen du schreibst und welche Themen zu dir passen.",
+   steps: [CONT_DIR, ["Vier Felder ausfüllen", "Wer du bist, wie dein Agent klingen soll, was er immer und nie tun soll."], ["Auftrag starten", "Prompt 1 kopieren, abschicken, Rückfragen kurz beantworten."], ["Neue Sitzung, Test", "Jetzt kommt der Beweis: In einer frischen Sitzung weiß dein Agent alles nur noch aus dem Handbuch." + NEW_SESSION]],
+   prompts: [["main", "Prompt 1 · Handbuch schreiben", () => `Lies content-agent.html in diesem Projektordner (gibt es sie nicht: projektkarte.html). Schreib daraus eine Datei namens ${file()} in denselben Ordner. Sie ist das Handbuch für jeden Agenten, der hier arbeitet: Er liest sie bei jedem Start zuerst. Halte sie kurz, höchstens eine Seite, in einfachem Markdown:
+
+# Projekt
+Name, Angebot und für wen es ist. Ich baue gerade meinen Content-Agenten als Prototyp.
+
+# Über mich
+${v("who")}
+
+# Meine Leute und Themen
+Leite sie selbst aus meinem Angebot ab: in einem Satz, für wen ich schreibe, in einem Satz, was diese Menschen gerade beschäftigt, und drei Themen, die ihnen helfen und zu meinem Angebot passen.
+
+# So arbeiten wir
+Ton: ${v("tone")}
+
+# Regeln
+- Immer: ${v("always")}
+- Nie: ${v("never")}
+- Nichts erfinden, auch keine Kundenstimmen oder Zahlen. Fehlt eine Angabe, frag nach.
+
+Zeig mir zum Schluss den Inhalt der Datei. Schreib noch keine Posts.`],
+   ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Lies ${file()} in diesem Projektordner. ${contPage(2)}
+
+Füll den Bereich „Meine Leute und Themen“ nur mit dem, was im Handbuch steht: für wen ich schreibe, was sie beschäftigt und meine drei Themen. Zeig darunter klein, wie der Agent klingen soll und was er nie tut. Schreib noch keine Posts.` + shareLine("mein Content-Agent kennt mich und meine Themen")]],
+   result: CONT_OPEN + "Sind das deine Leute, und würdest du über diese drei Themen gern etwas sagen? Wenn nicht, sag es deinem Agenten in einem Satz, er passt Handbuch und Seite an. Dann Screenshot machen.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, das Handbuch liegt im Ordner.", "Ich habe eine neue Sitzung gestartet und Prompt 2 abgeschickt.", "Meine drei Themen stehen auf der Seite, und sie passen zu mir.", "Ich habe den Screenshot in der Gruppe gepostet."],
+   share: () => "Tag 2: Mein Content-Agent kennt mich jetzt und weiß, welche Themen zu mir passen.",
+   finaleText: "Morgen bringst du ihm bei, wie ein guter Post von dir aussieht: dein erster Skill." },
+ 3: { example: CONT_EX(3),
+   lead: "Dein Agent weiß, für wen du schreibst. Heute lernt er, wie ein guter Post von dir aussieht. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
+   build: ["Dein Content-Agent", "schreibt wie du."], buildText: "Ein Skill für deine Posts: guter Einstieg, ein Tipp, dein Ton. Morgen schreibt dein Content-Agent damit eine ganze Woche.",
+   get steps() { return [CONT_DIR, ["Aufgabe beschreiben", "Wie du einen Post schreibst, was gut ist und was nie passieren soll. " + P().tip], ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."], ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]]; },
+   get prompts() { const b = DAYS_BASE[2].prompts; return [b[0], ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein einziger Post reicht. Nimm das erste meiner drei Themen aus ${file()} und schreib ihn vollständig aus, ohne Platzhalter.
+
+Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. ${contPage(3)}
+
+Zeig im Bereich „Mein erster Post“ dein Ergebnis von eben, den ersten Satz groß. Darunter: Name des Skills und seine Schritte in Kurzform.` + shareLine("mein erster Skill: Mein Content-Agent schreibt wie ich")]]; },
+   result: CONT_OPEN + "Klingt der Post nach dir, und steht der Name deines Skills darunter? Dann hat dein Agent ihn von selbst geladen. Wenn etwas nicht passt, sag es in einem Satz.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Prompt 1 ist durch, die SKILL.md liegt im Skill-Ordner.", "In einer neuen Sitzung hat der Agent den Skill von selbst genutzt.", "Der Post auf der Seite klingt nach mir.", "Ich habe den Screenshot in der Gruppe gepostet."],
+   share: () => "Tag 3: Mein Content-Agent schreibt jetzt wie ich. Mein erster Skill steht.",
+   finaleText: "Morgen wendet er ihn an: ein Probelauf mit einer ganzen Woche Content." },
+ 4: { example: CONT_EX(4),
+   lead: "Heute wendet dein Content-Agent seinen Skill an: ein Probelauf mit einer ganzen Woche. Aus einem Satz von dir werden fünf Posts in deinem Ton.",
+   build: ["Dein Content-Agent", "im Probelauf."], buildText: "Auf deiner Seite steht deine Woche: fünf Posts von Montag bis Freitag, jeder mit einer Idee für Bild oder Video.",
+   get steps() { return [CONT_DIR, ["Eine Angabe machen", esc(P().w) + " Ein Satz reicht."], ["Probelauf starten", "Prompt abschicken und kurz warten."], ["Ausprobieren", "Öffne <code>content-agent.html</code>, lies die Posts laut vor und sag dem Agenten in einem Satz, was nicht nach dir klingt."]]; },
+   prompts: [["main", "Prompt · Skill anwenden, Probelauf", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner. ${contPage(4)}
+
+Heute macht mein Content-Agent einen Probelauf. Meine Antwort auf „${P().w}“: ${val("wunsch") || "[hier eintragen]"}
+
+${list(P().p4)}
+
+${RULES}
+
+Erklär mir zum Schluss in drei Sätzen, welcher Post am stärksten ist und bei welcher Aussage ich noch prüfen sollte, ob sie stimmt.` + shareLine("mein Content-Agent hat seine erste Woche geschrieben")]],
+   alt: ["Zu viel für 15 Minuten?", "Sag deinem Agenten: „Schreib erst nur Montag und Dienstag.“ Das zählt genauso."],
+   result: CONT_OPEN + "Siehst du deine Woche mit Posts und Ideen für Bild oder Video? Dann hat dein Content-Agent zum ersten Mal gearbeitet. Mach einen Screenshot.",
+   get check() { return ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine Angabe eingetragen und den Prompt abgeschickt.", "Auf <code>content-agent.html</code> steht meine Woche.", esc(P().ok), "Ich habe einen Screenshot in der Gruppe gepostet."]; },
+   share: () => "Tag 4: Mein Content-Agent hat mir aus einem Satz eine ganze Woche geschrieben.",
+   finale: ["Dein Content-Agent", "hat gearbeitet."], finaleText: "Morgen machst du die Posts richtig gut. Dann ist dein Prototyp fertig." },
+ 5: { example: CONT_EX(5),
+   lead: "Gestern hat dein Agent eine Woche geschrieben. Heute machst du die Posts so gut, dass du sie wirklich posten würdest. Dann ist dein Prototyp fertig.",
+   build: ["Dein Prototyp", "ist fertig."], buildText: "Dein Content-Agent mit deiner Woche, Handy-Vorschau und verschiedenen Einstiegen zum Auswählen.",
+   get steps() { return [CONT_DIR, ["Angabe machen", esc(P().e)], ["Fertig bauen lassen", "Prompt abschicken. Gefällt dir etwas nicht, sag es in einem Satz. Zwei, drei Runden sind normal."], ["Öffnen und zeigen", "Öffne <code>content-agent.html</code> im Browser und mach zwei Screenshots."]]; },
+   prompts: [["main", "Prompt · Prototyp fertig machen", () => `Lies ${file()} und die Skills in ${skilldir()}/ in diesem Projektordner. ${contPage(5)} Liegen die Posts noch in prototyp/index.html, übernimm sie von dort.
+
+Meine Antwort auf „${P().e}“: ${val("echt") || "[hier eintragen]"}
+
+Das ist zu tun:
+${list(P().p5)}
+
+${RULES} Was schon gut funktioniert, bleibt erhalten.
+
+Sag mir zum Schluss ehrlich in drei Punkten, was noch fehlt, bevor ich das im echten Alltag nutzen kann.` + markLine() + shareLine("meinen Prototyp: Content-Agent")]],
+   result: CONT_OPEN + "Das ist dein Prototyp, gebaut in fünf Tagen à 15 Minuten. Mach zwei Screenshots für die Gruppe.",
+   check: ["Mein Ordner <code>flow-workshop</code> ist geöffnet.", "Ich habe meine Angabe eingetragen und den Prompt abgeschickt.", "Auf <code>content-agent.html</code> sind alle fünf Stationen abgehakt.", "Mindestens einen Post würde ich so posten.", "Ich habe meinen Prototyp in der Gruppe gezeigt."],
+   share: () => "Tag 5: Der Prototyp von meinem Content-Agenten ist fertig, gebaut in fünf Tagen mit je 15 Minuten.",
+   finaleText: "Du hast deinen Content-Agenten als Prototyp gebaut. Damit er dauerhaft für dich arbeitet, richten wir ihn gemeinsam ein, auf Wunsch mit einem Lead-Agenten dazu. Im kostenlosen Erstgespräch schauen wir, was bei dir zuerst Sinn ergibt." }
+};
+const OVER = { ideen: LAB, lead: LEAD, content: CONT };
 DAYS_BASE.forEach((d, i) => { DAYS[i] = new Proxy(d, { get: (t, k) => { const o = OVER[proj()]; return o && k in o[i + 1] ? o[i + 1][k] : t[k]; } }); });
 
 const GROUP_RULE = `<div class="rule"><span class="ic" aria-hidden="true">!</span><p><strong>So nutzt du die Gruppe:</strong> Poste dein Ergebnis und hol dir Feedback, das ist der wichtigste Teil. Fragen stellst du nur, wenn du <strong>technisch festhängst</strong> und nicht weiterkommst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</p></div>`;
@@ -948,7 +1058,7 @@ function introSteps() {
   return [
     { id: "hallo", kurz: "Hallo", t: "Willkommen zur Challenge.", h: `<div class="av" data-av><video playsinline preload="metadata" poster="media/start-kreis.jpg" src="media/start-kreis.mp4"></video><b></b></div><p class="vt" style="text-align:center">Tippe auf den Kreis: Maik begrüßt dich (15 Sek., mit Ton).</p>` },
     { id: "projekt", kurz: "Dein Projekt", t: "Was willst du bauen?", h: projPick() },
-    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, ${proj() === "lead" ? "die Startseite deines Lead-Agenten" : "erste Projektkarte"}. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
+    { id: "start", kurz: "Intro", t: "Fünf Tage. Je 15 Minuten.", h: `<p class="st1">${P() ? `Am Ende hast du ${P().akk} als ersten Prototyp.` : "Jeden Tag baust du mit KI ein kleines Ergebnis für deine eigene Idee. Am Ende steht dein erster Prototyp."}</p><ol class="stp"><li><b>Tag 1 · Get AI Ready</b>Claude oder Codex einrichten, ${sysOn() ? "die Startseite " + P().akk.replace("deinen", "deines") : "erste Projektkarte"}. Du brauchst einen Computer und ein bezahltes Abo (Claude Pro oder ChatGPT Plus).</li><li><b>Tag 2 · Dein Agent kennt dich</b>Das Handbuch, das dein Agent bei jedem Start liest.</li><li><b>Tag 3 · Dein erster Skill</b>Einmal erklären, immer können.</li><li><b>Tag 4 · Deine erste Version</b>${P() ? esc(P().t) + " zum Anklicken." : "Dein Projekt zum Anklicken."}</li><li><b>Tag 5 · Dein Prototyp</b>Mit deinen echten Inhalten, fertig zum Zeigen.</li></ol>${FIVE.kohorte && sinceStart() < 0 ? `<p>Gemeinsamer Start: <b>${startLbl()}.</b> Dann öffnet Tag 1 für alle, jeden Tag kommt der nächste dazu. Bis dahin: die kurze Umfrage auf der nächsten Seite.</p>` : ""}` },
     { id: "umfrage", kurz: "Check-in", t: "Kurz vorab.", h: `<div class="chat" data-chat aria-live="polite"></div>` },
     { id: "gruppe", kurz: "Gruppe", t: "Zeig, was du baust.", h: `<p>Nach jedem Tag postest du dein Ergebnis in der Challenge-Gruppe und holst dir Feedback. Das ist der wichtigste Teil.</p><div class="box acc"><b>So nutzt du die Gruppe:</b> Fragen stellst du nur, wenn du technisch festhängst. Neue Projektideen und allgemeine KI-Fragen klären wir im kostenlosen Erstgespräch.</div>${FIVE.gruppe ? `<div class="ln"><a class="pri" href="${FIVE.gruppe}" target="_blank" rel="noopener"><b>Zur Challenge-Gruppe ↗</b><span>WhatsApp · kostenlos</span></a></div>` : ""}<p class="vt" style="margin-top:14px">Tipp: Oben rechts läuft dein 15-Minuten-Timer.</p>` }
   ];
