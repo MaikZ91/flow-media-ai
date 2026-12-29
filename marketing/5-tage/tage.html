@@ -807,7 +807,7 @@ Füll den Bereich „Meine Zielgruppe“ nur mit dem, was im Handbuch steht: wer
    lead: "Dein Agent weiß, wer zu dir passt. Heute lernt er, wie du jemanden zum ersten Mal anschreibst. Ein Skill ist eine Anleitung, die er von selbst lädt, sobald die Aufgabe dran ist.",
    build: ["Dein Lead-Agent", "schreibt wie du."], buildText: "Ein Skill für die erste Nachricht: persönlich, kurz, in deinem Ton. Morgen wendet dein Lead-Agent ihn bei echten Kontakten an.",
    get steps() { return [LEAD_DIR, ["Aufgabe beschreiben", "Wie du jemanden zum ersten Mal anschreibst, was gut ist und was nie passieren soll. " + P().tip], ["Skill bauen lassen", "Prompt 1 kopieren und abschicken."], ["Neue Sitzung, Test", "Prompt 2 in einer frischen Sitzung. Nutzt der Agent den Skill, ohne dass du ihn nennst?" + NEW_SESSION]]; },
-   get prompts() { const b = DAYS_BASE[2].prompts; return [b[0], ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht, der Empfänger ist erfunden und heißt „Beispiel-Kontakt“. Such noch keine echten Kontakte.
+   get prompts() { const b = DAYS_BASE[2].prompts; return [b[0], ["test", "Prompt 2 · in einer NEUEN Sitzung", () => `Erledige diese Aufgabe für mein Projekt: ${v("task")}. Ein Beispiel reicht. Der Empfänger ist erfunden: Denk dir eine Stelle aus, die zu meiner Zielgruppe passt, nenn sie „Beispiel-Kontakt“ und gib ihr ein erfundenes Detail, auf das du dich beziehst. Für dieses eine Beispiel ist das erlaubt. Schreib die Nachricht vollständig aus, ohne Platzhalter, und unterschreib mit meinem Projektnamen. Such noch keine echten Kontakte.
 
 Sag mir danach, ob du dafür einen Skill benutzt hast und welchen. ${leadPage(3)}
 
