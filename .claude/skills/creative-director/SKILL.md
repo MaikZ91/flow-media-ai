@@ -75,7 +75,7 @@ Das abgelehnte Nah-Selfie mit direktem Kamerablick (bisher content/personal/self
 
 **Ebenfalls gesperrt (Maik, 29.12.2026):** `content/personal/draussen-pulli.jpg` (Porträt draußen im dunklen Pulli, Blick zur Seite, Hook von R113). Nicht mehr verwenden.
 
-**Fotos abwechseln (Maik, 29.12.2026):** Dasselbe Porträt frühestens nach fünf anderen Reels wieder als Hauptmotiv, Foto im Log nennen. Auswahl und Regeln: `content/personal/README.md`, maßgeblich ist der aktuelle Drive-Ordner `Personal/Portraits`.
+**Fotos abwechseln (Maik, 29.12.2026):** Dasselbe Porträt frühestens nach fünf anderen Reels wieder als Hauptmotiv, Foto im Log nennen. Auswahl und Regeln: `content/personal/README.md`, maßgeblich ist der aktuelle Drive-Ordner `01_Marketing/Content/Personal`. **Vor jedem Reel mit Foto zuerst dort nachsehen** und Neues bevorzugt nutzen, nie nur aus der Kopie im Repo wählen.
 
 ## Bevorzugte Content-Richtung · Maik, 09.12.2026
 

@@ -6,7 +6,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 |---|---|---|
 | `profil-sw.jpg` | Profil, Schwarz-Weiß | ernst, Intro, Story-Hook |
 | `sw-gestell.jpg` | S/W, Gerüst-Struktur | Technik, Aufbau, Maker |
-| `strand-sonnenbrille.jpg` | Strand, Sonnenbrille, Jacke | locker, Freiheit, „Selbstständigkeit“ |
+| ~~`strand-sonnenbrille.jpg`~~ | – | **GESPERRT (29.12.2026): liegt nicht mehr in Maiks Drive-Ordner** |
 | `muenster-prinzipalmarkt-tag.jpg` | Prinzipalmarkt Münster, Tag | Münster/Region, Stammtisch, Community |
 | `muenster-prinzipalmarkt-nacht.jpg` | Prinzipalmarkt Münster, Abend | Abend-Posts, Persönliches |
 | ~~`draussen-pulli.jpg`~~ | draußen, dunkler Pulli, Blick zur Seite | **GESPERRT (Maik, 29.12.2026): nicht mehr verwenden** |
@@ -16,7 +16,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 | `kueste-sw.jpg` | Küste, S/W, Jeanshemd | Freiheit, Unabhängigkeit, Musik |
 | `cafe-weinglas.jpg` | Café-Terrasse, Weinglas | locker, Feierabend, Real Talk |
 | `restaurant-lachen.jpg` | Restaurant, lacht (Partyhut) | Humor, „Einblick in mein Leben“ |
-| `restaurant-essen.jpg` | Restaurant, Essen | Alltag, „Tag in meinem Leben“ |
+| ~~`restaurant-essen.jpg`~~ | – | **GESPERRT (29.12.2026): liegt nicht mehr in Maiks Drive-Ordner** |
 
 ## Café, 28.12.2026 (`cafe-dezember/`)
 
@@ -63,3 +63,17 @@ Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und au
 - „Ich habe ja genug andere Bilder drin in dem Ordner. Kannst ja mal ein bisschen variieren.“ Maßgeblich ist, was **gerade** in Drive unter `01_Marketing/Content/Personal` (vor allem `Portraits`) liegt. Was Maik dort entfernt, auch hier nicht mehr nutzen.
 - Dasselbe Porträt frühestens nach fünf anderen Reels wieder als Hauptmotiv. Das genutzte Foto im Log mit Dateinamen nennen.
 - `sommer-lachen`, `halle-jacke` und `kueste-sw` sind Ausschnitte aus Maiks eigenen Beiträgen, ohne Namen und Kommentare. Die Bilder sind älter, nicht als „heute“ ausgeben.
+
+## Drive ist die Quelle (Maik, 29.12.2026) – vor JEDEM Reel mit Foto
+
+„Immer wenn ich da was Neues hochlade, sollte es eigentlich daher kommen.“ Dieser Ordner im Repo ist nur eine Kopie.
+
+1. Drive-Ordner `01_Marketing/Content/Personal` (ID in `CLAUDE.md`) mit allen Unterordnern auflisten (`search_files`, `'<ID>' in ancestors`, alle Seiten bis kein `nextPageToken` mehr kommt).
+2. Mit der Liste unten vergleichen. **Neu** in Drive: herunterladen, ansehen, in den Pool übernehmen und bevorzugt als Nächstes nutzen. **Weg** aus Drive: hier als gesperrt markieren. Die Café-Bilder (`cafe-dezember/`) stammen aus Maiks Videos und stehen nicht in Drive, sie bleiben erlaubt.
+3. Liste aktualisieren. Screenshots von Beiträgen auf das Foto zuschneiden, ohne Namen und Kommentare. Fotos mit erkennbaren anderen Personen nicht nutzen.
+4. Ist Drive nicht erreichbar: nur Fotos aus der letzten Liste nehmen und Maik das im Bericht sagen.
+
+**Stand 29.12.2026, 15:35 Uhr**
+- `Portraits`: IMG_0726, 0756, 0762, 0981, 1049, 1052, 1108, 1109, 1110, 1111, 1137, 1139, 1241, `1 (1).JPG` (Brücke), 4 weitere Dateien: AD4204D1 (Profil S/W), 903C64B3 (Kreis mit Wellen), copy_52D1B322 (Flow-Plakat lila), copy_399AAA5E (Video)
+- `Arbeitsplatz`: copy_98206B52, copy_E3D7030F, 5B3F234F
+- `Kreativität und Hobbys`: IMG_0447, 0448, 1113, 1136, 1138
