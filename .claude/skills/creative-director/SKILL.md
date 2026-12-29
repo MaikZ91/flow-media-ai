@@ -73,6 +73,8 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 
 Das abgelehnte Nah-Selfie mit direktem Kamerablick (bisher content/personal/selfie-nah.jpg) ist für neue Inhalte gesperrt und wird aus dem aktiven Fotopool entfernt. Bevorzugtes Titelmotiv ist Maik vor der Brücke, in Google Drive „1 (1).JPG“, Datei 17Fgnr7AHVZlUS3qnInTqZKz9VJLBk19_. Diese Vorgabe gilt auch für Hintergründe und neue Varianten.
 
+**Ebenfalls gesperrt (Maik, 29.12.2026):** `content/personal/draussen-pulli.jpg` (Porträt draußen im dunklen Pulli, Blick zur Seite, Hook von R113). Nicht mehr verwenden.
+
 ## Bevorzugte Content-Richtung · Maik, 09.12.2026
 
 Maik hat zwei Karussells von Caroline Preuss als Referenz geteilt und ausdrücklich beauftragt, diese Richtung zu priorisieren. Die Screenshots zeigen ein persönliches KI-Team für Content und Marketing sowie eine nachvollziehbare Abfolge von Recherche, Analyse, Ideen, Schnitt und Einplanung.

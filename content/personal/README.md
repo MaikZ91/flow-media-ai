@@ -9,7 +9,7 @@ Quelle: Drive `01_Marketing/Content/Personal`, von Maik am 23.11.2026 bereitgest
 | `strand-sonnenbrille.jpg` | Strand, Sonnenbrille, Jacke | locker, Freiheit, „Selbstständigkeit“ |
 | `muenster-prinzipalmarkt-tag.jpg` | Prinzipalmarkt Münster, Tag | Münster/Region, Stammtisch, Community |
 | `muenster-prinzipalmarkt-nacht.jpg` | Prinzipalmarkt Münster, Abend | Abend-Posts, Persönliches |
-| `draussen-pulli.jpg` | draußen, dunkler Pulli | ruhig, Business, Über mich |
+| ~~`draussen-pulli.jpg`~~ | draußen, dunkler Pulli, Blick zur Seite | **GESPERRT (Maik, 29.12.2026): nicht mehr verwenden** |
 | `cafe-weinglas.jpg` | Café-Terrasse, Weinglas | locker, Feierabend, Real Talk |
 | `restaurant-lachen.jpg` | Restaurant, lacht (Partyhut) | Humor, „Einblick in mein Leben“ |
 | `restaurant-essen.jpg` | Restaurant, Essen | Alltag, „Tag in meinem Leben“ |
@@ -49,3 +49,7 @@ Die Standbilder sind Videobilder: fürs Handy scharf genug, nicht für Druck. Ma
 ## Bildfreigaben vom 09.12.2026
 
 Das frühere Nah-Selfie mit direktem Kamerablick wurde von Maik abgelehnt und aus dem aktiven Fotopool entfernt. Für neue Inhalte gesperrt. Als Titelmotiv bevorzugt Maik das Foto vor der Brücke (Drive „1 (1).JPG“, Datei 17Fgnr7AHVZlUS3qnInTqZKz9VJLBk19_).
+
+## Gesperrt am 29.12.2026
+
+`draussen-pulli.jpg` (Porträt draußen, Blick zur Seite, zuletzt im Hook von R113) will Maik nicht mehr sehen. Nicht für neue Reels, Cover, Seiten oder Anzeigen nutzen.
