@@ -1,0 +1,44 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;color:#fff}
+.sc{position:absolute;inset:0;overflow:hidden}.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.14;white-space:nowrap}
+.bx{background:#2F5BFF;padding:0 .14em .04em;display:inline-block}.ph{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.dk{position:absolute;left:0;right:0;bottom:0;height:1300px;background:linear-gradient(#0B0B0B00,#0B0B0Bd8 48%,#0B0B0B)}
+.tx{position:absolute;left:70px;right:70px}.k{font:700 38px Montserrat;letter-spacing:.1em;text-transform:uppercase}.p{font:600 48px/1.35 Inter}
+#yr{position:absolute;left:62px;top:985px;height:270px;overflow:hidden;display:flex;font:700 250px/270px Oswald;letter-spacing:-.01em}#yr div{position:relative;height:270px}#yr div span{display:block;height:270px}
+.st{position:absolute;width:640px}.st b{display:block;font:700 40px Montserrat;color:#8da6ff;letter-spacing:.08em;text-transform:uppercase}.st i{display:block;font:700 104px/1.1 Oswald;text-transform:uppercase;font-style:normal;margin-top:8px;white-space:nowrap}
+#ln{position:absolute;inset:0}
+</style>
+<div class="sc" id="s1"><img class="ph" id="p1" src="../../personal/kueste-sw.jpg" style="object-position:62% 0"><div class="dk"></div>
+<div id="yr"><span>202</span><div id="dg"><span>6</span><span>7</span></div></div>
+<div class="tx o" id="h1" style="top:1255px;font-size:134px">Let the journey<br><span class="bx">begin.</span></div></div>
+<div class="sc" id="s2"><img class="ph" id="p2" src="../../personal/halle-jacke.jpg" style="object-position:48% 0;filter:grayscale(1) contrast(1.05)"><div class="dk"></div>
+<div class="tx o" style="top:1115px;font-size:128px"><div id="b1">Deine Idee ist</div><div id="b2">noch im Kopf?</div><div id="b3" style="margin-top:14px"><span class="bx">Hol sie raus.</span></div></div></div>
+<div class="sc" id="s3"><canvas id="bg" width="1080" height="1920" style="position:absolute;inset:0"></canvas><div class="tx k" style="top:215px" id="kt">Dein Weg in 5 Tagen</div>
+<svg id="map" style="position:absolute;left:0;top:0;overflow:visible" width="1080" height="3400" fill="none" stroke-linecap="round"><path id="pa" d="M220 420C220 640 860 560 860 800S220 1020 220 1240S860 1440 860 1680S220 1900 220 2120S600 2320 600 2500" stroke="#ffffff30" stroke-width="10" stroke-dasharray="4 26"/><path id="pb" stroke="#2F5BFF" stroke-width="14"/><g id="dots"></g><circle id="me" r="30" fill="#fff" stroke="#2F5BFF" stroke-width="14"/></svg><div id="sts" style="position:absolute;left:0;top:0"></div>
+<div style="position:absolute;inset:0 0 auto;height:340px;background:linear-gradient(#0B0B0B,#0B0B0B 82%,#0B0B0B00);z-index:1"></div></div>
+<div class="sc" id="s4"><img class="ph" id="p4" src="../../personal/bruecke.jpg" style="object-position:21% 0"><div class="dk"></div>
+<div class="tx" style="top:1010px"><div class="o" style="font-size:138px" id="c1">Wohin geht</div><div class="o" style="font-size:138px;margin-top:6px" id="c2"><span class="bx">deine Reise?</span></div>
+<div class="p" style="margin-top:34px" id="c3">Kostenlose 5-Tage Focus-Challenge<br>Start, wann du willst</div><div class="k" style="margin-top:26px" id="c4">Link in der Bio</div></div></div>
+<canvas id="ln" width="1080" height="1920"></canvas>
+<script>
+const B=0.7894,$=i=>document.getElementById(i),c=x=>Math.max(0,Math.min(1,x)),e=x=>1-Math.pow(1-c(x),3),io=x=>{x=c(x);return x*x*(3-2*x)};
+const N1=3,N2=3,N3=7.5,N4=4.5,T=[0,N1*B,(N1+N2)*B,(N1+N2+N3)*B],DUR=(N1+N2+N3+N4)*B,SB=N3/5;
+const S=[['Tag 1','KI einrichten'],['Tag 2','KI kennt dich'],['Tag 3','Erster Skill'],['Tag 4','Erste Version'],['Tag 5','Dein Prototyp']],pos=[[330,330],[180,820],[330,1180],[180,1700],[330,2060]];
+const pa=$('pa'),L=pa.getTotalLength(),ys=[420,800,1240,1680,2120],at=ys.map(y=>{let a=0,b=L;for(let i=0;i<30;i++){const m=(a+b)/2;pa.getPointAtLength(m).y<y?a=m:b=m}return a});
+$('pb').setAttribute('d',pa.getAttribute('d'));$('pb').style.strokeDasharray=L;
+$('dots').innerHTML=at.map(l=>{const p=pa.getPointAtLength(l);return `<circle cx="${p.x}" cy="${p.y}" r="26" fill="#0B0B0B" stroke="#fff" stroke-width="8"/>`}).join('');
+const lay=[[300,370,'left'],[100,755,'left'],[300,1190,'left'],[100,1635,'left'],[300,2070,'left']];
+$('sts').innerHTML=S.map((s,i)=>`<div class="st" style="left:${lay[i][0]}px;top:${lay[i][1]}px"><b>${s[0]}</b><i>${s[1]}</i></div>`).join('');
+const pop=(el,t,d=0,y=50)=>{const k=e((t-d)/.26);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*y}px)`};
+function lines(id,t,bl,n=13,a='26'){const x0=$(id).getContext('2d');x0.clearRect(0,0,1080,1920);for(let i=0;i<n;i++){x0.beginPath();for(let x=0;x<=1080;x+=12){const y=240+i*120+Math.sin(x*.004+t*1.3+i*.35)*130+Math.sin(x*.009-t+i)*28;x?x0.lineTo(x,y):x0.moveTo(x,y)}x0.strokeStyle=i==bl?'#2F5BFF66':'#ffffff'+a;x0.lineWidth=2;x0.stroke()}}
+function setT(t){const s=t<T[1]?1:t<T[2]?2:t<T[3]?3:4,u=t-T[s-1];for(let i=1;i<5;i++)$('s'+i).style.visibility=i==s?'visible':'hidden';
+ const fl=s>1?Math.exp(-u*16):0,lx=$('ln').getContext('2d');lx.clearRect(0,0,1080,1920);if(fl>.03){lx.fillStyle=`rgba(255,255,255,${fl*.55})`;lx.fillRect(0,0,1080,1920)}
+ if(s==1){$('p1').style.transform=`scale(${1.16-.1*e(t/(N1*B))+.02*Math.exp(-(t%B)*9)})`;$('p1').style.transformOrigin='50% 32%';const k=io((t-2*B+.12)/.3);$('dg').style.transform=`translateY(${-270*k}px)`;$('yr').style.color=k>.5?'#fff':'#ffffffa0';$('h1').style.transform=`scale(${1+.03*Math.exp(-Math.abs(t-2*B-.1)*8)})`;$('h1').style.transformOrigin='0 50%'}
+ if(s==2){$('p2').style.transform=`scale(${1.02+.035*u})`;pop($('b1'),u,-.15);pop($('b2'),u,B*.9);pop($('b3'),u,B*2)}
+ if(s==3){lines('bg',t,99,13,'14');const q=u/(SB*B),i=Math.min(4,Math.floor(q)),f=q-i,p=i==0?at[0]*io(f/.4)+0:at[i-1]+(at[i]-at[i-1])*io(f/.55);$('pb').style.strokeDashoffset=L-p;const m=pa.getPointAtLength(p);$('me').setAttribute('cx',m.x);$('me').setAttribute('cy',m.y);
+  const cy=900-m.y;for(const x of [$('map'),$('sts')])x.style.transform=`translateY(${cy}px)`;
+  [...$('sts').children].forEach((x,j)=>{const a=j<i?1:j==i?e((f-.25)/.3):0;x.style.opacity=a*(j<i?.4:1);x.style.transform=`translateY(${(1-a)*40}px)`;x.lastChild.style.color=j==4&&j==i?'#fff':''});
+  [...$('dots').children].forEach((d,j)=>d.setAttribute('fill',j<i||(j==i&&f>.4)?'#2F5BFF':'#0B0B0B'));$('kt').style.zIndex=2}
+ if(s==4){$('p4').style.transform=`scale(${1.14-.09*c(u/3.4)})`;$('p4').style.transformOrigin='50% 40%';pop($('c1'),u,-.12);pop($('c2'),u,B);pop($('c3'),u,B*2);pop($('c4'),u,B*3)}}
+Promise.all([document.fonts.ready,...[...document.images].map(i=>i.decode().catch(()=>0))]).then(async()=>{for(const f of ['700 50px Oswald','700 40px Montserrat','600 40px Inter'])await document.fonts.load(f);setT(0);window.ready=true})
+</script>
