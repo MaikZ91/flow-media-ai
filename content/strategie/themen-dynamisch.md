@@ -5,6 +5,33 @@ Kein fester Posting-Plan. Der Creative Director entscheidet jeden Tag neu: Zahle
 ## Roter Faden
 **Zeit sparen · Kosten sparen · unabhängig von Dienstleistern.** Jedes Reel zahlt auf mindestens eins davon ein und führt zur kostenlosen 5-Tage Focus-Challenge.
 
+## Hauptthema seit 30.12.2026: „Dein KI-Marketing-Team bringt dir Neukunden“ (Maik)
+Grund: In Maiks ersten drei Gesprächen ging es jedes Mal um dasselbe, nämlich **Marketing, Neukundengewinnung und Funnelaufbau**. KI-Team und Neukunden sind ab jetzt **ein** Thema. Der Kunde kauft keine KI, er will Anfragen.
+
+**Satz dahinter:** Du brauchst keine Agentur. Du führst ein kleines Marketing-Team aus KI.
+
+| Mitarbeiter im Team | Problem im Hook | Was er macht | Schlüssel |
+|---|---|---|---|
+| Lead-Agent | „Woher kommen die nächsten Kunden?“ | findet passende Kontakte, entwirft die Nachricht | `lead-agent` |
+| Content-Agent | „Ich komme nicht zum Posten.“ | macht aus Themen fertige Posts | `content-auto` |
+| Funnel | „Leute sehen mich, aber keiner meldet sich.“ | Anzeige → Landingpage → Anfrage | `funnel` |
+| Cockpit | „Ich weiß nicht, was meine Werbung bringt.“ | zeigt, was funktioniert und wo es hakt | `funnel` |
+
+**Regeln dazu**
+- **Mindestens 5 von 7 Reels pro Woche** gehören zu diesem Hauptthema. Der Rest ist frei (Apps, Persönliches, Humor).
+- Der Hook nennt immer das **Kundenproblem**, nicht die KI. Das KI-Team ist die Lösung, die danach kommt.
+- Angesprochen werden **Selbstständige und kleine Betriebe, die Kunden brauchen**, nicht KI-Interessierte allgemein.
+- Zeigen am echten Beispiel: Maiks eigener Funnel, seine eigenen Agenten, seine Zahlen (`ads-tracking.md`). Nie versprechen, wie viele Kunden jemand bekommt.
+- Schluss: im Normalfall kostenlose 5-Tage Focus-Challenge. LEADFLOW per Direktnachricht nur, wenn Maik es für das Reel will.
+- Messen: Neben der Reichweite zählt, ob im Chat der Seite **„selbstständig“ oder „Gründung“** gewählt wird.
+
+**Nächste Reels (Reihenfolge nach Zahlen)**
+1. „Du postest und postest, aber keiner fragt an?“: der Weg Anzeige → Seite → Anfrage an Maiks eigenem Funnel
+2. „Mein Marketing-Team hat vier Leute. Keiner davon ist ein Mensch.“: das Team vorstellen
+3. „Gute Arbeit, aber keiner kennt dich?“: Content-Agent
+4. „Wo verlierst du deine Kunden?“: Cockpit, die Schwachstelle im Funnel finden
+5. „Kunden suchen kostet dich den Abend?“: Lead-Agent (Maik schickt die Nachricht selbst)
+
 ## Themenpool
 | Schlüssel | Thema | Echte Belege von Maik |
 |---|---|---|
@@ -14,6 +41,8 @@ Kein fester Posting-Plan. Der Creative Director entscheidet jeden Tag neu: Zahle
 | `funnel` | Funnel aufbauen und überwachen: Meta-Ads, Tracking, Landingpage | `ads-tracking.md`, R073, R076, R109 |
 | `content-auto` | Content automatisch planen, bauen, posten | dieser Autopilot |
 | `unabhaengig` | Selbst können statt Dienstleister brauchen | nur mit echtem Beispiel, keine erfundene Ersparnis |
+
+`ki-team`, `lead-agent`, `content-auto` und `funnel` bilden zusammen das Hauptthema. Im Tag bleibt der einzelne Schlüssel stehen, damit man sieht, welcher Teil am besten läuft.
 
 Andere Themen (KI-Neuigkeiten, Persönliches) sind erlaubt, wenn sie auf den roten Faden führen: Schlüssel `sonst`.
 

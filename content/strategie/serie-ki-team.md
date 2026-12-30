@@ -1,5 +1,7 @@
 # Serie „Ich baue mein KI-Team“ (Hauptrichtung seit 27.12.2026, Maik)
 
+> **Seit 30.12.2026 (Maik):** Das KI-Team ist ein **KI-Marketing-Team für Neukunden**. Hook = Kundenproblem (Neukunden, Marketing, Funnel), danach das Team als Lösung. Maßgeblich: `themen-dynamisch.md`, Abschnitt „Hauptthema“.
+
 **Maiks Vorgabe:** „Ich baue mein KI-Team auf, ich baue mir meine Agenten auf, das sind meine Erfolge, so führe ich meine KI.“ Botschaft wie im Buch und in KI Basics: **Du führst KI wie einen Mitarbeiter.** Die 3D-Animation ist das Mittel, das KI-Team ist das Thema. Vorbild: R101 „Mein Marketing-Team“ (gefiel Maik).
 
 ## Die drei Nutzen (jedes Reel zahlt auf mindestens einen ein)

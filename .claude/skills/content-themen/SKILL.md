@@ -49,6 +49,9 @@ Weitere Säulen nur nach Maiks OK ergänzen.
 Verbrauchte Ideen im Verlauf (§6) markieren; neue Ideen hier anhängen.
 
 
+## Hauptthema seit 30.12.2026 · „Dein KI-Marketing-Team bringt dir Neukunden“ (Maik)
+Neukundengewinnung, Marketing und Funnelaufbau zusammen mit dem KI-Team, mindestens 5 von 7 Reels pro Woche. Hook = Kundenproblem. Details: `content/strategie/themen-dynamisch.md`.
+
 ## Hauptrichtung seit 27.12.2026 · Serie „Ich baue mein KI-Team“ (Maik)
 Geht der Rotation vor. KI führen wie einen Mitarbeiter; Nutzen immer Zeit sparen, Geld sparen oder Unabhängigkeit von Dienstleistern. Folgen, Aufbau und Belege: `content/strategie/serie-ki-team.md`.
 
