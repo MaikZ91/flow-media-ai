@@ -25,12 +25,23 @@ Grund: In Maiks ersten drei Gesprächen ging es jedes Mal um dasselbe, nämlich 
 - Schluss: im Normalfall kostenlose 5-Tage Focus-Challenge. LEADFLOW per Direktnachricht nur, wenn Maik es für das Reel will.
 - Messen: Neben der Reichweite zählt, ob im Chat der Seite **„selbstständig“ oder „Gründung“** gewählt wird.
 
+**Fachbegriffe, dosiert (Maik, 30.12.2026)**
+- **Push** = du gehst auf Kunden zu → Lead-Agent. **Pull** = Kunden kommen zu dir → Content-Agent. Nie vertauschen (so auch auf der Vorschau-Seite des Kundensystems).
+- **Funnel** = der Weg vom ersten Sehen bis zur Anfrage. **Tracking** = messen, wo Leute abspringen.
+- Höchstens ein oder zwei Begriffe pro Reel, immer sofort in einem einfachen Halbsatz erklärt. Der Hook bleibt in Alltagssprache.
+
+**Was, nicht wie (Maik, 30.12.2026: „Ich will es nicht unbedingt raushauen, wie ich es mache, technisch.“)**
+- Zeigen: Problem, Prinzip, Ergebnis, was Maik daraus entscheidet. Fachwissen zeigt sich an der Einordnung („Viele messen Klicks. Wichtig ist, wer danach anfragt.“).
+- Nicht zeigen: Prompts, Skill-Texte, Einstellungen im Werbekonto, Zielgruppen, Tracking-Aufbau, Werkzeugliste, Schritt-für-Schritt-Bau der Agenten. Wer es genau wissen will, schreibt Maik.
+- Keine Berufserfahrung oder Kundenerfolge behaupten, die nicht belegt sind. Beleg ist Maiks eigener Funnel.
+
 **Nächste Reels (Reihenfolge nach Zahlen)**
 1. „Du postest und postest, aber keiner fragt an?“: der Weg Anzeige → Seite → Anfrage an Maiks eigenem Funnel
 2. „Mein Marketing-Team hat vier Leute. Keiner davon ist ein Mensch.“: das Team vorstellen
 3. „Gute Arbeit, aber keiner kennt dich?“: Content-Agent
 4. „Wo verlierst du deine Kunden?“: Cockpit, die Schwachstelle im Funnel finden
-5. „Kunden suchen kostet dich den Abend?“: Lead-Agent (Maik schickt die Nachricht selbst)
+5. „Push oder Pull? Die meisten machen nur eins davon.“: Lead-Agent und Content-Agent als zwei Wege zum Kunden
+6. „Kunden suchen kostet dich den Abend?“: Lead-Agent (Maik schickt die Nachricht selbst)
 
 ## Themenpool
 | Schlüssel | Thema | Echte Belege von Maik |
