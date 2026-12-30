@@ -10,6 +10,8 @@ Kein fester Posting-Plan. Der Creative Director entscheidet jeden Tag neu: Zahle
 ## Hauptthema seit 30.12.2026: „Dein KI-Marketing-Team bringt dir Neukunden“ (Maik)
 Grund: In Maiks ersten drei Gesprächen ging es jedes Mal um dasselbe, nämlich **Marketing, Neukundengewinnung und Funnelaufbau**. KI-Team und Neukunden sind ab jetzt **ein** Thema. Der Kunde kauft keine KI, er will Anfragen.
 
+**Bestätigt durch die Umfrage in der Challenge-Gruppe (29.12.2026, „Was willst du 2027 mit KI bauen?“, 4 Personen, Mehrfachauswahl):** Lead-Agent 4 von 4 · KI-Team 2 · Website/Landingpage 2 · lokale KI 2 · Personal-Brand-Videos, Werbebilder, erste App, Abläufe automatisieren je 1. Kleine Gruppe, also ein Hinweis und kein Beweis.
+
 **Satz dahinter:** Du brauchst keine Agentur. Du führst ein kleines Marketing-Team aus KI.
 
 | Mitarbeiter im Team | Problem im Hook | Was er macht | Schlüssel |
