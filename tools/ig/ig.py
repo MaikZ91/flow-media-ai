@@ -147,6 +147,24 @@ def public_url(path):
     sys.exit("nicht erreichbar: " + url)
 
 
+def check_video(path):
+    """Stop before posting if the picture starts late or black (R117, 30.12.2026)."""
+    if path.startswith("http"):
+        return
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,start_time,duration", "-of", "json", path],
+                         capture_output=True, text=True).stdout
+    st = {x["codec_type"]: x for x in json.loads(out)["streams"]}
+    v, a = st["video"], st.get("audio")
+    if float(v.get("start_time", 0)) > 0.05:
+        sys.exit(f"Video kaputt: Bild startet erst bei {v['start_time']} s")
+    if a and abs(float(v["duration"]) - float(a["duration"])) > 0.5:
+        sys.exit(f"Video kaputt: Bild {v['duration']} s, Ton {a['duration']} s")
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-frames:v", "1", "-vf", "scale=64:-2,format=gray", "-f", "rawvideo", "-"],
+                         capture_output=True).stdout
+    if not raw or max(raw) < 40:
+        sys.exit("Video kaputt: erstes Bild ist schwarz")
+
+
 def served(url, size):
     """True if a real GET  delivers the file with the local size."""
     try:
@@ -193,6 +211,7 @@ def main(a):
     elif cmd == "reel":
         raster, story = "--raster" in a, "--story" in a
         a = [x for x in a if x not in ("--raster", "--story")]
+        check_video(a[1])
         video = public_url(a[1])
         # Standard: nicht ins Hauptraster, nur im Reels-Tab (Maik, 05.12.2026)
         p = {"media_type": "REELS", "video_url": video, "caption": cap(a[2]), "share_to_feed": "true" if raster else "false"}
@@ -207,6 +226,7 @@ def main(a):
     elif cmd == "image":
         finish(call(f"{IG}/media", {"image_url": public_url(a[2]), "caption": cap(a[1])}, post=True)["id"])
     elif cmd == "story":
+        if a[1].lower().endswith(".mp4"): check_video(a[1])
         key = "video_url" if a[1].lower().endswith(".mp4") else "image_url"
         finish(call(f"{IG}/media", {"media_type": "STORIES", key: public_url(a[1])}, post=True)["id"])
     else:
