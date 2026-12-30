@@ -14,7 +14,7 @@ Grund: In Maiks ersten drei Gesprächen ging es jedes Mal um dasselbe, nämlich 
 |---|---|---|---|
 | Lead-Agent | „Woher kommen die nächsten Kunden?“ | findet passende Kontakte, entwirft die Nachricht | `lead-agent` |
 | Content-Agent | „Ich komme nicht zum Posten.“ | macht aus Themen fertige Posts | `content-auto` |
-| Funnel | „Leute sehen mich, aber keiner meldet sich.“ | Anzeige → Landingpage → Anfrage | `funnel` |
+| Funnel mit Ads | „Leute sehen mich, aber keiner meldet sich.“ | Instagram-Anzeige → Landingpage → Anfrage | `funnel` |
 | Cockpit | „Ich weiß nicht, was meine Werbung bringt.“ | zeigt, was funktioniert und wo es hakt | `funnel` |
 
 **Regeln dazu**
@@ -25,8 +25,18 @@ Grund: In Maiks ersten drei Gesprächen ging es jedes Mal um dasselbe, nämlich 
 - Schluss: im Normalfall kostenlose 5-Tage Focus-Challenge. LEADFLOW per Direktnachricht nur, wenn Maik es für das Reel will.
 - Messen: Neben der Reichweite zählt, ob im Chat der Seite **„selbstständig“ oder „Gründung“** gewählt wird.
 
+**Kernbotschaft in jedem Reel des Hauptthemas (Maik, 30.12.2026)**
+1. **Volle Kontrolle:** Du siehst jede Stufe deines Funnels, von der Anzeige bis zur Anfrage, und entscheidest selbst.
+2. **Data-driven:** Entscheidungen nach Zahlen statt nach Bauchgefühl.
+3. **Ein System statt mehrerer Mitarbeiter:** Kundensuche, Content, Anzeigen und Auswertung sind Aufgaben, für die man früher mehrere Leute gebraucht hätte.
+4. **Ergebnis:** Zeit und Kosten sparen.
+
+Mindestens Punkt 1 oder 2 muss im Bild stehen, Punkt 3 und 4 in Bild oder Caption. „Volle Kontrolle“ heißt sehen und entscheiden, nie garantierte Kundenzahlen. „X Stunden“ oder „X Euro gespart“ nur mit echter Zahl von Maik.
+Standardsatz: „Früher hättest du dafür mehrere Mitarbeiter gebraucht. Heute ist es ein System, und du hast die volle Kontrolle.“
+
 **Fachbegriffe, dosiert (Maik, 30.12.2026)**
 - **Push** = du gehst auf Kunden zu → Lead-Agent. **Pull** = Kunden kommen zu dir → Content-Agent. Nie vertauschen (so auch auf der Vorschau-Seite des Kundensystems).
+- **Ads gehören zum Funnel**: Sie sind sein Anfang. Instagram-Ads sind Push (nur Google-Suchanzeigen wären Pull).
 - **Funnel** = der Weg vom ersten Sehen bis zur Anfrage. **Tracking** = messen, wo Leute abspringen.
 - Höchstens ein oder zwei Begriffe pro Reel, immer sofort in einem einfachen Halbsatz erklärt. Der Hook bleibt in Alltagssprache.
 
