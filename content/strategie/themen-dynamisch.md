@@ -5,6 +5,8 @@ Kein fester Posting-Plan. Der Creative Director entscheidet jeden Tag neu: Zahle
 ## Roter Faden
 **Zeit sparen · Kosten sparen · unabhängig von Dienstleistern.** Jedes Reel zahlt auf mindestens eins davon ein und führt zur kostenlosen 5-Tage Focus-Challenge.
 
+**Stil-Referenz (Maik, 30.12.2026):** `content/strategie/referenz-reels.md` zeigt Reels, deren Stil Maik gefällt (R103: heller Look, 3D-Roboter als KI-Mitarbeiter). Inspiration, keine Schablone: Jedes Reel bekommt ein eigenes Konzept und einen eigenen Look.
+
 ## Hauptthema seit 30.12.2026: „Dein KI-Marketing-Team bringt dir Neukunden“ (Maik)
 Grund: In Maiks ersten drei Gesprächen ging es jedes Mal um dasselbe, nämlich **Marketing, Neukundengewinnung und Funnelaufbau**. KI-Team und Neukunden sind ab jetzt **ein** Thema. Der Kunde kauft keine KI, er will Anfragen.
 

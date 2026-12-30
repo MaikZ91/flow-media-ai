@@ -37,6 +37,7 @@ Teile: A = Überblick & Regeln · B = Themen & Formate (Themenpool: Skill `conte
 - Konsequenz: **Maik im Bild** (Gesicht, Stimme, Hände am Laptop) oder **echte Bildschirmaufnahme** eines eigenen Tools. Keine reinen Grafik-Reels, keine Stock-Menschen als Hauptmotiv.
 
 ## 4. Stil
+- **Stil-Referenz (Maik, 30.12.2026):** `content/strategie/referenz-reels.md` zeigt Reels, deren Stil Maik gefällt (R103: heller Look, 3D-Roboter als KI-Mitarbeiter). Inspiration, keine Schablone: Jedes Reel bekommt ein eigenes Konzept und einen eigenen Look.
 - **Neue Musik suchen (Maik, 09.12.2026):** Für jedes neue Reel aktiv neue passende Tracks recherchieren und mit dem bisherigen Katalog abgleichen. Bereits oft verwendete Songs vermeiden. Die Musikwahl und Quelle pro Reel dokumentieren.
 
 - **Look (Maik, 23.10.2026):** festgelegt im Skill `flow-design` (aus Maiks Plakaten): schwarz-weiß, minimalistisch, große schmale Versal-Headlines, s/w-Fotos, Blau `#2F5BFF` als einziger Akzent. Für alles Gestaltete zusätzlich `flow-design` laden. Reels R003/R004 bleiben bewusst im R002-Stil (Maiks Wunsch 23.10.2026).
