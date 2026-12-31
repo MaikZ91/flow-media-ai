@@ -51,6 +51,18 @@ Rotation: pro Woche jede Säule mindestens einmal; `idee` und `content` dürfen 
 
 Diese Liste ist eine Annahme aus Maiks Erfahrung und den Workshops, keine Umfrage. In der Community abfragen („Was kostet dich gerade am meisten Zeit?“) und die Liste danach nachschärfen.
 
+### Zielgruppenverständnis aus echten Gesprächen (laufend, anonym)
+
+Hier landet, was Selbstständige in Maiks Gesprächen wirklich sagen. Ohne Namen, Branche oder Details, an denen man jemanden erkennt. Neue Gespräche ergänzen, einzelne Stimmen nicht zur Regel machen.
+
+| Stand | Was wir gehört haben | Was wir daraus machen |
+|---|---|---|
+| 30.12.2026 | In den ersten drei Gesprächen ging es jedes Mal um Marketing, Neukunden und Funnelaufbau. | Hauptthema im Content (`themen-dynamisch.md`). |
+| 31.12.2026 | Absage trotz Interesse: großer Respekt vor dem **Datenschutz**. Erst soll jemand dafür gefunden werden, danach werden Tools verbunden. | Nur mitdenken: Beispiele zeigen, die ohne Kundendaten auskommen (Ideen, Texte, eigener Content). „Alle Tools verbinden“ nie als ersten Schritt darstellen. |
+| 31.12.2026 | Absage trotz gutem Gespräch: **private Umstände** und Absprache zu Hause. | Kein Einwand gegen das Angebot. Freundlich offen lassen, nicht nachverkaufen, nicht drängen. |
+
+**Datenschutz (Maik, 31.12.2026):** Maik bietet dazu nichts an, also keine Beratung, kein eigener Abschnitt auf den Angebotsseiten und kein Versprechen wie „DSGVO-konform“. Das Thema fließt nur ins Verständnis der Zielgruppe ein.
+
 ## 4. 20 Content-Ideen mit Hooks
 
 | # | Hook (erster Satz / erstes Bild) | Inhalt | Format | Säule |
