@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T17:17+00:00",
+ "stand": "2026-12-31T23:41+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -18,7 +18,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 11.6
+   "r": 10.5
   },
   {
    "t": "„KI überholt uns bei Kreativität, Empathie, Originalität“: Sascha Lobo erklärt, wo Menschen im Job noch vorne liegen",
@@ -31,7 +31,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 8.4
   },
   {
    "t": "KI-Radar #6: Das Denken im Zeitalter seiner technischen Reproduzierbarkeit",
@@ -44,7 +44,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.4
+   "r": 12.4
   },
   {
    "t": "Kritik an Claude-Forschungsthesen: KI liefert unpassende Vergleiche statt einfacher Erklärungen",
@@ -57,7 +57,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.3
+   "r": 12.2
   },
   {
    "t": "Düstere Prognose für 2027: Microsofts KI-Chef Mustafa Suleyman warnt vor „KI-Kontrollverlust“",
@@ -68,7 +68,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "t": "KI-Text-Detektor Pangram wechselt mit nur einer Wortänderung von 100 Prozent KI auf 100 Prozent Mensch",
@@ -81,7 +81,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 13.1
+   "r": 12.0
   },
   {
    "t": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
@@ -92,7 +92,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.1
+   "r": 6.0
   },
   {
    "t": "Anthropic wehrt KI-Hackerangriff ab: CEO Dario Amodei will Sicherheit zur \"obersten Priorität\" machen",
@@ -107,7 +107,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 42.9
+   "r": 41.9
   },
   {
    "t": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
@@ -118,7 +118,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.7
   },
   {
    "t": "US-Behörden warnen erneut vor Risiken bei gängiger Internet-Verschlüsselung und drängen auf schnellen Wechsel",
@@ -129,7 +129,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.6
   },
   {
    "t": "Ziele für 2027 planen: Wie ein KI-Interview aus Vorsätzen einen Tagesplan macht",
@@ -140,7 +140,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.6
   },
   {
    "t": "KI glänzt bei Mathe- und Physiklösungen: Warum der wahre Prüfstein eigentlich die Biologie ist",
@@ -153,7 +153,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 12.4
+   "r": 11.3
   },
   {
    "t": "Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat",
@@ -164,7 +164,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.1
+   "r": 5.1
   },
   {
    "t": "Code-Diebstahl bei Google: Warum der Konzern bei Gemini 4 die entscheidende Frage offenlässt",
@@ -178,7 +178,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 34.5
+   "r": 33.4
   },
   {
    "t": "Morgenbriefing statt Meeting: So organisiert ein Chef sein Team mit einem KI-gestützten Wissenssystem",
@@ -191,7 +191,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 6.4
+   "r": 5.3
   },
   {
    "t": "Medizin-Fachjournal macht KI-Prüfung zum festen Bestandteil des Peer-Review-Prozesses",
@@ -202,7 +202,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 4.1
+   "r": 3.0
   },
   {
    "t": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
@@ -215,7 +215,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 8.0
+   "r": 7.0
   },
   {
    "t": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
@@ -229,7 +229,7 @@
     "xAI / Grok"
    ],
    "n": 1,
-   "r": 14.0
+   "r": 13.0
   },
   {
    "t": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
@@ -242,7 +242,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 5.9
+   "r": 4.8
   },
   {
    "t": "KI-Spam: Südkorea reagiert mit Notfall-Leitlinien auf KI-Agenten-Anrufe",
@@ -255,7 +255,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 7.8
+   "r": 6.7
   },
   {
    "t": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
@@ -266,7 +266,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.7
+   "r": 2.6
   },
   {
    "t": "Seedworld: Neues KI-Modell von Bytedance verwandelt flache Bilder in begehbare Räume",
@@ -280,7 +280,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 9.5
+   "r": 8.4
   },
   {
    "t": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
@@ -291,7 +291,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.5
+   "r": 2.4
   },
   {
    "t": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
@@ -302,7 +302,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.4
+   "r": 2.3
   },
   {
    "t": "Alibaba stellt Qwen-Image-3.5 vor: Bildbearbeitung soll auch nach hunderten Schritten stabil bleiben",
@@ -316,7 +316,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 7.3
+   "r": 6.2
   },
   {
    "t": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?",
@@ -327,7 +327,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.0
+   "r": 2.0
   },
   {
    "t": "Menschen sind „Vollidioten“: Was bei Meta hinter den Kulissen über KI gesagt wird",
@@ -340,7 +340,7 @@
     "Meta / Llama"
    ],
    "n": 1,
-   "r": 6.7
+   "r": 5.7
   },
   {
    "t": "Angriff auf Google: Code zweier KI-Modelle entwendet",
@@ -354,7 +354,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 32.3
+   "r": 31.3
   },
   {
    "t": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
@@ -534,7 +534,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 11.7
+   "r": 10.6
   },
   {
    "id": "HSPh3plYzvQ",
@@ -544,7 +544,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.8
   },
   {
    "id": "wcggb08BiX4",
@@ -556,7 +556,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 22.8
+   "r": 21.8
   },
   {
    "id": "JuXekgY5DDY",
@@ -566,7 +566,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.7
+   "r": 5.6
   },
   {
    "id": "jL8TOX4IxLQ",
@@ -576,7 +576,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 4.9
+   "r": 3.9
   },
   {
    "id": "vV5K9b0EyIM",
@@ -589,7 +589,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 11.8
+   "r": 10.8
   },
   {
    "id": "MJmUvaEV7Co",
@@ -601,7 +601,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 7.7
+   "r": 6.6
   },
   {
    "id": "qEyy1qrp6lw",
@@ -611,7 +611,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.8
+   "r": 1.8
   },
   {
    "id": "TiuKfaFcF7I",
@@ -1016,10 +1016,10 @@
    "name": "SpaceX",
    "sym": "SPCX",
    "info": "Raumfahrt · KI-Rechenzentren",
-   "preis": 150.16,
+   "preis": 152.34,
    "cur": "USD",
-   "d1": -0.55,
-   "m1": 8.9,
+   "d1": 0.89,
+   "m1": 10.8,
    "spark": [
     137.5,
     139.87,
@@ -1042,9 +1042,9 @@
     154.47,
     154.5,
     151.0,
-    150.16
+    152.34
    ],
-   "t": "2026-12-31T17:17+00:00"
+   "t": "2026-12-31T21:00+00:00"
   },
   {
    "name": "UBTech Robotics",
@@ -1052,10 +1052,9 @@
    "info": "Humanoide Roboter",
    "preis": 68.35,
    "cur": "HKD",
-   "d1": -4.47,
+   "d1": -0.29,
    "m1": 3.0,
    "spark": [
-    66.35,
     64.1,
     64.5,
     63.0,
@@ -1076,7 +1075,8 @@
     78.35,
     72.45,
     71.55,
-    68.55
+    68.55,
+    68.35
    ],
    "t": "2026-12-31T04:08+00:00"
   },
@@ -1084,10 +1084,10 @@
    "name": "Tesla",
    "sym": "TSLA",
    "info": "Optimus-Roboter · KI",
-   "preis": 387.27,
+   "preis": 389.99,
    "cur": "USD",
-   "d1": -0.07,
-   "m1": -6.4,
+   "d1": 0.63,
+   "m1": -8.1,
    "spark": [
     424.46,
     424.59,
@@ -1110,18 +1110,18 @@
     385.83,
     384.24,
     387.54,
-    387.27
+    389.99
    ],
-   "t": "2026-12-31T17:17+00:00"
+   "t": "2026-12-31T21:00+00:00"
   },
   {
    "name": "Nvidia",
    "sym": "NVDA",
    "info": "KI-Chips",
-   "preis": 134.65,
+   "preis": 134.85,
    "cur": "USD",
-   "d1": -1.48,
-   "m1": -11.7,
+   "d1": -1.33,
+   "m1": -13.9,
    "spark": [
     156.67,
     151.72,
@@ -1144,18 +1144,18 @@
     141.85,
     140.11,
     136.67,
-    134.65
+    134.85
    ],
-   "t": "2026-12-31T17:17+00:00"
+   "t": "2026-12-31T21:00+00:00"
   },
   {
    "name": "Alphabet",
    "sym": "GOOGL",
    "info": "Google · Gemini",
-   "preis": 278.54,
+   "preis": 281.25,
    "cur": "USD",
-   "d1": -1.24,
-   "m1": -5.6,
+   "d1": -0.28,
+   "m1": -6.2,
    "spark": [
     299.98,
     291.63,
@@ -1178,18 +1178,18 @@
     290.16,
     285.55,
     282.05,
-    278.54
+    281.25
    ],
-   "t": "2026-12-31T17:17+00:00"
+   "t": "2026-12-31T21:00+00:00"
   },
   {
    "name": "Microsoft",
    "sym": "MSFT",
    "info": "Copilot · OpenAI-Partner",
-   "preis": 454.15,
+   "preis": 457.31,
    "cur": "USD",
-   "d1": -1.74,
-   "m1": -6.8,
+   "d1": -1.05,
+   "m1": -3.8,
    "spark": [
     475.46,
     476.54,
@@ -1212,9 +1212,9 @@
     463.73,
     461.84,
     462.17,
-    454.15
+    457.31
    ],
-   "t": "2026-12-31T17:17+00:00"
+   "t": "2026-12-31T21:00+00:00"
   },
   {
    "name": "Anthropic",
