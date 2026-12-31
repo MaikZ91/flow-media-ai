@@ -1,0 +1,24 @@
+Du hast eine Idee und willst sie mit KI umsetzen?
+
+So sieht das gerade bei mir aus: Ich will eine Modelleisenbahn digitalisieren.
+
+Der Plan:
+Ein Raspberry Pi fährt den Zug, schaltet das Licht und stoppt am Signal.
+Das Bedienpult kommt aus dem 3D-Drucker.
+Die Automatik läuft in Python.
+
+Die echte Bahn ist noch nicht umgebaut. Aber ich sehe jetzt schon, wie sie werden soll. Und dafür hat ein einziges Bild gereicht: Claude hat daraus Code geschrieben, und der baut in Blender über 2.000 Objekte nach.
+
+Genau das mag ich an KI. Du musst nicht alles können. Du brauchst eine Idee und einen ersten Schritt.
+
+Bei dir ist es vielleicht keine Modellbahn, sondern dein Marketing, eine App oder etwas, das dich jede Woche Zeit kostet.
+
+Den ersten Schritt machst du in der kostenlosen 5-Tage Focus-Challenge: 15 Minuten am Tag, ohne Code. Link in der Bio. Oder schreib mir einfach.
+
+Welche Idee liegt bei dir schon viel zu lange rum? Ab in die Kommentare.
+
+Und schick das jemandem, der eine Modellbahn im Keller hat. 🚂
+
+(Animation, Stimme und Lippenbewegung mit KI erstellt.)
+
+#ki #modelleisenbahn #raspberrypi #blender3d #flowmediaai
