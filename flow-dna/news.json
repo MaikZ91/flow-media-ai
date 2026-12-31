@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T23:42+00:00",
+ "stand": "2026-12-31T06:36+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -19,7 +19,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 37.4
+   "r": 36.3
   },
   {
    "t": "Morgenbriefing statt Meeting: So organisiert ein Chef sein Team mit einem KI-gestützten Wissenssystem",
@@ -32,7 +32,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.1
   },
   {
    "t": "Medizin-Fachjournal macht KI-Prüfung zum festen Bestandteil des Peer-Review-Prozesses",
@@ -43,7 +43,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.0
+   "r": 5.9
   },
   {
    "t": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
@@ -56,7 +56,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 11.0
+   "r": 9.8
   },
   {
    "t": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
@@ -70,7 +70,7 @@
     "xAI / Grok"
    ],
    "n": 2,
-   "r": 27.0
+   "r": 25.8
   },
   {
    "t": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
@@ -83,7 +83,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 8.8
+   "r": 7.6
   },
   {
    "t": "KI-Spam: Südkorea reagiert mit Notfall-Leitlinien auf KI-Agenten-Anrufe",
@@ -96,7 +96,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 10.7
+   "r": 9.6
   },
   {
    "t": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
@@ -107,7 +107,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.6
+   "r": 5.4
   },
   {
    "t": "Seedworld: Neues KI-Modell von Bytedance verwandelt flache Bilder in begehbare Räume",
@@ -121,7 +121,7 @@
     "KI-Video & Bild"
    ],
    "n": 1,
-   "r": 12.4
+   "r": 11.3
   },
   {
    "t": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
@@ -132,7 +132,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.4
+   "r": 5.2
   },
   {
    "t": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
@@ -143,7 +143,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.3
+   "r": 5.2
   },
   {
    "t": "Alibaba stellt Qwen-Image-3.5 vor: Bildbearbeitung soll auch nach hunderten Schritten stabil bleiben",
@@ -157,7 +157,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 10.2
+   "r": 9.0
   },
   {
    "t": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?",
@@ -168,7 +168,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.0
+   "r": 4.8
   },
   {
    "t": "Claude Opus 5.6: Anthropic schränkt Zero Data Retention für Firmenkunden ein",
@@ -181,7 +181,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 11.9
+   "r": 10.7
   },
   {
    "t": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, das FBI ermittelt",
@@ -195,7 +195,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 35.7
+   "r": 34.6
   },
   {
    "t": "Menschen sind „Vollidioten“: Was bei Meta hinter den Kulissen über KI gesagt wird",
@@ -208,7 +208,7 @@
     "Meta / Llama"
    ],
    "n": 2,
-   "r": 19.7
+   "r": 18.5
   },
   {
    "t": "Angebliches Gedankenspiel: Metas KI-Chef nennt Menschen \"Zurückgebliebene\", die von KI ersetzt werden",
@@ -222,7 +222,7 @@
     "Jobs & Arbeit"
    ],
    "n": 2,
-   "r": 21.6
+   "r": 20.4
   },
   {
    "t": "Angriff auf Google: Code zweier KI-Modelle entwendet",
@@ -236,7 +236,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 35.3
+   "r": 34.1
   },
   {
    "t": "Alternative zu Microsoft? Das können die neuen Office-Funktionen von Claude wirklich",
@@ -250,7 +250,7 @@
     "Microsoft Copilot"
    ],
    "n": 1,
-   "r": 15.0
+   "r": 13.9
   },
   {
    "t": "OpenAIs KI-Assistent Dots: Was passiert, wenn man einer KI die Social-Media-Kanäle überlässt",
@@ -263,7 +263,7 @@
     "OpenAI"
    ],
    "n": 1,
-   "r": 9.3
+   "r": 8.1
   },
   {
    "t": "Langlands-Programm: Anonyme Person veröffentlicht möglichen KI-Beweis für die \"große vereinheitlichte Theorie der Mathematik\"",
@@ -276,7 +276,7 @@
     "Coding mit KI"
    ],
    "n": 1,
-   "r": 7.2
+   "r": 6.1
   },
   {
    "t": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
@@ -289,7 +289,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 8.9
+   "r": 7.8
   },
   {
    "t": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
@@ -303,7 +303,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 32.9
+   "r": 31.7
   },
   {
    "t": "Verdeckte Datensammlung in Claude: Anthropic entschuldigt sich und löscht Nutzerdaten",
@@ -317,7 +317,7 @@
     "Coding mit KI"
    ],
    "n": 3,
-   "r": 32.3
+   "r": 31.2
   },
   {
    "t": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
@@ -331,7 +331,7 @@
     "KI-Agenten"
    ],
    "n": 2,
-   "r": 22.2
+   "r": 21.1
   },
   {
    "t": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
@@ -344,7 +344,7 @@
     "Claude / Anthropic"
    ],
    "n": 3,
-   "r": 27.9
+   "r": 26.7
   },
   {
    "t": "Mängel bei Datenschutz und Transparenz: Verbraucherzentrale mahnt Meta wegen KI-Agent Muse ab",
@@ -359,7 +359,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 13.7
+   "r": 12.6
   },
   {
    "t": "KI-Detektor Pangram: Der Schreibstil kann verdächtig machen",
@@ -370,7 +370,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 1.7
+   "r": 0.6
   },
   {
    "t": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
@@ -540,119 +540,6 @@
  ],
  "videos": [
   {
-   "id": "jL8TOX4IxLQ",
-   "t": "Preview iOS apps in Codex Cloud",
-   "q": "OpenAI",
-   "d": "2026-12-30T22:48:47+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 7.9
-  },
-  {
-   "id": "vV5K9b0EyIM",
-   "t": "Humanoider Roboter für 6.400 Euro: DAS kommt jetzt neu aus China! (LimX in Shenzhen)",
-   "q": "Everlast Robotics",
-   "d": "2026-12-30T16:15:24+00:00",
-   "lang": "de",
-   "tags": [
-    "DeepSeek & China",
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 14.8
-  },
-  {
-   "id": "MJmUvaEV7Co",
-   "t": "DAS ist das Geheimnis hinter dem Roboter-Durchbruch: Echte Daten! (Markus Wulfmeier)",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-30T15:15:35+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 10.6
-  },
-  {
-   "id": "qEyy1qrp6lw",
-   "t": "Tom Lausen: Ein REALITÄTS-TÜV für jede politische Entscheidung!",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-30T10:15:35+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 5.8
-  },
-  {
-   "id": "TiuKfaFcF7I",
-   "t": "KI steht vor der totalen Explosion (15 riesige Prognosen für 2027)",
-   "q": "Everlast AI",
-   "d": "2026-12-29T16:15:16+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 2.8
-  },
-  {
-   "id": "O9b6rnGqLAI",
-   "t": "Markus Wulfmeier: SO weit sind Roboter heute WIRKLICH!",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-29T15:15:00+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 2,
-   "r": 16.6
-  },
-  {
-   "id": "eTwbFnfB2NA",
-   "t": "Tom Lausen packt aus: Die wichtigste Corona-Entscheidung wurde NICHT dokumentiert!",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-29T10:15:09+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 1.8
-  },
-  {
-   "id": "7DUD8eIh2yA",
-   "t": "Der Vater der KI: Berlin sagt nur „sehr interessant“, und China ZIEHT davon!",
-   "q": "Everlast AI Clips",
-   "d": "2026-12-28T10:15:14+00:00",
-   "lang": "de",
-   "tags": [
-    "DeepSeek & China"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
-   "id": "6a35f4UunOE",
-   "t": "Das hätte ich vor einem Jahr NICHT geglaubt (KI-Video Entwicklung 2026)",
-   "q": "Cinetiq",
-   "d": "2026-12-27T10:00:21+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
-  },
-  {
-   "id": "O69fLZxdf-s",
-   "t": "GPT-Ada & Claude Opus 5.6: Alles was du jetzt wissen musst | KI-NEWS",
-   "q": "Everlast AI",
-   "d": "2026-12-27T09:15:08+00:00",
-   "lang": "de",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 16.0
-  },
-  {
    "id": "i7cGwjQCk64",
    "t": "This is what AI should be doing",
    "q": "Two Minute Papers",
@@ -671,8 +558,8 @@
    "tags": [
     "OpenAI"
    ],
-   "n": 2,
-   "r": 16.0
+   "n": 1,
+   "r": 6.0
   },
   {
    "id": "0m_ksWy_J9c",
@@ -687,18 +574,6 @@
    "r": 4.0
   },
   {
-   "id": "0R96QvzoPfI",
-   "t": "Get the most out of GPT-6.3 Astra",
-   "q": "OpenAI",
-   "d": "2026-12-24T17:00:02+00:00",
-   "lang": "en",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 2,
-   "r": 16.0
-  },
-  {
    "id": "sv32lXG0BRQ",
    "t": "OpenAI's AI Took On A Million Dollar Math Problem",
    "q": "Two Minute Papers",
@@ -711,58 +586,6 @@
    "r": 6.0
   },
   {
-   "id": "eoweBWfIiv4",
-   "t": "Niemand ahnt, was 2027 mit KI passiert! Er baut rekursive Superintelligenz - Dr. Richard Socher",
-   "q": "Everlast AI",
-   "d": "2026-12-24T10:30:13+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "wEkJ3qe5adM",
-   "t": "Holiday Fireplace with dots",
-   "q": "OpenAI",
-   "d": "2026-12-23T20:25:21+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "HW7Z91FmVYU",
-   "t": "What did you ship in 2026 that you’re most proud of?",
-   "q": "OpenAI",
-   "d": "2026-12-23T19:01:17+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "RjopnK7ED7A",
-   "t": "Alles was du 2027 über Humanoide Roboter wissen musst - Das Robotik-Labor von Prof. Alois Knoll",
-   "q": "Everlast Robotics",
-   "d": "2026-12-23T14:45:11+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
-   "id": "Ja10jidCRf8",
-   "t": "Create live music videos with Skydive",
-   "q": "OpenAI",
-   "d": "2026-12-22T21:00:18+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
    "id": "DUvM458rSL4",
    "t": "OpenAI Just Dropped A Million Dollar Math Bombshell",
    "q": "Two Minute Papers",
@@ -773,217 +596,6 @@
    ],
    "n": 1,
    "r": 6.0
-  },
-  {
-   "id": "NQuYA7F9MMo",
-   "t": "Das passiert 2027: Claude Model 7, Neues ChatGPT-Gerät, 1 Million Roboter & 800.000 Jobs weg",
-   "q": "Everlast AI",
-   "d": "2026-12-22T16:22:48+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI",
-    "Claude / Anthropic",
-    "Robotik",
-    "Jobs & Arbeit"
-   ],
-   "n": 2,
-   "r": 28.0
-  },
-  {
-   "id": "ayePaKxAjfA",
-   "t": "Humanoide Roboter 2027: DAS kommt jetzt wirklich auf uns zu! Alles was du wissen musst",
-   "q": "Everlast Robotics",
-   "d": "2026-12-21T16:15:15+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 3,
-   "r": 24.0
-  },
-  {
-   "id": "JPN7SjBo-9g",
-   "t": "DAS macht Nano Banana 3 so besonders (12 Praxisbeispiele)",
-   "q": "Cinetiq",
-   "d": "2026-12-20T09:45:28+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "ZEMCh2h-tMw",
-   "t": "ChatGPT Skydive ist der Wahnsinn! KI ist jetzt besser als jeder Mensch am Computer | KI-NEWS",
-   "q": "Everlast AI",
-   "d": "2026-12-20T09:15:33+00:00",
-   "lang": "de",
-   "tags": [
-    "OpenAI"
-   ],
-   "n": 1,
-   "r": 6.0
-  },
-  {
-   "id": "l3FJZzTTXl0",
-   "t": "A look back at AI in 2026 with Hannah Fry",
-   "q": "Google DeepMind",
-   "d": "2026-12-17T18:00:28+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "mY9lemOtqmU",
-   "t": "The latest from our biology team",
-   "q": "Anthropic",
-   "d": "2026-12-17T17:24:23+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "1tyywaRhWck",
-   "t": "Introducing Claude Conjectures",
-   "q": "Anthropic",
-   "d": "2026-12-17T17:12:59+00:00",
-   "lang": "en",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 2,
-   "r": 16.0
-  },
-  {
-   "id": "aCTQE97erXo",
-   "t": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-   "q": "Google DeepMind",
-   "d": "2026-12-17T12:10:42+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "a22ukUDFHgY",
-   "t": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-   "q": "Google DeepMind",
-   "d": "2026-12-16T18:15:50+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "1I5ty4lQl2c",
-   "t": "What could AI help us discover?",
-   "q": "Anthropic",
-   "d": "2026-12-16T15:38:16+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "kqsnjxIbCTg",
-   "t": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
-   "q": "Google DeepMind",
-   "d": "2026-12-16T12:05:24+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "gDcIGyv1BKI",
-   "t": "Proving passive 3D quantum memory with Gemini 4 and Lean",
-   "q": "Google DeepMind",
-   "d": "2026-12-16T10:28:33+00:00",
-   "lang": "en",
-   "tags": [
-    "Google Gemini"
-   ],
-   "n": 1,
-   "r": 6.0
-  },
-  {
-   "id": "y0w5VCRSnDg",
-   "t": "KRASS: 45 Sekunden Videos am Stück, 4x günstiger als Seedance 2.5 | HAPPY WAN im Praxistest",
-   "q": "Cinetiq",
-   "d": "2026-12-13T10:00:20+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
-  },
-  {
-   "id": "eog15BLdmh4",
-   "t": "What could AI help us discover?",
-   "q": "Anthropic",
-   "d": "2026-12-11T14:44:44+00:00",
-   "lang": "en",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "RgXOg5SzkWM",
-   "t": "Welcome to Anthropic",
-   "q": "Anthropic",
-   "d": "2026-12-11T14:43:36+00:00",
-   "lang": "en",
-   "tags": [
-    "Claude / Anthropic"
-   ],
-   "n": 1,
-   "r": 6.0
-  },
-  {
-   "id": "cvrb8U9X6Ks",
-   "t": "Ich habe den ersten Haushaltsroboter getestet: DAS hat mich wirklich überrascht! NEO von 1X",
-   "q": "Everlast Robotics",
-   "d": "2026-12-09T16:15:08+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "-CeUhRM4CX4",
-   "t": "Die EINZIGEN KI-Tools, die ich für Videos noch nutze",
-   "q": "Cinetiq",
-   "d": "2026-12-06T10:00:14+00:00",
-   "lang": "de",
-   "tags": [],
-   "n": 1,
-   "r": 0.0
-  },
-  {
-   "id": "FuJ3VSXser8",
-   "t": "Dieser Humanoide Roboter spricht wie ein ECHTER Mensch!",
-   "q": "Everlast Robotics",
-   "d": "2026-12-02T16:15:24+00:00",
-   "lang": "de",
-   "tags": [
-    "Robotik"
-   ],
-   "n": 1,
-   "r": 4.0
-  },
-  {
-   "id": "2uRGY2YyPKM",
-   "t": "Erkennst du den KI-Avatar? HeyGen Avatar 6 im Test & MAGI-2 holt Seedance ein | KI-Video-News",
-   "q": "Cinetiq",
-   "d": "2026-11-29T10:00:29+00:00",
-   "lang": "de",
-   "tags": [
-    "KI-Video & Bild"
-   ],
-   "n": 1,
-   "r": 2.0
   }
  ],
  "themen": [
@@ -999,11 +611,6 @@
   },
   {
    "name": "Google Gemini",
-   "meldungen": 4,
-   "quellen": 3
-  },
-  {
-   "name": "Robotik",
    "meldungen": 4,
    "quellen": 3
   },
@@ -1025,6 +632,11 @@
   {
    "name": "Meta / Llama",
    "meldungen": 3,
+   "quellen": 2
+  },
+  {
+   "name": "OpenAI",
+   "meldungen": 2,
    "quellen": 2
   }
  ],
@@ -1067,12 +679,11 @@
    "name": "UBTech Robotics",
    "sym": "9880.HK",
    "info": "Humanoide Roboter",
-   "preis": 68.55,
+   "preis": 68.35,
    "cur": "HKD",
-   "d1": -4.19,
-   "m1": 3.3,
+   "d1": -0.29,
+   "m1": 3.0,
    "spark": [
-    66.35,
     64.1,
     64.5,
     63.0,
@@ -1093,9 +704,10 @@
     78.35,
     72.45,
     71.55,
-    68.55
+    68.55,
+    68.35
    ],
-   "t": "2026-12-30T08:08+00:00"
+   "t": "2026-12-31T04:08+00:00"
   },
   {
    "name": "Tesla",
