@@ -160,6 +160,10 @@ Quelle: aktive Anzeigen in DE zu KI-Coaching, KI-Mentoring, ChatGPT für Selbsts
 - Maiks Gesicht in diesen Clips ist eine KI-Version aus seinem eigenen Referenzfoto (freigegeben); keine fremden Personen oder Promi-Gesichter generieren.
 - **Stimme (30.10.2026):** vorerst **keine** – kostenlose TTS (Piper) klang abgehackt und unnatürlich (Maik), ElevenLabs will Maik nicht. Bertrand „spricht“ per Untertitel (gelbes Namensschild BERTRAND). Werkzeug `tools/bertrand-voice/say.py` bleibt für einen späteren Test liegen. Maik nie mit Computerstimme.
 
+## Sprechender Maik per KI (Maik, 31.12.2026)
+
+Maik möchte öfter Reels wie R118: sein echter Clip, seine eigene gespeicherte Stimme, passende Lippen, dazu 3D-Szene und Making-of. Ablauf, Kosten und Regeln: `content/strategie/referenz-reels.md` (Abschnitt R118). Das ist die ausdrückliche Ausnahme von „keine Computerstimme als Maik“: nur die eigene geklonte Stimme, immer als KI gekennzeichnet.
+
 ## Higgsfield: KI-Clips und -Bilder (Maik, 28.11.2026)
 
 Für Ideen, Hooks, B-Roll und Stories nutzt der Creative Director **Higgsfield** (MCP-Tools `mcp__Higgsfield__*`) selbstständig, ohne Rückfrage. Er wählt dabei immer das günstigste Modell, das reicht.

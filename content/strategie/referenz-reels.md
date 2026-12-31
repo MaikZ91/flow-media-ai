@@ -2,6 +2,22 @@
 
 Reels, deren Stil Maik gut findet. **Inspiration, keine Schablone.** Maik: „Sollen halt nicht alle danach aussehen. Du sollst schon selber kreativ werden. Ich habe nur gesagt, dass ich den Style geil finde.“ Die Referenz zeigt das Niveau und Bausteine, das Konzept denkt sich der Creative Director jedes Mal selbst aus. Neue Favoriten oben eintragen.
 
+## R118 „Modellbahn digitalisieren“ (Maik, 31.12.2026: „Ich finde das geil, diese Reels so zu bauen.“)
+https://www.instagram.com/reel/DhmrrqpBOWz/ · `content/reels/R118-modellbahn/` · von Maik in einem anderen Chat gebaut, Ablauf aus Higgsfield rekonstruiert
+
+**Was den Stil ausmacht:** Maik spricht direkt in die Kamera (Vollbild), dann übernimmt die 3D-Szene und er bleibt als kleiner Kreis im Bild, im Mittelteil große Titel und Making-of, am Ende wieder Maik im Vollbild mit einer klaren Einladung. Untertitel Wort für Wort, ein Wort farbig.
+
+**So geht der sprechende Maik (Higgsfield):**
+1. **Echter Clip von Maik als Grundlage** (R118: `IMG_1894.mov`, 13 s, Café). Drehung prüfen, auf Hochformat bringen.
+2. **Stimme:** gespeicherte eigene Stimme „Maik (eigene Stimme)“ (`list_voices`, Typ `element`; Anlegen kostete einmalig 40 Credits, nicht neu anlegen). Sprechtext mit `elevenlabs_v4_turbo`, 42 s = 2,25 Credits.
+3. **Nur die Stellen schneiden, an denen man ihn sieht:** R118 brauchte 25,9 von 42 s (0 bis 13 s, 19,6 bis 21,4 s, 31,3 s bis Ende). Clip und Ton gleich lang schneiden; der 13-s-Clip wurde mit Schnitten mehrfach benutzt.
+4. **Lippen:** `sync_so` (Sync Lipsync 3), `input_video` + `input_audio`. Kosten rund 3,6 Credits pro Sekunde (25,9 s = 93,24). Intone wäre mit 182 Credits fast doppelt so teuer.
+5. **Zusammensetzen:** Lippen-Clip an seine Stellen über den ganzen Ton legen, 3D-Szene, Kreis, Titel, Untertitel und Musik per Code, aus Bildern rendern, fertige Datei ansehen.
+
+**Kosten steuern:** Maik nur am Anfang und Ende im Vollbild, zusammen 8 bis 10 s, kostet rund 30 bis 36 Credits und bleibt unter der Grenze von 40 pro Lauf. Dazwischen nur seine Stimme. Mehr Lippenzeit nur mit Maiks Ja.
+
+**Regeln:** Nur seine eigene Stimme und seine eigenen Clips. Sprechtext nennt nur, was stimmt. In der Caption kennzeichnen („Stimme und Lippenbewegung mit KI erstellt“). Lippen und Aussprache vor dem Posten Szene für Szene prüfen. Clips wechseln, nicht jedes Mal derselbe Pulli im selben Café. Auch dieser Stil ist keine Schablone und kommt nie zweimal hintereinander.
+
 ## R103 „Du machst alles selbst? Stell jemanden ein.“ (Stil-Referenz)
 https://www.instagram.com/reel/DhdIbT8pdLq/ · Vorlage: `content/reels/R103-tag29-stell-jemanden-ein/` (`reel.html`, `team.js`, `render.js`)
 
