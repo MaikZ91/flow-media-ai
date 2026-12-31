@@ -254,6 +254,9 @@ footer a{color:#fff}
 .sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px}.sk div{border-top:2px solid var(--bk);padding-top:12px}.sk h3{font-size:20px;margin-bottom:4px}.sk p{color:#333;font-size:15px}
 @media(max-width:960px){.ind{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.sk{grid-template-columns:minmax(0,1fr)}.shead span{display:none}.scols b{font-size:14px}.scols div{padding:12px 10px}.strip .num{font-size:22px}.inc li{font-size:15px}}
+.hero .poster{filter:brightness(1.4)}
+/* Handy: Startbild oben klar zeigen, Text darunter */
+@media(max-width:700px){.hero.band{padding-top:min(74vw,46svh);min-height:0;align-items:flex-start}.hero video,.hero .poster{height:min(100vw,60svh);bottom:auto;object-position:76% 50%;filter:brightness(1.45)}.hero::after{background:linear-gradient(180deg,rgba(10,10,10,.45) 0,rgba(10,10,10,0) 90px,rgba(10,10,10,0) calc(min(100vw,60svh) - 200px),#0A0A0A min(100vw,60svh))}}
 </style>
 </head>
 <body>
