@@ -1,0 +1,1 @@
+Object.assign(window,{B:4.7,L:11.2,NV:337,CAP:[[0,2.1,'Chef! Ich hab alles<br>ausgedruckt!',1240,104],[2.1,2.9,'Dreimal!',1240,150],[2.9,4.1,'Mit Inhalts-<br>verzeichnis!',1240,120],[6.75,8.8,'Schon wieder<br>nicht aufgepasst?',150,118],[9.5,11.2,'Das macht bei uns<br>doch <span class="bx">die KI.</span>',150,118]]});
