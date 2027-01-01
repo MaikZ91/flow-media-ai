@@ -40,3 +40,9 @@ Neueste Einträge oben. Format: Datum · Post · Variable/Wert · Zahlen (nach 4
 ## 18.10.2026 – Start
 - Kanal neu angelegt, 0 Follower. Noch keine Daten.
 - Ausgangshypothese (aus dem alten B2B-Kanal): Maik im Bild bzw. echte Bildschirmaufnahme senkt die Skip-Rate deutlich gegenüber Grafik-Einstiegen (alt: 87–95 % Grafik vs. 75–82 % Menschen).
+
+## 01.01.2027 · R130 Glastür (Überwachungskamera-Look): bester Einstieg bisher
+- Nach rund 5 Stunden: 1.131 Aufrufe, 1.064 Personen, nur 23,6 % wischen sofort weg (bisheriger Bestwert 42,7 %, R093), im Schnitt 4,8 von 12,9 s geschaut. Likes, Saves, Shares, Kommentare: 0. Kein erkennbarer Besuch der Challenge-Seite daraus.
+- Gleiche Idee mit Dialog und Stimmen (R131, eine Minute früher gepostet): 3 Aufrufe, keine Aussage möglich.
+- Vermutung: wirkt wie eine echte Aufnahme, ein Missgeschick ohne Worte. Offen: Büro-Szene spricht eher Angestellte an als Selbstständige.
+- Nächster Test: diese Szene als Einstieg vor dem Kaffee-Reel, mit Satz für Selbstständige.
