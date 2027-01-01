@@ -1,0 +1,1 @@
+Object.assign(window,{NV:414,END:13.8,T0:4.7,TY:155,K1:60,K2:104,H1:'Not-OP',H2:'Es geht um Sekunden.',CY:1400,KE:104,E1:'Deine Website<br>ist noch zu retten.',CAP:[[.2,1.6,'Skalpell.'],[3.5,4.75,'Tupfer.'],[5.2,6.5,'Wir verlieren sie!'],[6.7,7.75,'Nicht heute.'],[9.55,11.6,'Wie lange ist die<br>Website schon so?','#fff',930],[12,13.6,'Seit 2023.','#fff',970]]});
