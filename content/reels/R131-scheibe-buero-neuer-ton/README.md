@@ -5,4 +5,4 @@
 - Geräusche neu: Raumton, Schritte, Glas, Papier, Quietschen (Epidemic Sound über Higgsfield, nur für dieses Video geladen). Musik (Mixkit) 824 nur am Ende. Mischung in `mix.py`.
 - Bild leicht entsättigt und mit Korn, gegen den Katalog-Look.
 - Im Bild: „Video und Stimmen mit KI erstellt“.
-- Status: wartet auf Maiks Freigabe.
+- Status: gepostet am 01.01.2027 als Reel und Story: https://www.instagram.com/reel/DhpZ-mjBNoz/

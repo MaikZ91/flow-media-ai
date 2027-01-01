@@ -4,4 +4,4 @@
 - Anlass: Maik fand R127 bis R129 sofort als KI erkennbar, vor allem die Stimmen.
 - Weg: schlichtes Startbild im Kamera-Look als `start_image`, eine feste Einstellung, kleine Personen, keine Sprache.
 - Musik (Mixkit): 824, nur am Ende. Im Bild steht „Nachgestellt · Video mit KI erstellt“.
-- Status: wartet auf Maiks Freigabe.
+- Status: gepostet am 01.01.2027 als Reel und Story: https://www.instagram.com/reel/DhpaFf6ALe2/
