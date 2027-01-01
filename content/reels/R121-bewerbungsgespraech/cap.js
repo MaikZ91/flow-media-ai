@@ -1,0 +1,1 @@
+window.NV=412;window.END=13.72;window.CAP=[[.2,1.7,'M','Wann können Sie anfangen?'],[1.72,2.7,'B','Hab ich schon.'],[2.72,4.7,'B','Ihre Website ist fertig.'],[4.77,6.5,'M','Und Ihre größte Schwäche?'],[8.24,9.05,'B','Feierabend.'],[9.35,11.25,'M','Okay. Sie haben den Job.'],[11.35,13.5,'B','Weiß ich.<br>Hab schon unterschrieben.']];

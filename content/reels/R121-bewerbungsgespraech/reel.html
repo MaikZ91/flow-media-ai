@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0B;color:#fff;font-family:Inter}
+#v{position:absolute;width:1080px;height:1920px}#sh{position:absolute;inset:0;background:linear-gradient(#000a,#0000 26%,#0000 62%,#0006)}
+.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.14;letter-spacing:-.01em;white-space:nowrap}.bx{background:#2F5BFF;color:#fff;padding:0 .16em .04em;display:inline-block}
+.a{position:absolute}#st{position:absolute;inset:0}
+#cp{position:absolute;left:60px;width:960px;top:1390px;text-align:center}#cp b{display:inline-block;font:800 30px Montserrat;letter-spacing:.1em;padding:8px 18px;border-radius:10px;margin-bottom:16px}#cp p{font:800 60px/1.16 Montserrat;text-shadow:0 4px 12px #000c,0 0 40px #000a}</style>
+<img id="v"><div id="sh"></div><div id="st"></div><div id="cp"></div>
+<script src="cap.js"></script><script>
+const $=q=>document.querySelector(q),pad=(n,k)=>String(n).padStart(k,'0');
+const c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return 1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2)};
+const load=s=>new Promise(r=>{const i=$('#v');i.onload=r;i.onerror=r;i.src=s});
+window.setT=async t=>{const E=t-END;
+ if(E<0){await load('v/'+pad(Math.min(NV,Math.floor(t*30+.01)+1),4)+'.jpg');$('#v').style.filter='';$('#sh').style.display='';
+  const o=c((4.3-t)*4);$('#st').innerHTML=`<div class="a" style="left:0;width:1080px;top:190px;text-align:center;opacity:${o}"><div class="o" style="font-size:74px">Mein KI-Mitarbeiter</div><div class="o" style="font-size:140px;margin-top:10px"><span class="bx">bewirbt sich.</span></div></div><div class="a" style="left:0;width:1080px;top:120px;text-align:center;font:600 24px Inter;opacity:.85">Sketch · Video mit KI erstellt</div>`;
+  $('#cp').style.top=(t>=4.76&&t<9.06?1050:t>9?330:500)+'px';const k=CAP.find(k=>t>=k[0]&&t<k[1]);$('#cp').innerHTML=k?`<b style="background:${k[2]=='M'?'#fff;color:#0B0B0B':'#FFD23F;color:#0B0B0B'}">${k[2]=='M'?'MAIK':'BERTRAND'}</b><p>${k[3]}</p>`:'';
+ }else{$('#cp').innerHTML='';$('#sh').style.display='none';await load('v/'+pad(NV,4)+'.jpg');$('#v').style.filter='blur(26px) brightness(.28)';
+  const S=(d,h,y=60)=>`<div style="opacity:${c((E-d)*8)};transform:translateY(${(1-eo((E-d)/.4))*y}px)">${h}</div>`;
+  const R=['Content','Kontakte','Website'].map((n,i)=>{const k=bk((E-.55-i*.14)/.35);return `<div style="width:270px;height:270px;background:#2F5BFF;border-radius:30px;display:grid;place-items:center;align-content:center;gap:20px;transform:scale(${Math.max(0,k)})"><svg width="120" height="120" viewBox="0 0 60 60"><path d="M30 4v8" stroke="#fff" stroke-width="3"/><circle cx="30" cy="4" r="3.4" fill="#fff"/><rect x="9" y="12" width="42" height="30" rx="11" fill="#fff"/><circle cx="21" cy="27" r="4.6" fill="#0B0B0B"/><circle cx="39" cy="27" r="4.6" fill="#0B0B0B"/><rect x="16" y="46" width="28" height="12" rx="6" fill="#fff"/></svg><span style="font:700 32px Montserrat">${n}</span></div>`}).join('');
+  $('#st').innerHTML=`<div class="a" style="left:0;width:1080px;top:470px;text-align:center">${S(-.2,'<div class="o" style="font-size:92px">Bau dir deinen ersten</div><div class="o" style="font-size:150px;margin-top:20px"><span class="bx">KI-Mitarbeiter</span></div>')}
+  <div style="display:flex;gap:28px;justify-content:center;margin-top:70px">${R}</div>
+  ${S(1.15,'<div style="font:800 52px Montserrat;margin-top:78px">5-Tage Focus-Challenge</div><div style="font:600 38px Inter;margin-top:16px;color:#ffffffcc">15 Minuten am Tag</div>')}
+  ${S(1.6,`<div style="display:inline-block;margin-top:44px;background:#fff;color:#0B0B0B;border-radius:99px;padding:26px 50px;font:800 42px Montserrat;transform:scale(${1+.025*Math.sin(E*6)})">Kostenlos mitmachen →</div>`)}</div>`}
+};
+document.fonts.ready.then(async()=>{await Promise.all(['700 50px Oswald','800 50px Montserrat','600 30px Inter','700 30px Montserrat'].map(f=>document.fonts.load(f)));window.ready=1})
+</script>
