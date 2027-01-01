@@ -6,3 +6,5 @@
 - Im Bild: „Satire · Stimme mit KI erstellt“.
 - Test: gleicher Einstieg wie R125, direkt an die Zielgruppe, schnellere Mitte.
 - Status: wartet auf Maiks Freigabe, weder gepostet noch beworben.
+
+- 01.01.2027: nicht als Anzeige geschaltet, ersetzt durch R135 (Warntafel + Café).

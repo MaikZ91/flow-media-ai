@@ -6,4 +6,4 @@
 - Musik: MZ.9 „Independence 2.1“ ab 36,36 s (Caption: 🎵 MZ.9 – Independence 2.1 · @mz.9_nyc). Ein durchgehendes Stück mit gleicher Lautstärke. Keine Schläge an den Bildwechseln und kein loudnorm über dem fertigen Mix, das klang für Maik nach einem Musikschnitt.
 - Bilder `v/` und `scr/` stammen aus R107 und liegen nicht im Repo.
 - Test: gleiche Musik, gleicher Sprecher, neue Hook und kürzere Mitte gegen R107.
-- Status: wartet auf Maiks Freigabe, weder gepostet noch beworben.
+- Status: Anzeige seit 01.01.2027, 10 $/Tag, `utm_content=reel_r135`. Noch nicht im Profil gepostet.
