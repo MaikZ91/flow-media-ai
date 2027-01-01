@@ -6,3 +6,9 @@
 - Ton: nur Tastengeräusche (erzeugt), ab Maik MZ.9 „Independence 2.1“ in einem Stück (Caption: 🎵 MZ.9 – Independence 2.1 · @mz.9_nyc).
 - Bilder `v/` und `scr/` liegen nicht im Repo.
 - Status: Maik zum Ansehen geschickt. Nicht gepostet, keine Anzeige (beides nur mit seinem Ja).
+
+## R142b · ungekürzt (aktuelle Fassung)
+- 21,9 s: derselbe getippte Einstieg, danach das ganze R107 ohne Schnitt in der Stimme. Grund (Maik): „irgendwie ist das Video danach abgehackt“.
+- Übergang: kurze Überblendung (0,17 s). „Independence 2.1“ läuft leise ab dem ersten Buchstaben und geht passgenau in die Musik von R107 über (ab 29,2 s im Track).
+- Geprüft: −16,5 LUFS, −1,9 dBFS, keine Schwarzbilder nach dem Einstieg, Worte vollständig.
+- Regel daraus: Maiks Café-Aufnahme nicht mehr in der Mitte kürzen.
