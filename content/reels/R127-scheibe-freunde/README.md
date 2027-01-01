@@ -4,4 +4,4 @@
 - Ende bei allen drei Scheiben-Spots: „Schreib dich nicht ab. Lern KI.“ und 5-Tage Focus-Challenge.
 - Video und Stimmen mit KI erstellt (Higgsfield), im Bild und in der Caption gekennzeichnet; alle Personen erfunden, niemand verletzt sich.
 - Musik (Mixkit): 840.
-- Status: nicht posten. Maik (01.01.2027): man merkt sofort, dass es KI ist, vor allem an der Stimme. Büroszene gefiel von der Idee am besten, weiter in R130.
+- Status: gepostet am 01.01.2027 als Reel und Story auf Maiks Ansage (Sprecherstimme unverändert): https://www.instagram.com/reel/DhqVNs2NXXL

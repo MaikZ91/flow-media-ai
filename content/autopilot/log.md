@@ -88,3 +88,5 @@ Neueste oben. Zahlen nach 24 h / 72 h nachtragen (Views · Reach · Saves · Sha
 - 01.01.2027 09:47 · R130 „Büro, Überwachungskamera“ (Auftrag Maik; 12,9 s, gleiche Idee wie R131 ohne Sprache im Kamera-Look, „Nachgestellt · Video mit KI erstellt“ im Bild, Mixkit 824 nur am Ende, hook = Story; Test: Kamera-Look ohne Stimme gegen R131 mit Dialog, drittes Reel am selben Tag) gepostet: https://www.instagram.com/reel/DhpaFf6ALe2/ · Story: https://www.instagram.com/stories/flow.media.ai/4064894845511461562
 
 - **01.01.2027 (Maik):** Anzeigen (R107, R135, R136) erst abwarten, keine neue Anzeige. Normal weiter posten, ein Reel plus Story pro Tag. R135 wie geplant am 02.01. nachmittags.
+
+- **01.01.2027 · R127 Kind und Freunde** (Reel + Story, Auftrag Maik): https://www.instagram.com/reel/DhqVNs2NXXL · Test: gleiche Glastür-Idee wie R130, aber mit Kind, warmem Bild und Stimme. Vergleichswert R130: 23,5 % wischen sofort weg.
