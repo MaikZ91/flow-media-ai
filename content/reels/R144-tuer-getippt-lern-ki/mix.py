@@ -1,8 +1,8 @@
 import numpy as np,subprocess,wave,json
-SR=48000;H=6.7;C='/home/user/flow-media-ai/content/reels/'
+SR=48000;H=5.25;C='/home/user/flow-media-ai/content/reels/'
 def ld(f,ss=0,t=None): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss',str(ss)]+(['-t',str(t)] if t else [])+['-i',f,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).copy()
 a=ld(C+'R107-cafe-ki-mitarbeiter/R107_KI-Mitarbeiter.mp4');L=int(H*SR);o=np.zeros(L+len(a))
-s=ld(C+'R130-scheibe-kamera/R130.mp4',0,6.0);e=np.array([np.abs(s[int(i*SR/5):int((i+1)*SR/5)]).max() for i in range(30)]);print('Szene Spitzen je 0,2s',e.round(2))
+s=ld(C+'R130-scheibe-kamera/R130.mp4',0,5.0);e=np.array([np.abs(s[int(i*SR/5):int((i+1)*SR/5)]).max() for i in range(24)]);print('Szene Spitzen je 0,2s',e.round(2))
 s*=.6/np.abs(s).max();f=int(.5*SR);s[-f:]*=np.linspace(1,0,f);o[:len(s)]+=s
 n=int(.03*SR);a[:n]*=np.linspace(0,1,n);o[L:]+=a
 r=np.random.default_rng(3)
