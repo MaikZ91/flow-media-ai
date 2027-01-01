@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#F4F4F1;font-family:Inter}.a{position:absolute;left:0;width:1080px;text-align:center}
+.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.2;letter-spacing:-.01em;white-space:nowrap}.bx{background:#2F5BFF;color:#fff;padding:0 .16em .04em;display:inline-block}.m{font-family:Montserrat;font-weight:800}
+#w{position:absolute;inset:0;overflow:hidden;background:#111}#w img{position:absolute;left:0;top:0;width:1080px;height:1930px;transform-origin:0 0}#cp{top:150px;color:#fff;text-shadow:0 5px 18px #000c,0 0 50px #000b}
+#nt{top:1530px;font:600 24px Inter;color:#fff}#nt span{background:#0B0B0B99;border-radius:9px;padding:6px 13px}</style>
+<div id="w"><img id="i1" src="1.jpg"><img id="i2" src="2.jpg"><img id="i3" src="3.jpg"><div id="sh" style="position:absolute;inset:0;background:linear-gradient(#000a,#0000 30%)"></div><div id="bl" style="position:absolute;inset:0;background:#fff"></div></div><div id="cp" class="a"></div><div id="nt" class="a"><span>Nachgestellt · Bilder mit KI erstellt</span></div><div id="en"></div>
+<script src="cap.js"></script><script>
+const $=q=>document.querySelector(q),c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return Math.max(0,1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2))};
+window.setT=async t=>{const E=t-L;
+ if(E<0){$('#en').innerHTML='';$('#w').style.display=$('#nt').style.display='';const n=SH.findIndex(k=>t>=k[0]&&t<k[1]),k=SH[n],u=t-k[0];
+  for(const j of [1,2,3])$('#i'+j).style.display=j==k[2]?'':'none';
+  const run=k[2]==1,hit=k[2]==2?60*Math.exp(-(t-2.3)*6):0,z=(k[3]+(k[4]-k[3])*u/(k[1]-k[0]))*(1+.1*(1-eo(u/.16)))*(1+hit/700);
+  const bx=run?9*Math.sin(t*23)*z**.5:hit*Math.sin(t*80),by=run?13*Math.abs(Math.sin(t*11.5))*z**.5:hit*Math.cos(t*91),r=run?.5*Math.sin(t*11.5):hit*.05*Math.sin(t*60);
+  let x=540-k[5]*1080*z,y=960-k[6]*1930*z;x=Math.min(0,Math.max(1080-1080*z,x));y=Math.min(0,Math.max(1920-1930*z,y));
+  const sz=run||hit>1?1.03:1;$('#i'+k[2]).style.transform=`translate(${x+bx}px,${y+by}px) rotate(${r}deg) scale(${z*sz})`;
+  $('#bl').style.opacity=n>1&&n!=3?.85*Math.exp(-u*16):0;$('#sh').style.opacity=k[7]?1:0;
+  const same=n&&SH[n-1][7]==k[7];$('#cp').innerHTML=k[7]?`<div class="o" style="font-size:112px;transform:scale(${n&&!same?bk((u-.1)/.22):1})">${k[7]}</div>`:''}
+ else{$('#cp').innerHTML='';$('#w').style.display=$('#nt').style.display='none';const S=(d,x)=>`<div style="opacity:${c((E-d)*9)};transform:translateY(${(1-eo((E-d)/.4))*50}px)">${x}</div>`;
+  $('#en').innerHTML=`<div class="a" style="top:400px;color:#0B0B0B">${S(-.2,'<div class="o" style="font-size:150px">Schreib dich<br>nicht ab.</div>')}<div style="transform:scale(${bk((E-.55)/.3)});margin-top:36px"><div class="o" style="font-size:250px;line-height:1.1"><span class="bx">Lern KI.</span></div></div>${S(1.2,'<div class="m" style="font-size:58px;margin-top:80px">5-Tage Focus-Challenge</div><div style="font:600 40px Inter;margin-top:16px;color:#6B6B66">Für Gründer und Selbstständige</div>')}${S(1.5,`<div class="m" style="display:inline-block;margin-top:46px;background:#0B0B0B;color:#fff;border-radius:99px;padding:28px 54px;font-size:44px;transform:scale(${1+.025*Math.sin(E*6)})">Kostenlos mitmachen →</div>`)}</div>`}
+};
+document.fonts.ready.then(async()=>{await Promise.all(['700 50px Oswald','800 50px Montserrat','600 30px Inter'].map(f=>document.fonts.load(f)));await Promise.all([1,2,3].map(j=>$('#i'+j).decode()));window.ready=1})
+</script>
