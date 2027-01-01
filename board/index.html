@@ -252,6 +252,11 @@ span.enl { display: inline-block; color: #fff; border-radius: 4px; padding: 0 5p
 .chart .m.sp { fill: #1868db } .chart .ln { fill: none; stroke: #e2a03f; stroke-width: 2 } .chart .dot { fill: #e2a03f; stroke: var(--card); stroke-width: 2 }
 .ads-leg { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted) } .ads-leg i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px }
 @media (max-width: 700px) { .ads-funnel { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+.pf { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px 22px } .pf h4 { margin: 0 0 2px; font-size: 13.5px } .pf .sub { margin: 0 0 6px; font-size: 12px }
+.pf .chart .pl { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round } .pf .chart .ev { fill: var(--ink); font: 600 11px var(--f-body) } .pf .chart .ax { font-size: 11px }
+.pf-t { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums } .pf-t th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); padding: 4px 8px 6px 0 } .pf-t td { padding: 5px 8px 5px 0; border-top: 1px solid var(--line); white-space: nowrap } .pf-t td:first-child { white-space: normal; min-width: 120px }
+.pf-b { display: inline-block; height: 11px; border-radius: 0 3px 3px 0; background: #9a9a93; margin-right: 7px; vertical-align: -1px } @media (max-width: 700px) { .pf-m button { padding: 5px 9px !important; font-size: 12.5px } .pf-v .pf-b { width: calc(var(--w) * .2px) !important; margin-right: 5px } .pf-v { font-size: 12px } .pf-v td:first-child { min-width: 92px } .pf-v th { font-size: 11px } }
+.pf-v .pf-b { width: calc(var(--w) * .8px) } .pf-live { font-weight: 600 } .pf-live .pf-b, .pf-b.on { background: #4f74ff }
 .sgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px }
 .spanel { background: var(--card); display: flex; flex-direction: column; gap: 8px; min-width: 0 }
 .spanel.wide { grid-column: 1 / -1 }
@@ -1659,6 +1664,60 @@ function adsChart(daily) {
   const labels = daily.map((d, i) => { const dt = new Date(d[0] + "T12:00:00"); return i % 2 === 0 || i === n - 1 ? `<text x="${padL + i * bw + bw / 2}" y="${H - 6}" class="ax" text-anchor="middle">${dt.getDate()}.${dt.getMonth() + 1}.</text>` : "" }).join("");
   return `<div class="ads-leg"><span><i style="background:#1868db"></i>Ausgaben pro Tag (links, $)</span><span><i style="background:#e2a03f"></i>Link-Klicks pro Tag (rechts)</span></div><div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Werbeausgaben und Link-Klicks pro Tag">${grid}${bars}${line}${labels}</svg><div class="tip" hidden></div></div>`;
 }
+/* Anzeigen und Reels als Graphen: data.perf aus "ads-meta-maik" = { stunden: {datum, ads:[{n,d:[[Uhr(dt. Zeit),$,gezeigt,3s,Klicks]]}]}, tage: [[datum,$,gezeigt,3s,klicks]], vergleich: [{n,live,r,cl,ld}], reels: [[datum,name,aufrufe,nochDa %,sekunden]] } */
+const PF_COL = ["#4f74ff", "#e07a00", "#179c78", "#b0489b", "#7c837d"];
+const pf = { mode: "tag" };
+try { pf.mode = localStorage.getItem("flow-board-pf") || "tag" } catch {}
+document.addEventListener("click", e => { const b = e.target.closest?.("[data-pf]"); if (!b) return; pf.mode = b.dataset.pf; try { localStorage.setItem("flow-board-pf", pf.mode) } catch {} render() });
+const pfNum = (v, n = 0) => Number(v).toLocaleString("de-DE", { minimumFractionDigits: n, maximumFractionDigits: n });
+const pfTicks = m => { const raw = (m || 1) / 4, e = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 2.5, 5, 10].map(k => k * e).find(k => k >= raw), t = []; for (let v = 0; ; v += st) { t.push(+v.toFixed(6)); if (v >= m) break } return t };
+// one small chart; series: [{n, c, p: [[x, y|null, tip]], w, op}], xt: [[x, label]]
+function pfChart(title, sub, series, xt, fmt, o = {}) {
+  const W = 420, H = 210, L = 40, R = 14, T = 16, B = 24, xs = series.flatMap(s => s.p.map(q => q[0])).concat(xt.map(t => t[0])), x0 = Math.min(...xs), x1 = Math.max(...xs);
+  const tk = pfTicks(Math.max(0.01, ...series.flatMap(s => s.p.map(q => q[1] || 0)))), top = tk[tk.length - 1];
+  const X = v => L + (v - x0) / (x1 - x0 || 1) * (W - L - R), Y = v => T + (H - T - B) * (1 - v / top);
+  let g = tk.map(k => `<line class="gl" x1="${L}" x2="${W - R}" y1="${Y(k)}" y2="${Y(k)}"/><text class="ax" x="${L - 6}" y="${Y(k) + 4}" text-anchor="end">${fmt(k, 1)}</text>`).join("") + xt.map((t, i) => `<text class="ax" x="${X(t[0])}" y="${H - 6}" text-anchor="${X(t[0]) > W - 40 ? "end" : X(t[0]) < L + 14 ? "start" : "middle"}">${t[1]}</text>`).join("");
+  const ends = [];
+  for (const s of series) {
+    if (!o.dots) { let seg = []; const out = () => { if (seg.length) g += `<polyline class="pl" style="stroke:${s.c};stroke-width:${s.w || 2.5};stroke-opacity:${s.op || 1}" points="${seg.join(" ")}"/>`; seg = [] }; for (const q of s.p) { if (q[1] == null) out(); else seg.push(`${X(q[0])},${Y(q[1])}`) } out() }
+    const v = s.p.filter(q => q[1] != null), l = v[v.length - 1]; if (!o.dots && l && !s.mute) ends.push([X(l[0]), Y(l[1]), s, l[1]]);
+    if (o.dots) g += v.map(q => `<g class="bar" data-tip="${esc(q[2])}"><circle cx="${X(q[0])}" cy="${Y(q[1])}" r="4" style="fill:${s.c};fill-opacity:.75"/><circle class="hit" cx="${X(q[0])}" cy="${Y(q[1])}" r="9"/></g>`).join("");
+  }
+  ends.sort((a, b) => a[1] - b[1]).forEach((e, i) => { g += `<circle cx="${e[0]}" cy="${e[1]}" r="4" style="fill:${e[2].c};stroke:var(--card);stroke-width:1.5"/>` });
+  if (ends.length === 1) g += `<text class="ev" x="${ends[0][0]}" y="${ends[0][1] - 9}" text-anchor="end">${fmt(ends[0][3])}</text>`;
+  if (!o.dots) { const ps = [...new Set(series.filter(s => !s.mute).flatMap(s => s.p.map(q => q[0])))].sort((a, b) => a - b), bw = (W - L - R) / Math.max(1, ps.length - 1);
+    g += ps.map(x => `<g class="bar" data-tip="${esc([o.xl(x), ...series.filter(s => !s.mute).map(s => { const q = s.p.find(k => k[0] === x); return q && q[1] != null ? (ends.length > 1 ? s.n + " " : "") + fmt(q[1]) : "" }).filter(Boolean)].join(" · "))}"><rect class="hit" x="${X(x) - bw / 2}" y="${T}" width="${bw}" height="${H - T - B}"/></g>`).join("") }
+  const last = ends.length > 1 ? `<p class="sub" style="margin:4px 0 0">${series.map(s => { const e = ends.find(k => k[2] === s); return e ? `<span style="white-space:nowrap;margin-right:12px"><i style="display:inline-block;width:9px;height:9px;border-radius:2px;background:${s.c};margin-right:4px"></i>${esc(s.n)} <b style="color:var(--ink)">${fmt(e[3])}</b></span>` : "" }).join(" ")}</p>` : "";
+  return `<div><h4>${title}</h4><p class="sub">${sub}</p><div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(title)}">${g}</svg><div class="tip" hidden></div></div>${last}</div>`;
+}
+function pfPanel(f) {
+  const MO = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."], n0 = v => pfNum(v), pc = v => pfNum(v) + " %", us = (v, ax) => pfNum(v, ax ? (v % 1 ? 1 : 0) : 2) + " $";
+  const day = t => { const d = new Date(t); return `${d.getDate()}. ${MO[d.getMonth()]}` }, ms = d => +new Date(d + "T12:00:00");
+  const dayTicks = ds => { const a = ms(ds[0]), b = ms(ds[ds.length - 1]); return [0, 1, 2, 3].map(i => { const t = a + (b - a) * i / 3; return [t, day(t)] }) };
+  const modes = [["tag", "Letzter Tag"], ["alle", "Alle Tage"], ["vergleich", "Vergleich"], ["reels", "Reels"]], m = modes.some(x => x[0] === pf.mode) ? pf.mode : "tag";
+  let body = "", sub = "";
+  if (m === "tag") {
+    const S = f.stunden; sub = `Werbetag vom ${day(ms(S.datum))}, 9 Uhr bis 9 Uhr am nächsten Morgen (so rechnet Meta) · nur laufende Anzeigen`;
+    const ser = fn => S.ads.map((ad, i) => { let c = [0, 0, 0, 0]; return { n: ad.n, c: PF_COL[i % 5], p: ad.d.map(r => { c = c.map((v, k) => v + r[k + 1]); return [r[0], fn(c)] }) } });
+    const hs = S.ads.flatMap(ad => ad.d.map(r => r[0])), a = Math.min(...hs), b = Math.max(...hs), hl = h => `${Math.floor(h) % 24}${h % 1 ? ":30" : ""} Uhr`, xt = []; for (let h = a; h <= b; h += Math.max(1, Math.ceil((b - a) / 4))) xt.push([h, hl(h)]);
+    body = `<div class="pf">${pfChart("Klicks auf den Link", "zusammengezählt über den Tag", ser(c => c[3]), xt, n0, { xl: hl })}${pfChart("Nach 3 Sekunden noch da", "Schnitt bis zu dieser Uhrzeit, ab 50 Einblendungen", ser(c => c[1] >= 50 ? c[2] / c[1] * 100 : null), xt, pc, { xl: hl })}${pfChart("Ausgegebenes Geld", "zusammengezählt über den Tag", ser(c => c[0]), xt, us, { xl: hl })}</div>`;
+  } else if (m === "alle") {
+    const D = f.tage, xt = dayTicks(D.map(d => d[0])), o = { xl: day }, w = (i, fn, ok = () => true) => { const s = D.slice(Math.max(0, i - 6), i + 1).filter(ok), S = k => s.reduce((a, d) => a + d[k], 0); return fn(S, s.length) };
+    const two = (raw, avg) => [...(raw ? [{ n: "", c: PF_COL[0], w: 1.2, op: .35, mute: true, p: D.map(d => [ms(d[0]), raw(d)]) }] : []), { n: "", c: PF_COL[0], p: D.map((d, i) => [ms(d[0]), avg(i)]) }], vid = d => d[3] > 0;
+    sub = "Alle Flow-Anzeigen zusammen, ohne The Tribe · dicke Linie = Schnitt der letzten 7 Tage";
+    body = `<div class="pf">${pfChart("Klicks auf den Link", "pro Tag", two(d => d[4], i => w(i, (S, n) => S(4) / n)), xt, n0, o)}${pfChart("Nach 3 Sekunden noch da", "Mitte November liefen Bildanzeigen ohne Video", two(d => vid(d) ? d[3] / d[2] * 100 : null, i => vid(D[i]) ? w(i, S => S(3) / S(2) * 100, vid) : null), xt, pc, o)}${pfChart("Ausgegebenes Geld", "pro Tag", two(d => d[1], i => w(i, (S, n) => S(1) / n)), xt, us, o)}${pfChart("Preis pro Klick", "seit Ende November zielen die Anzeigen auf Beitritte", two(null, i => w(i, S => S(4) ? S(1) / S(4) : null)), xt, us, o)}</div>`;
+  } else if (m === "vergleich") {
+    sub = "Sortiert nach dem besten Einstieg · blau = läuft gerade · „–“ = kein Klick oder damals noch nicht gemessen";
+    const V = [...f.vergleich].sort((a, b) => b.r - a.r), mx = k => Math.max(...V.map(v => v[k] || 0)), M = { r: mx("r"), cl: mx("cl"), ld: mx("ld") }, cell = (v, k, t) => v[k] == null ? "<td>–</td>" : `<td><span class="pf-b" style="--w:${Math.max(6, Math.round(v[k] / M[k] * 100))}"></span>${t(v[k])}</td>`;
+    body = `<div class="ads-scroll"><table class="pf-t pf-v"><thead><tr><th>Anzeige</th><th>3 Sek. noch da</th><th>pro Klick</th><th>pro Beitritts-Klick</th></tr></thead><tbody>${V.map(v => `<tr class="${v.live ? "pf-live" : ""}"><td>${esc(v.n)}</td>${cell(v, "r", pc)}${cell(v, "cl", x => us(x))}${cell(v, "ld", x => us(x))}</tr>`).join("")}</tbody></table></div>`;
+  } else {
+    const R = f.reels, F = R.filter(r => r[2] >= 30), xt = dayTicks(R.map(r => r[0]).sort()), top = [...R].sort((a, b) => b[2] - a[2]).slice(0, 10), pts = (L, k) => [{ n: "", c: PF_COL[0], p: L.filter(r => r[k] != null).map(r => [ms(r[0]), r[k], `${r[1]} · ${day(ms(r[0]))} · ${n0(r[2])} Aufrufe · ${pc(r[3] || 0)} noch da · ${pfNum(r[4], 1)} s`]) }];
+    sub = `Alle ${R.length} geposteten Reels · jeder Punkt ist ein Reel`;
+    body = `<div class="pf">${pfChart("Aufrufe", "seit dem Posten", pts(R, 2), xt, n0, { dots: 1 })}${pfChart("Nach 3 Sekunden noch da", "ab 30 Aufrufen", pts(F, 3), xt, pc, { dots: 1 })}${pfChart("So lange schauen die Leute", "im Schnitt, ab 30 Aufrufen", pts(F, 4), xt, v => pfNum(v) + " s", { dots: 1 })}</div>
+      <h4 style="margin:10px 0 0;font-size:13.5px">Die 10 meistgesehenen Reels</h4><div class="ads-scroll"><table class="pf-t"><tbody>${top.map((r, i) => `<tr><td>${i + 1}. ${esc(r[1])}</td><td><span class="pf-b on" style="width:${Math.max(3, Math.round(r[2] / top[0][2] * 110))}px"></span><b>${n0(r[2])}</b></td><td>${pc(r[3] || 0)} noch da</td></tr>`).join("")}</tbody></table></div>`;
+  }
+  return `<div class="panel spanel wide"><div class="cal-head" style="margin:0"><h3 style="margin:0">Performance</h3><span class="cal-mode pf-m" role="group" aria-label="Ansicht">${modes.map(([k, l]) => `<button type="button" data-pf="${k}" aria-pressed="${m === k}">${l}</button>`).join("")}</span></div><p class="sub" style="margin:0 0 6px">${sub}</p>${body}</div>`;
+}
 const adsSnap = { data: null, loading: false, error: "", all: false };
 try { adsSnap.all = localStorage.getItem("flow-board-ads-all") === "1" } catch {}
 document.addEventListener("submit", e => { const f = e.target.closest?.("[data-wa-form]"); if (!f) return; e.preventDefault(); const n = Number(f.n.value); if (!Number.isFinite(n) || n < 0 || f.n.value === "") return;
@@ -1691,6 +1750,7 @@ function renderAds() {
       <div class="kpi"><span class="kl">Laufende Anzeigen</span><b>${act.length}</b><span class="kd">${act.map(x => esc(x.name)).join(" · ") || "keine"}</span></div>
     </div>
     <div class="sgrid">
+      ${a.perf ? pfPanel(a.perf) : ""}
       <div class="panel spanel wide"><h3>Ausgaben und Klicks pro Tag</h3>${adsChart(a.daily)}</div>
       <div class="panel spanel wide"><h3>Vom Klick in die WhatsApp-Gruppe (letzte 7 Tage)</h3><div class="ads-funnel">
         <div><b>${fmtN(sum(d7, 2))}</b><span>Impressionen</span></div><div><b>${fmtN(cl)}</b><span>Link-Klicks</span></div>

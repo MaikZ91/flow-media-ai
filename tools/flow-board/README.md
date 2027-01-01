@@ -25,3 +25,6 @@ Kein Artifact mehr neu veröffentlichen (Claude-Version und Demo sind eingefrore
 ## Server (Supabase Edge Function `flow-board`)
 Quelle: `supabase/flow-board/index.ts` – nach Änderungen per Supabase-MCP (`deploy_edge_function`) neu deployen.
 Secrets in Supabase → Edge Functions → Secrets: Calendly-Token (Name beginnt mit `CALENDLY`), optional `GITHUB_TOKEN` (für private Repos) und `GITHUB_REPOS` (z. B. `MaikZ91/flow-media-ai,MaikZ91/flow-media-ai-private`).
+
+## Achtung: Quelle
+`board/index.html` ist seit Dezember 2026 weiter als `index.html`/`web/index.html` hier (z. B. Werbung, Performance-Graphen). Bis das abgeglichen ist, **direkt `board/index.html` ändern** und nicht aus diesem Ordner neu erzeugen, sonst gehen Funktionen verloren.

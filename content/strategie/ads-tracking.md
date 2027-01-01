@@ -18,6 +18,15 @@ Tägliche Auswertung durch die geplante Aufgabe „Flow: Werbung, Seite & Follow
 
 Regel: Eine Änderung pro Runde, frühestens nach 3 Tagen Daten (Lernphase), und nur mit Zahl begründet.
 
+## Graphen im Flow Board (Auftrag Maik, 01.01.2027) – jeden Tag mit aktualisieren
+
+Im Board unter „Werbung“ zeigt der Kasten „Performance“ vier Ansichten: Letzter Tag, Alle Tage, Vergleich, Reels. Die Daten liegen in Supabase `flow_board_finance`, Zeile `ads-meta-maik`, Feld `data.perf`. **Beim Schreiben der Zeile `perf` immer erhalten** (`data || jsonb_build_object(…)` oder `jsonb_set`, nie die ganze Zeile ohne `perf` ersetzen) und täglich auffrischen:
+
+- `perf.stunden` = `{datum, ads: [{n, d: [[Uhr, $, gezeigt, 3-s, Klicks], …]}]}`, nur laufende Flow-Anzeigen. Quelle: Meta, level campaign, date_preset today, breakdown `hourly_stats_aggregated_by_advertiser_time_zone`. **Uhr = Meta-Stunde + 10** (Ende der Stunde in deutscher Zeit, im Winter; nach der Umstellung prüfen), über 24 einfach weiterzählen (25 = 1 Uhr nachts).
+- `perf.tage` = `[[Datum, $, gezeigt, 3-s, Klicks], …]` = ganzes Konto minus THE-TRIBE-Kampagne 52569454377165. Täglich die letzten zwei Tage ersetzen bzw. ergänzen.
+- `perf.vergleich` = `[{n, live, r, cl, ld}, …]` (3-s-Quote in %, Preis pro Klick, Preis pro Lead; `null`, wenn es keinen gibt). Nur Videos ab 4 $ Ausgaben; `live` = läuft gerade.
+- `perf.reels` = Ausgabe von `python3 tools/ig/reels_snapshot.py`.
+
 ## Laufender Vergleich: Café, Wüste, Zettelsturm (ab 29.12.2026 abends, Auftrag Maik)
 
 > **Beendet am 30.12.2026 (Maik): R110a und R110b pausiert, nur noch R107 Café mit 10 $/Tag (30.12. von ca. 13:40 bis 21:10 Uhr kurz 30 $).** Im Tagesbericht ab jetzt nur R107, weiter mit `join_role`. Reserve, falls Café nachlässt: R097 (dort waren alle 4 mit gewählter Rolle Gründer oder selbstständig). Wieder einschalten nur mit Maiks Ja.
