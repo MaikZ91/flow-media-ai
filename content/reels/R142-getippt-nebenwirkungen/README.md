@@ -9,6 +9,7 @@
 
 ## R142b · ungekürzt (aktuelle Fassung)
 - 21,9 s: derselbe getippte Einstieg, danach das ganze R107 ohne Schnitt in der Stimme. Grund (Maik): „irgendwie ist das Video danach abgehackt“.
-- Übergang: kurze Überblendung (0,17 s). „Independence 2.1“ läuft leise ab dem ersten Buchstaben und geht passgenau in die Musik von R107 über (ab 29,2 s im Track).
-- Geprüft: −16,5 LUFS, −1,9 dBFS, keine Schwarzbilder nach dem Einstieg, Worte vollständig.
+- Übergang: kurze Überblendung (0,17 s). Beim Tippen **keine Musik**, nur Tastengeräusche; „Independence 2.1“ setzt erst mit Maik ein (Maik: „Die Musik soll noch nicht einsteigen, das stört“).
+- **Keine Animationen** im getippten Teil (Maik: „wir lassen es bewusst so schlicht“).
+- Geprüft: Lautheit, keine Schwarzbilder nach dem Einstieg, Worte vollständig.
 - Regel daraus: Maiks Café-Aufnahme nicht mehr in der Mitte kürzen.
