@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T17:32+00:00",
+ "stand": "2027-01-01T23:49+00:00",
  "quellen": [
   "The Decoder",
   "t3n",
@@ -18,7 +18,7 @@
     "Microsoft Copilot"
    ],
    "n": 1,
-   "r": 11.8
+   "r": 10.7
   },
   {
    "t": "Mit der KI in den Tag starten: Wie ein Autor sich einen persönlichen Assistenten gebaut hat",
@@ -29,7 +29,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.7
+   "r": 6.7
   },
   {
    "t": "4 Personen, 60 Tage, unter 8 Millionen Dollar: River-1-Base soll mit hoher Trainingseffizienz Open-Source-KI fördern",
@@ -40,7 +40,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 7.5
+   "r": 6.5
   },
   {
    "t": "Claude: Anthropic schickte Chattitel jahrelang an Betrugsschutzdienst Sift",
@@ -53,7 +53,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 23.3
+   "r": 22.3
   },
   {
    "t": "Grok 5 startet in die Beta: Großer Leistungssprung, doch OpenAI und Anthropic bleiben vorn",
@@ -70,7 +70,7 @@
     "Jobs & Arbeit"
    ],
    "n": 2,
-   "r": 39.2
+   "r": 38.2
   },
   {
    "t": "Neue Hinweise deuten darauf hin, dass KI-Modelle zu echter Theoriebildung fähig sind",
@@ -81,7 +81,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.9
+   "r": 5.8
   },
   {
    "t": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
@@ -96,7 +96,7 @@
     "Regulierung & AI Act"
    ],
    "n": 1,
-   "r": 20.5
+   "r": 19.4
   },
   {
    "t": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
@@ -109,7 +109,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 22.4
+   "r": 21.3
   },
   {
    "t": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
@@ -120,7 +120,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.3
+   "r": 5.2
   },
   {
    "t": "KI-Agenten handeln Autopreise herunter – jetzt rüsten die Händler mit eigener KI auf",
@@ -133,7 +133,7 @@
     "KI-Agenten"
    ],
    "n": 1,
-   "r": 7.5
+   "r": 6.5
   },
   {
    "t": "„KI überholt uns bei Kreativität, Empathie, Originalität“: Sascha Lobo erklärt, wo Menschen im Job noch vorne liegen",
@@ -146,7 +146,7 @@
     "Jobs & Arbeit"
    ],
    "n": 1,
-   "r": 5.4
+   "r": 4.4
   },
   {
    "t": "KI-Radar #6: Das Denken im Zeitalter seiner technischen Reproduzierbarkeit",
@@ -159,7 +159,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 9.4
+   "r": 8.4
   },
   {
    "t": "Kritik an Claude-Forschungsthesen: KI liefert unpassende Vergleiche statt einfacher Erklärungen",
@@ -172,7 +172,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 9.2
+   "r": 8.2
   },
   {
    "t": "Düstere Prognose für 2027: Microsofts KI-Chef Mustafa Suleyman warnt vor „KI-Kontrollverlust“",
@@ -183,7 +183,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.1
+   "r": 2.1
   },
   {
    "t": "KI-Text-Detektor Pangram wechselt mit nur einer Wortänderung von 100 Prozent KI auf 100 Prozent Mensch",
@@ -196,7 +196,7 @@
     "Claude / Anthropic"
    ],
    "n": 1,
-   "r": 9.1
+   "r": 8.0
   },
   {
    "t": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
@@ -207,7 +207,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 3.0
+   "r": 2.0
   },
   {
    "t": "Anthropic wehrt KI-Hackerangriff ab: CEO Dario Amodei will Sicherheit zur \"obersten Priorität\" machen",
@@ -222,7 +222,7 @@
     "Coding mit KI"
    ],
    "n": 2,
-   "r": 28.9
+   "r": 27.9
   },
   {
    "t": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
@@ -233,7 +233,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.8
+   "r": 1.7
   },
   {
    "t": "US-Behörden warnen erneut vor Risiken bei gängiger Internet-Verschlüsselung und drängen auf schnellen Wechsel",
@@ -244,7 +244,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 1.6
   },
   {
    "t": "Ziele für 2027 planen: Wie ein KI-Interview aus Vorsätzen einen Tagesplan macht",
@@ -255,7 +255,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 1.5
   },
   {
    "t": "KI glänzt bei Mathe- und Physiklösungen: Warum der wahre Prüfstein eigentlich die Biologie ist",
@@ -268,7 +268,7 @@
     "Google Gemini"
    ],
    "n": 1,
-   "r": 8.3
+   "r": 7.3
   },
   {
    "t": "Fast richtige Überlebenstipps: Warum diese Katastrophen-KI einige Schwächen hat",
@@ -279,7 +279,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.1
+   "r": 1.0
   },
   {
    "t": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
@@ -529,7 +529,7 @@
     "Robotik"
    ],
    "n": 2,
-   "r": 27.6
+   "r": 26.6
   },
   {
    "id": "jzth2T4hF-8",
@@ -539,7 +539,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 6.8
+   "r": 5.7
   },
   {
    "id": "pGx5rIRSJow",
@@ -551,7 +551,7 @@
     "Robotik"
    ],
    "n": 1,
-   "r": 7.6
+   "r": 6.6
   },
   {
    "id": "HSPh3plYzvQ",
@@ -561,7 +561,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.8
+   "r": 1.7
   },
   {
    "id": "wcggb08BiX4",
@@ -573,7 +573,7 @@
     "Claude / Anthropic"
    ],
    "n": 2,
-   "r": 18.8
+   "r": 17.7
   },
   {
    "id": "JuXekgY5DDY",
@@ -583,7 +583,7 @@
    "lang": "de",
    "tags": [],
    "n": 1,
-   "r": 2.6
+   "r": 1.6
   },
   {
    "id": "jL8TOX4IxLQ",
@@ -593,7 +593,7 @@
    "lang": "en",
    "tags": [],
    "n": 1,
-   "r": 0.9
+   "r": 0.0
   },
   {
    "id": "vV5K9b0EyIM",
