@@ -6,4 +6,4 @@
 - Text in der Tür-Szene: „Selbstständig. Ohne KI.“ → „Machst du noch alles von Hand?“
 - Ton: Tür-Szene nur mit Originalgeräuschen, ab Maik MZ.9 „Independence 2.1“ in einem Stück (Caption: 🎵 MZ.9 – Independence 2.1 · @mz.9_nyc).
 - Bilder `v/`, `vt/` und `scr/` stammen aus R107 und R130 und liegen nicht im Repo.
-- Status: wartet auf Maiks Freigabe, weder gepostet noch beworben.
+- Status: zurückgestellt (Maik, 01.01.2027: erst die laufenden Anzeigen abwarten). Weder gepostet noch beworben.
