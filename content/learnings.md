@@ -2,6 +2,13 @@
 
 Neueste Einträge oben. Format: Datum · Post · Variable/Wert · Zahlen (nach 48 h) · Schluss.
 
+## 01.01.2027 – Hook-Vergleich über alle Anzeigen und Reels (Frage Maik)
+
+- **Anzeigen, nach 3 Sekunden noch dabei (3-s-Plays je Einblendung):** R125 Warntafel „Nebenwirkungen“ 44 % (n = 251) · R044 „KI zieht ins All“ 39 % (750) · Wüste „Lost mit KI?“ als beworbener Beitrag 35 % (712) · Wüste mit Karte und Bertrand 34 % (567) · Sitcom Maik & Bertrand 31 % (1.127) · R067 „Keine Zeit für KI“ 30 % (1.809) · R061 „Lost mit KI?“ 28 % (3.758, 19 Leads) · R107 Café 21 % (2.296, 7 Leads, 6,99 $). Ziele und Zielgruppen der Kampagnen waren verschieden, also nur Tendenz. 44 zu 39 % ist kein sicherer Unterschied.
+- **Organisch, weggewischt (`reels_skip_rate`):** am besten R093 Domino 42,7 %, „Idee und tausend KI-Tools“ 42,9 %, R094 Bauwerke 43,4 % bei 1.916 Views. Am schlechtesten „Nimm eine Nummer“ 91,5 %, „Du machst alles selbst?“ 88,9 %, Vorstellung Marketing-Team 83,1 %.
+- **Muster:** Ein überraschendes Bild, das man erst verstehen will, hält besser als Listen, Ankündigungen und reine Textfragen.
+- `reels_skip_rate` und `ig_reels_avg_watch_time` lassen sich je Reel über die Insights-Schnittstelle abrufen.
+
 ## 27.12.2026 – Auswertung der letzten 50 Posts (28.11.–26.12., Stand 27.12. 14:13, 184 Follower)
 - **3D-Animation mit KI-Thema vorn:** R094 KI-Bauwerke 1.915 Views / 1.386 Reichweite, R093 Domino 304 / 238, R095 Labyrinth 164 / 133. Passt zu R044 „KI zieht ins All“ (650, 3D). n = 4.
 - **KI-Neuigkeiten / neue Modelle:** Nano Banana 3 mit Bertrand 165, MAGI-2 152. Gegenbeispiel: zweites Bertrand-Modell-Reel nur 49.
