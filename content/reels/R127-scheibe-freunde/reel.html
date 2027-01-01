@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#F4F4F1;font-family:Inter}.a{position:absolute;left:0;width:1080px;text-align:center}
+.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:-.01em;white-space:nowrap}.bx{background:#2F5BFF;color:#fff;padding:0 .16em .04em;display:inline-block}.m{font-family:Montserrat;font-weight:800}
+#w{position:absolute;inset:0;overflow:hidden}#v{width:1080px;height:1920px;object-fit:cover}#cp{top:150px;color:#fff;text-shadow:0 5px 18px #000a,0 0 50px #0009}
+#nt{top:1530px;font:600 24px Inter;color:#fff}#nt span{background:#0B0B0B99;border-radius:9px;padding:6px 13px}</style>
+<div id="w"><img id="v"><div style="position:absolute;inset:0;background:linear-gradient(#0007,#0000 34%)"></div></div><div id="cp" class="a"></div><div id="nt" class="a"><span>Video und Stimme mit KI erstellt</span></div><div id="en"></div>
+<script src="cap.js"></script><script>
+const $=q=>document.querySelector(q),pad=(n,k)=>String(n).padStart(k,'0'),c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return Math.max(0,1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2))};
+const load=s=>new Promise(r=>{const i=$('#v');i.onload=r;i.onerror=()=>{console.log('fehlt',s);r()};i.src=s});
+const H=(s,x,k)=>`<div class="o" style="font-size:${s}px;transform:scale(${k})">${x}</div>`;
+window.setT=async t=>{const E=t-L,b=t-B;
+ if(E<0){$('#en').innerHTML='';$('#w').style.display=$('#nt').style.display='';await load('v/'+pad(Math.min(NV,Math.floor(t*30+.01)+1),4)+'.jpg');
+  const a=b>0?22*Math.exp(-b*9):0;$('#w').style.transform=`translate(${a*Math.sin(b*80)}px,${a*Math.cos(b*95)}px) scale(${1+a/500})`;
+  $('#cp').innerHTML=t<C0?H(122,T0,1+.02*Math.sin(t*9)):t<C1?'':t<C2?H(118,'Schon wieder<br>nicht aufgepasst?',bk((t-C1)/.25)):H(118,'Verlier nicht<br><span class="bx">den Anschluss.</span>',bk((t-C2)/.25))}
+ else{$('#cp').innerHTML='';$('#w').style.display=$('#nt').style.display='none';const S=(d,x)=>`<div style="opacity:${c((E-d)*9)};transform:translateY(${(1-eo((E-d)/.4))*50}px)">${x}</div>`;
+  $('#en').innerHTML=`<div class="a" style="top:400px;color:#0B0B0B">${S(-.2,'<div class="o" style="font-size:150px">Schreib dich<br>nicht ab.</div>')}<div style="transform:scale(${bk((E-1.35)/.3)});margin-top:36px"><div class="o" style="font-size:250px;line-height:1.1"><span class="bx">Lern KI.</span></div></div>${S(2.4,'<div class="m" style="font-size:58px;margin-top:80px">5-Tage Focus-Challenge</div><div style="font:600 40px Inter;margin-top:16px;color:#6B6B66">15 Minuten am Tag</div>')}${S(3,`<div class="m" style="display:inline-block;margin-top:46px;background:#0B0B0B;color:#fff;border-radius:99px;padding:28px 54px;font-size:44px;transform:scale(${1+.025*Math.sin(E*6)})">Kostenlos mitmachen →</div>`)}</div>`}
+};
+document.fonts.ready.then(async()=>{await Promise.all(['700 50px Oswald','800 50px Montserrat','600 30px Inter'].map(f=>document.fonts.load(f)));window.ready=1})
+</script>

@@ -1,0 +1,7 @@
+# R128 · Scheibe: Kind und Eltern (01.01.2027)
+
+- 15,5 s. Kleinkind rennt Mama und Papa hinterher und klebt platt an der Glastür.
+- Ende bei allen drei Scheiben-Spots: „Schreib dich nicht ab. Lern KI.“ und 5-Tage Focus-Challenge.
+- Video und Stimmen mit KI erstellt (Higgsfield), im Bild und in der Caption gekennzeichnet; alle Personen erfunden, niemand verletzt sich.
+- Musik (Mixkit): 824.
+- Status: wartet auf Maiks Freigabe.
