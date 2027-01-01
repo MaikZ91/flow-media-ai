@@ -125,6 +125,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 ## 6. Verlauf (neueste oben)
 | Datum | ID | Säule | Format | Idee/Titel | Test-Variable |
 |---|---|---|---|---|---|
+| 01.01.2027 | R142b | ki-team · allein | Reel 21,9 s (schwarz, getippter Text, dann Café-Look) | „Achtung, Selbstständige! Dieses Video kann zu Feierabend führen.“ + ganzes Kaffee-Reel (R107) | hook = getippter Einstieg, ohne Musik |
 | 24.12.2026 | R098 | challenge · behind the scenes | Reel 11 s (hell, Papier-Look, Brückenfoto) | Tag 26/31 „Wünsch dir ein Reel.“: Wunschzettel A–D, Kommentar-Abstimmung | hook = Aufforderung, saisonal |
 | 25.12.2026 | R099 | challenge · founder story | Reel 11,5 s (dunkel, Restaurant-Foto s/w) | Tag 27/31 „Weihnachten. Mein KI-Team arbeitet.“: echte To-do-Liste mit Uhrzeiten | hook = bold statement |
 | 27.12.2026 | R104 | ki-news · blender | Reel 14,2 s (dunkel, fotorealistischer Blender-Film, Maik als Kreis) | „GPT-Ada gegen Opus 5.6.“: Zugang nur für ausgewählte Firmen gegen heute nutzbar, Kommentar-Frage Team Ada/Opus | hook = Duell, Look = Kinofilm |

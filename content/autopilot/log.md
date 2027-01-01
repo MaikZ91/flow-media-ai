@@ -91,3 +91,4 @@ Neueste oben. Zahlen nach 24 h / 72 h nachtragen (Views · Reach · Saves · Sha
 
 - **01.01.2027 · R127 Kind und Freunde** (Reel + Story, Auftrag Maik): https://www.instagram.com/reel/DhqVNs2NXXL · Test: gleiche Glastür-Idee wie R130, aber mit Kind, warmem Bild und Stimme. Vergleichswert R130: 23,5 % wischen sofort weg.
 - **01.01.2027 abends (Maik):** Anzeige R142 (getippter Einstieg + Original-Kaffee-Reel) läuft neben R107. R135 und R136 pausiert. Nächster Vergleich Mittwochabend, 06.01.
+- **01.01.2027 22:31 · R142b Getippt + Café** (Reel + Story, Auftrag Maik): https://www.instagram.com/reel/DhqxfNmy8Xn/ · Test: schwarzer Bildschirm mit getipptem Text vor dem ganzen Kaffee-Reel. Läuft zugleich als Anzeige.

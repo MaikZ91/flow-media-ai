@@ -13,4 +13,4 @@
 - **Keine Animationen** im getippten Teil (Maik: „wir lassen es bewusst so schlicht“).
 - Geprüft: Lautheit, keine Schwarzbilder nach dem Einstieg, Worte vollständig.
 - Regel daraus: Maiks Café-Aufnahme nicht mehr in der Mitte kürzen.
-- Status: **Anzeige seit 01.01.2027 abends, 10 $/Tag**, `utm_content=reel_r142`, neben dem Original R107. Nicht im Profil gepostet.
+- Status: **Anzeige seit 01.01.2027 abends, 10 $/Tag**, `utm_content=reel_r142`, neben dem Original R107. Im Profil gepostet am 01.01.2027, 22:31 (Reel + Story): https://www.instagram.com/reel/DhqxfNmy8Xn/
