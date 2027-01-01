@@ -1,0 +1,1 @@
+Object.assign(window,{I:.9,L:11.9,NV:357,CAP:[[.05,2.5,'Drei Tage für<br>einen einzigen Post!'],[2.8,4.2,'Was steht da?'],[5,6.5,'Da steht …'],[6.75,8.36,'Das wollte ich<br>noch googeln.'],[9.1,9.95,'Da steht:'],[9.97,11.5,'Macht die KI.']]});
