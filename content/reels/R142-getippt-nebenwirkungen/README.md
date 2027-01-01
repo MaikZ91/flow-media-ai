@@ -5,7 +5,7 @@
 - Danach „Lost mit KI? Hol dir KI-Mitarbeiter.“, Lead-Agent, Content-Agent, Websites & Apps (Beispiele gekennzeichnet), Endkarte.
 - Ton: nur Tastengeräusche (erzeugt), ab Maik MZ.9 „Independence 2.1“ in einem Stück (Caption: 🎵 MZ.9 – Independence 2.1 · @mz.9_nyc).
 - Bilder `v/` und `scr/` liegen nicht im Repo.
-- Status: Maik zum Ansehen geschickt. Nicht gepostet, keine Anzeige (beides nur mit seinem Ja).
+- Status: ältere, gekürzte Fassung. Nicht verwendet.
 
 ## R142b · ungekürzt (aktuelle Fassung)
 - 21,9 s: derselbe getippte Einstieg, danach das ganze R107 ohne Schnitt in der Stimme. Grund (Maik): „irgendwie ist das Video danach abgehackt“.
@@ -13,3 +13,4 @@
 - **Keine Animationen** im getippten Teil (Maik: „wir lassen es bewusst so schlicht“).
 - Geprüft: Lautheit, keine Schwarzbilder nach dem Einstieg, Worte vollständig.
 - Regel daraus: Maiks Café-Aufnahme nicht mehr in der Mitte kürzen.
+- Status: **Anzeige seit 01.01.2027 abends, 10 $/Tag**, `utm_content=reel_r142`, neben dem Original R107. Nicht im Profil gepostet.
