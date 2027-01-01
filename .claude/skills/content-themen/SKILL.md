@@ -88,7 +88,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 
 | Datum | Was | Briefing |
 |---|---|---|
-| Sa 02.01.2027 nachmittags | R143 „Montagsmeeting bei Selbstständigen“ (in Arbeit). **R135 Warntafel NICHT posten** (Maik, 01.01.2027: „Nein denke dir was neues aus“). R143 erst posten, wenn Maik es gesehen und freigegeben hat; ist es bis dahin nicht fertig, ein anderes neues Reel wählen | – |
+| Sa 02.01.2027 nachmittags | **R144 Tür + Café** (`content/reels/R144-tuer-getippt-lern-ki/`: `R144.mp4`, `caption.txt`, `cover.jpg`), Reel + Story. Von Maik am 02.01. freigegeben. R135 NICHT posten; R143 „Montagsmeeting“ geparkt | freigegeben |
 | **offen** | **R133 Schreiner** (`content/reels/R133-scheibe-schreiner/`), Reel + Story | fertig, am 02.01. durch R135 ersetzt; neuer Termin nur mit Maiks Ja |
 | Sa 31.10. 18–20 Uhr | ✓ gesendet · R019 Talk-to-Brand | Workshop-Promo Vol. 2 (Mo 02.11.) – muss vor dem Workshop raus |
 | So 01.11. 19–21 Uhr | ✓ gesendet (Routine 01.11.) · R022 Bertrand · Folge 1 | Sitcom, Wochenend-Unterhaltung |

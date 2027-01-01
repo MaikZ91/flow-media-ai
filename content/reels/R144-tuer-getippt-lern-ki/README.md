@@ -8,4 +8,4 @@
 - Ton: Geräusche aus R130, Tasten erzeugt, keine Musik bis Maik; dann MZ.9 „Independence 2.1“ aus R107.
 - Im Bild: „Nachgestellt · Video mit KI erstellt“. Einzelbilder `vt/` (aus R130) nicht im Repo.
 - „Selbstständige!“ groß im blauen Kasten über die ganze Breite (Wunsch Maik).
-- Status: bei Maik zur Freigabe, nicht gepostet, keine Anzeige.
+- Status: freigegeben (Maik, 02.01.2027). Anzeige mit 10 $/Tag angelegt (Kampagne 52574611665165). Reel + Story am 02.01. nachmittags, Caption in `caption.txt`.
