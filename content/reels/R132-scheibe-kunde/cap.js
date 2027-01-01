@@ -1,0 +1,1 @@
+Object.assign(window,{B:1.7,L:9.3,CAP:[[0,1.7,'Du, mit dem<br>perfekten Angebot.',112],[3.3,6.1,'Dein Kunde hat<br><span class="bx">schon eins.</span>',112],[6.1,9.3,'Die Konkurrenz<br>nutzt längst KI.',112]]});

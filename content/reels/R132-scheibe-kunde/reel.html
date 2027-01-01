@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@600;700;800&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#F4F4F1;font-family:Inter}.a{position:absolute;left:0;width:1080px;text-align:center}
+.o{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:-.01em;white-space:nowrap}.bx{background:#2F5BFF;color:#fff;padding:0 .16em .04em;display:inline-block}.m{font-family:Montserrat;font-weight:800}
+#w{position:absolute;inset:0;overflow:hidden}#v{width:1080px;height:1920px;object-fit:cover}#cp{top:150px;color:#fff;text-shadow:0 5px 18px #000a,0 0 50px #0009}
+#nt{top:1530px;font:600 24px Inter;color:#fff}#nt span{background:#0B0B0B99;border-radius:9px;padding:6px 13px}</style>
+<div id="w"><img id="v"><div style="position:absolute;inset:0;background:linear-gradient(#0007,#0000 34%)"></div></div><div id="rp" style="position:absolute;left:60px;top:1420px;font:800 40px Montserrat;color:#fff;background:#C0392B;padding:10px 22px;border-radius:8px">◀◀ NOCHMAL</div><div id="cp" class="a"></div><div id="nt" class="a"><span>Nachgestellt · Video mit KI erstellt</span></div><div id="en"></div>
+<script src="cap.js"></script><script>
+const $=q=>document.querySelector(q),pad=(n,k)=>String(n).padStart(k,'0'),c=x=>Math.max(0,Math.min(1,x)),eo=x=>1-Math.pow(1-c(x),4),bk=x=>{x=c(x);return Math.max(0,1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2))};
+const load=s=>new Promise(r=>{const i=$('#v');i.onload=r;i.onerror=()=>{console.log('fehlt',s);r()};i.src=s});
+const H=(s,x,k)=>`<div class="o" style="font-size:${s}px;transform:scale(${k})">${x}</div>`;
+window.setT=async t=>{const E=t-L;
+ if(E<0){$('#en').innerHTML='';$('#w').style.display=$('#nt').style.display='';const R=t>=6.1,q=R?1.3+(t-6.1)*.5:t;await load('v/'+pad(Math.min(184,Math.floor(q*30+.01)+1),4)+'.jpg');
+  const i=$('#v');i.style.transformOrigin='0 0';const z=R?2.05+.05*(t-6.1):1.14,cx=R?.52:.45,cy=R?.455:.53;i.style.transform=`translate(${540-cx*1080*z}px,${(R?1030:960)-cy*1920*z}px) scale(${z})`;
+  const k=CAP.find(k=>t>=k[0]&&t<k[1]);$('#cp').innerHTML=k?H(k[3],k[2],k[0]?bk((t-k[0])/.2):1):'';
+  $('#rp').style.display=R&&(t*2%1<.65)?'':'none'}
+ else{$('#cp').innerHTML='';$('#w').style.display=$('#nt').style.display=$('#rp').style.display='none';const S=(d,x)=>`<div style="opacity:${c((E-d)*9)};transform:translateY(${(1-eo((E-d)/.4))*50}px)">${x}</div>`;
+  $('#en').innerHTML=`<div class="a" style="top:400px;color:#0B0B0B">${S(-.2,'<div class="o" style="font-size:150px">Schreib dich<br>nicht ab.</div>')}<div style="transform:scale(${bk((E-.55)/.3)});margin-top:36px"><div class="o" style="font-size:250px;line-height:1.1"><span class="bx">Lern KI.</span></div></div>${S(1.2,'<div class="m" style="font-size:58px;margin-top:80px">5-Tage Focus-Challenge</div><div style="font:600 40px Inter;margin-top:16px;color:#6B6B66">Für Gründer und Selbstständige</div>')}${S(1.5,`<div class="m" style="display:inline-block;margin-top:46px;background:#0B0B0B;color:#fff;border-radius:99px;padding:28px 54px;font-size:44px;transform:scale(${1+.025*Math.sin(E*6)})">Kostenlos mitmachen →</div>`)}</div>`}
+};
+document.fonts.ready.then(async()=>{await Promise.all(['700 50px Oswald','800 50px Montserrat','600 30px Inter'].map(f=>document.fonts.load(f)));window.ready=1})
+</script>
