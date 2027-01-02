@@ -88,8 +88,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 
 | Datum | Was | Briefing |
 |---|---|---|
-| Sa 02.01.2027 15:17 | **R145 „Jede Anzeige im Vergleich“** (neu bauen), Reel + Story: Überblick über Maiks Werbevideos mit den echten Clips neben den echten Zahlen (Vorlage: Maiks Bild „Jede Anzeige im Vergleich“, Zahlen vorher frisch aus Meta holen). Ablauf: Wand aus echten Clips als Hook → Rangliste „Wer schaut nach 3 Sekunden noch?“ von unten nach oben → Platz 1 Tür-Reel → Erkenntnis: starker Einstieg allein reicht nicht (Zahl bis zum Ende daneben) → Ende mit Maik und 5-Tage Focus-Challenge. Keine R-Nummern, keine Gesamtausgaben, keine Angaben zu Zielgruppe oder Einrichtung. **R144 NICHT posten** (Maik: „ist ja nur eine Werbeanzeige“), auch R144b–d und R135 nicht; R143 geparkt | Maik 02.01.: „Du sollst ja selbstständig posten“, ohne Rückfrage bauen, prüfen, posten |
-| **offen** | **R133 Schreiner** (`content/reels/R133-scheibe-schreiner/`), Reel + Story | fertig, am 02.01. durch R135 ersetzt; neuer Termin nur mit Maiks Ja |
+| **offen** | **R133 Schreiner** (`content/reels/R133-scheibe-schreiner/`), Reel + Story | fertig, am 02.01. durch R135 ersetzt; neuer Termin nur mit Maiks Ja; R144 nicht im Profil posten (nur Anzeige), R135 nur mit Maiks Ja, R143 geparkt |
 | Sa 31.10. 18–20 Uhr | ✓ gesendet · R019 Talk-to-Brand | Workshop-Promo Vol. 2 (Mo 02.11.) – muss vor dem Workshop raus |
 | So 01.11. 19–21 Uhr | ✓ gesendet (Routine 01.11.) · R022 Bertrand · Folge 1 | Sitcom, Wochenend-Unterhaltung |
 | Mo 02.11. morgens | ✓ gesendet als P007 · Story aus R019 (Cover) | Erinnerung „Heute 18 Uhr“ mit Countdown-Sticker |
@@ -125,6 +124,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 ## 6. Verlauf (neueste oben)
 | Datum | ID | Säule | Format | Idee/Titel | Test-Variable |
 |---|---|---|---|---|---|
+| 02.01.2027 | R145 | funnel · Tracking | Reel 15 s (hell, Wand aus echten Werbeclips, Rangliste, Café-Ende) | „29 Anzeigen getestet. Welche hält dich fest?“: 57 gegen 21 % nach 3 Sekunden, bis zum Ende beide rund 3 % | hook = Frage, Rangliste mit echten Zahlen |
 | 01.01.2027 | R142b | ki-team · allein | Reel 21,9 s (schwarz, getippter Text, dann Café-Look) | „Achtung, Selbstständige! Dieses Video kann zu Feierabend führen.“ + ganzes Kaffee-Reel (R107) | hook = getippter Einstieg, ohne Musik |
 | 24.12.2026 | R098 | challenge · behind the scenes | Reel 11 s (hell, Papier-Look, Brückenfoto) | Tag 26/31 „Wünsch dir ein Reel.“: Wunschzettel A–D, Kommentar-Abstimmung | hook = Aufforderung, saisonal |
 | 25.12.2026 | R099 | challenge · founder story | Reel 11,5 s (dunkel, Restaurant-Foto s/w) | Tag 27/31 „Weihnachten. Mein KI-Team arbeitet.“: echte To-do-Liste mit Uhrzeiten | hook = bold statement |

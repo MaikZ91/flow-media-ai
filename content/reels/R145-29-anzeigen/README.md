@@ -6,3 +6,4 @@
 - Musik: Mixkit 357 „Head Bang“ (Free License), ab 27,947 s, Schnitte auf dem Takt (0,4063 s).
 - Test: Überblick über die eigene Werbung als Rangliste mit echten Zahlen, heller Look.
 - Neu bauen: Einzelbilder aus den Videos in `clips.txt` nach `c/<name>/`, dann `render.js`, `mix.py`.
+- Status: gepostet am 02.01.2027, 15:27 (Reel + Story): https://www.instagram.com/reel/Dhslu2vq4fE/
