@@ -22,7 +22,7 @@
 - 16,8 s (Wunsch Maik: Anfang kürzer). Szene startet 0,6 s später, Stimme ab 1,85 s, Kollegen ab 2,05 s, „Schreib dich nicht ab.“ 2,55 s, „Lern KI.“ 3,35 s, Maik im Bild ab 4,3 s (R107 ab Bild 73). Rest wie R144b.
 - Quellen: `reel-c.html`, `mix-c.py`, `ev-c.py`, `dur.txt` = 4.3.
 
-## R144d · ohne „in 15 Minuten, eine Aufgabe“ (02.01.2027, Entwurf, wartet auf Maiks Freigabe)
+## R144d · ohne „in 15 Minuten, eine Aufgabe“ (02.01.2027, läuft als Anzeige statt R144; organisch nicht gepostet)
 
 - 14,4 s (Wunsch Maik: Doppelung im Text raus). Satz jetzt: „Hier lernst du in 5 Tagen, von deinen Ideen in die Umsetzung zu kommen.“ Anfang wie R144c.
 - Stimme: R107-Aufnahme 6,943–9,29 s in der Sprechpause entfernt (20 ms Blende), danach mit dem Originalrezept aus R107 neu gemischt (Independence ab 36,21 s, läuft ohne Schnitt durch).
