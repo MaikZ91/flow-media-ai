@@ -27,3 +27,5 @@
 - 14,4 s (Wunsch Maik: Doppelung im Text raus). Satz jetzt: „Hier lernst du in 5 Tagen, von deinen Ideen in die Umsetzung zu kommen.“ Anfang wie R144c.
 - Stimme: R107-Aufnahme 6,943–9,29 s in der Sprechpause entfernt (20 ms Blende), danach mit dem Originalrezept aus R107 neu gemischt (Independence ab 36,21 s, läuft ohne Schnitt durch).
 - Bild: R107 Bild 73–189, dann Bild 190–215 neu gerendert ohne die Untertitel „in 15 Minuten“ und „eine Aufgabe“, weiter ab Bild 287. Der Content-Agent-Teil entfällt dadurch.
+
+**Nicht im Profil posten** (Maik, 02.01.2027): nur als Anzeige.

@@ -88,7 +88,7 @@ Von Maik fest eingeplante Posts. Die Daily-Routine schaut hier zuerst nach; erle
 
 | Datum | Was | Briefing |
 |---|---|---|
-| Sa 02.01.2027 nachmittags | **R144 Tür + Café** (`content/reels/R144-tuer-getippt-lern-ki/`: `R144.mp4`, `caption.txt`, `cover.jpg`), Reel + Story. Von Maik am 02.01. freigegeben. R135 NICHT posten; R143 „Montagsmeeting“ geparkt | freigegeben |
+| Sa 02.01.2027 15:17 | **R145 „Jede Anzeige im Vergleich“** (neu bauen), Reel + Story: Überblick über Maiks Werbevideos mit den echten Clips neben den echten Zahlen (Vorlage: Maiks Bild „Jede Anzeige im Vergleich“, Zahlen vorher frisch aus Meta holen). Ablauf: Wand aus echten Clips als Hook → Rangliste „Wer schaut nach 3 Sekunden noch?“ von unten nach oben → Platz 1 Tür-Reel → Erkenntnis: starker Einstieg allein reicht nicht (Zahl bis zum Ende daneben) → Ende mit Maik und 5-Tage Focus-Challenge. Keine R-Nummern, keine Gesamtausgaben, keine Angaben zu Zielgruppe oder Einrichtung. **R144 NICHT posten** (Maik: „ist ja nur eine Werbeanzeige“), auch R144b–d und R135 nicht; R143 geparkt | Maik 02.01.: „Du sollst ja selbstständig posten“, ohne Rückfrage bauen, prüfen, posten |
 | **offen** | **R133 Schreiner** (`content/reels/R133-scheibe-schreiner/`), Reel + Story | fertig, am 02.01. durch R135 ersetzt; neuer Termin nur mit Maiks Ja |
 | Sa 31.10. 18–20 Uhr | ✓ gesendet · R019 Talk-to-Brand | Workshop-Promo Vol. 2 (Mo 02.11.) – muss vor dem Workshop raus |
 | So 01.11. 19–21 Uhr | ✓ gesendet (Routine 01.11.) · R022 Bertrand · Folge 1 | Sitcom, Wochenend-Unterhaltung |

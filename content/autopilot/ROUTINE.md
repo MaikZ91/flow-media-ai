@@ -180,3 +180,7 @@ Seit dem 23.11. kommt ein vierter Post pro Tag dazu (Maik: „Mache einen 4. Pos
 `online_followers` liefert noch keine Daten (Stand 23.11.). Den Wert bei jedem Wochen-Rückblick neu abfragen: `GET /{ig}/insights?metric=online_followers&period=lifetime`.
 
 Geplante Aufgabe: „Flow Autopilot: Instagram 3× täglich“ · Trigger-ID `trig_01PPnYqYZ1wt2HoaprdKai4H` (läuft in Maiks Hauptsession `session_013fteYFceKiG7Uk7Z2ie8Jy`, die ins Repo pushen darf; frische Sessions hatten keinen Push-Zugriff). Die alte Daily-Content-Routine (`trig_01FBws1P68soP9NQAu1MhsSv`) ist seit 23.11. ausgeschaltet.
+
+## Selbstständig posten (Maik, 02.01.2027)
+
+„Du sollst ja selbstständig posten.“ Den täglichen Flow-Post (Reel + Story) ohne Rückfrage bauen, prüfen und posten, danach kurz melden. Ausnahmen bleiben: FLOW NEWS und ausdrücklich gesperrte oder geparkte Reels nur mit Maiks Ja, Anzeigen und Budget immer nur mit Maiks Ja. Reine Anzeigen-Varianten eines schon geposteten Reels (anderer Einstieg, kürzerer Schnitt) nicht zusätzlich im Profil posten: „Das ist ja nichts Neues.“
