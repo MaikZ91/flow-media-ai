@@ -16,3 +16,8 @@
 - Maiks Stimme beginnt schon bei 3,0 s über den Kollegen („Du bist Gründer und lost mit KI?“, als Untertitel), „Schreib dich nicht ab.“ ab 3,7 s, „Lern KI.“ ab 4,5 s, Schnitt zu Maik bei 5,4 s auf „Dann komm zu meiner …“ (R107 ab Bild 72). Die zweite Überschrift „Lost mit KI?“ entfällt.
 - Die Szene wird bis zum Schnitt wärmer, R107-Ton startet mit 60 % und ist am Schnitt voll da. Aufnahme von Maik nicht geschnitten.
 - Quellen: `reel-b.html`, `mix-b.py`, `dur.txt` = 5.4; zusammengesetzt mit hartem Schnitt.
+
+## R144c · neuer Übergang, kürzerer Anfang (02.01.2027, Entwurf, wartet auf Maiks Freigabe)
+
+- 16,8 s (Wunsch Maik: Anfang kürzer). Szene startet 0,6 s später, Stimme ab 1,85 s, Kollegen ab 2,05 s, „Schreib dich nicht ab.“ 2,55 s, „Lern KI.“ 3,35 s, Maik im Bild ab 4,3 s (R107 ab Bild 73). Rest wie R144b.
+- Quellen: `reel-c.html`, `mix-c.py`, `ev-c.py`, `dur.txt` = 4.3.
